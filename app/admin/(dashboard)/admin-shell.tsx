@@ -288,21 +288,21 @@ function AdminShellInner({ user, children }: AdminShellProps) {
       {/* Official shadcn Sidebar */}
       <Sidebar collapsible="icon" className="border-r border-sidebar-border">
         {/* Sidebar Header with Brand */}
-        <SidebarHeader className="border-b border-sidebar-border p-3">
+        <SidebarHeader className="border-b border-sidebar-border p-3 group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:py-2">
           <SidebarMenu>
-            <SidebarMenuItem>
-              <SidebarMenuButton size="lg" asChild className="hover:bg-transparent">
-                <Link href="/admin" className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-card border border-border shadow-xs shrink-0 p-1">
+            <SidebarMenuItem className="group-data-[collapsible=icon]:flex group-data-[collapsible=icon]:justify-center">
+              <SidebarMenuButton size="lg" asChild className="hover:bg-transparent group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-0! group-data-[collapsible=icon]:justify-center">
+                <Link href="/admin" className="flex items-center gap-3 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:p-0">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-card border border-border shadow-xs shrink-0 p-1 group-data-[collapsible=icon]:size-8 group-data-[collapsible=icon]:p-0.5">
                     <Image
                       src="/LOGO.svg"
                       alt="Synergy Hospital Logo"
                       width={32}
                       height={32}
-                      className="size-7 object-contain"
+                      className="size-7 object-contain group-data-[collapsible=icon]:size-6"
                     />
                   </div>
-                  <div className="grid flex-1 text-left text-xs leading-tight">
+                  <div className="grid flex-1 text-left text-xs leading-tight group-data-[collapsible=icon]:hidden">
                     <span className="truncate font-bold text-sidebar-foreground">
                       Synergy Hospital
                     </span>
@@ -317,7 +317,7 @@ function AdminShellInner({ user, children }: AdminShellProps) {
         </SidebarHeader>
 
         {/* Sidebar Content with Grouped Navigation */}
-        <SidebarContent className="px-3 py-4 space-y-6">
+        <SidebarContent className="px-3 py-4 space-y-6 group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:py-2 group-data-[collapsible=icon]:space-y-3">
           {navGroups.map((group) => {
             const allowedItems = group.items.filter(
               (item) => item.module === "always" || canAccessModule(user, item.module)
@@ -325,12 +325,12 @@ function AdminShellInner({ user, children }: AdminShellProps) {
             if (allowedItems.length === 0) return null;
 
             return (
-              <SidebarGroup key={group.title} className="p-0">
-                <SidebarGroupLabel className="text-[10px] uppercase tracking-wider text-sidebar-foreground/50 font-bold px-3 mb-2 h-5 select-none">
+              <SidebarGroup key={group.title} className="p-0 group-data-[collapsible=icon]:p-0">
+                <SidebarGroupLabel className="text-[10px] uppercase tracking-wider text-sidebar-foreground/50 font-bold px-3 mb-2 h-5 select-none group-data-[collapsible=icon]:hidden">
                   {group.title}
                 </SidebarGroupLabel>
-                <SidebarGroupContent>
-                  <SidebarMenu className="gap-1.5">
+                <SidebarGroupContent className="group-data-[collapsible=icon]:w-full">
+                  <SidebarMenu className="gap-1.5 group-data-[collapsible=icon]:gap-1.5 group-data-[collapsible=icon]:items-center">
                     {allowedItems.map((item) => {
                       const Icon = item.icon;
                       const isActive =
@@ -339,17 +339,17 @@ function AdminShellInner({ user, children }: AdminShellProps) {
                           : pathname.startsWith(item.href);
 
                       return (
-                        <SidebarMenuItem key={item.href}>
+                        <SidebarMenuItem key={item.href} className="group-data-[collapsible=icon]:flex group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:w-full">
                           <SidebarMenuButton
                             asChild
                             isActive={isActive}
                             tooltip={item.label}
-                            className={`h-10 px-3 py-2 rounded-xl transition-all duration-150 text-xs group-data-[collapsible=icon]:p-0 group-data-[collapsible=icon]:justify-center ${isActive
+                            className={`h-10 px-3 py-2 rounded-xl transition-all duration-150 text-xs group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-0! group-data-[collapsible=icon]:justify-center ${isActive
                               ? "bg-primary text-primary-foreground font-semibold shadow-md shadow-primary/25 hover:bg-primary/95 hover:text-primary-foreground"
                               : "bg-transparent text-sidebar-foreground/75 hover:bg-sidebar-accent/70 hover:text-sidebar-foreground active:scale-[0.98]"
                               }`}
                           >
-                            <Link href={item.href} className="flex items-center gap-2.5 w-full group-data-[collapsible=icon]:justify-center">
+                            <Link href={item.href} className="flex items-center gap-2.5 w-full group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:p-0">
                               <div className="relative flex items-center justify-center shrink-0">
                                 <Icon
                                   className={`size-4 transition-colors ${isActive
@@ -403,14 +403,14 @@ function AdminShellInner({ user, children }: AdminShellProps) {
         </SidebarContent>
 
         {/* Sidebar Footer with User Profile Dropdown */}
-        <SidebarFooter className="border-t border-sidebar-border p-2">
+        <SidebarFooter className="border-t border-sidebar-border p-2 group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:py-2">
           <SidebarMenu>
-            <SidebarMenuItem>
+            <SidebarMenuItem className="group-data-[collapsible=icon]:flex group-data-[collapsible=icon]:justify-center">
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <SidebarMenuButton
                     size="lg"
-                    className="data-[state=open]:bg-sidebar-accent data-[state=open]:text-sidebar-accent-foreground"
+                    className="data-[state=open]:bg-sidebar-accent data-[state=open]:text-sidebar-accent-foreground group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-0! group-data-[collapsible=icon]:justify-center"
                   >
                     <Avatar className="h-8 w-8 rounded-lg shrink-0">
                       <AvatarFallback className="rounded-lg bg-primary text-primary-foreground font-bold text-xs uppercase">
