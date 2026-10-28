@@ -403,21 +403,22 @@ function AdminShellInner({ user, children }: AdminShellProps) {
         </SidebarContent>
 
         {/* Sidebar Footer with User Profile Dropdown */}
-        <SidebarFooter className="border-t border-sidebar-border p-2 group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:py-2">
+        <SidebarFooter className="border-t border-sidebar-border p-2 group-data-[collapsible=icon]:p-0 group-data-[collapsible=icon]:py-2">
           <SidebarMenu>
-            <SidebarMenuItem className="group-data-[collapsible=icon]:flex group-data-[collapsible=icon]:justify-center">
+            <SidebarMenuItem className="group-data-[collapsible=icon]:flex group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:w-full">
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <SidebarMenuButton
                     size="lg"
-                    className="data-[state=open]:bg-sidebar-accent data-[state=open]:text-sidebar-accent-foreground group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-0! group-data-[collapsible=icon]:justify-center"
+                    tooltip={user.name}
+                    className="data-[state=open]:bg-sidebar-accent data-[state=open]:text-sidebar-accent-foreground group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-0! group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:items-center"
                   >
-                    <Avatar className="h-8 w-8 rounded-lg shrink-0">
-                      <AvatarFallback className="rounded-lg bg-primary text-primary-foreground font-bold text-xs uppercase">
-                        {user.name.charAt(0)}
+                    <Avatar className="size-8 rounded-lg shrink-0 aspect-square overflow-hidden">
+                      <AvatarFallback className="rounded-lg bg-primary text-primary-foreground font-bold text-xs uppercase flex items-center justify-center size-full">
+                        {user.name ? user.name.charAt(0).toUpperCase() : "U"}
                       </AvatarFallback>
                     </Avatar>
-                    <div className="grid flex-1 text-left text-xs leading-tight">
+                    <div className="grid flex-1 text-left text-xs leading-tight group-data-[collapsible=icon]:hidden">
                       <span className="truncate font-semibold text-sidebar-foreground">
                         {user.name}
                       </span>
@@ -425,7 +426,7 @@ function AdminShellInner({ user, children }: AdminShellProps) {
                         {user.email}
                       </span>
                     </div>
-                    <ChevronsUpDown className="ml-auto size-4 text-muted-foreground" />
+                    <ChevronsUpDown className="ml-auto size-4 text-muted-foreground group-data-[collapsible=icon]:hidden" />
                   </SidebarMenuButton>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent
