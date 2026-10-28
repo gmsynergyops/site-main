@@ -1,12 +1,13 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
-'use client';
+"use client";
 
+import React, { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
-import { useDepartmentData } from '@/data/departmentData';
+import { useDepartmentData } from '@/data/norm/cms-json/services/useDepartmentsData';
 import { ImageWithFallback } from '@/components/global/ImageWithFallback';
 import { motion, Variants } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { cn } from '@/lib/utils';
+import { useLocale } from 'next-intl';
 
 // Simple Checkmark Icon Component for the new lists
 const CheckIcon = () => (
@@ -69,12 +70,135 @@ export default function DepartmentPage() {
   const [testimonialsRef, testimonialsInView] = useInView({ triggerOnce: true, threshold: 0.1 });
   const [ctaRef, ctaInView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
+  const locale = useLocale();
   // Extract slug from pathname
   const slug = pathname?.split('/').pop() || '';
-  const departmentData = useDepartmentData()
+  const departmentData = useDepartmentData();
+  const staticDepartment = departmentData.find(dept => dept.slug === slug || (slug === "medical-oncology" && dept.slug === "medical-oncology-and-hemato-oncology") || (slug === "medical-oncology-and-hemato-oncology" && dept.slug === "medical-oncology")) as any;
 
-  // Find matching department data
-  const department = departmentData.find(dept => dept.slug === slug || (slug === "medical-oncology" && dept.slug === "medical-oncology-and-hemato-oncology") || (slug === "medical-oncology-and-hemato-oncology" && dept.slug === "medical-oncology")) as any;
+  const [dynamicDept, setDynamicDept] = useState<any | null>(null);
+
+  useEffect(() => {
+    let isMounted = true;
+    fetch("/api/admin/departments")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!isMounted) return;
+        if (data?.departments && Array.isArray(data.departments)) {
+          const matched = data.departments.find(
+            (d: any) =>
+              d.slug === slug ||
+              d.id === slug ||
+              (slug === "medical-oncology" && d.slug === "medical-oncology-and-hemato-oncology") ||
+              (slug === "medical-oncology-and-hemato-oncology" && d.slug === "medical-oncology")
+          );
+          if (matched) {
+            const isHi = locale === "hi";
+            const mapped = {
+              ...(staticDepartment || {}),
+              id: matched.slug,
+              name: isHi ? matched.nameHi || matched.nameEn : matched.nameEn,
+              slug: matched.slug,
+              heroImage: matched.heroImage || staticDepartment?.heroImage || "/fallback-image.webp",
+              bannerImage: matched.bannerImage || matched.heroImage || staticDepartment?.bannerImage || "/fallback-image.webp",
+              bannerImageMobile: matched.bannerImageMobile || staticDepartment?.bannerImageMobile,
+              heroTitle: isHi ? matched.heroTitleHi || matched.heroTitleEn : matched.heroTitleEn || staticDepartment?.heroTitle,
+              heroSubtitle: isHi ? matched.heroSubtitleHi || matched.heroSubtitleEn : matched.heroSubtitleEn || staticDepartment?.heroSubtitle,
+              overview: {
+                title: isHi ? matched.overviewTitleHi || matched.overviewTitleEn : matched.overviewTitleEn || staticDepartment?.overview?.title,
+                description: (isHi ? matched.overviewDescriptionHi : matched.overviewDescriptionEn) || staticDepartment?.overview?.description || [],
+                whyChooseUs: staticDepartment?.overview?.whyChooseUs,
+                additionalSections: (matched.additionalSections || []).length > 0
+                  ? (matched.additionalSections || []).map((sec: any) => ({
+                      title: isHi ? sec.titleHi || sec.titleEn : sec.titleEn,
+                      items: isHi ? sec.itemsHi || sec.itemsEn : sec.itemsEn,
+                    }))
+                  : staticDepartment?.overview?.additionalSections,
+              },
+              treatmentApproach: {
+                title: isHi ? matched.approachTitleHi || matched.approachTitleEn : matched.approachTitleEn,
+                description: isHi ? matched.approachDescriptionHi : matched.approachDescriptionEn,
+                steps: (matched.approachSteps || []).map((step: any) => ({
+                  title: isHi ? step.titleHi || step.titleEn : step.titleEn,
+                  description: isHi ? step.descriptionHi || step.descriptionEn : step.descriptionEn,
+                })),
+              },
+              treatments: matched.treatments?.items?.length
+                ? {
+                    title: isHi ? matched.treatments.titleHi || matched.treatments.titleEn : matched.treatments.titleEn,
+                    items: (matched.treatments.items || []).map((t: any) => ({
+                      title: isHi ? t.titleHi || t.titleEn : t.titleEn,
+                      description: isHi ? t.descriptionHi || t.descriptionEn : t.descriptionEn,
+                    })),
+                  }
+                : staticDepartment?.treatments,
+              stats: matched.stats?.items?.length
+                ? {
+                    title: isHi ? matched.stats.titleHi || matched.stats.titleEn : matched.stats.titleEn,
+                    items: (matched.stats.items || []).map((s: any) => ({
+                      value: s.value,
+                      label: isHi ? s.labelHi || s.labelEn : s.labelEn,
+                    })),
+                  }
+                : staticDepartment?.stats,
+              team: matched.team?.members?.length
+                ? {
+                    title: isHi ? matched.team.titleHi || matched.team.titleEn : matched.team.titleEn,
+                    members: (matched.team.members || []).map((m: any) => ({
+                      name: isHi ? m.nameHi || m.nameEn : m.nameEn,
+                      role: isHi ? m.roleHi || m.roleEn : m.roleEn,
+                      credentials: isHi ? m.credentialsHi || m.credentialsEn : m.credentialsEn,
+                      specialty: isHi ? m.specialtyHi || m.specialtyEn : m.specialtyEn,
+                      image: m.image || "/fallback-doctor.webp",
+                    })),
+                  }
+                : staticDepartment?.team,
+              facilities: matched.facilitiesItems?.length
+                ? {
+                    title: isHi ? matched.facilitiesTitleHi || matched.facilitiesTitleEn : matched.facilitiesTitleEn,
+                    description: isHi ? matched.facilitiesDescriptionHi : matched.facilitiesDescriptionEn,
+                    features: (matched.facilitiesItems || []).map((f: any) => (isHi ? f.nameHi || f.nameEn : f.nameEn)),
+                    image: matched.facilitiesImage || staticDepartment?.facilities?.image || "/fallback-image.webp",
+                  }
+                : staticDepartment?.facilities,
+              research: matched.research?.items?.length
+                ? {
+                    title: isHi ? matched.research.titleHi || matched.research.titleEn : matched.research.titleEn,
+                    items: (matched.research.items || []).map((r: any) => ({
+                      title: isHi ? r.titleHi || r.titleEn : r.titleEn,
+                      content: isHi ? r.contentHi || r.contentEn : r.contentEn,
+                      icon: r.icon,
+                    })),
+                  }
+                : staticDepartment?.research,
+              testimonials: matched.testimonials?.items?.length
+                ? {
+                    title: isHi ? matched.testimonials.titleHi || matched.testimonials.titleEn : matched.testimonials.titleEn,
+                    items: (matched.testimonials.items || []).map((item: any) => ({
+                      quote: isHi ? item.quoteHi || item.quoteEn : item.quoteEn,
+                      author: isHi ? item.authorHi || item.authorEn : item.authorEn,
+                      image: item.image || "/fallback-image.webp",
+                    })),
+                  }
+                : staticDepartment?.testimonials,
+              faqs: (matched.faqs || []).map((faq: any) => ({
+                question: isHi ? faq.questionHi || faq.questionEn : faq.questionEn,
+                answer: isHi ? faq.answerHi || faq.answerEn : faq.answerEn,
+              })),
+              cta: staticDepartment?.cta,
+            };
+            setDynamicDept(mapped);
+          }
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      isMounted = false;
+    };
+  }, [slug, locale]);
+
+  const department = dynamicDept || staticDepartment;
 
   if (!department) {
     return (
@@ -218,59 +342,63 @@ export default function DepartmentPage() {
           </motion.div>
 
           {/* Treatments Side */}
-          <motion.div variants={itemVariants}>
-            <motion.div
-              variants={scaleUp}
-              className="bg-white/80 backdrop-blur-sm p-6 md:p-8 rounded-2xl shadow-md border border-white sticky top-24"
-            >
-              <h3 className={`${newYorkTypography.h3} mb-6 text-gray-900 border-b border-gray-200 pb-3`}>
-                {department.treatments.title}
-              </h3>
-              <motion.div variants={containerVariants} className="space-y-4">
-                {department.treatments.items.map((treatment: any, index: number) => (
-                  <motion.div
-                    key={index}
-                    variants={itemVariants}
-                    whileHover={{ y: -3 }}
-                    className="p-5 bg-white rounded-xl border-l-4 border-blue-500 transition-all shadow-sm hover:shadow-md"
-                  >
-                    <h4 className="font-serif font-semibold mb-2 text-gray-900">{treatment.title}</h4>
-                    <p className="text-gray-600 text-sm font-sans">{treatment.description}</p>
-                  </motion.div>
-                ))}
+          {department.treatments?.items && department.treatments.items.length > 0 && (
+            <motion.div variants={itemVariants}>
+              <motion.div
+                variants={scaleUp}
+                className="bg-white/80 backdrop-blur-sm p-6 md:p-8 rounded-2xl shadow-md border border-white sticky top-24"
+              >
+                <h3 className={`${newYorkTypography.h3} mb-6 text-gray-900 border-b border-gray-200 pb-3`}>
+                  {department.treatments.title || (locale === "hi" ? "उपचार" : "Treatments & Procedures")}
+                </h3>
+                <motion.div variants={containerVariants} className="space-y-4">
+                  {department.treatments.items.map((treatment: any, index: number) => (
+                    <motion.div
+                      key={index}
+                      variants={itemVariants}
+                      whileHover={{ y: -3 }}
+                      className="p-5 bg-white rounded-xl border-l-4 border-blue-500 transition-all shadow-sm hover:shadow-md"
+                    >
+                      <h4 className="font-serif font-semibold mb-2 text-gray-900">{treatment.title}</h4>
+                      <p className="text-gray-600 text-sm font-sans">{treatment.description}</p>
+                    </motion.div>
+                  ))}
+                </motion.div>
               </motion.div>
             </motion.div>
-          </motion.div>
+          )}
 
         </div>
       </motion.section>
 
       {/* Stats Section */}
-      <motion.section
-        ref={statsRef}
-        initial="hidden"
-        animate={statsInView ? "visible" : "hidden"}
-        variants={containerVariants}
-        className="bg-blue-900 text-white py-16 mb-20 rounded-3xl shadow-lg"
-      >
-        <div className="max-w-5xl mx-auto px-4">
-          <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-white border-blue-700/50 mb-12 text-center`}>
-            {department.stats.title}
-          </motion.h2>
-          <motion.div variants={containerVariants} className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {department.stats.items.map((stat: any, index: number) => (
-              <motion.div
-                key={index}
-                variants={itemVariants}
-                className="text-center"
-              >
-                <div className="text-4xl md:text-5xl font-serif font-bold mb-3">{stat.value}</div>
-                <div className="text-blue-100 font-sans uppercase text-xs md:text-sm tracking-wider font-medium">{stat.label}</div>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
-      </motion.section>
+      {department.stats?.items && department.stats.items.length > 0 && (
+        <motion.section
+          ref={statsRef}
+          initial="hidden"
+          animate={statsInView ? "visible" : "hidden"}
+          variants={containerVariants}
+          className="bg-blue-900 text-white py-16 mb-20 rounded-3xl shadow-lg"
+        >
+          <div className="max-w-5xl mx-auto px-4">
+            <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-white border-blue-700/50 mb-12 text-center`}>
+              {department.stats.title || (locale === "hi" ? "मुख्य विशेषताएं" : "Key Highlights")}
+            </motion.h2>
+            <motion.div variants={containerVariants} className="grid grid-cols-2 md:grid-cols-4 gap-8">
+              {department.stats.items.map((stat: any, index: number) => (
+                <motion.div
+                  key={index}
+                  variants={itemVariants}
+                  className="text-center"
+                >
+                  <div className="text-4xl md:text-5xl font-serif font-bold mb-3">{stat.value}</div>
+                  <div className="text-blue-100 font-sans uppercase text-xs md:text-sm tracking-wider font-medium">{stat.label}</div>
+                </motion.div>
+              ))}
+            </motion.div>
+          </div>
+        </motion.section>
+      )}
 
       {/* Team Section */}
       {department.team?.members && department.team.members.length > 0 && (
@@ -322,142 +450,160 @@ export default function DepartmentPage() {
       )}
 
       {/* Facilities Section */}
-      <motion.section
-        ref={facilitiesRef}
-        initial="hidden"
-        animate={facilitiesInView ? "visible" : "hidden"}
-        variants={containerVariants}
-        className="mb-20"
-      >
-        <div className="grid lg:grid-cols-2 gap-12 items-center bg-slate-50 p-6 md:p-12 rounded-3xl border border-slate-100">
-          <motion.div variants={itemVariants}>
-            <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-gray-900 mb-8 border-gray-200`}>
-              {department.facilities.title}
-            </motion.h2>
-            <motion.p variants={itemVariants} className={`${newYorkTypography.body} mb-6`}>
-              {department.facilities.description}
-            </motion.p>
-            <motion.ul variants={containerVariants} className="list-disc pl-6 space-y-3 text-gray-700">
-              {department.facilities.features.map((item: string, index: number) => (
-                <motion.li key={index} variants={itemVariants} className={newYorkTypography.body}>
-                  {item}
-                </motion.li>
-              ))}
-            </motion.ul>
-          </motion.div>
-          <motion.div variants={itemVariants} className="relative h-64 md:h-96 rounded-2xl overflow-hidden shadow-lg">
-            <ImageWithFallback
-              fallbackSrc="/fallback-image.webp"
-              src={department.facilities.image}
-              alt={`${department.name} Facilities`}
-              fill
-              className="object-cover"
-            />
-          </motion.div>
-        </div>
-      </motion.section>
+      {department.facilities && (department.facilities.features?.length > 0 || department.facilities.description) && (
+        <motion.section
+          ref={facilitiesRef}
+          initial="hidden"
+          animate={facilitiesInView ? "visible" : "hidden"}
+          variants={containerVariants}
+          className="mb-20"
+        >
+          <div className="grid lg:grid-cols-2 gap-12 items-center bg-slate-50 p-6 md:p-12 rounded-3xl border border-slate-100">
+            <motion.div variants={itemVariants}>
+              <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-gray-900 mb-8 border-gray-200`}>
+                {department.facilities.title}
+              </motion.h2>
+              {department.facilities.description && (
+                <motion.p variants={itemVariants} className={`${newYorkTypography.body} mb-6`}>
+                  {department.facilities.description}
+                </motion.p>
+              )}
+              {department.facilities.features && department.facilities.features.length > 0 && (
+                <motion.ul variants={containerVariants} className="list-disc pl-6 space-y-3 text-gray-700">
+                  {department.facilities.features.map((item: string, index: number) => (
+                    <motion.li key={index} variants={itemVariants} className={newYorkTypography.body}>
+                      {item}
+                    </motion.li>
+                  ))}
+                </motion.ul>
+              )}
+            </motion.div>
+            {department.facilities.image && (
+              <motion.div variants={itemVariants} className="relative h-64 md:h-96 rounded-2xl overflow-hidden shadow-lg">
+                <ImageWithFallback
+                  fallbackSrc="/fallback-image.webp"
+                  src={department.facilities.image}
+                  alt={`${department.name} Facilities`}
+                  fill
+                  className="object-cover"
+                />
+              </motion.div>
+            )}
+          </div>
+        </motion.section>
+      )}
 
       {/* Research Section */}
-      <motion.section
-        ref={researchRef}
-        initial="hidden"
-        animate={researchInView ? "visible" : "hidden"}
-        variants={containerVariants}
-        className="bg-gray-50 py-16 mb-20 rounded-3xl border border-gray-100"
-      >
-        <div className="max-w-5xl mx-auto px-4">
-          <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-gray-900 mb-12 text-center border-none`}>
-            {department.research.title}
+      {department.research?.items && department.research.items.length > 0 && (
+        <motion.section
+          ref={researchRef}
+          initial="hidden"
+          animate={researchInView ? "visible" : "hidden"}
+          variants={containerVariants}
+          className="bg-gray-50 py-16 mb-20 rounded-3xl border border-gray-100"
+        >
+          <div className="max-w-5xl mx-auto px-4">
+            <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-gray-900 mb-12 text-center border-none`}>
+              {department.research.title}
+            </motion.h2>
+            <motion.div variants={containerVariants} className="grid md:grid-cols-3 gap-8">
+              {department.research.items.map((item: any, index: number) => (
+                <motion.div
+                  key={index}
+                  variants={itemVariants}
+                  className="bg-white p-8 rounded-2xl shadow-sm text-center border border-gray-100 transition-shadow hover:shadow-md"
+                >
+                  <div className="text-4xl mb-4 text-blue-600">{item.icon}</div>
+                  <h3 className="font-serif text-xl font-semibold mb-3 text-gray-900">{item.title}</h3>
+                  <p className="text-gray-600 text-sm md:text-base">{item.content}</p>
+                </motion.div>
+              ))}
+            </motion.div>
+          </div>
+        </motion.section>
+      )}
+
+      {/* Testimonials Section */}
+      {department.testimonials?.items && department.testimonials.items.length > 0 && (
+        <motion.section
+          ref={testimonialsRef}
+          initial="hidden"
+          animate={testimonialsInView ? "visible" : "hidden"}
+          variants={containerVariants}
+          className="mb-20"
+        >
+          <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-gray-900 mb-12`}>
+            {department.testimonials.title}
           </motion.h2>
-          <motion.div variants={containerVariants} className="grid md:grid-cols-3 gap-8">
-            {department.research.items.map((item: any, index: number) => (
+          <motion.div variants={containerVariants} className="grid md:grid-cols-2 gap-8">
+            {department.testimonials.items.map((story: any, index: number) => (
               <motion.div
                 key={index}
                 variants={itemVariants}
-                className="bg-white p-8 rounded-2xl shadow-sm text-center border border-gray-100 transition-shadow hover:shadow-md"
+                whileHover={{ y: -5 }}
+                className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100"
               >
-                <div className="text-4xl mb-4 text-blue-600">{item.icon}</div>
-                <h3 className="font-serif text-xl font-semibold mb-3 text-gray-900">{item.title}</h3>
-                <p className="text-gray-600 text-sm md:text-base">{item.content}</p>
+                <div className="flex flex-col sm:flex-row items-start mb-6 gap-4">
+                  <div className="relative h-16 w-16 shrink-0 rounded-full overflow-hidden border border-gray-200">
+                    <ImageWithFallback
+                      fallbackSrc="/fallback-image.webp"
+                      src={story.image}
+                      alt={story.author}
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                  <div>
+                    <blockquote className={`${newYorkTypography.quote} mb-4 text-base md:text-lg`}>
+                      &quot;{story.quote}&quot;
+                    </blockquote>
+                    <p className="font-serif font-semibold text-gray-900">— {story.author}</p>
+                  </div>
+                </div>
               </motion.div>
             ))}
           </motion.div>
-        </div>
-      </motion.section>
-
-      {/* Testimonials Section */}
-      <motion.section
-        ref={testimonialsRef}
-        initial="hidden"
-        animate={testimonialsInView ? "visible" : "hidden"}
-        variants={containerVariants}
-        className="mb-20"
-      >
-        <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} text-gray-900 mb-12`}>
-          {department.testimonials.title}
-        </motion.h2>
-        <motion.div variants={containerVariants} className="grid md:grid-cols-2 gap-8">
-          {department.testimonials.items.map((story: any, index: number) => (
-            <motion.div
-              key={index}
-              variants={itemVariants}
-              whileHover={{ y: -5 }}
-              className="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-100"
-            >
-              <div className="flex flex-col sm:flex-row items-start mb-6 gap-4">
-                <div className="relative h-16 w-16 shrink-0 rounded-full overflow-hidden border border-gray-200">
-                  <ImageWithFallback
-                    fallbackSrc="/fallback-image.webp"
-                    src={story.image}
-                    alt={story.author}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div>
-                  <blockquote className={`${newYorkTypography.quote} mb-4 text-base md:text-lg`}>
-                    &quot;{story.quote}&quot;
-                  </blockquote>
-                  <p className="font-serif font-semibold text-gray-900">— {story.author}</p>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </motion.div>
-      </motion.section>
+        </motion.section>
+      )}
 
       {/* CTA Section */}
-      <motion.section
-        ref={ctaRef}
-        initial="hidden"
-        animate={ctaInView ? "visible" : "hidden"}
-        variants={containerVariants}
-        className="bg-blue-900 text-white py-16 md:py-20 rounded-3xl shadow-xl"
-      >
-        <div className="max-w-4xl mx-auto text-center px-4">
-          <motion.h2 variants={itemVariants} className={`${newYorkTypography.h1} mb-6 border-none`}>
-            {department.cta.title}
-          </motion.h2>
-          <motion.p variants={itemVariants} className="text-base md:text-xl text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
-            {department.cta.subtitle}
-          </motion.p>
-          <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center">
-            {department.cta.buttons.map((button: any, index: number) => (
-              <motion.button
-                key={index}
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.98 }}
-                className={`px-8 py-3.5 rounded-full font-serif font-semibold shadow-md transition-colors w-full sm:w-auto ${button.isPrimary
-                  ? 'bg-white text-blue-900 hover:bg-gray-50'
-                  : 'border-2 border-white text-white hover:bg-white/10'
-                  }`}
-              >
-                {button.text}
-              </motion.button>
-            ))}
-          </motion.div>
-        </div>
-      </motion.section>
+      {department.cta && (
+        <motion.section
+          ref={ctaRef}
+          initial="hidden"
+          animate={ctaInView ? "visible" : "hidden"}
+          variants={containerVariants}
+          className="bg-blue-900 text-white py-16 md:py-20 rounded-3xl shadow-xl"
+        >
+          <div className="max-w-4xl mx-auto text-center px-4">
+            <motion.h2 variants={itemVariants} className={`${newYorkTypography.h1} mb-6 border-none`}>
+              {department.cta.title}
+            </motion.h2>
+            {department.cta.subtitle && (
+              <motion.p variants={itemVariants} className="text-base md:text-xl text-blue-100 mb-8 max-w-2xl mx-auto leading-relaxed">
+                {department.cta.subtitle}
+              </motion.p>
+            )}
+            {department.cta.buttons && department.cta.buttons.length > 0 && (
+              <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center">
+                {department.cta.buttons.map((button: any, index: number) => (
+                  <motion.button
+                    key={index}
+                    whileHover={{ scale: 1.03 }}
+                    whileTap={{ scale: 0.98 }}
+                    className={`px-8 py-3.5 rounded-full font-serif font-semibold shadow-md transition-colors w-full sm:w-auto ${button.isPrimary
+                      ? 'bg-white text-blue-900 hover:bg-gray-50'
+                      : 'border-2 border-white text-white hover:bg-white/10'
+                      }`}
+                  >
+                    {button.text}
+                  </motion.button>
+                ))}
+              </motion.div>
+            )}
+          </div>
+        </motion.section>
+      )}
     </div>
   );
 }
