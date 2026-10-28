@@ -24,7 +24,7 @@ import {
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { toast } from "sonner"
 
 interface AppointmentDetailsSheetProps {
@@ -38,29 +38,62 @@ export function AppointmentDetailsSheet({
   appointment,
   open,
   onOpenChange,
-//   onStatusChange,
+  onStatusChange,
 }: AppointmentDetailsSheetProps) {
   const [status, setStatus] = useState<string>(appointment?.status || "")
 
+  useEffect(() => {
+    setStatus(appointment?.status || "")
+  }, [appointment?.status])
+
+  // Automatically mark emergency as reviewed when opened
+  useEffect(() => {
+    if (open && appointment?.emergency && !(appointment as any).emergencyReviewed) {
+      fetch(`/api/admin/appointments/${appointment._id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ emergencyReviewed: true }),
+      })
+        .then((res) => {
+          if (res.ok) {
+            (appointment as any).emergencyReviewed = true;
+            window.dispatchEvent(new CustomEvent("admin:refresh-counts"));
+          }
+        })
+        .catch(() => {});
+    }
+  }, [open, appointment])
+
   if (!appointment) return null
 
-const handleStatusChange = async (newStatus: string) => {
-  setStatus(newStatus) // Update UI immediately
-  if (!appointment) return
+  const isCancelled = appointment.status === "cancelled"
 
-  try {
-    const res = await fetch(`/api/appointments/${appointment._id}/status`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ status: newStatus }),
-    })
+  const handleStatusChange = async (newStatus: string) => {
+    if (isCancelled) {
+      toast.error("Cancelled appointments are locked and cannot be modified.")
+      return
+    }
 
-    if (!res.ok) throw new Error("Failed to update status")
-  } catch (error) {
-    console.error(error)
-    toast.error("Could not update status")
+    setStatus(newStatus)
+    try {
+      const res = await fetch(`/api/admin/appointments/${appointment._id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ status: newStatus }),
+      })
+
+      if (!res.ok) {
+        const data = await res.json()
+        throw new Error(data.error || "Failed to update status")
+      }
+      toast.success(`Appointment status updated to ${newStatus}`)
+      window.dispatchEvent(new CustomEvent("admin:refresh-counts"))
+      onStatusChange?.(appointment._id, newStatus)
+    } catch (error: any) {
+      setStatus(appointment.status)
+      toast.error(error.message || "Could not update status")
+    }
   }
-}
 
 
   return (
@@ -171,18 +204,39 @@ const handleStatusChange = async (newStatus: string) => {
           </div>
 
           {/* Status Action */}
-          <div className="mt-4 flex items-center gap-4">
-            <span className="text-sm font-medium text-muted-foreground">Update Status:</span>
-            <Select value={status} onValueChange={handleStatusChange}>
-              <SelectTrigger className="w-40">
-                <SelectValue placeholder="Select status" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="pending">Pending</SelectItem>
-                <SelectItem value="confirmed">Confirmed</SelectItem>
-                <SelectItem value="cancelled">Cancelled</SelectItem>
-              </SelectContent>
-            </Select>
+          <div className="mt-4 pt-4 border-t border-border">
+            {isCancelled ? (
+              <div className="rounded-lg border border-destructive/30 bg-destructive/5 p-3.5 text-xs text-destructive space-y-1.5">
+                <div className="flex items-center gap-1.5 font-semibold">
+                  <AlertTriangle className="h-4 w-4 shrink-0" />
+                  <span>Permanently Cancelled &amp; Locked</span>
+                </div>
+                {(appointment as any).cancellationReason && (
+                  <p className="text-muted-foreground pl-5.5">
+                    <span className="font-medium text-foreground">Reason:</span> {(appointment as any).cancellationReason}
+                  </p>
+                )}
+                {(appointment as any).cancelledBy && (
+                  <p className="text-muted-foreground pl-5.5">
+                    <span className="font-medium text-foreground">Cancelled by:</span> {(appointment as any).cancelledBy}
+                  </p>
+                )}
+              </div>
+            ) : (
+              <div className="flex items-center gap-4">
+                <span className="text-sm font-medium text-muted-foreground">Update Status:</span>
+                <Select value={status} onValueChange={handleStatusChange}>
+                  <SelectTrigger className="w-40">
+                    <SelectValue placeholder="Select status" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="pending">Pending</SelectItem>
+                    <SelectItem value="confirmed">Confirmed</SelectItem>
+                    <SelectItem value="cancelled">Cancelled</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+            )}
           </div>
         </div>
 

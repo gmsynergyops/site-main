@@ -1,4 +1,4 @@
-import { Schema, models, model } from "mongoose"
+import mongoose, { Schema } from "mongoose"
 
 const AppointmentSchema = new Schema(
   {
@@ -46,10 +46,29 @@ const AppointmentSchema = new Schema(
       default: false,
     },
 
+    emergencyReviewed: {
+      type: Boolean,
+      default: false,
+    },
+
     status: {
       type: String,
       enum: ["pending", "confirmed", "cancelled"],
       default: "pending",
+    },
+
+    cancellationReason: {
+      type: String,
+      default: "",
+    },
+
+    cancelledBy: {
+      type: String,
+      default: "",
+    },
+
+    cancelledAt: {
+      type: Date,
     },
   },
   {
@@ -58,4 +77,4 @@ const AppointmentSchema = new Schema(
 )
 
 export const Appointment =
-  models.Appointment || model("Appointment", AppointmentSchema)
+  mongoose.models.Appointment || mongoose.model("Appointment", AppointmentSchema)
