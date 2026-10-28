@@ -38,6 +38,7 @@ export default function NavigationManagerPage() {
   const [activeTab, setActiveTab] = useState("navbar");
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedSectionFilter, setSelectedSectionFilter] = useState("all");
+  const [expandedSections, setExpandedSections] = useState<string[]>([]);
   const initialDataRef = useRef<string>("");
 
   // State
@@ -262,6 +263,12 @@ export default function NavigationManagerPage() {
     }
   };
 
+  useEffect(() => {
+    if (searchQuery.trim()) {
+      setExpandedSections(filteredSections.map((sec: any) => `section-${sec.originalIndex}`));
+    }
+  }, [searchQuery, filteredSections]);
+
   if (loading) {
     return (
       <div className="flex flex-col items-center justify-center min-h-[50vh] space-y-3">
@@ -383,10 +390,39 @@ export default function NavigationManagerPage() {
             </div>
           </div>
 
+          {/* Sections List Header & Expand/Collapse All */}
+          <div className="flex items-center justify-between text-xs text-muted-foreground px-1">
+            <span>
+              {filteredSections.length} sections displayed ({totalLinksCount} active site links)
+            </span>
+            <div className="flex items-center gap-1">
+              <Button
+                type="button"
+                variant="ghost"
+                size="sm"
+                className="h-7 text-xs text-muted-foreground hover:text-foreground"
+                onClick={() => setExpandedSections(filteredSections.map((sec: any) => `section-${sec.originalIndex}`))}
+              >
+                Expand All
+              </Button>
+              <span className="text-muted-foreground/30">•</span>
+              <Button
+                type="button"
+                variant="ghost"
+                size="sm"
+                className="h-7 text-xs text-muted-foreground hover:text-foreground"
+                onClick={() => setExpandedSections([])}
+              >
+                Collapse All
+              </Button>
+            </div>
+          </div>
+
           {/* Sections List */}
           <Accordion
             type="multiple"
-            defaultValue={filteredSections.map((sec: any) => `section-${sec.originalIndex}`)}
+            value={expandedSections}
+            onValueChange={setExpandedSections}
             className="space-y-4"
           >
             {filteredSections.map((sec: any) => {
