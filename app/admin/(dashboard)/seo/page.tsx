@@ -665,46 +665,18 @@ export default function SEOManagementPage() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <Label className="text-xs font-medium">Social Banner Image (OG Image) *</Label>
-                    <div className="mt-1 flex items-center gap-2">
-                      <Input
-                        placeholder="/og-image-home.jpg"
-                        value={formData.ogImage}
-                        onChange={(e) => setFormData({ ...formData, ogImage: e.target.value })}
-                        className="h-9 text-xs font-mono"
-                      />
-                      <ImageKitUploader
-                        value={formData.ogImage}
-                        onChange={(val: any) => {
-                          const url = typeof val === "string" ? val : val?.url || "";
-                          setFormData({ ...formData, ogImage: url });
-                        }}
-                        compact={true}
-                        folder="/hospital-cms/seo"
-                        accept="image/*"
-                      />
-                    </div>
-                    {formData.ogImage && (
-                      <div className="mt-2 relative w-48 aspect-[1.91/1] rounded-lg overflow-hidden border border-border group bg-muted/40 shadow-xs">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={formData.ogImage} alt="OG Banner" className="w-full h-full object-cover" />
-                        <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
-                          <Button
-                            type="button"
-                            size="icon"
-                            variant="destructive"
-                            className="h-7 w-7 rounded-full shadow-md"
-                            title="Remove OG Image"
-                            onClick={() => setFormData({ ...formData, ogImage: "" })}
-                          >
-                            <Trash2 className="w-3.5 h-3.5" />
-                          </Button>
-                        </div>
-                        <span className="absolute bottom-1 right-1.5 text-[9px] bg-black/70 text-white font-mono px-1 py-0.5 rounded">
-                          1200×630 (1.91:1)
-                        </span>
-                      </div>
-                    )}
+                    <ImageKitUploader
+                      label="Social Banner Image (OG Image) *"
+                      helperText="Recommended dimension: 1200×630 px (1.91:1) for WhatsApp, Facebook & LinkedIn shares"
+                      value={formData.ogImage}
+                      onChange={(val: any) => {
+                        const url = typeof val === "string" ? val : val?.url || "";
+                        setFormData({ ...formData, ogImage: url });
+                      }}
+                      compact={true}
+                      folder="/hospital-cms/seo"
+                      accept="image/*"
+                    />
                   </div>
 
                   <div>

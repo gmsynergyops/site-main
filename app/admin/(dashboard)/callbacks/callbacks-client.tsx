@@ -83,6 +83,9 @@ export default function CallbacksClient() {
       if (data.pagination) {
         setTotalCount(data.pagination.total || 0);
       }
+      if (typeof window !== "undefined") {
+        window.dispatchEvent(new CustomEvent("admin:refresh-counts"));
+      }
     } catch (err: any) {
       toast.error(err.message || "Failed to fetch callback requests");
     } finally {
@@ -92,6 +95,12 @@ export default function CallbacksClient() {
 
   useEffect(() => {
     fetchCallbacks();
+    const interval = setInterval(() => {
+      if (typeof document !== "undefined" && document.visibilityState === "visible") {
+        fetchCallbacks();
+      }
+    }, 15000);
+    return () => clearInterval(interval);
   }, [fetchCallbacks]);
 
   const updateStatus = async (id: string, newStatus: string) => {
@@ -115,6 +124,10 @@ export default function CallbacksClient() {
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error);
+
+      if (typeof window !== "undefined") {
+        window.dispatchEvent(new CustomEvent("admin:refresh-counts"));
+      }
 
       toast.success(`Callback marked as ${newStatus}`, {
         action: {

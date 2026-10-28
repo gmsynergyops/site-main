@@ -98,6 +98,9 @@ export default function AppointmentsClient() {
       if (data.pagination) {
         setTotalCount(data.pagination.total || 0);
       }
+      if (typeof window !== "undefined") {
+        window.dispatchEvent(new CustomEvent("admin:refresh-counts"));
+      }
     } catch (err: any) {
       toast.error(err.message || "Failed to fetch appointments");
     } finally {
@@ -107,6 +110,12 @@ export default function AppointmentsClient() {
 
   useEffect(() => {
     fetchAppointments();
+    const interval = setInterval(() => {
+      if (typeof document !== "undefined" && document.visibilityState === "visible") {
+        fetchAppointments();
+      }
+    }, 15000);
+    return () => clearInterval(interval);
   }, [fetchAppointments]);
 
   const handleSort = (field: string) => {

@@ -85,7 +85,14 @@ export default async function AdminDashboardPage({ searchParams }: AdminDashboar
     recentMedia,
   ] = await Promise.all([
     canAccessAppointments ? Appointment.countDocuments(dateFilter) : 0,
-    canAccessAppointments ? Appointment.countDocuments({ emergency: true, ...dateFilter }) : 0,
+    canAccessAppointments
+      ? Appointment.countDocuments({
+          emergency: true,
+          emergencyReviewed: { $ne: true },
+          status: { $ne: "cancelled" },
+          ...dateFilter,
+        })
+      : 0,
     canAccessAppointments ? Appointment.countDocuments({ status: "pending", ...dateFilter }) : 0,
     canAccessCallbacks ? CallbackRequest.countDocuments(dateFilter) : 0,
     canAccessCallbacks ? CallbackRequest.countDocuments({ status: "pending", ...dateFilter }) : 0,
@@ -410,7 +417,7 @@ export default async function AdminDashboardPage({ searchParams }: AdminDashboar
                               <span className="text-sm font-medium text-card-foreground">
                                 {app.patientName}
                               </span>
-                              {app.emergency && (
+                              {app.emergency && !app.emergencyReviewed && app.status !== "cancelled" && (
                                 <Badge variant="destructive" className="text-[9px] px-1.5 py-0 uppercase tracking-wider">
                                   Emergency
                                 </Badge>
@@ -441,7 +448,7 @@ export default async function AdminDashboardPage({ searchParams }: AdminDashboar
                                 app.status === "confirmed"
                                   ? "bg-emerald-500/10 text-emerald-400 border-emerald-500/20"
                                   : app.status === "cancelled"
-                                  ? "bg-destructive/10 text-destructive border-destructive/20"
+                                  ? "bg-muted text-muted-foreground border-border/70 opacity-60"
                                   : "bg-amber-500/10 text-amber-400 border-amber-500/20"
                               }`}
                             >

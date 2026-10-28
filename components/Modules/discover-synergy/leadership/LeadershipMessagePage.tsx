@@ -17,6 +17,7 @@ export type LeadershipData = {
     designation: string;
     qualification: string;
     image: string;
+    supportingMessage?: string;
 
     greeting: string;
 
@@ -79,6 +80,7 @@ export default function LeadershipMessagePage(
         designation,
         qualification,
         image,
+        supportingMessage,
         greeting,
         message,
         vision,
@@ -318,7 +320,7 @@ export default function LeadershipMessagePage(
                             <Quote className="mt-1 h-8 w-8 shrink-0 text-[#29498f]/30" />
 
                             <p className="max-w-3xl text-2xl font-semibold leading-tight text-[#152238] sm:text-3xl">
-                                {t('quote')}
+                                {supportingMessage || t('quote')}
                             </p>
                         </motion.div>
                     </motion.div>

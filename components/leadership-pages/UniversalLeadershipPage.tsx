@@ -54,6 +54,9 @@ export default function UniversalLeadershipPage({ slug }: Props) {
             ? match.qualificationHi || match.qualificationEn
             : match.qualificationEn || "",
           image: match.fullImage || match.image || staticData?.image || "/fallback-image.webp",
+          supportingMessage: isHi
+            ? match.supportingMessageHi || match.supportingMessageEn
+            : match.supportingMessageEn || match.supportingMessageHi,
           greeting: isHi
             ? match.greetingHi || "नमस्ते एवं सादर अभिवादन,"
             : match.greetingEn || "Namaste and Warm Greetings,",

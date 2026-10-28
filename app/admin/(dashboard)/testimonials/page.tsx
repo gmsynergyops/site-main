@@ -126,21 +126,35 @@ export default function TestimonialsAdminPage() {
       toast.error("Patient name in both English and Hindi is required.");
       return;
     }
-    if (!selectedItem.image) {
-      toast.error("Please upload an image or video thumbnail.");
-      return;
-    }
-    if (selectedItem.type === "video" && !selectedItem.videoUrl) {
-      toast.error("Video file URL is required for video testimonials.");
-      return;
+    if (selectedItem.type === "video") {
+      if (!selectedItem.image) {
+        toast.error("Please upload a video poster thumbnail image.");
+        return;
+      }
+      if (!selectedItem.videoUrl) {
+        toast.error("Video file URL is required for video testimonials.");
+        return;
+      }
+    } else {
+      if (!selectedItem.storyEn?.trim() || !selectedItem.storyHi?.trim()) {
+        toast.error("Written patient review in both English and Hindi is required.");
+        return;
+      }
     }
 
     try {
       setSaving(true);
+      const payload = {
+        ...selectedItem,
+        image: selectedItem.type === "written" ? "" : selectedItem.image,
+        storyEn: selectedItem.type === "video" ? "" : selectedItem.storyEn,
+        storyHi: selectedItem.type === "video" ? "" : selectedItem.storyHi,
+      };
+
       const res = await fetch("/api/admin/testimonials", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(selectedItem),
+        body: JSON.stringify(payload),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error);
@@ -282,59 +296,73 @@ export default function TestimonialsAdminPage() {
               className="rounded-2xl border-slate-200 dark:border-slate-800 shadow-xs overflow-hidden flex flex-col justify-between hover:shadow-md hover:border-teal-300 dark:hover:border-teal-700 transition-all group bg-white dark:bg-slate-900"
             >
               <div>
-                {/* Visual Thumbnail */}
-                <div className="relative aspect-video sm:aspect-16/10 bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                  <Image
-                    src={item.image || "/fallback-image.webp"}
-                    alt={item.patientNameEn}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    unoptimized
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                {item.type === "video" ? (
+                  /* Visual Thumbnail for Video Reels */
+                  <div className="relative aspect-video sm:aspect-16/10 bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                    <Image
+                      src={item.image || "/fallback-image.webp"}
+                      alt={item.patientNameEn}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      unoptimized
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-                  {/* Top Badges */}
-                  <div className="absolute top-3 inset-x-3 flex items-center justify-between">
-                    <Badge
-                      className={
-                        item.type === "video"
-                          ? "bg-indigo-600/90 text-white text-[10px] gap-1 backdrop-blur-md"
-                          : "bg-teal-600/90 text-white text-[10px] gap-1 backdrop-blur-md"
-                      }
-                    >
-                      {item.type === "video" ? <Video className="w-3 h-3" /> : <FileText className="w-3 h-3" />}
-                      {item.type === "video" ? "Video Reel" : "Written Story"}
-                    </Badge>
+                    {/* Top Badges */}
+                    <div className="absolute top-3 inset-x-3 flex items-center justify-between">
+                      <Badge className="bg-indigo-600/90 text-white text-[10px] gap-1 backdrop-blur-md">
+                        <Video className="w-3 h-3" /> Video Reel
+                      </Badge>
 
-                    {item.isActive ? (
-                      <Badge className="bg-emerald-600/90 text-white text-[10px]">Active</Badge>
-                    ) : (
-                      <Badge className="bg-slate-600/90 text-white text-[10px]">Hidden</Badge>
+                      {item.isActive ? (
+                        <Badge className="bg-emerald-600/90 text-white text-[10px]">Active</Badge>
+                      ) : (
+                        <Badge className="bg-slate-600/90 text-white text-[10px]">Hidden</Badge>
+                      )}
+                    </div>
+
+                    {/* Play button overlay for video */}
+                    {item.videoUrl && (
+                      <button
+                        onClick={() =>
+                          setPreviewVideo({
+                            url: item.videoUrl!,
+                            title: item.videoTitleEn || item.patientNameEn,
+                          })
+                        }
+                        className="absolute inset-0 m-auto size-12 rounded-full bg-white/90 text-teal-800 flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:bg-teal-600 group-hover:text-white transition-all cursor-pointer"
+                        title="Preview Video"
+                      >
+                        <Play className="size-5 ml-0.5 fill-current" />
+                      </button>
                     )}
-                  </div>
 
-                  {/* Play button overlay for video */}
-                  {item.type === "video" && item.videoUrl && (
-                    <button
-                      onClick={() =>
-                        setPreviewVideo({
-                          url: item.videoUrl!,
-                          title: item.videoTitleEn || item.patientNameEn,
-                        })
-                      }
-                      className="absolute inset-0 m-auto size-12 rounded-full bg-white/90 text-teal-800 flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:bg-teal-600 group-hover:text-white transition-all cursor-pointer"
-                      title="Preview Video"
-                    >
-                      <Play className="size-5 ml-0.5 fill-current" />
-                    </button>
-                  )}
-
-                  {/* Patient Name at bottom of image */}
-                  <div className="absolute bottom-3 inset-x-3 text-white">
-                    <h3 className="font-bold text-sm sm:text-base line-clamp-1">{item.patientNameEn}</h3>
-                    <p className="text-xs text-slate-200 line-clamp-1">{item.patientNameHi}</p>
+                    {/* Patient Name at bottom of image */}
+                    <div className="absolute bottom-3 inset-x-3 text-white">
+                      <h3 className="font-bold text-sm sm:text-base line-clamp-1">{item.patientNameEn}</h3>
+                      <p className="text-xs text-slate-200 line-clamp-1">{item.patientNameHi}</p>
+                    </div>
                   </div>
-                </div>
+                ) : (
+                  /* Written Story Header (No Image Required) */
+                  <div className="p-4 bg-muted/30 border-b border-border/60">
+                    <div className="flex items-center justify-between mb-2.5">
+                      <Badge className="bg-teal-600/90 text-white text-[10px] gap-1">
+                        <FileText className="w-3 h-3" /> Written Story
+                      </Badge>
+
+                      {item.isActive ? (
+                        <Badge className="bg-emerald-600/90 text-white text-[10px]">Active</Badge>
+                      ) : (
+                        <Badge className="bg-slate-600/90 text-white text-[10px]">Hidden</Badge>
+                      )}
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-base text-foreground line-clamp-1">{item.patientNameEn}</h3>
+                      <p className="text-xs text-muted-foreground line-clamp-1">{item.patientNameHi}</p>
+                    </div>
+                  </div>
+                )}
 
                 {/* Content details */}
                 <div className="p-4 space-y-2.5">
@@ -522,33 +550,29 @@ export default function TestimonialsAdminPage() {
                 </div>
               </div>
 
-              {/* Media Section */}
-              <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-700/60 bg-white dark:bg-slate-800/40 space-y-4">
-                <span className="text-xs font-bold text-slate-800 dark:text-slate-200">Media Uploads</span>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <ImageKitUploader
-                      label={
-                        selectedItem.type === "video"
-                          ? "Video Poster / Thumbnail Image"
-                          : "Patient Photo / Avatar"
-                      }
-                      value={selectedItem.image}
-                      onChange={(val) => {
-                        const url = typeof val === "string" ? val : val?.url || "";
-                        setSelectedItem({ ...selectedItem, image: url });
-                      }}
-                      folder="/hospital-cms/testimonials"
-                      accept="image/*"
-                      helperText="High-res portrait photo or video thumbnail"
-                      compact={true}
-                    />
-                  </div>
-
-                  {selectedItem.type === "video" && (
+              {/* Media Section: Only for Video Reels */}
+              {selectedItem.type === "video" && (
+                <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-700/60 bg-white dark:bg-slate-800/40 space-y-4">
+                  <span className="text-xs font-bold text-slate-800 dark:text-slate-200">Video Media Assets</span>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <ImageKitUploader
-                        label="Direct Video File (Plays on click)"
+                        label="Video Poster / Thumbnail Image *"
+                        value={selectedItem.image}
+                        onChange={(val) => {
+                          const url = typeof val === "string" ? val : val?.url || "";
+                          setSelectedItem({ ...selectedItem, image: url });
+                        }}
+                        folder="/hospital-cms/testimonials"
+                        accept="image/*"
+                        helperText="Video preview thumbnail image"
+                        compact={true}
+                      />
+                    </div>
+
+                    <div>
+                      <ImageKitUploader
+                        label="Direct Video File (Plays on click) *"
                         value={selectedItem.videoUrl || ""}
                         onChange={(val) => {
                           const url = typeof val === "string" ? val : val?.url || "";
@@ -560,9 +584,9 @@ export default function TestimonialsAdminPage() {
                         compact={true}
                       />
                     </div>
-                  )}
+                  </div>
                 </div>
-              </div>
+              )}
 
               {/* Language Switch Tabs for Text Fields */}
               <Tabs value={activeModalTab} onValueChange={(v) => setActiveModalTab(v as any)}>

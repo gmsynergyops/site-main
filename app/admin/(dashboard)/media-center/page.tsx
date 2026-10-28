@@ -944,6 +944,28 @@ export default function MediaCenterAdminPage() {
                       alt={item.titleEn}
                       className="w-full h-full object-cover transition-transform group-hover:scale-105"
                     />
+                    <div className="absolute top-1.5 left-1.5 flex items-center gap-1">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleToggleActive(item);
+                        }}
+                        className="cursor-pointer"
+                        title="Click to toggle publication"
+                      >
+                        {item.isActive ? (
+                          <Badge className="bg-emerald-600 text-white dark:bg-emerald-500 dark:text-black font-semibold text-[9px] px-1.5 py-0 shadow-xs">
+                            Published
+                          </Badge>
+                        ) : (
+                          <Badge variant="outline" className="bg-amber-500/10 text-amber-700 dark:text-amber-400 border-amber-500/40 font-semibold text-[9px] px-1.5 py-0 shadow-xs">
+                            Draft
+                          </Badge>
+                        )}
+                      </button>
+                    </div>
+
                     <div className="absolute top-1.5 right-1.5 flex items-center gap-1">
                       <Badge variant="secondary" className="bg-black/70 text-white text-[10px] px-1.5 py-0">
                         {item.mediaType === "video" ? <Video className="w-3 h-3" /> : <ImageIcon className="w-3 h-3" />}
@@ -1277,9 +1299,20 @@ export default function MediaCenterAdminPage() {
                         />
                       </div>
                       {formData.thumbnail && (
-                        <div className="mt-2 w-32 aspect-video rounded overflow-hidden border">
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={formData.thumbnail} alt="Thumbnail preview" className="w-full h-full object-cover" />
+                        <div className="mt-2 flex items-center gap-2">
+                          <div className="w-32 aspect-video rounded overflow-hidden border">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img src={formData.thumbnail} alt="Thumbnail preview" className="w-full h-full object-cover" />
+                          </div>
+                          <Button
+                            type="button"
+                            variant="ghost"
+                            size="sm"
+                            onClick={() => setFormData({ ...formData, thumbnail: "" })}
+                            className="h-7 text-xs text-destructive hover:bg-destructive/10"
+                          >
+                            <Trash2 className="w-3 h-3 mr-1" /> Remove
+                          </Button>
                         </div>
                       )}
                     </div>
@@ -1590,9 +1623,20 @@ export default function MediaCenterAdminPage() {
                       />
                     </div>
                     {formData.src && (
-                      <div className="mt-2 w-32 aspect-square rounded overflow-hidden border">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={formData.src} alt="Gallery preview" className="w-full h-full object-cover" />
+                      <div className="mt-2 flex items-center gap-2">
+                        <div className="w-32 aspect-square rounded overflow-hidden border">
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={formData.src} alt="Gallery preview" className="w-full h-full object-cover" />
+                        </div>
+                        <Button
+                          type="button"
+                          variant="ghost"
+                          size="sm"
+                          onClick={() => setFormData({ ...formData, src: "" })}
+                          className="h-7 text-xs text-destructive hover:bg-destructive/10"
+                        >
+                          <Trash2 className="w-3 h-3 mr-1" /> Remove
+                        </Button>
                       </div>
                     )}
                   </div>
