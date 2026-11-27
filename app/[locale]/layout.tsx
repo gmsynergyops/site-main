@@ -5,6 +5,13 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import "../globals.css";
 import { Kantumruy_Pro } from 'next/font/google';
 import UnderMaintenance from "@shared/components/scenes/UnderMaintenance";
+import { routing } from "@/i18n/routing";
+
+export const revalidate = 60;
+
+export function generateStaticParams() {
+    return routing.locales.map((locale) => ({ locale }));
+}
 
 const kantumruy = Kantumruy_Pro({
     subsets: ['latin'],

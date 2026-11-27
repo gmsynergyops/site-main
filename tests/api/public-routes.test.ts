@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
-import { POST as callbackPOST } from "@/app/api/callbacks/route";
-import { POST as loginPOST } from "@/app/api/admin/auth/login/route";
+import { POST as callbackPOST } from "@/shared/api-routes/callbacks/route";
+import { POST as loginPOST } from "@/shared/api-routes/admin/auth/login/route";
 import { NextRequest } from "next/server";
 
 // Mock MongoDB connection so tests run fast and isolated

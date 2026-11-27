@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from "vitest";
-import { GET as cmsGET } from "@/app/api/cms/route";
+import { GET as cmsGET } from "@/shared/api-routes/cms/route";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { NextRequest } from "next/server";
 
