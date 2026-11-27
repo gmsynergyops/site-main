@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Become a Volunteer for Cancer Support",
+    "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery.",
+    "keywords": [
+      "Cancer Volunteer",
+      "Support Programs",
+      "Join Us"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Become a Volunteer for Cancer Support",
+      "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery.",
+      "url": "/survivors/volunteer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Become a Volunteer for Cancer Support"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/volunteer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Become a Volunteer for Cancer Support",
+      "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery.",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल",
+    "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें।",
+    "keywords": [
+      "स्वयंसेवक कार्यक्रम",
+      "अस्पताल स्वयंसेवक",
+      "समाज सेवा",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल",
+      "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें।",
+      "url": "/hi/survivors/volunteer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/volunteer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल",
+      "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें।",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "6adf0b0102f9ec79e1187b01",
+    "name": "Test Patient",
+    "number": "9876543210",
+    "status": "pending",
+    "notes": "",
+    "calledBy": "",
+    "createdAt": "2026-10-26T08:10:41.574Z",
+    "updatedAt": "2026-10-26T08:10:41.574Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adf0bca02f9ec79e1187b03",
+    "name": "developer",
+    "number": "09198704352",
+    "status": "pending",
+    "notes": "",
+    "calledBy": "",
+    "createdAt": "2026-10-26T08:14:02.177Z",
+    "updatedAt": "2026-10-26T08:14:02.177Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adf0bf302f9ec79e1187b04",
+    "name": "Ashutosh Sharan",
+    "number": "9198704352",
+    "status": "called",
+    "notes": "",
+    "calledBy": "Ashutosh Sharan",
+    "createdAt": "2026-10-26T08:14:43.192Z",
+    "updatedAt": "2026-10-26T08:21:03.853Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Advanced Technology & Infrastructure | Synergy Cancer Care",
+    "description": "State-of-the-art infrastructure built for safety, precision, and comfort during your cancer treatment.",
+    "keywords": [
+      "Cancer Infrastructure",
+      "Modern Oncology Technology",
+      "Advanced Diagnostics"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Advanced Technology & Infrastructure | Synergy Cancer Care",
+      "description": "State-of-the-art infrastructure built for safety, precision, and comfort during your cancer treatment.",
+      "url": "/cancer-care/advanced-technology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/cancer-care/advanced-technology.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Advanced Technology & Infrastructure | Synergy Cancer Care"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/cancer-care/advanced-technology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Advanced Technology & Infrastructure | Synergy Cancer Care",
+      "description": "State-of-the-art infrastructure built for safety, precision, and comfort during your cancer treatment.",
+      "images": [
+        "/cancer-care/advanced-technology.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "उन्नत तकनीक - सिनर्जी कैंसर संस्थान गोरखपुर",
+    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+    "keywords": [
+      "उन्नत तकनीक",
+      "कैंसर उपचार गोरखपुर",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "ऑन्कोलॉजी विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "उन्नत तकनीक - सिनर्जी कैंसर संस्थान गोरखपुर",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "url": "/hi/cancer-care/advanced-technology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/cancer-care/advanced-technology.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "उन्नत तकनीक - सिनर्जी कैंसर संस्थान गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/cancer-care/advanced-technology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "उन्नत तकनीक - सिनर्जी कैंसर संस्थान गोरखपुर",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "images": [
+        "/cancer-care/advanced-technology.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

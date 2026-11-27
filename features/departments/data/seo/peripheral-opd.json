@@ -1,0 +1,86 @@
+{
+  "en": {
+    "title": "Peripheral OPD Clinics & Schedule | Synergy Super Speciality Hospital",
+    "description": "Find Synergy Hospital peripheral OPD clinics across Uttarakhand and neighboring regions. Expert specialist consultations closer to your home.",
+    "keywords": [
+      "Peripheral OPD Synergy Hospital",
+      "Outreach OPD Clinics Uttarakhand",
+      "Specialist OPD Centers Dehradun",
+      "Cancer Outreach Clinics",
+      "Synergy OPD Schedule"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Hospital Team"
+      }
+    ],
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "alternates": {
+      "canonical": "/peripheral-opd"
+    },
+    "openGraph": {
+      "title": "Peripheral OPD Clinics & Schedule | Synergy Super Speciality Hospital",
+      "description": "Find Synergy Hospital peripheral OPD clinics across Uttarakhand and neighboring regions.",
+      "type": "website",
+      "locale": "en_IN",
+      "images": [
+        {
+          "url": "/images/og/synergy-og.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Peripheral OPD Clinics"
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Peripheral OPD Clinics & Schedule | Synergy Super Speciality Hospital",
+      "description": "Find Synergy Hospital peripheral OPD clinics across Uttarakhand and neighboring regions."
+    }
+  },
+  "hi": {
+    "title": "पेरिफेरल ओपीडी क्लिनिक एवं समय सारणी - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+    "description": "उत्तराखंड एवं आसपास के क्षेत्रों में सिनर्जी अस्पताल के पेरिफेरल ओपीडी क्लिनिक और समय सारणी की जानकारी प्राप्त करें। आपके निकट विशेषज्ञ परामर्श।",
+    "keywords": [
+      "पेरिफेरल ओपीडी सिनर्जी अस्पताल",
+      "ओपीडी क्लिनिक उत्तराखंड",
+      "विशेषज्ञ ओपीडी केंद्र",
+      "कैंसर आउटरीच क्लिनिक",
+      "सिनर्जी ओपीडी समय सारणी"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Hospital Team"
+      }
+    ],
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "alternates": {
+      "canonical": "/hi/peripheral-opd"
+    },
+    "openGraph": {
+      "title": "पेरिफेरल ओपीडी क्लिनिक एवं समय सारणी - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "उत्तराखंड एवं आसपास के क्षेत्रों में सिनर्जी अस्पताल के पेरिफेरल ओपीडी क्लिनिक और समय सारणी की जानकारी प्राप्त करें।",
+      "type": "website",
+      "locale": "hi_IN",
+      "images": [
+        {
+          "url": "/images/og/synergy-og.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी पेरिफेरल ओपीडी क्लिनिक"
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "पेरिफेरल ओपीडी क्लिनिक एवं समय सारणी - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "उत्तराखंड एवं आसपास के क्षेत्रों में सिनर्जी अस्पताल के पेरिफेरल ओपीडी क्लिनिक और समय सारणी की जानकारी प्राप्त करें।"
+    }
+  }
+}

@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
-import { withAuth } from "@/lib/api-guard";
-import { CallbackRequest } from "@/models/CallbackRequest";
-import { PERMISSIONS } from "@/lib/rbac";
-import { getDateRangeQuery } from "@/lib/date-filters";
+import { withAuth } from "@features/users/lib/api-guard";
+import { CallbackRequest } from "@features/callbacks/models/CallbackRequest";
+import { PERMISSIONS } from "@features/users/lib/rbac";
+import { getDateRangeQuery } from "@shared/lib/date-filters";
 
 // GET /api/admin/callbacks
 export const GET = withAuth(

@@ -1,0 +1,86 @@
+{
+  "en": {
+    "title": "Search Doctors, Departments & Services | Synergy Super Speciality Hospital",
+    "description": "Search for top doctors, clinical departments, cancer treatments, and specialized medical services at Synergy Super Speciality Hospital, Dehradun.",
+    "keywords": [
+      "Search Doctors Synergy",
+      "Find Department Hospital Dehradun",
+      "Hospital Search",
+      "Specialist Finder Synergy Hospital",
+      "Medical Services Search"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Hospital Team"
+      }
+    ],
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "alternates": {
+      "canonical": "/search"
+    },
+    "openGraph": {
+      "title": "Search Doctors, Departments & Services | Synergy Super Speciality Hospital",
+      "description": "Search for top doctors, clinical departments, cancer treatments, and specialized medical services at Synergy Super Speciality Hospital, Dehradun.",
+      "type": "website",
+      "locale": "en_IN",
+      "images": [
+        {
+          "url": "/images/og/synergy-og.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Hospital Search"
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Search Doctors, Departments & Services | Synergy Super Speciality Hospital",
+      "description": "Search for top doctors, clinical departments, cancer treatments, and specialized medical services at Synergy Super Speciality Hospital, Dehradun."
+    }
+  },
+  "hi": {
+    "title": "डॉक्टर, विभाग एवं चिकित्सा सेवाएं खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में अनुभवी डॉक्टरों, विभागों, कैंसर उपचारों एवं चिकित्सा सेवाओं को खोजें।",
+    "keywords": [
+      "डॉक्टर खोजें सिनर्जी",
+      "अस्पताल विभाग खोजें",
+      "सिनर्जी सर्च",
+      "विशेषज्ञ डॉक्टर खोजें",
+      "चिकित्सा सेवाएं देहरादून"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Hospital Team"
+      }
+    ],
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "alternates": {
+      "canonical": "/hi/search"
+    },
+    "openGraph": {
+      "title": "डॉक्टर, विभाग एवं चिकित्सा सेवाएं खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में अनुभवी डॉक्टरों, विभागों, कैंसर उपचारों एवं चिकित्सा सेवाओं को खोजें।",
+      "type": "website",
+      "locale": "hi_IN",
+      "images": [
+        {
+          "url": "/images/og/synergy-og.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी अस्पताल सर्च"
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डॉक्टर, विभाग एवं चिकित्सा सेवाएं खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में अनुभवी डॉक्टरों, विभागों, कैंसर उपचारों एवं चिकित्सा सेवाओं को खोजें।"
+    }
+  }
+}

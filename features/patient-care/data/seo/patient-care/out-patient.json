@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital",
+    "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups.",
+    "keywords": [
+      "OPD Services",
+      "Doctor Consultation",
+      "Out-Patient Clinic",
+      "Specialist OPD Gorakhpur",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital",
+      "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups.",
+      "url": "/patient-care/out-patient",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/out-patient.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Out-Patient Department (OPD) Consultations | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/patient-care/out-patient"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital",
+      "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups.",
+      "images": [
+        "/images/patient-care/out-patient.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर",
+    "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं।",
+    "keywords": [
+      "ओपीडी सेवाएं",
+      "डॉक्टर परामर्श",
+      "आउटपेशेंट क्लिनिक",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर",
+      "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं।",
+      "url": "/hi/patient-care/out-patient",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/out-patient.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/patient-care/out-patient"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर",
+      "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं।",
+      "images": [
+        "/images/patient-care/out-patient.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,3854 @@
+[
+  {
+    "dbValue": "/department/radiation-oncology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\radiation-oncology-banner.png",
+    "relPath": "department/radiation-oncology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "radiation-oncology-banner.png",
+    "sizeBytes": 1805487,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36499b06666e67ea5879",
+        "fieldPath": "thumbnail",
+        "value": "/department/radiation-oncology-banner.png"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364c9b06666e67ea5881",
+        "fieldPath": "image",
+        "value": "/department/radiation-oncology-banner.png"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364f9b06666e67ea5887",
+        "fieldPath": "src",
+        "value": "/department/radiation-oncology-banner.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "bannerImage",
+        "value": "/department/radiation-oncology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/homepage-main/m1v.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\homepage-main\\m1v.mp4",
+    "relPath": "videos/homepage-main/m1v.mp4",
+    "folder": "/synergy-hospital/videos/homepage-main",
+    "fileName": "m1v.mp4",
+    "sizeBytes": 14463226,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36499b06666e67ea5879",
+        "fieldPath": "videoUrl",
+        "value": "/videos/homepage-main/m1v.mp4"
+      },
+      {
+        "colName": "pageblocks",
+        "docId": "6adb45b38a576d4c03eefa4e",
+        "fieldPath": "contentEn.videoUrl",
+        "value": "/videos/homepage-main/m1v.mp4"
+      },
+      {
+        "colName": "pageblocks",
+        "docId": "6adb45b38a576d4c03eefa4e",
+        "fieldPath": "contentHi.videoUrl",
+        "value": "/videos/homepage-main/m1v.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/surgical-oncology-facilities.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\surgical-oncology-facilities.webp",
+    "relPath": "department/surgical-oncology-facilities.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "surgical-oncology-facilities.webp",
+    "sizeBytes": 1254854,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364a9b06666e67ea587a",
+        "fieldPath": "thumbnail",
+        "value": "/department/surgical-oncology-facilities.webp"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364f9b06666e67ea5888",
+        "fieldPath": "src",
+        "value": "/department/surgical-oncology-facilities.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "facilities.image",
+        "value": "/department/surgical-oncology-facilities.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/testimonials/mahaveeram.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\testimonials\\mahaveeram.mp4",
+    "relPath": "videos/testimonials/mahaveeram.mp4",
+    "folder": "/synergy-hospital/videos/testimonials",
+    "fileName": "mahaveeram.mp4",
+    "sizeBytes": 9364344,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364a9b06666e67ea587a",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mahaveeram.mp4"
+      },
+      {
+        "colName": "testimonials",
+        "docId": "6ad994641a387a5478be3106",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mahaveeram.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/media/media_g_2.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\media\\media_g_2.jpg",
+    "relPath": "media/media_g_2.jpg",
+    "folder": "/synergy-hospital/media",
+    "fileName": "media_g_2.jpg",
+    "sizeBytes": 223128,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364a9b06666e67ea587d",
+        "fieldPath": "thumbnail",
+        "value": "/media/media_g_2.jpg"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364e9b06666e67ea5886",
+        "fieldPath": "image",
+        "value": "/media/media_g_2.jpg"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36509b06666e67ea5889",
+        "fieldPath": "src",
+        "value": "/media/media_g_2.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/testimonials/kalavati-devi.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\testimonials\\kalavati-devi.mp4",
+    "relPath": "videos/testimonials/kalavati-devi.mp4",
+    "folder": "/synergy-hospital/videos/testimonials",
+    "fileName": "kalavati-devi.mp4",
+    "sizeBytes": 1610098,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364a9b06666e67ea587d",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/kalavati-devi.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/emergency-and-critical-care-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\emergency-and-critical-care-banner.png",
+    "relPath": "department/emergency-and-critical-care-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "emergency-and-critical-care-banner.png",
+    "sizeBytes": 2098344,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364b9b06666e67ea587e",
+        "fieldPath": "thumbnail",
+        "value": "/department/emergency-and-critical-care-banner.png"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36519b06666e67ea588a",
+        "fieldPath": "src",
+        "value": "/department/emergency-and-critical-care-banner.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996b",
+        "fieldPath": "bannerImage",
+        "value": "/department/emergency-and-critical-care-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/testimonials/mr-naresh-ram.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\testimonials\\mr-naresh-ram.mp4",
+    "relPath": "videos/testimonials/mr-naresh-ram.mp4",
+    "folder": "/synergy-hospital/videos/testimonials",
+    "fileName": "mr-naresh-ram.mp4",
+    "sizeBytes": 3366237,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364b9b06666e67ea587e",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mr-naresh-ram.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/media/media_g_3.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\media\\media_g_3.jpg",
+    "relPath": "media/media_g_3.jpg",
+    "folder": "/synergy-hospital/media",
+    "fileName": "media_g_3.jpg",
+    "sizeBytes": 334288,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364b9b06666e67ea587f",
+        "fieldPath": "thumbnail",
+        "value": "/media/media_g_3.jpg"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364e9b06666e67ea5885",
+        "fieldPath": "image",
+        "value": "/media/media_g_3.jpg"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36529b06666e67ea5891",
+        "fieldPath": "src",
+        "value": "/media/media_g_3.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/testimonials/mrs-neetu.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\testimonials\\mrs-neetu.mp4",
+    "relPath": "videos/testimonials/mrs-neetu.mp4",
+    "folder": "/synergy-hospital/videos/testimonials",
+    "fileName": "mrs-neetu.mp4",
+    "sizeBytes": 4329809,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364b9b06666e67ea587f",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mrs-neetu.mp4"
+      },
+      {
+        "colName": "testimonials",
+        "docId": "6ad994641a387a5478be3107",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mrs-neetu.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/media/media_g_1.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\media\\media_g_1.jpg",
+    "relPath": "media/media_g_1.jpg",
+    "folder": "/synergy-hospital/media",
+    "fileName": "media_g_1.jpg",
+    "sizeBytes": 438952,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364c9b06666e67ea5880",
+        "fieldPath": "thumbnail",
+        "value": "/media/media_g_1.jpg"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36539b06666e67ea5894",
+        "fieldPath": "src",
+        "value": "/media/media_g_1.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/testimonials/mrs-saroj-devi.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\testimonials\\mrs-saroj-devi.mp4",
+    "relPath": "videos/testimonials/mrs-saroj-devi.mp4",
+    "folder": "/synergy-hospital/videos/testimonials",
+    "fileName": "mrs-saroj-devi.mp4",
+    "sizeBytes": 2252899,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364c9b06666e67ea5880",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mrs-saroj-devi.mp4"
+      },
+      {
+        "colName": "testimonials",
+        "docId": "6ad994641a387a5478be3104",
+        "fieldPath": "videoUrl",
+        "value": "/videos/testimonials/mrs-saroj-devi.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/diagnostic-imaging-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\diagnostic-imaging-banner.png",
+    "relPath": "department/diagnostic-imaging-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "diagnostic-imaging-banner.png",
+    "sizeBytes": 1774842,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364d9b06666e67ea5882",
+        "fieldPath": "image",
+        "value": "/department/diagnostic-imaging-banner.png"
+      },
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36519b06666e67ea588b",
+        "fieldPath": "src",
+        "value": "/department/diagnostic-imaging-banner.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996c",
+        "fieldPath": "bannerImage",
+        "value": "/department/diagnostic-imaging-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/nabh-logo.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\nabh-logo.png",
+    "relPath": "nabh-logo.png",
+    "folder": "/synergy-hospital",
+    "fileName": "nabh-logo.png",
+    "sizeBytes": 60828,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364d9b06666e67ea5883",
+        "fieldPath": "image",
+        "value": "/nabh-logo.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/medical-oncology-banner.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\medical-oncology-banner.jpeg",
+    "relPath": "department/medical-oncology-banner.jpeg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "medical-oncology-banner.jpeg",
+    "sizeBytes": 12698953,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf364e9b06666e67ea5884",
+        "fieldPath": "image",
+        "value": "/department/medical-oncology-banner.jpeg"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "image",
+        "value": "/department/medical-oncology-banner.jpeg"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "bannerImage",
+        "value": "/department/medical-oncology-banner.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/blood-bank-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\blood-bank-banner.png",
+    "relPath": "department/blood-bank-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "blood-bank-banner.png",
+    "sizeBytes": 1884537,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36529b06666e67ea5892",
+        "fieldPath": "src",
+        "value": "/department/blood-bank-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/media/media_g_5.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\media\\media_g_5.jpg",
+    "relPath": "media/media_g_5.jpg",
+    "folder": "/synergy-hospital/media",
+    "fileName": "media_g_5.jpg",
+    "sizeBytes": 173788,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36539b06666e67ea5893",
+        "fieldPath": "src",
+        "value": "/media/media_g_5.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/media/media_g_0.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\media\\media_g_0.jpg",
+    "relPath": "media/media_g_0.jpg",
+    "folder": "/synergy-hospital/media",
+    "fileName": "media_g_0.jpg",
+    "sizeBytes": 124680,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36549b06666e67ea5895",
+        "fieldPath": "src",
+        "value": "/media/media_g_0.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/dialysis-unit-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\dialysis-unit-banner.png",
+    "relPath": "department/dialysis-unit-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "dialysis-unit-banner.png",
+    "sizeBytes": 1777354,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36549b06666e67ea5896",
+        "fieldPath": "src",
+        "value": "/department/dialysis-unit-banner.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996d",
+        "fieldPath": "bannerImage",
+        "value": "/department/dialysis-unit-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/media/media_g_4.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\media\\media_g_4.jpg",
+    "relPath": "media/media_g_4.jpg",
+    "folder": "/synergy-hospital/media",
+    "fileName": "media_g_4.jpg",
+    "sizeBytes": 145802,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "mediacenteritems",
+        "docId": "6adf36559b06666e67ea5897",
+        "fieldPath": "src",
+        "value": "/media/media_g_4.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/surgical-oncology-banner.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\surgical-oncology-banner.jpeg",
+    "relPath": "department/surgical-oncology-banner.jpeg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "surgical-oncology-banner.jpeg",
+    "sizeBytes": 11357667,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "image",
+        "value": "/department/surgical-oncology-banner.jpeg"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "bannerImage",
+        "value": "/department/surgical-oncology-banner.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/surgical-oncology.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\surgical-oncology.webp",
+    "relPath": "department/surgical-oncology.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "surgical-oncology.webp",
+    "sizeBytes": 802860,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "heroImage",
+        "value": "/department/surgical-oncology.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-alok-tiwari.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-alok-tiwari.webp",
+    "relPath": "doctors/dr-alok-tiwari.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-alok-tiwari.webp",
+    "sizeBytes": 26036,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-alok-tiwari.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-alok-tiwari.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adb45988a576d4c03eefa3d",
+        "fieldPath": "image",
+        "value": "/doctors/dr-alok-tiwari.webp"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e079b06666e67ea70a9",
+        "fieldPath": "ogImage",
+        "value": "/doctors/dr-alok-tiwari.webp"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e089b06666e67ea70aa",
+        "fieldPath": "ogImage",
+        "value": "/doctors/dr-alok-tiwari.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-tarik-anwar.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-tarik-anwar.png",
+    "relPath": "doctors/dr-tarik-anwar.png",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-tarik-anwar.png",
+    "sizeBytes": 5323602,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-tarik-anwar.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-tarik-anwar.png"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e3",
+        "fieldPath": "image",
+        "value": "/doctors/dr-tarik-anwar.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/fallback-male-doctor.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\fallback-male-doctor.png",
+    "relPath": "doctors/fallback-male-doctor.png",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "fallback-male-doctor.png",
+    "sizeBytes": 1336786,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "team.members[2].image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996c",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996e",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42f5",
+        "fieldPath": "image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12939b06666e67ea42f6",
+        "fieldPath": "image",
+        "value": "/doctors/fallback-male-doctor.png"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12939b06666e67ea42f8",
+        "fieldPath": "image",
+        "value": "/doctors/fallback-male-doctor.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-vishal-mishra.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-vishal-mishra.webp",
+    "relPath": "doctors/dr-vishal-mishra.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-vishal-mishra.webp",
+    "sizeBytes": 884960,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "team.members[3].image",
+        "value": "/doctors/dr-vishal-mishra.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "team.members[2].image",
+        "value": "/doctors/dr-vishal-mishra.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e4",
+        "fieldPath": "image",
+        "value": "/doctors/dr-vishal-mishra.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-arpit-tripathi.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-arpit-tripathi.webp",
+    "relPath": "doctors/dr-arpit-tripathi.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-arpit-tripathi.webp",
+    "sizeBytes": 63682,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "team.members[4].image",
+        "value": "/doctors/dr-arpit-tripathi.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-arpit-tripathi.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-arpit-tripathi.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42f1",
+        "fieldPath": "image",
+        "value": "/doctors/dr-arpit-tripathi.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/fallback-image.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\fallback-image.webp",
+    "relPath": "fallback-image.webp",
+    "folder": "/synergy-hospital",
+    "fileName": "fallback-image.webp",
+    "sizeBytes": 23246,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa38",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89965",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89965",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89968",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89968",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996b",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996b",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996c",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996c",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996d",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996d",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996e",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996e",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996f",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996f",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89970",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89970",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89971",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89971",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "testimonials.items[0].image",
+        "value": "/fallback-image.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "testimonials.items[1].image",
+        "value": "/fallback-image.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/medical-oncology.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\medical-oncology.webp",
+    "relPath": "department/sub/medical-oncology.webp",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "medical-oncology.webp",
+    "sizeBytes": 211070,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/medical-oncology.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/medical-oncology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\medical-oncology-hero.png",
+    "relPath": "department/medical-oncology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "medical-oncology-hero.png",
+    "sizeBytes": 1795604,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "heroImage",
+        "value": "/department/medical-oncology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-saurabh-mishra.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-saurabh-mishra.webp",
+    "relPath": "doctors/dr-saurabh-mishra.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-saurabh-mishra.webp",
+    "sizeBytes": 65602,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-saurabh-mishra.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adb45988a576d4c03eefa43",
+        "fieldPath": "image",
+        "value": "/doctors/dr-saurabh-mishra.webp"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e099b06666e67ea70ad",
+        "fieldPath": "ogImage",
+        "value": "/doctors/dr-saurabh-mishra.webp"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e0a9b06666e67ea70ae",
+        "fieldPath": "ogImage",
+        "value": "/doctors/dr-saurabh-mishra.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-vineeta-singh.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-vineeta-singh.webp",
+    "relPath": "doctors/dr-vineeta-singh.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-vineeta-singh.webp",
+    "sizeBytes": 855494,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa39",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-vineeta-singh.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-vineeta-singh.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42ef",
+        "fieldPath": "image",
+        "value": "/doctors/dr-vineeta-singh.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/radiation-oncology-banner.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\radiation-oncology-banner.png",
+    "relPath": "department/radiation-oncology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "radiation-oncology-banner.png",
+    "sizeBytes": 1805487,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "image",
+        "value": "/department/radiation-oncology-banner.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/radiation-oncology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\radiation-oncology.png",
+    "relPath": "department/sub/radiation-oncology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "radiation-oncology.png",
+    "sizeBytes": 2386520,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/radiation-oncology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/radiation-oncology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\radiation-oncology-hero.png",
+    "relPath": "department/radiation-oncology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "radiation-oncology-hero.png",
+    "sizeBytes": 1727565,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "heroImage",
+        "value": "/department/radiation-oncology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-c-p-awasthi.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-c-p-awasthi.webp",
+    "relPath": "doctors/dr-c-p-awasthi.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-c-p-awasthi.webp",
+    "sizeBytes": 94914,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3a",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-c-p-awasthi.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42f4",
+        "fieldPath": "image",
+        "value": "/doctors/dr-c-p-awasthi.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/urology-banner.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\urology-banner.jpeg",
+    "relPath": "department/urology-banner.jpeg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "urology-banner.jpeg",
+    "sizeBytes": 3143547,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "image",
+        "value": "/department/urology-banner.jpeg"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "bannerImage",
+        "value": "/department/urology-banner.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/urology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\urology.png",
+    "relPath": "department/sub/urology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "urology.png",
+    "sizeBytes": 2727174,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/urology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/urology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\urology-hero.png",
+    "relPath": "department/urology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "urology-hero.png",
+    "sizeBytes": 1855137,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "heroImage",
+        "value": "/department/urology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-rohit-kumar-singh.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-rohit-kumar-singh.webp",
+    "relPath": "doctors/dr-rohit-kumar-singh.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-rohit-kumar-singh.webp",
+    "sizeBytes": 18588,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-rohit-kumar-singh.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e7",
+        "fieldPath": "image",
+        "value": "/doctors/dr-rohit-kumar-singh.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-vishrut-bharti.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-vishrut-bharti.webp",
+    "relPath": "doctors/dr-vishrut-bharti.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-vishrut-bharti.webp",
+    "sizeBytes": 5932850,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3c",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-vishrut-bharti.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e2",
+        "fieldPath": "image",
+        "value": "/doctors/dr-vishrut-bharti.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/cardiology-banner.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\cardiology-banner.png",
+    "relPath": "department/cardiology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "cardiology-banner.png",
+    "sizeBytes": 1767870,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "image",
+        "value": "/department/cardiology-banner.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/cardiology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\cardiology-banner.png",
+    "relPath": "department/cardiology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "cardiology-banner.png",
+    "sizeBytes": 1767870,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "bannerImage",
+        "value": "/department/cardiology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/cardiology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\cardiology.png",
+    "relPath": "department/sub/cardiology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "cardiology.png",
+    "sizeBytes": 2481855,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/cardiology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/cardiology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\cardiology-hero.png",
+    "relPath": "department/cardiology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "cardiology-hero.png",
+    "sizeBytes": 1841383,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "heroImage",
+        "value": "/department/cardiology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-shubham-srivastava.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-shubham-srivastava.webp",
+    "relPath": "doctors/dr-shubham-srivastava.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-shubham-srivastava.webp",
+    "sizeBytes": 64384,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb44d98a576d4c03eefa3b",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-shubham-srivastava.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12939b06666e67ea42f7",
+        "fieldPath": "image",
+        "value": "/doctors/dr-shubham-srivastava.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/gynae-banner.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\gynae-banner.jpeg",
+    "relPath": "department/gynae-banner.jpeg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "gynae-banner.jpeg",
+    "sizeBytes": 11609614,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "bannerImage",
+        "value": "/department/gynae-banner.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/gynecology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\gynecology.png",
+    "relPath": "department/sub/gynecology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "gynecology.png",
+    "sizeBytes": 2262984,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/gynecology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/gynaecology.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\gynaecology.webp",
+    "relPath": "department/gynaecology.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "gynaecology.webp",
+    "sizeBytes": 45066,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "heroImage",
+        "value": "/department/gynaecology.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-anjali-jain.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-anjali-jain.webp",
+    "relPath": "doctors/dr-anjali-jain.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-anjali-jain.webp",
+    "sizeBytes": 367800,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-anjali-jain.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-sahana-punneshetty.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-sahana-punneshetty.webp",
+    "relPath": "doctors/dr-sahana-punneshetty.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-sahana-punneshetty.webp",
+    "sizeBytes": 50408,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89961",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-sahana-punneshetty.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42ec",
+        "fieldPath": "image",
+        "value": "/doctors/dr-sahana-punneshetty.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/neurology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\neurology-banner.png",
+    "relPath": "department/neurology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "neurology-banner.png",
+    "sizeBytes": 1898798,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "bannerImage",
+        "value": "/department/neurology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/neurology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\neurology.png",
+    "relPath": "department/sub/neurology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "neurology.png",
+    "sizeBytes": 2402736,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/neurology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/neurology.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\neurology.jpeg",
+    "relPath": "department/neurology.jpeg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "neurology.jpeg",
+    "sizeBytes": 8752,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "heroImage",
+        "value": "/department/neurology.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-tripurari-pandey.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-tripurari-pandey.webp",
+    "relPath": "doctors/dr-tripurari-pandey.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-tripurari-pandey.webp",
+    "sizeBytes": 6198584,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-tripurari-pandey.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-tripurari-pandey.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-anurag-singh.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-anurag-singh.webp",
+    "relPath": "doctors/dr-anurag-singh.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-anurag-singh.webp",
+    "sizeBytes": 89006,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89962",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-anurag-singh.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-anurag-singh.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e6",
+        "fieldPath": "image",
+        "value": "/doctors/dr-anurag-singh.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/neurosurgery-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\neurosurgery-banner.png",
+    "relPath": "department/neurosurgery-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "neurosurgery-banner.png",
+    "sizeBytes": 2081504,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "bannerImage",
+        "value": "/department/neurosurgery-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/neurosurgery.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\neurosurgery.png",
+    "relPath": "department/sub/neurosurgery.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "neurosurgery.png",
+    "sizeBytes": 2798293,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/neurosurgery.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/neurosurgery.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\neurosurgery.jpg",
+    "relPath": "department/neurosurgery.jpg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "neurosurgery.jpg",
+    "sizeBytes": 436302,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89963",
+        "fieldPath": "heroImage",
+        "value": "/department/neurosurgery.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/gastroenterology-banner.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\gastroenterology-banner.jpg",
+    "relPath": "department/gastroenterology-banner.jpg",
+    "folder": "/synergy-hospital/department",
+    "fileName": "gastroenterology-banner.jpg",
+    "sizeBytes": 445550,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "bannerImage",
+        "value": "/department/gastroenterology-banner.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/gastroenterology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\gastroenterology.png",
+    "relPath": "department/sub/gastroenterology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "gastroenterology.png",
+    "sizeBytes": 2736014,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/gastroenterology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/gastroenterology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\gastroenterology-hero.png",
+    "relPath": "department/gastroenterology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "gastroenterology-hero.png",
+    "sizeBytes": 1863160,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "heroImage",
+        "value": "/department/gastroenterology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-afreen-ali.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-afreen-ali.png",
+    "relPath": "doctors/dr-afreen-ali.png",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-afreen-ali.png",
+    "sizeBytes": 1742339,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-afreen-ali.png"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12939b06666e67ea42f9",
+        "fieldPath": "image",
+        "value": "/doctors/dr-afreen-ali.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-upendra-gupta.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-upendra-gupta.webp",
+    "relPath": "doctors/dr-upendra-gupta.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-upendra-gupta.webp",
+    "sizeBytes": 704740,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89964",
+        "fieldPath": "team.members[2].image",
+        "value": "/doctors/dr-upendra-gupta.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/nephrology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\nephrology-banner.png",
+    "relPath": "department/nephrology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "nephrology-banner.png",
+    "sizeBytes": 1841805,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89965",
+        "fieldPath": "bannerImage",
+        "value": "/department/nephrology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/nephrology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\nephrology.png",
+    "relPath": "department/sub/nephrology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "nephrology.png",
+    "sizeBytes": 1814204,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89965",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/nephrology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/nephrology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\nephrology-hero.png",
+    "relPath": "department/nephrology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "nephrology-hero.png",
+    "sizeBytes": 2094231,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89965",
+        "fieldPath": "heroImage",
+        "value": "/department/nephrology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-anindya-biswas.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-anindya-biswas.webp",
+    "relPath": "doctors/dr-anindya-biswas.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-anindya-biswas.webp",
+    "sizeBytes": 26730,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89965",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-anindya-biswas.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996d",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-anindya-biswas.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42ee",
+        "fieldPath": "image",
+        "value": "/doctors/dr-anindya-biswas.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/orthology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\orthology-banner.png",
+    "relPath": "department/orthology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "orthology-banner.png",
+    "sizeBytes": 2019545,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "bannerImage",
+        "value": "/department/orthology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/specializations/imaging/x-ray-imaging.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\specializations\\imaging\\x-ray-imaging.webp",
+    "relPath": "specializations/imaging/x-ray-imaging.webp",
+    "folder": "/synergy-hospital/specializations/imaging",
+    "fileName": "x-ray-imaging.webp",
+    "sizeBytes": 57108,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "facilities.image",
+        "value": "/specializations/imaging/x-ray-imaging.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/orthopedics-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\orthopedics-hero.png",
+    "relPath": "department/orthopedics-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "orthopedics-hero.png",
+    "sizeBytes": 1834219,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "heroImage",
+        "value": "/department/orthopedics-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-shashank-srivastava.jpg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-shashank-srivastava.jpg",
+    "relPath": "doctors/dr-shashank-srivastava.jpg",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-shashank-srivastava.jpg",
+    "sizeBytes": 56902,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-shashank-srivastava.jpg"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42f0",
+        "fieldPath": "image",
+        "value": "/doctors/dr-shashank-srivastava.jpg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-anil-srivastava.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-anil-srivastava.webp",
+    "relPath": "doctors/dr-anil-srivastava.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-anil-srivastava.webp",
+    "sizeBytes": 6773610,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89966",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-anil-srivastava.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e5",
+        "fieldPath": "image",
+        "value": "/doctors/dr-anil-srivastava.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/anesthesia-banner.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\anesthesia-banner.webp",
+    "relPath": "department/anesthesia-banner.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "anesthesia-banner.webp",
+    "sizeBytes": 414359,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "bannerImage",
+        "value": "/department/anesthesia-banner.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/anesthesia-facilities.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\anesthesia-facilities.webp",
+    "relPath": "department/anesthesia-facilities.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "anesthesia-facilities.webp",
+    "sizeBytes": 53134,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "facilities.image",
+        "value": "/department/anesthesia-facilities.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/anesthesia-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\anesthesia-hero.png",
+    "relPath": "department/anesthesia-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "anesthesia-hero.png",
+    "sizeBytes": 1926073,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "heroImage",
+        "value": "/department/anesthesia-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-amritansh-pandey-1.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-amritansh-pandey-1.jpeg",
+    "relPath": "doctors/dr-amritansh-pandey-1.jpeg",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-amritansh-pandey-1.jpeg",
+    "sizeBytes": 184432,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-amritansh-pandey-1.jpeg"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "team.members[2].image",
+        "value": "/doctors/dr-amritansh-pandey-1.jpeg"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42e9",
+        "fieldPath": "image",
+        "value": "/doctors/dr-amritansh-pandey-1.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-devshree-sathee.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-devshree-sathee.webp",
+    "relPath": "doctors/dr-devshree-sathee.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-devshree-sathee.webp",
+    "sizeBytes": 958100,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49eb9b06666e67e89967",
+        "fieldPath": "team.members[1].image",
+        "value": "/doctors/dr-devshree-sathee.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42f2",
+        "fieldPath": "image",
+        "value": "/doctors/dr-devshree-sathee.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/general-surgery.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\general-surgery.webp",
+    "relPath": "department/general-surgery.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "general-surgery.webp",
+    "sizeBytes": 56066,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89968",
+        "fieldPath": "bannerImage",
+        "value": "/department/general-surgery.webp"
+      },
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89968",
+        "fieldPath": "heroImage",
+        "value": "/department/general-surgery.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/specializations/ot/1.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\specializations\\ot\\1.png",
+    "relPath": "specializations/ot/1.png",
+    "folder": "/synergy-hospital/specializations/ot",
+    "fileName": "1.png",
+    "sizeBytes": 2654236,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89968",
+        "fieldPath": "facilities.image",
+        "value": "/specializations/ot/1.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-dp-singh.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-dp-singh.webp",
+    "relPath": "doctors/dr-dp-singh.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-dp-singh.webp",
+    "sizeBytes": 169414,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89968",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-dp-singh.webp"
+      },
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42ed",
+        "fieldPath": "image",
+        "value": "/doctors/dr-dp-singh.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/pediatric-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\pediatric-banner.png",
+    "relPath": "department/pediatric-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "pediatric-banner.png",
+    "sizeBytes": 1821118,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "bannerImage",
+        "value": "/department/pediatric-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/pediatrics.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\pediatrics.png",
+    "relPath": "department/sub/pediatrics.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "pediatrics.png",
+    "sizeBytes": 2400946,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/pediatrics.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/pediatrics-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\pediatrics-hero.png",
+    "relPath": "department/pediatrics-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "pediatrics-hero.png",
+    "sizeBytes": 1908882,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89969",
+        "fieldPath": "heroImage",
+        "value": "/department/pediatrics-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/head-and-neck-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\head-and-neck-banner.png",
+    "relPath": "department/head-and-neck-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "head-and-neck-banner.png",
+    "sizeBytes": 1980681,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "bannerImage",
+        "value": "/department/head-and-neck-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/head-neck.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\head-neck.png",
+    "relPath": "department/sub/head-neck.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "head-neck.png",
+    "sizeBytes": 2723936,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/head-neck.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/head-neck-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\head-neck-hero.png",
+    "relPath": "department/head-neck-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "head-neck-hero.png",
+    "sizeBytes": 1846081,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996a",
+        "fieldPath": "heroImage",
+        "value": "/department/head-neck-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/emergency.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\emergency.png",
+    "relPath": "department/sub/emergency.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "emergency.png",
+    "sizeBytes": 1832571,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996b",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/emergency.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/emergency-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\emergency-hero.png",
+    "relPath": "department/emergency-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "emergency-hero.png",
+    "sizeBytes": 1832571,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996b",
+        "fieldPath": "heroImage",
+        "value": "/department/emergency-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-harshit-mishra.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-harshit-mishra.webp",
+    "relPath": "doctors/dr-harshit-mishra.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-harshit-mishra.webp",
+    "sizeBytes": 745440,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996b",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/dr-harshit-mishra.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/diagnostic-imaging.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\diagnostic-imaging.png",
+    "relPath": "department/sub/diagnostic-imaging.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "diagnostic-imaging.png",
+    "sizeBytes": 2100727,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996c",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/diagnostic-imaging.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/diagnostic-imaging.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\diagnostic-imaging.webp",
+    "relPath": "department/diagnostic-imaging.webp",
+    "folder": "/synergy-hospital/department",
+    "fileName": "diagnostic-imaging.webp",
+    "sizeBytes": 109098,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996c",
+        "fieldPath": "heroImage",
+        "value": "/department/diagnostic-imaging.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/dialysis-unit.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\dialysis-unit.png",
+    "relPath": "department/sub/dialysis-unit.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "dialysis-unit.png",
+    "sizeBytes": 2163177,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996d",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/dialysis-unit.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "department/dialysis-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\dialysis-hero.png",
+    "relPath": "department/dialysis-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "dialysis-hero.png",
+    "sizeBytes": 1814204,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996d",
+        "fieldPath": "heroImage",
+        "value": "department/dialysis-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/radiology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\radiology-banner.png",
+    "relPath": "department/radiology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "radiology-banner.png",
+    "sizeBytes": 1738860,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996e",
+        "fieldPath": "bannerImage",
+        "value": "/department/radiology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/radiology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\radiology.png",
+    "relPath": "department/sub/radiology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "radiology.png",
+    "sizeBytes": 2237141,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996e",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/radiology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/radiology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\radiology-hero.png",
+    "relPath": "department/radiology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "radiology-hero.png",
+    "sizeBytes": 1738282,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996e",
+        "fieldPath": "heroImage",
+        "value": "/department/radiology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/pathology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\pathology-banner.png",
+    "relPath": "department/pathology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "pathology-banner.png",
+    "sizeBytes": 1756336,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996f",
+        "fieldPath": "bannerImage",
+        "value": "/department/pathology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/pathology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\pathology.png",
+    "relPath": "department/sub/pathology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "pathology.png",
+    "sizeBytes": 2088799,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996f",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/pathology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/pathology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\pathology-hero.png",
+    "relPath": "department/pathology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "pathology-hero.png",
+    "sizeBytes": 1731805,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996f",
+        "fieldPath": "heroImage",
+        "value": "/department/pathology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/fallback-female-doctor.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\fallback-female-doctor.png",
+    "relPath": "doctors/fallback-female-doctor.png",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "fallback-female-doctor.png",
+    "sizeBytes": 1362333,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e8996f",
+        "fieldPath": "team.members[0].image",
+        "value": "/doctors/fallback-female-doctor.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/microbiology-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\microbiology-banner.png",
+    "relPath": "department/microbiology-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "microbiology-banner.png",
+    "sizeBytes": 1809613,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89970",
+        "fieldPath": "bannerImage",
+        "value": "/department/microbiology-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/microbiology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\microbiology.png",
+    "relPath": "department/sub/microbiology.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "microbiology.png",
+    "sizeBytes": 2118126,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89970",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/microbiology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/microbiology-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\microbiology-hero.png",
+    "relPath": "department/microbiology-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "microbiology-hero.png",
+    "sizeBytes": 1926877,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89970",
+        "fieldPath": "heroImage",
+        "value": "/department/microbiology-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/biochemistry-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\biochemistry-banner.png",
+    "relPath": "department/biochemistry-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "biochemistry-banner.png",
+    "sizeBytes": 1797995,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89971",
+        "fieldPath": "bannerImage",
+        "value": "/department/biochemistry-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/biochemistry.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\biochemistry.png",
+    "relPath": "department/sub/biochemistry.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "biochemistry.png",
+    "sizeBytes": 2080308,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89971",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/biochemistry.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/biochemistry-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\biochemistry-hero.png",
+    "relPath": "department/biochemistry-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "biochemistry-hero.png",
+    "sizeBytes": 1731452,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89971",
+        "fieldPath": "heroImage",
+        "value": "/department/biochemistry-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/pain-and-palliative-care-banner.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\pain-and-palliative-care-banner.png",
+    "relPath": "department/pain-and-palliative-care-banner.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "pain-and-palliative-care-banner.png",
+    "sizeBytes": 1794892,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "bannerImage",
+        "value": "/department/pain-and-palliative-care-banner.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/sub/pain-palliative.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\sub\\pain-palliative.png",
+    "relPath": "department/sub/pain-palliative.png",
+    "folder": "/synergy-hospital/department/sub",
+    "fileName": "pain-palliative.png",
+    "sizeBytes": 2547222,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "facilities.image",
+        "value": "/department/sub/pain-palliative.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/department/pain-palliative-hero.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\department\\pain-palliative-hero.png",
+    "relPath": "department/pain-palliative-hero.png",
+    "folder": "/synergy-hospital/department",
+    "fileName": "pain-palliative-hero.png",
+    "sizeBytes": 1689431,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "departments",
+        "docId": "6adb49ec9b06666e67e89972",
+        "fieldPath": "heroImage",
+        "value": "/department/pain-palliative-hero.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/patients/mrs-saroj-devi.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\patients\\mrs-saroj-devi.png",
+    "relPath": "patients/mrs-saroj-devi.png",
+    "folder": "/synergy-hospital/patients",
+    "fileName": "mrs-saroj-devi.png",
+    "sizeBytes": 296864,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "testimonials",
+        "docId": "6ad994641a387a5478be3104",
+        "fieldPath": "image",
+        "value": "/patients/mrs-saroj-devi.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/patients/mrs-neetu.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\patients\\mrs-neetu.png",
+    "relPath": "patients/mrs-neetu.png",
+    "folder": "/synergy-hospital/patients",
+    "fileName": "mrs-neetu.png",
+    "sizeBytes": 171488,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "testimonials",
+        "docId": "6ad994641a387a5478be3107",
+        "fieldPath": "image",
+        "value": "/patients/mrs-neetu.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/patients/mahaveeram.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\patients\\mahaveeram.png",
+    "relPath": "patients/mahaveeram.png",
+    "folder": "/synergy-hospital/patients",
+    "fileName": "mahaveeram.png",
+    "sizeBytes": 321803,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "testimonials",
+        "docId": "6ad994641a387a5478be3106",
+        "fieldPath": "image",
+        "value": "/patients/mahaveeram.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-anjali-jain-1.jpeg",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-anjali-jain-1.jpeg",
+    "relPath": "doctors/dr-anjali-jain-1.jpeg",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-anjali-jain-1.jpeg",
+    "sizeBytes": 268479,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "doctors",
+        "docId": "6adb45988a576d4c03eefa4a",
+        "fieldPath": "image",
+        "value": "/doctors/dr-anjali-jain-1.jpeg"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-vijay-pandey.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-vijay-pandey.png",
+    "relPath": "doctors/dr-vijay-pandey.png",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-vijay-pandey.png",
+    "sizeBytes": 5742388,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "doctors",
+        "docId": "6adf12919b06666e67ea42ea",
+        "fieldPath": "image",
+        "value": "/doctors/dr-vijay-pandey.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-varun-shukla.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-varun-shukla.webp",
+    "relPath": "doctors/dr-varun-shukla.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-varun-shukla.webp",
+    "sizeBytes": 63420,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "doctors",
+        "docId": "6adf12929b06666e67ea42f3",
+        "fieldPath": "image",
+        "value": "/doctors/dr-varun-shukla.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/videos/homepage-main/m2v.mp4",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\videos\\homepage-main\\m2v.mp4",
+    "relPath": "videos/homepage-main/m2v.mp4",
+    "folder": "/synergy-hospital/videos/homepage-main",
+    "fileName": "m2v.mp4",
+    "sizeBytes": 2341157,
+    "isVideo": true,
+    "references": [
+      {
+        "colName": "pageblocks",
+        "docId": "6adb45b38a576d4c03eefa4e",
+        "fieldPath": "contentEn.mobileVideoUrl",
+        "value": "/videos/homepage-main/m2v.mp4"
+      },
+      {
+        "colName": "pageblocks",
+        "docId": "6adb45b38a576d4c03eefa4e",
+        "fieldPath": "contentHi.mobileVideoUrl",
+        "value": "/videos/homepage-main/m2v.mp4"
+      }
+    ]
+  },
+  {
+    "dbValue": "/leaders/doc-alok-tiwari-card.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\leaders\\doc-alok-tiwari-card.webp",
+    "relPath": "leaders/doc-alok-tiwari-card.webp",
+    "folder": "/synergy-hospital/leaders",
+    "fileName": "doc-alok-tiwari-card.webp",
+    "sizeBytes": 64736,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "leaders",
+        "docId": "6ad994561a387a5478be3100",
+        "fieldPath": "image",
+        "value": "/leaders/doc-alok-tiwari-card.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/leaders/doc-alok-tiwari.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\leaders\\doc-alok-tiwari.webp",
+    "relPath": "leaders/doc-alok-tiwari.webp",
+    "folder": "/synergy-hospital/leaders",
+    "fileName": "doc-alok-tiwari.webp",
+    "sizeBytes": 616444,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "leaders",
+        "docId": "6ad994561a387a5478be3100",
+        "fieldPath": "fullImage",
+        "value": "/leaders/doc-alok-tiwari.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/leaders/doc-saurabh-mishra-card.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\leaders\\doc-saurabh-mishra-card.webp",
+    "relPath": "leaders/doc-saurabh-mishra-card.webp",
+    "folder": "/synergy-hospital/leaders",
+    "fileName": "doc-saurabh-mishra-card.webp",
+    "sizeBytes": 46968,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "leaders",
+        "docId": "6ad994561a387a5478be3101",
+        "fieldPath": "image",
+        "value": "/leaders/doc-saurabh-mishra-card.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/leaders/doc-saurabh-mishra.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\leaders\\doc-saurabh-mishra.webp",
+    "relPath": "leaders/doc-saurabh-mishra.webp",
+    "folder": "/synergy-hospital/leaders",
+    "fileName": "doc-saurabh-mishra.webp",
+    "sizeBytes": 638528,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "leaders",
+        "docId": "6ad994561a387a5478be3101",
+        "fieldPath": "fullImage",
+        "value": "/leaders/doc-saurabh-mishra.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/leaders/doc-anjali-jain-card.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\leaders\\doc-anjali-jain-card.webp",
+    "relPath": "leaders/doc-anjali-jain-card.webp",
+    "folder": "/synergy-hospital/leaders",
+    "fileName": "doc-anjali-jain-card.webp",
+    "sizeBytes": 37382,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "leaders",
+        "docId": "6ad994561a387a5478be3102",
+        "fieldPath": "image",
+        "value": "/leaders/doc-anjali-jain-card.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/leaders/doc-anjali-jain.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\leaders\\doc-anjali-jain.webp",
+    "relPath": "leaders/doc-anjali-jain.webp",
+    "folder": "/synergy-hospital/leaders",
+    "fileName": "doc-anjali-jain.webp",
+    "sizeBytes": 584638,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "leaders",
+        "docId": "6ad994561a387a5478be3102",
+        "fieldPath": "fullImage",
+        "value": "/leaders/doc-anjali-jain.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/advanced-technology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\advanced-technology.png",
+    "relPath": "cancer-care/advanced-technology.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "advanced-technology.png",
+    "sizeBytes": 2033114,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc69b06666e67ea7013",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/advanced-technology.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc79b06666e67ea7014",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/advanced-technology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/medical-oncology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\medical-oncology.png",
+    "relPath": "cancer-care/medical-oncology.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "medical-oncology.png",
+    "sizeBytes": 1805894,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc79b06666e67ea7017",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/medical-oncology.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc89b06666e67ea701a",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/medical-oncology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/multidisciplinary-tumour-board.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\multidisciplinary-tumour-board.png",
+    "relPath": "cancer-care/multidisciplinary-tumour-board.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "multidisciplinary-tumour-board.png",
+    "sizeBytes": 1977025,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc89b06666e67ea701b",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/multidisciplinary-tumour-board.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc99b06666e67ea701c",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/multidisciplinary-tumour-board.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/patient-centric-care.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\patient-centric-care.png",
+    "relPath": "cancer-care/patient-centric-care.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "patient-centric-care.png",
+    "sizeBytes": 1773165,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dc99b06666e67ea701d",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/patient-centric-care.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dca9b06666e67ea701e",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/patient-centric-care.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/preventive-oncology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\preventive-oncology.png",
+    "relPath": "cancer-care/preventive-oncology.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "preventive-oncology.png",
+    "sizeBytes": 1688163,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dca9b06666e67ea701f",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/preventive-oncology.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dcb9b06666e67ea7021",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/preventive-oncology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/radiation-oncology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\radiation-oncology.png",
+    "relPath": "cancer-care/radiation-oncology.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "radiation-oncology.png",
+    "sizeBytes": 1758892,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dcb9b06666e67ea7022",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/radiation-oncology.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dcc9b06666e67ea7023",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/radiation-oncology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/cancer-care/surgical-oncology.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\cancer-care\\surgical-oncology.png",
+    "relPath": "cancer-care/surgical-oncology.png",
+    "folder": "/synergy-hospital/cancer-care",
+    "fileName": "surgical-oncology.png",
+    "sizeBytes": 1962489,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dcd9b06666e67ea7026",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/surgical-oncology.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dcd9b06666e67ea702b",
+        "fieldPath": "ogImage",
+        "value": "/cancer-care/surgical-oncology.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/adrenal-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\adrenal-cancer.png",
+    "relPath": "health-library/banner/adrenal-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "adrenal-cancer.png",
+    "sizeBytes": 1917631,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd59b06666e67ea703c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/adrenal-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd69b06666e67ea7041",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/adrenal-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/anal-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\anal-cancer.png",
+    "relPath": "health-library/banner/anal-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "anal-cancer.png",
+    "sizeBytes": 1627131,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd69b06666e67ea7044",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/anal-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd79b06666e67ea7045",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/anal-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/bile-duct-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\bile-duct-cancer.png",
+    "relPath": "health-library/banner/bile-duct-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "bile-duct-cancer.png",
+    "sizeBytes": 1834904,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd79b06666e67ea7046",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/bile-duct-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd89b06666e67ea7047",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/bile-duct-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/bladder-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\bladder-cancer.png",
+    "relPath": "health-library/banner/bladder-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "bladder-cancer.png",
+    "sizeBytes": 1764782,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd89b06666e67ea7048",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/bladder-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dd99b06666e67ea7049",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/bladder-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/blood-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\blood-cancer.png",
+    "relPath": "health-library/banner/blood-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "blood-cancer.png",
+    "sizeBytes": 1976368,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dda9b06666e67ea704a",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/blood-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dda9b06666e67ea704b",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/blood-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/bone-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\bone-cancer.png",
+    "relPath": "health-library/banner/bone-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "bone-cancer.png",
+    "sizeBytes": 1719814,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dda9b06666e67ea704c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/bone-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3ddc9b06666e67ea704e",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/bone-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/brain-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\brain-cancer.png",
+    "relPath": "health-library/banner/brain-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "brain-cancer.png",
+    "sizeBytes": 1767571,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3ddc9b06666e67ea704f",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/brain-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3ddd9b06666e67ea7050",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/brain-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/breast-cancer-men.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\breast-cancer-men.png",
+    "relPath": "health-library/banner/breast-cancer-men.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "breast-cancer-men.png",
+    "sizeBytes": 1859748,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dde9b06666e67ea7051",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/breast-cancer-men.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dde9b06666e67ea7052",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/breast-cancer-men.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/breast-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\breast-cancer.png",
+    "relPath": "health-library/banner/breast-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "breast-cancer.png",
+    "sizeBytes": 1769407,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3ddf9b06666e67ea7053",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/breast-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de09b06666e67ea7054",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/breast-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/cervical-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\cervical-cancer.png",
+    "relPath": "health-library/banner/cervical-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "cervical-cancer.png",
+    "sizeBytes": 1835430,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de19b06666e67ea7055",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cervical-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de29b06666e67ea7056",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cervical-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/colorectal-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\colorectal-cancer.png",
+    "relPath": "health-library/banner/colorectal-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "colorectal-cancer.png",
+    "sizeBytes": 1891775,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de29b06666e67ea7057",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/colorectal-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de39b06666e67ea7058",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/colorectal-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/endometrial-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\endometrial-cancer.png",
+    "relPath": "health-library/banner/endometrial-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "endometrial-cancer.png",
+    "sizeBytes": 1980160,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de49b06666e67ea705b",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/endometrial-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de59b06666e67ea705c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/endometrial-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/esophageal-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\esophageal-cancer.png",
+    "relPath": "health-library/banner/esophageal-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "esophageal-cancer.png",
+    "sizeBytes": 1998769,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de59b06666e67ea705d",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/esophageal-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de69b06666e67ea705e",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/esophageal-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/eye-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\eye-cancer.png",
+    "relPath": "health-library/banner/eye-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "eye-cancer.png",
+    "sizeBytes": 2087558,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de79b06666e67ea705f",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/eye-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3de79b06666e67ea7060",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/eye-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/gallbladder-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\gallbladder-cancer.png",
+    "relPath": "health-library/banner/gallbladder-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "gallbladder-cancer.png",
+    "sizeBytes": 2034582,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dea9b06666e67ea7066",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/gallbladder-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3deb9b06666e67ea7067",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/gallbladder-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/gastric-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\gastric-cancer.png",
+    "relPath": "health-library/banner/gastric-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "gastric-cancer.png",
+    "sizeBytes": 2059956,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3deb9b06666e67ea7068",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/gastric-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dec9b06666e67ea7069",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/gastric-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/head-and-neck-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\head-and-neck-cancer.png",
+    "relPath": "health-library/banner/head-and-neck-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "head-and-neck-cancer.png",
+    "sizeBytes": 2012425,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3ded9b06666e67ea706a",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/head-and-neck-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3ded9b06666e67ea706b",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/head-and-neck-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/kidney-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\kidney-cancer.png",
+    "relPath": "health-library/banner/kidney-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "kidney-cancer.png",
+    "sizeBytes": 1838563,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dee9b06666e67ea706c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/kidney-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dee9b06666e67ea706d",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/kidney-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/laryngeal-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\laryngeal-cancer.png",
+    "relPath": "health-library/banner/laryngeal-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "laryngeal-cancer.png",
+    "sizeBytes": 1989776,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3def9b06666e67ea7070",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/laryngeal-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df09b06666e67ea7073",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/laryngeal-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/liver-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\liver-cancer.png",
+    "relPath": "health-library/banner/liver-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "liver-cancer.png",
+    "sizeBytes": 2042175,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df19b06666e67ea7074",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/liver-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df29b06666e67ea7075",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/liver-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/lung-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\lung-cancer.png",
+    "relPath": "health-library/banner/lung-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "lung-cancer.png",
+    "sizeBytes": 2010239,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df29b06666e67ea7076",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/lung-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df39b06666e67ea7077",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/lung-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/multiple-myeloma.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\multiple-myeloma.png",
+    "relPath": "health-library/banner/multiple-myeloma.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "multiple-myeloma.png",
+    "sizeBytes": 1997025,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df39b06666e67ea7078",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/multiple-myeloma.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df49b06666e67ea7079",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/multiple-myeloma.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/neuroendocrine-tumors.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\neuroendocrine-tumors.png",
+    "relPath": "health-library/banner/neuroendocrine-tumors.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "neuroendocrine-tumors.png",
+    "sizeBytes": 2053772,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df49b06666e67ea707a",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/neuroendocrine-tumors.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df49b06666e67ea707b",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/neuroendocrine-tumors.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/non-hodgkin-lymphoma.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\non-hodgkin-lymphoma.png",
+    "relPath": "health-library/banner/non-hodgkin-lymphoma.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "non-hodgkin-lymphoma.png",
+    "sizeBytes": 2031098,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df59b06666e67ea707c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/non-hodgkin-lymphoma.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df69b06666e67ea707d",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/non-hodgkin-lymphoma.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/oral-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\oral-cancer.png",
+    "relPath": "health-library/banner/oral-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "oral-cancer.png",
+    "sizeBytes": 2028675,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df79b06666e67ea7081",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/oral-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df89b06666e67ea7082",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/oral-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/ovarian-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\ovarian-cancer.png",
+    "relPath": "health-library/banner/ovarian-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "ovarian-cancer.png",
+    "sizeBytes": 2141959,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df89b06666e67ea7085",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/ovarian-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df99b06666e67ea7086",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/ovarian-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/pancreatic-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\pancreatic-cancer.png",
+    "relPath": "health-library/banner/pancreatic-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "pancreatic-cancer.png",
+    "sizeBytes": 2155870,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df99b06666e67ea7087",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/pancreatic-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3df99b06666e67ea7088",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/pancreatic-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/penile-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\penile-cancer.png",
+    "relPath": "health-library/banner/penile-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "penile-cancer.png",
+    "sizeBytes": 2028241,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dfa9b06666e67ea7089",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/penile-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dfb9b06666e67ea708b",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/penile-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/pituitary-tumor.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\pituitary-tumor.png",
+    "relPath": "health-library/banner/pituitary-tumor.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "pituitary-tumor.png",
+    "sizeBytes": 2183504,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dfb9b06666e67ea708c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/pituitary-tumor.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dfb9b06666e67ea708d",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/pituitary-tumor.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/prostate-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\prostate-cancer.png",
+    "relPath": "health-library/banner/prostate-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "prostate-cancer.png",
+    "sizeBytes": 2202929,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dfd9b06666e67ea7092",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/prostate-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dfe9b06666e67ea7093",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/prostate-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/salivary-gland-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\salivary-gland-cancer.png",
+    "relPath": "health-library/banner/salivary-gland-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "salivary-gland-cancer.png",
+    "sizeBytes": 1992969,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dff9b06666e67ea7094",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/salivary-gland-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3dff9b06666e67ea7097",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/salivary-gland-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/skin-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\skin-cancer.png",
+    "relPath": "health-library/banner/skin-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "skin-cancer.png",
+    "sizeBytes": 2170748,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e009b06666e67ea7098",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/skin-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e009b06666e67ea7099",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/skin-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/stomach-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\stomach-cancer.png",
+    "relPath": "health-library/banner/stomach-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "stomach-cancer.png",
+    "sizeBytes": 2044432,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e019b06666e67ea709a",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/stomach-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e019b06666e67ea709c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/stomach-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/uterine-cancer.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\uterine-cancer.png",
+    "relPath": "health-library/banner/uterine-cancer.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "uterine-cancer.png",
+    "sizeBytes": 2055025,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e039b06666e67ea70a1",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/uterine-cancer.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e049b06666e67ea70a2",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/uterine-cancer.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/doctors/dr-anjali-jain-1.webp",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\doctors\\dr-anjali-jain-1.webp",
+    "relPath": "doctors/dr-anjali-jain-1.webp",
+    "folder": "/synergy-hospital/doctors",
+    "fileName": "dr-anjali-jain-1.webp",
+    "sizeBytes": 30104,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e089b06666e67ea70ab",
+        "fieldPath": "ogImage",
+        "value": "/doctors/dr-anjali-jain-1.webp"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e099b06666e67ea70ac",
+        "fieldPath": "ogImage",
+        "value": "/doctors/dr-anjali-jain-1.webp"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/cancer-prevention.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\cancer-prevention.png",
+    "relPath": "health-library/banner/cancer-prevention.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "cancer-prevention.png",
+    "sizeBytes": 1969794,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e489b06666e67ea712d",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-prevention.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e489b06666e67ea712e",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-prevention.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4b9b06666e67ea7138",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-prevention.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4c9b06666e67ea7139",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-prevention.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/cancer-wellness.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\cancer-wellness.png",
+    "relPath": "health-library/banner/cancer-wellness.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "cancer-wellness.png",
+    "sizeBytes": 2136460,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e499b06666e67ea7130",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e499b06666e67ea7132",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4a9b06666e67ea7133",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4a9b06666e67ea7134",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4a9b06666e67ea7135",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4b9b06666e67ea7136",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4f9b06666e67ea713e",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4f9b06666e67ea713f",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/cancer-wellness.png"
+      }
+    ]
+  },
+  {
+    "dbValue": "/health-library/banner/treatment-options.png",
+    "localFile": "D:\\VIACAM-PRODUCTIONS\\synergy-new-v3\\public\\health-library\\banner\\treatment-options.png",
+    "relPath": "health-library/banner/treatment-options.png",
+    "folder": "/synergy-hospital/health-library/banner",
+    "fileName": "treatment-options.png",
+    "sizeBytes": 2053667,
+    "isVideo": false,
+    "references": [
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4d9b06666e67ea713a",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/treatment-options.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4d9b06666e67ea713b",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/treatment-options.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4e9b06666e67ea713c",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/treatment-options.png"
+      },
+      {
+        "colName": "seometadatas",
+        "docId": "6adf3e4f9b06666e67ea713d",
+        "fieldPath": "ogImage",
+        "value": "/health-library/banner/treatment-options.png"
+      }
+    ]
+  }
+]

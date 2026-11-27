@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Ocular & Eye Cancer Diagnostic & Treatment Options | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for eye cancer.",
+    "keywords": [
+      "Eye Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Ocular & Eye Cancer Diagnostic & Treatment Options | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for eye cancer.",
+      "url": "/health-library/eye-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/eye-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Ocular & Eye Cancer Diagnostic & Treatment Options | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/eye-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Ocular & Eye Cancer Diagnostic & Treatment Options | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for eye cancer.",
+      "images": [
+        "/health-library/banner/eye-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "नेत्र कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "आंखों और आसपास के ऊतकों को प्रभावित करने वाले कैंसर के प्रकार, लक्षण, निदान और उपचार के बारे में जानें।",
+    "keywords": [
+      "नेत्र कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "नेत्र कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "आंखों और आसपास के ऊतकों को प्रभावित करने वाले कैंसर के प्रकार, लक्षण, निदान और उपचार के बारे में जानें।",
+      "url": "/hi/health-library/eye-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/eye-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "नेत्र कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/eye-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "नेत्र कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "आंखों और आसपास के ऊतकों को प्रभावित करने वाले कैंसर के प्रकार, लक्षण, निदान और उपचार के बारे में जानें।",
+      "images": [
+        "/health-library/banner/eye-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

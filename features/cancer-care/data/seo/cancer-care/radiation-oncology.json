@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Radiation Oncology | Advanced Cancer Treatment",
+    "description": "High-precision radiation therapy designed to destroy cancer cells while protecting healthy tissue.",
+    "keywords": [
+      "Radiation Oncology",
+      "Radiotherapy",
+      "Precision Cancer Treatment"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Radiation Oncology | Advanced Cancer Treatment",
+      "description": "High-precision radiation therapy designed to destroy cancer cells while protecting healthy tissue.",
+      "url": "/cancer-care/radiation-oncology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/cancer-care/radiation-oncology.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Radiation Oncology | Advanced Cancer Treatment"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/cancer-care/radiation-oncology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Radiation Oncology | Advanced Cancer Treatment",
+      "description": "High-precision radiation therapy designed to destroy cancer cells while protecting healthy tissue.",
+      "images": [
+        "/cancer-care/radiation-oncology.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
+    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+    "keywords": [
+      "रेडिएशन ऑन्कोलॉजी",
+      "कैंसर उपचार गोरखपुर",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "ऑन्कोलॉजी विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "url": "/hi/cancer-care/radiation-oncology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/cancer-care/radiation-oncology.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/cancer-care/radiation-oncology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "images": [
+        "/cancer-care/radiation-oncology.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

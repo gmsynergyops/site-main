@@ -1,0 +1,56 @@
+[
+  {
+    "_id": "6ad89369eb030817b5b03189",
+    "name": "Super Administrator",
+    "email": "admin@synergyhospital.com",
+    "passwordHash": "$2b$12$SV1.zoeTHpRFbsuBYJWQhOBnwPGq6jy5wVajyHfgCXTF1VYdEyCOy",
+    "role": "super_admin",
+    "customPermissions": [],
+    "isActive": true,
+    "isTempPassword": true,
+    "authProvider": "credentials",
+    "createdAt": "2026-10-21T10:26:49.055Z",
+    "updatedAt": "2026-10-21T11:47:52.553Z",
+    "__v": 0,
+    "lastLogin": "2026-10-21T11:43:10.481Z"
+  },
+  {
+    "_id": "6ad96ea316567ba7a604e54a",
+    "name": "Ashutosh Sharan",
+    "email": "being.ashutosh16.20@gmail.com",
+    "passwordHash": "",
+    "role": "super_admin",
+    "customPermissions": [],
+    "isActive": true,
+    "isTempPassword": false,
+    "authProvider": "google",
+    "createdAt": "2026-10-22T02:02:11.688Z",
+    "updatedAt": "2026-10-26T07:44:06.906Z",
+    "__v": 0,
+    "lastLogin": "2026-10-26T07:44:06.886Z"
+  },
+  {
+    "_id": "6ad970f216567ba7a604e54b",
+    "name": "Content guy",
+    "email": "thehellspeller09@gmail.com",
+    "passwordHash": "",
+    "role": "custom",
+    "customPermissions": [
+      "content:view",
+      "content:edit",
+      "seo:view",
+      "seo:edit",
+      "media:view",
+      "media:upload",
+      "media:delete",
+      "settings:manage"
+    ],
+    "isActive": true,
+    "isTempPassword": false,
+    "authProvider": "google",
+    "createdAt": "2026-10-22T02:12:02.711Z",
+    "updatedAt": "2026-10-26T11:04:56.537Z",
+    "__v": 1,
+    "lastLogin": "2026-10-22T02:13:07.052Z"
+  }
+]

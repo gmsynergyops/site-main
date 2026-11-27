@@ -1,0 +1,306 @@
+[
+  {
+    "id": "UX-ADM-001",
+    "title": "Missing loading.tsx, error.tsx, and not-found.tsx UI states across all admin routes",
+    "category": "ui_states",
+    "severity": "P0",
+    "page": "/admin/*",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "app/admin/",
+      "code": "app/admin/(dashboard)/layout.tsx:1-19"
+    },
+    "problem": "Poore app/admin route tree mein ek bhi loading.tsx, error.tsx ya not-found.tsx nahi hai. Server data fetching ya MongoDB network hiccup ke dauran blank screen aati hai ya Next.js uncaught 500 server crash throw karta hai bina recovery options ke.",
+    "why_it_matters": "Heuristic: Visibility of system status aur Error recovery. Hospital staff ko network delay mein instant skeleton loading aur DB error aane par 'Retry' button milna critical hai.",
+    "suggested_fix": "app/admin/(dashboard)/loading.tsx banakar shadcn skeleton loaders lagao, aur app/admin/(dashboard)/error.tsx banakar error card + 'Try again' retry handler lagao.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Slow 3G network throttle karke kisi bhi admin route par navigate karo aur skeleton view verify karo; API down karke error boundary check karo."
+  },
+  {
+    "id": "UX-ADM-002",
+    "title": "Native browser window.confirm() modal used for destructive deletions in 6 admin routes",
+    "category": "user_control",
+    "severity": "P1",
+    "page": "/admin/callbacks, /admin/media, /admin/departments, /admin/testimonials, /admin/careers",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "window.confirm()",
+      "code": "app/admin/(dashboard)/callbacks/callbacks-client.tsx:66, media/page.tsx:198,239, departments/page.tsx:630, testimonials/page.tsx:157, careers/careers-client.tsx:411"
+    },
+    "problem": "Callback leads, ImageKit assets, departments, testimonials aur candidate records delete karte waqt browser ka synchronous native confirm() use hota hai.",
+    "why_it_matters": "Native confirm dialog browser thread ko block karta hai, mobile par unstyled dikhta hai, dark mode support nahi karta aur exact consequences clearly explain nahi karta. Heuristic: Consistency and standards & Error prevention.",
+    "suggested_fix": "Shadcn AlertDialog component integrate karo jisme destructive red action button, cancel button aur exact consequences likhe hon.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "Delete button click karke dekho ki accessible Shadcn AlertDialog khulta hai aur Escape/Cancel dabane par action cancel hoti hai."
+  },
+  {
+    "id": "UX-ADM-003",
+    "title": "Password toggle button in Admin Login has focus:outline-none and tabIndex=-1",
+    "category": "accessibility",
+    "severity": "P1",
+    "page": "/admin/login",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "form button[aria-label='Show password']",
+      "code": "app/admin/login/page.tsx:219-232"
+    },
+    "problem": "Show/hide password toggle button par tabIndex={-1} laga hai aur focus:outline-none hai bina visible replacement focus ring ke, jisse keyboard navigation se password reveal karna impossible ho jata hai.",
+    "why_it_matters": "WCAG 2.1.1 Keyboard & 2.4.7 Focus Visible violation. Keyboard-only aur motor-impaired staff password verify nahi kar pate.",
+    "suggested_fix": "tabIndex={-1} hatao, type='button' retain karo, aur focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-hidden add karo.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Tab key daba kar password field se show/hide button par focus karo aur Enter/Space se toggle karo."
+  },
+  {
+    "id": "UX-ADM-004",
+    "title": "Mobile admin header completely hides breadcrumbs and command palette search trigger",
+    "category": "navigation",
+    "severity": "P1",
+    "page": "/admin/*",
+    "viewport": "mobile",
+    "audience": "admin",
+    "evidence": {
+      "selector": "header .hidden.sm\\:block, header .hidden.sm\\:inline-flex",
+      "code": "app/admin/(dashboard)/admin-shell.tsx:456, 479"
+    },
+    "problem": "Mobile viewport (375px - 768px) par header mein breadcrumb aur Command Palette (Search) trigger dono hidden hain. Mobile par staff ko pata nahi chalta kaun se module mein hain aur quick search access nahi milta.",
+    "why_it_matters": "Heuristic: Visibility of system status aur Recognition rather than recall. Mobile users navigation context kho dete hain.",
+    "suggested_fix": "Header mein compact active page title badge ya icon-only search button (magnifying glass) mobile viewports ke liye render karo.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Viewport 375px par kholkar check karo ki page title aur search icon top bar mein accessible hain."
+  },
+  {
+    "id": "UX-ADM-005",
+    "title": "Patient Appointments hub lacks Table Pagination, Column Sorting, and Sticky Header",
+    "category": "data_tables",
+    "severity": "P1",
+    "page": "/admin/appointments",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "table",
+      "code": "app/admin/(dashboard)/appointments/appointments-client.tsx:299-430"
+    },
+    "problem": "Appointments hub mein table pagination nahi hai (saare records ek saath DOM mein aate hain), TableHeader sticky nahi hai, aur Date, Patient Name ya Department par column sorting ka koi control nahi hai.",
+    "why_it_matters": "Heuristic: Flexibility and efficiency of use. Hazaaron bookings hone par DOM slow hota hai aur front desk staff dates ke hisab se sort nahi kar pata.",
+    "suggested_fix": "Server-side ya client-side pagination controls (Previous/Next, Page Size selector), sticky header (sticky top-0 bg-card), aur clickable sort headers add karo.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "Table scroll karke dekho header top par stick hota hai ya nahi, aur page number change karke dekho."
+  },
+  {
+    "id": "UX-ADM-006",
+    "title": "Cancelling an appointment triggers immediate status change with no confirmation or reason input",
+    "category": "user_control",
+    "severity": "P1",
+    "page": "/admin/appointments",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "table button:has-text('Cancel')",
+      "code": "app/admin/(dashboard)/appointments/appointments-client.tsx:405-414"
+    },
+    "problem": "Table row mein 'Cancel' button click karte hi seedhe backend API call lag jati hai aur appointment cancel ho jati hai. Na confirm dialog hai aur na hi cancellation reason lene ka field.",
+    "why_it_matters": "Accidental click se patient ka hospital appointment cancel ho sakta hai bina audit trail ke. Heuristic: Error prevention aur User control.",
+    "suggested_fix": "Confirmation modal open karo jisme cancellation reason (e.g. 'Doctor unavailable', 'Patient requested') select ya enter kar sakein.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Cancel button click karne par confirmation sheet/modal khulna chahiye."
+  },
+  {
+    "id": "UX-ADM-007",
+    "title": "All Admin Search Inputs rely solely on placeholder text without accessible labels",
+    "category": "forms",
+    "severity": "P1",
+    "page": "/admin/appointments, /admin/doctors, /admin/careers, /admin/media, /admin/users, /admin/seo, /admin/testimonials",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "input[placeholder^='Search']",
+      "code": "app/admin/(dashboard)/appointments/appointments-client.tsx:254, doctors/page.tsx:489, media/page.tsx:348, users/users-client.tsx:372"
+    },
+    "problem": "Admin portal ke sabhi search inputs bina <Label> ya aria-label ke render ho rahe hain, sirf visual placeholder par depend karte hain.",
+    "why_it_matters": "WCAG 2.2 Success Criterion 3.3.2 (Labels or Instructions) aur 4.1.2 (Name, Role, Value) violation. Screen reader users ko search field ka purpose pata nahi chalta.",
+    "suggested_fix": "Sabhi search inputs mein aria-label='Search appointments by patient name or doctor' etc. jodo.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "DOM inspect karke dekho ya axe scan chalao, input has valid accessible name."
+  },
+  {
+    "id": "UX-ADM-008",
+    "title": "Undersized touch targets (< 44x44px) on action buttons and delete icons across admin tables",
+    "category": "accessibility",
+    "severity": "P1",
+    "page": "/admin/callbacks, /admin/appointments, /admin/doctors",
+    "viewport": "mobile",
+    "audience": "admin",
+    "evidence": {
+      "selector": "button.h-7.w-7, button.h-7.px-2",
+      "code": "app/admin/(dashboard)/callbacks/callbacks-client.tsx:210, appointments-client.tsx:396-424, doctors/page.tsx:671"
+    },
+    "problem": "Table row action buttons jaise Trash icon (h-7 w-7 = 28x28px) aur Confirm/Cancel buttons (h-7 = 28px height) mobile touch screens par 44x44px target standard se bahut chhote hain.",
+    "why_it_matters": "WCAG 2.2 Target Size (Minimum 24px, Recommended 44px). Mobile tablet par duty doctor ya desk nurse accidental clicks karti hai.",
+    "suggested_fix": "Mobile screens par touch targets kam se kam min-h-[36px] min-w-[36px] ya touch area expander padding lagao.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Mobile viewport 375px par inspect karo, boundingClientRect width & height >= 44px ya minimum 36px with spacing."
+  },
+  {
+    "id": "UX-ADM-009",
+    "title": "Hardcoded hex colors (#0f5c68, #0c4b55) and slate palettes bypass CSS design tokens",
+    "category": "design_system",
+    "severity": "P2",
+    "page": "/admin/media, /admin/navigation, /admin/users, /admin/testimonials",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": ".bg-\\[\\#0f5c68\\], .text-slate-400, .bg-indigo-600",
+      "code": "app/admin/(dashboard)/media/page.tsx:308, navigation/page.tsx:235, users-client.tsx:470, testimonials/page.tsx:300"
+    },
+    "problem": "Navigation, Media Vault aur Staff management mein 20+ jagahon par hardcoded hex teal (#0f5c68) aur slate/indigo hardcoded classes use ho rahi hain jabki poora admin portal CSS variables (--primary, --card, --border) par based hai.",
+    "why_it_matters": "Design system consistency toot rahi hai. Dark/Light mode theme switch hone par hardcoded teal buttons aur slate cards visual clash paida karte hain.",
+    "suggested_fix": "Hardcoded hex aur slate classes ko design tokens (bg-primary, text-primary-foreground, bg-card, text-muted-foreground) se replace karo.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "Dark aur light theme toggle karke dekho ki koi inconsistent teal ya unstyled slate element nahi bacha hai."
+  },
+  {
+    "id": "UX-ADM-010",
+    "title": "Callback Requests module lacks search input, pagination, and follow-up notes field",
+    "category": "data_tables",
+    "severity": "P1",
+    "page": "/admin/callbacks",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "main .space-y-6",
+      "code": "app/admin/(dashboard)/callbacks/callbacks-client.tsx:80-131"
+    },
+    "problem": "Callbacks route par search bar bilkul gayab hai. Staff kisi patient ko mobile number ya name se search nahi kar sakti, aur calling ke baad 'Notes/Remarks' likhne ka koi feature nahi hai.",
+    "why_it_matters": "Reception staff jab prospective patient ko wapas call karti hai to use call summary ('Patient OPD kal aayega') note karne ki jagah nahi milti. Heuristic: Match between system and the real world.",
+    "suggested_fix": "Search bar with debounce add karo, aur follow-up remarks/notes input sheet jodo.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "Callback table ke upar search bar dekho aur phone number type karke filter verify karo."
+  },
+  {
+    "id": "UX-ADM-011",
+    "title": "Site Configuration and Navigation forms lack unsaved changes warning on tab change / leave",
+    "category": "user_control",
+    "severity": "P1",
+    "page": "/admin/site-config, /admin/navigation",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "form",
+      "code": "app/admin/(dashboard)/site-config/page.tsx:36-120, navigation/page.tsx:67-100"
+    },
+    "problem": "Site configuration mein 5 alag tabs hain (Phones, Socials, Locations, Announcements). Agar admin phone number badal kar dusre tab par click karta hai ya sidebar se dusra route kholta hai, bina save hue changes silently discard ho jate hain.",
+    "why_it_matters": "Critical hospital contact details (Ambulance, Emergency hotlines) accidentally lose ho sakti hain. Heuristic: Error prevention.",
+    "suggested_fix": "isDirty flag maintain karo, uncommitted edits par tab change ke waqt 'Unsaved changes' indicator aur window beforeunload listener lagao.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "Input modify karo aur dusre tab par jao; prompt aana chahiye ki changes save hue ya discard."
+  },
+  {
+    "id": "UX-ADM-012",
+    "title": "Testimonials dialog close button lacks type=button and accessible aria-label",
+    "category": "accessibility",
+    "severity": "P1",
+    "page": "/admin/testimonials",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "button:has(svg.lucide-x)",
+      "code": "app/admin/(dashboard)/testimonials/page.tsx:436-441"
+    },
+    "problem": "Testimonial modal ka close (X) button bina type attribute aur bina aria-label='Close dialog' ke render ho raha hai.",
+    "why_it_matters": "HTML spec ke mutabiq default type='submit' ho sakta hai, aur screen reader sirf 'button' bolta hai bina bataye ki ye dialog close karta hai.",
+    "suggested_fix": "type='button' aur aria-label='Close testimonial dialog' add karo.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "DOM inspection aur screen reader announcement check karo."
+  },
+  {
+    "id": "UX-ADM-013",
+    "title": "Doctors directory only has card view; lacks compact table density mode for fast clinical scanning",
+    "category": "data_tables",
+    "severity": "P2",
+    "page": "/admin/doctors",
+    "viewport": "desktop",
+    "audience": "admin",
+    "evidence": {
+      "selector": ".grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3",
+      "code": "app/admin/(dashboard)/doctors/page.tsx:613-700"
+    },
+    "problem": "30+ doctors ko dekhne ke liye lambi card grid scroll karni padti hai. Table/List view mode nahi hai jisme department, OPD room aur consultation timing ek single compact row mein dikhein.",
+    "why_it_matters": "Admin panel best practice: 'Tables: sorting, filtering, pagination, sticky header, bulk actions, row density.' Power users card view ke mukable compact table prefer karte hain.",
+    "suggested_fix": "Card view vs Table view toggle switch add karo, jisme table view OPD schedules aur quick status change allow kare.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "View switcher click karke card aur table mode verify karo."
+  },
+  {
+    "id": "UX-ADM-014",
+    "title": "SEO Structured Data (JSON-LD) editor lacks realtime JSON syntax validation before submit",
+    "category": "forms",
+    "severity": "P1",
+    "page": "/admin/seo",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "textarea[placeholder*='schema']",
+      "code": "app/admin/(dashboard)/seo/page.tsx:160-190"
+    },
+    "problem": "SEO drawer mein JSON-LD structured data input textarea mein koi syntax validation nahi hoti. Agar invalid JSON (missing comma ya curly bracket) save ho gaya to public page par Google Rich Snippet toot jata hai.",
+    "why_it_matters": "Heuristic: Error prevention. Hospital web pages Google Search ranking par direct impact padta hai.",
+    "suggested_fix": "Client-side JSON.parse() validator lagao with live badge ('Valid JSON' / 'Invalid JSON at line X') aur invalid JSON par submit disable karo.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Malformed JSON enter karo aur check karo ki validation error inline dikhta hai aur button disable hota hai."
+  },
+  {
+    "id": "UX-ADM-015",
+    "title": "Orphaned legacy appointment components left in codebase with broken dark mode styling",
+    "category": "design_system",
+    "severity": "P2",
+    "page": "/admin/appointments",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": "components/admin/appointment-card.tsx",
+      "code": "components/admin/appointment-card.tsx:22, components/admin/appointment-details-sheet.tsx:1-50"
+    },
+    "problem": "components/admin/appointment-card.tsx aur appointment-details-sheet.tsx unused dead code hain. appointment-card.tsx line 22 mein hardcoded bg-red-50 class hai jo dark mode mein unreadable pinkish wash create karti hai.",
+    "why_it_matters": "Codebase hygiene aur future developer confusion. Meanwhile appointments-client.tsx mein detail drawer missing hai jo appointment-details-sheet.tsx se revive kiya ja sakta hai.",
+    "suggested_fix": "appointment-details-sheet.tsx ko appointments-client.tsx ke saath integrate karo taaki staff full appointment details dekh sake, aur dead code cleanup karo.",
+    "effort": "S",
+    "confidence": "high",
+    "how_to_verify": "Appointments table row click karne par appointment details slide-over sheet khule."
+  },
+  {
+    "id": "UX-ADM-016",
+    "title": "Dashboard overview lacks date range filter and live emergency notification sound/badge",
+    "category": "navigation",
+    "severity": "P2",
+    "page": "/admin",
+    "viewport": "all",
+    "audience": "admin",
+    "evidence": {
+      "selector": ".grid.grid-cols-1.sm\\:grid-cols-2.lg\\:grid-cols-4",
+      "code": "app/admin/(dashboard)/page.tsx:69-83"
+    },
+    "problem": "Dashboard metrics (Total Appointments, Callbacks) sirf all-time counts hain. Daily/Weekly toggle nahi hai, aur front desk ke liye naye emergency patient aane par sidebar par koi badge counter nahi dikhta.",
+    "why_it_matters": "Admin panel standard: 'Dashboard par sabse zaroori numbers pehle.' Hospital operations real-time urgency par depend karti hain.",
+    "suggested_fix": "Sidebar 'Appointments' link par dynamic badge counter (e.g. '3 pending') jodo aur dashboard stat cards mein 'Today' vs 'All-time' filter lagao.",
+    "effort": "M",
+    "confidence": "high",
+    "how_to_verify": "Sidebar mein pending appointment hone par numeric badge dikhna chahiye."
+  }
+]

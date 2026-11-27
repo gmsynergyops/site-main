@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Rheumatology | Synergy Hospital",
+    "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus.",
+    "keywords": [
+      "Rheumatology",
+      "Arthritis",
+      "Joint Pain",
+      "Autoimmune Treatment"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Rheumatology | Synergy Hospital",
+      "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus.",
+      "url": "/services/rheumatology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/rheumatology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Rheumatology | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/rheumatology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Rheumatology | Synergy Hospital",
+      "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus.",
+      "images": [
+        "/images/services/rheumatology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में रुमेटोलॉजी (गठिया एवं जोड़ रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "रुमेटोलॉजी (गठिया एवं जोड़ रोग)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में रुमेटोलॉजी (गठिया एवं जोड़ रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/rheumatology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/rheumatology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/rheumatology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में रुमेटोलॉजी (गठिया एवं जोड़ रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/rheumatology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Cancer Physiotherapy | Synergy Hospital",
+    "description": "Rehabilitation therapies to regain strength and mobility during or after cancer treatment.",
+    "keywords": [
+      "Cancer Physiotherapy",
+      "Rehabilitation",
+      "Post-Treatment Recovery"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Physiotherapy | Synergy Hospital",
+      "description": "Rehabilitation therapies to regain strength and mobility during or after cancer treatment.",
+      "url": "/services/physiotherapy",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/physiotherapy.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Physiotherapy | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/physiotherapy"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Physiotherapy | Synergy Hospital",
+      "description": "Rehabilitation therapies to regain strength and mobility during or after cancer treatment.",
+      "images": [
+        "/images/services/physiotherapy.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "फिजियोथेरेपी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+    "description": "शारीरिक गतिशीलता को पुनर्स्थापित करना और जीवन की गुणवत्ता में सुधार",
+    "keywords": [
+      "फिजियोथेरेपी सेवाएँ",
+      "24x7 अस्पताल सेवाएं",
+      "सिनर्जी अस्पताल",
+      "सहायक सेवाएं गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "फिजियोथेरेपी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "शारीरिक गतिशीलता को पुनर्स्थापित करना और जीवन की गुणवत्ता में सुधार",
+      "url": "/hi/services/physiotherapy",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/physiotherapy.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "फिजियोथेरेपी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/physiotherapy"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "फिजियोथेरेपी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "शारीरिक गतिशीलता को पुनर्स्थापित करना और जीवन की गुणवत्ता में सुधार",
+      "images": [
+        "/images/services/physiotherapy.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

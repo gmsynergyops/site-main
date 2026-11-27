@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Non-Hodgkin Lymphoma Care & Therapy | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for non hodgkin lymphoma.",
+    "keywords": [
+      "Non Hodgkin Lymphoma",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Non-Hodgkin Lymphoma Care & Therapy | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for non hodgkin lymphoma.",
+      "url": "/health-library/non-hodgkin-lymphoma",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/non-hodgkin-lymphoma.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Non-Hodgkin Lymphoma Care & Therapy | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/non-hodgkin-lymphoma"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Non-Hodgkin Lymphoma Care & Therapy | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for non hodgkin lymphoma.",
+      "images": [
+        "/health-library/banner/non-hodgkin-lymphoma.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "गैर-हॉजकिन लिंफोमा को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "गैर-हॉजकिन लिंफोमा का अन्वेषण करें, एक प्रकार का कैंसर जो लसीका प्रणाली में शुरू होता है, लिम्फ नोड्स और अन्य अंगों को प्रभावित करता है।",
+    "keywords": [
+      "गैर-हॉजकिन लिंफोमा को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "गैर-हॉजकिन लिंफोमा को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "गैर-हॉजकिन लिंफोमा का अन्वेषण करें, एक प्रकार का कैंसर जो लसीका प्रणाली में शुरू होता है, लिम्फ नोड्स और अन्य अंगों को प्रभावित करता है।",
+      "url": "/hi/health-library/non-hodgkin-lymphoma",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/non-hodgkin-lymphoma.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "गैर-हॉजकिन लिंफोमा को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/non-hodgkin-lymphoma"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "गैर-हॉजकिन लिंफोमा को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "गैर-हॉजकिन लिंफोमा का अन्वेषण करें, एक प्रकार का कैंसर जो लसीका प्रणाली में शुरू होता है, लिम्फ नोड्स और अन्य अंगों को प्रभावित करता है।",
+      "images": [
+        "/health-library/banner/non-hodgkin-lymphoma.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

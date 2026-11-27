@@ -42,7 +42,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { toast } from "sonner";
-import { AdminSearchInput } from "@/components/admin/admin-search-input";
+import { AdminSearchInput } from "@shared/components/admin/admin-search-input";
 import {
   Stethoscope,
   Plus,
@@ -69,7 +69,7 @@ import {
   List,
 } from "lucide-react";
 import Image from "next/image";
-import { ImageKitUploader } from "@/components/admin/ImageKitUploader";
+import { ImageKitUploader } from "@features/media/components/admin/ImageKitUploader";
 
 const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 const LOCAL_STORAGE_DRAFT_KEY = "synergy_admin_doctor_form_draft";
@@ -98,6 +98,7 @@ interface DoctorFormData {
   status: "published" | "draft";
   opdRoom: string;
   languages: string[];
+  specialties: string[];
   shortBioEn: string;
   shortBioHi: string;
   availability: AvailabilityItem[];
@@ -113,13 +114,14 @@ const DEFAULT_FORM_DATA: DoctorFormData = {
   qualificationEn: "",
   qualificationHi: "",
   experienceYears: "10+",
-  image: "/doctors/default-doctor.webp",
+  image: "/doctors/fallback-male-doctor.png",
   isSenior: false,
   order: 1,
   isActive: true,
   status: "published",
   opdRoom: "OPD-102",
   languages: ["Hindi", "English"],
+  specialties: [],
   shortBioEn: "",
   shortBioHi: "",
   availability: [
@@ -299,6 +301,7 @@ export default function DoctorsManagerPage() {
       status: doc.status === "draft" ? "draft" : "published",
       opdRoom: doc.opdRoom || "OPD-102",
       languages: doc.languages || ["Hindi", "English"],
+      specialties: Array.isArray(doc.specialties) ? doc.specialties : [],
       shortBioEn: doc.shortBioEn || "",
       shortBioHi: doc.shortBioHi || "",
       availability: doc.availability || [],
@@ -720,7 +723,6 @@ export default function DoctorsManagerPage() {
                         {doc.departmentEn}
                       </TableCell>
                       <TableCell className="py-2.5 px-4 text-xs text-muted-foreground">
-                        <div>Room: {doc.opdRoom || "—"}</div>
                         <div className="text-[11px]">{doc.experienceYears || "10+ years"}</div>
                       </TableCell>
                       <TableCell className="py-2.5 px-4">
@@ -929,10 +931,9 @@ export default function DoctorsManagerPage() {
                     )}
                   </div>
 
-                  {/* Room & Experience */}
+                  {/* Experience */}
                   <div className="flex items-center justify-between text-[11px] pt-1 border-t border-border/60">
                     <span>Exp: <strong className="text-foreground">{doc.experienceYears || "10+ years"}</strong></span>
-                    {doc.opdRoom && <span>Room: <strong className="text-foreground">{doc.opdRoom}</strong></span>}
                   </div>
                 </CardContent>
 
@@ -1012,7 +1013,7 @@ export default function DoctorsManagerPage() {
                       placeholder="उदा. डॉ. आलोक तिवारी"
                       value={formData.nameHi}
                       onChange={(e) => setFormData({ ...formData, nameHi: e.target.value })}
-                      className="text-xs h-9"
+                      className="text-xs h-9 font-hindi"
                     />
                   </div>
                 </div>
@@ -1052,16 +1053,7 @@ export default function DoctorsManagerPage() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <div className="space-y-1.5">
-                    <Label className="text-xs font-semibold">OPD Room / Cabin</Label>
-                    <Input
-                      placeholder="e.g. OPD-104 (Ground Floor)"
-                      value={formData.opdRoom}
-                      onChange={(e) => setFormData({ ...formData, opdRoom: e.target.value })}
-                      className="text-xs h-9"
-                    />
-                  </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <Label className="text-xs font-semibold">Display Priority Order</Label>
                     <Input
@@ -1089,8 +1081,8 @@ export default function DoctorsManagerPage() {
                   <div className="flex items-center gap-2.5">
                     <Switch
                       id="doc-senior-switch"
-                      checked={formData.isSenior}
-                      onCheckedChange={(checked) => setFormData({ ...formData, isSenior: checked })}
+                      checked={Boolean(formData.isSenior)}
+                      onCheckedChange={(checked) => setFormData((prev) => ({ ...prev, isSenior: checked }))}
                     />
                     <Label htmlFor="doc-senior-switch" className="text-xs font-medium cursor-pointer">
                       Mark as Senior Consultant / Director
@@ -1100,8 +1092,8 @@ export default function DoctorsManagerPage() {
                   <div className="flex items-center gap-2.5">
                     <Switch
                       id="doc-active-switch"
-                      checked={formData.isActive}
-                      onCheckedChange={(checked) => setFormData({ ...formData, isActive: checked })}
+                      checked={Boolean(formData.isActive)}
+                      onCheckedChange={(checked) => setFormData((prev) => ({ ...prev, isActive: checked }))}
                     />
                     <Label htmlFor="doc-active-switch" className="text-xs font-medium cursor-pointer">
                       Active on Website
@@ -1115,11 +1107,34 @@ export default function DoctorsManagerPage() {
             {activeTab === "credentials" && (
               <div className="space-y-4">
                 <div className="space-y-1.5">
+                  <Label className="text-xs font-semibold">Clinical Specialties / Key Focus Areas</Label>
+                  <Input
+                    placeholder="e.g. Robotic Surgery, Breast Oncoplasty, Colorectal (comma separated)"
+                    value={formData.specialties ? formData.specialties.join(", ") : ""}
+                    onChange={(e) => {
+                      const list = e.target.value.split(",").map((s) => s.trim());
+                      setFormData((prev) => ({ ...prev, specialties: list }));
+                    }}
+                    className="text-xs h-9"
+                  />
+                  <div className="flex flex-wrap gap-1 mt-1.5">
+                    {(formData.specialties || []).filter(Boolean).map((spec, i) => (
+                      <span
+                        key={i}
+                        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-primary/10 text-primary text-[10px] font-medium"
+                      >
+                        {spec}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="space-y-1.5">
                   <Label className="text-xs font-semibold">Qualifications &amp; Degrees (English)</Label>
                   <Textarea
                     placeholder="e.g. Chief Surgical Oncologist, MBBS (Gold Medalist), MS (Gen Surgery), DNB, daVinciXi Certified Robotic Surgeon"
                     value={formData.qualificationEn}
-                    onChange={(e) => setFormData({ ...formData, qualificationEn: e.target.value })}
+                    onChange={(e) => setFormData((prev) => ({ ...prev, qualificationEn: e.target.value }))}
                     className="text-xs min-h-[75px]"
                   />
                 </div>
@@ -1129,28 +1144,8 @@ export default function DoctorsManagerPage() {
                   <Textarea
                     placeholder="उदा. चीफ सर्जिकल ऑन्कोलॉजिस्ट, एमबीबीएस (स्वर्ण पदक विजेता), एमएस (जनरल सर्जरी) केजीएमयू, दाविंची प्रमाणित रोबोटिक सर्जन"
                     value={formData.qualificationHi}
-                    onChange={(e) => setFormData({ ...formData, qualificationHi: e.target.value })}
-                    className="text-xs min-h-[75px]"
-                  />
-                </div>
-
-                <div className="space-y-1.5">
-                  <Label className="text-xs font-semibold">Doctor Profile Summary / Bio (English)</Label>
-                  <Textarea
-                    placeholder="Short summary of medical expertise, specializations, past hospital associations..."
-                    value={formData.shortBioEn}
-                    onChange={(e) => setFormData({ ...formData, shortBioEn: e.target.value })}
-                    className="text-xs min-h-[70px]"
-                  />
-                </div>
-
-                <div className="space-y-1.5">
-                  <Label className="text-xs font-semibold">Doctor Profile Summary / Bio (Hindi)</Label>
-                  <Textarea
-                    placeholder="डॉक्टर के अनुभव, विशेषज्ञता और मुख्य चिकित्सा सेवाओं का संक्षिप्त विवरण..."
-                    value={formData.shortBioHi}
-                    onChange={(e) => setFormData({ ...formData, shortBioHi: e.target.value })}
-                    className="text-xs min-h-[70px]"
+                    onChange={(e) => setFormData((prev) => ({ ...prev, qualificationHi: e.target.value }))}
+                    className="text-xs min-h-[75px] font-hindi"
                   />
                 </div>
               </div>

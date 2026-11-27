@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Health Insurance & Cashless Hospitalization | Synergy Hospital",
+    "description": "Hassle-free insurance claim processing, empaneled TPAs, and Ayushmaan Bharat card acceptance at Synergy Hospital.",
+    "keywords": [
+      "Health Insurance",
+      "Cashless Hospitalization",
+      "TPA Insurance Desk",
+      "Ayushman Bharat Hospital",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Health Insurance & Cashless Hospitalization | Synergy Hospital",
+      "description": "Hassle-free insurance claim processing, empaneled TPAs, and Ayushmaan Bharat card acceptance at Synergy Hospital.",
+      "url": "/patient-care/insurance",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/insurance.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Health Insurance & Cashless Hospitalization | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/patient-care/insurance"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Health Insurance & Cashless Hospitalization | Synergy Hospital",
+      "description": "Hassle-free insurance claim processing, empaneled TPAs, and Ayushmaan Bharat card acceptance at Synergy Hospital.",
+      "images": [
+        "/images/patient-care/insurance.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर",
+    "description": "प्रमुख बीमा कंपनियों और टीपीए के साथ कैशलेस इलाज और आयुष्मान भारत योजना के तहत निःशुल्क चिकित्सा सुविधा।",
+    "keywords": [
+      "स्वास्थ्य बीमा",
+      "कैशलेस अस्पताल",
+      "आयुष्मान भारत योजना",
+      "टीपीए क्लेम सहायता",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर",
+      "description": "प्रमुख बीमा कंपनियों और टीपीए के साथ कैशलेस इलाज और आयुष्मान भारत योजना के तहत निःशुल्क चिकित्सा सुविधा।",
+      "url": "/hi/patient-care/insurance",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/insurance.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/patient-care/insurance"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर",
+      "description": "प्रमुख बीमा कंपनियों और टीपीए के साथ कैशलेस इलाज और आयुष्मान भारत योजना के तहत निःशुल्क चिकित्सा सुविधा।",
+      "images": [
+        "/images/patient-care/insurance.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

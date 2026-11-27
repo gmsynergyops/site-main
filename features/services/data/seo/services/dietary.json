@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Clinical Nutrition & Dietary Services | Synergy",
+    "description": "Personalized clinical nutrition and therapeutic diet plans for inpatient and outpatient recovery.",
+    "keywords": [
+      "Clinical Nutrition",
+      "Dietary Care",
+      "Hospital Diet",
+      "Synergy Dietary"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Clinical Nutrition & Dietary Services | Synergy",
+      "description": "Personalized clinical nutrition and therapeutic diet plans for inpatient and outpatient recovery.",
+      "url": "/services/dietary",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/dietary-services.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Clinical Nutrition & Dietary Services | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/dietary"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Clinical Nutrition & Dietary Services | Synergy",
+      "description": "Personalized clinical nutrition and therapeutic diet plans for inpatient and outpatient recovery.",
+      "images": [
+        "/images/dietary-services.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "डाइट एवं पोषण सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+    "description": "स्वास्थ्य और शीघ्र स्वस्थ होने के लिए संपूर्ण पोषण संबंधी देखभाल",
+    "keywords": [
+      "डाइट एवं पोषण सेवाएँ",
+      "24x7 अस्पताल सेवाएं",
+      "सिनर्जी अस्पताल",
+      "सहायक सेवाएं गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "डाइट एवं पोषण सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "स्वास्थ्य और शीघ्र स्वस्थ होने के लिए संपूर्ण पोषण संबंधी देखभाल",
+      "url": "/hi/services/dietary",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/dietary-services.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "डाइट एवं पोषण सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/dietary"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डाइट एवं पोषण सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "स्वास्थ्य और शीघ्र स्वस्थ होने के लिए संपूर्ण पोषण संबंधी देखभाल",
+      "images": [
+        "/images/dietary-services.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

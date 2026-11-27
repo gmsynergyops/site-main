@@ -1,19 +1,19 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@shared/lib/utils";
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import "../globals.css";
 import { Kantumruy_Pro } from 'next/font/google';
-import UnderMaintenance from "@/components/scenes/UnderMaintenance";
+import UnderMaintenance from "@shared/components/scenes/UnderMaintenance";
 
 const kantumruy = Kantumruy_Pro({
     subsets: ['latin'],
     display: 'swap',
     variable: '--font-nunito',
-})
-
+});
 
 export const metadata: Metadata = {
+    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://synergyhospital.co.in"),
     title: {
         default: "Synergy Super Speciality Hospital",
         template: "%s | Synergy Super Speciality Hospital",
@@ -34,9 +34,9 @@ export default async function RootLayout({
     // Setting the locale for Next-Intl
     setRequestLocale(locale);
     const messages = await getMessages();
-    const siteState = process.env.SITE_STATE
+    const siteState = process.env.SITE_STATE;
     return (
-        <html lang={locale}>
+        <html lang={locale} data-scroll-behavior="smooth">
             <body
                 className={cn(kantumruy.variable, "[--font-nunito-sans:var(--font-nunito)]", "m-0 p-0 box-border")}
                 suppressContentEditableWarning suppressHydrationWarning

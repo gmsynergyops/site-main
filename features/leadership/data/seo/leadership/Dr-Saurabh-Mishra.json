@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Dr. Saurabh Mishra - Medical Director & CEO | Senior Medical Oncologist",
+    "description": "Dr. Saurabh Mishra is Medical Director & CEO at Synergy Hospital & Cancer Institute Gorakhpur. Senior Medical & Haemat Oncologist (KGMU, ECMO, DNB).",
+    "keywords": [
+      "Dr Saurabh Mishra",
+      "Medical Oncologist Gorakhpur",
+      "Haemat Oncologist",
+      "Synergy Hospital CEO",
+      "Chemotherapy Specialist Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Dr. Saurabh Mishra"
+      }
+    ],
+    "openGraph": {
+      "title": "Dr. Saurabh Mishra - Medical Director & CEO | Senior Medical Oncologist",
+      "description": "Dr. Saurabh Mishra is Medical Director & CEO at Synergy Hospital & Cancer Institute Gorakhpur. Senior Medical & Haemat Oncologist (KGMU, ECMO, DNB).",
+      "url": "/leadership/Dr-Saurabh-Mishra",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/doctors/dr-saurabh-mishra.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Dr. Saurabh Mishra - Medical Director & CEO"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/leadership/Dr-Saurabh-Mishra"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Dr. Saurabh Mishra - Medical Director & CEO | Senior Medical Oncologist",
+      "description": "Dr. Saurabh Mishra is Medical Director & CEO at Synergy Hospital & Cancer Institute Gorakhpur.",
+      "images": [
+        "/doctors/dr-saurabh-mishra.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "डॉ. सौरभ मिश्रा - चिकित्सा निदेशक एवं सीईओ | वरिष्ठ मेडिकल ऑन्कोलॉजिस्ट",
+    "description": "डॉ. सौरभ मिश्रा सिनर्जी अस्पताल और कैंसर संस्थान गोरखपुर के चिकित्सा निदेशक और सीईओ हैं। वरिष्ठ मेडिकल और हेमेटो ऑन्कोलॉजिस्ट (केजीएमयू, ईसीएमओ, डीएनबी)।",
+    "keywords": [
+      "डॉ. सौरभ मिश्रा",
+      "मेडिकल ऑन्कोलॉजिस्ट गोरखपुर",
+      "हेमेटो ऑन्कोलॉजिस्ट",
+      "सिनर्जी अस्पताल सीईओ",
+      "कीमोथेरेपी विशेषज्ञ गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "डॉ. सौरभ मिश्रा"
+      }
+    ],
+    "openGraph": {
+      "title": "डॉ. सौरभ मिश्रा - चिकित्सा निदेशक एवं सीईओ | वरिष्ठ मेडिकल ऑन्कोलॉजिस्ट",
+      "description": "डॉ. सौरभ मिश्रा सिनर्जी अस्पताल और कैंसर संस्थान गोरखपुर के चिकित्सा निदेशक और सीईओ हैं। वरिष्ठ मेडिकल और हेमेटो ऑन्कोलॉजिस्ट (केजीएमयू, ईसीएमओ, डीएनबी)।",
+      "url": "/hi/leadership/Dr-Saurabh-Mishra",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/doctors/dr-saurabh-mishra.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "डॉ. सौरभ मिश्रा"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/leadership/Dr-Saurabh-Mishra"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डॉ. सौरभ मिश्रा - चिकित्सा निदेशक एवं सीईओ | वरिष्ठ मेडिकल ऑन्कोलॉजिस्ट",
+      "description": "डॉ. सौरभ मिश्रा सिनर्जी अस्पताल और कैंसर संस्थान गोरखपुर के चिकित्सा निदेशक और सीईओ हैं।",
+      "images": [
+        "/doctors/dr-saurabh-mishra.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

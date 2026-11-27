@@ -1,7 +1,7 @@
-import { getSession } from "@/lib/auth";
-import { canAccessModule } from "@/lib/rbac";
+import { getSession } from "@features/users/lib/auth";
+import { canAccessModule } from "@features/users/lib/rbac";
 import { redirect } from "next/navigation";
-import CareersClient from "./careers-client";
+import CareersClient from "@features/careers/components/admin/careers-client";
 
 export default async function CareersPage() {
   const session = await getSession();

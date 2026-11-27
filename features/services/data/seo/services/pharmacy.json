@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Oncology Pharmacy | Synergy Hospital",
+    "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance.",
+    "keywords": [
+      "Oncology Pharmacy",
+      "Cancer Medicines",
+      "Chemotherapy Drugs"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Oncology Pharmacy | Synergy Hospital",
+      "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance.",
+      "url": "/services/pharmacy",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/pharmacy.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Oncology Pharmacy | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/pharmacy"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Oncology Pharmacy | Synergy Hospital",
+      "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance.",
+      "images": [
+        "/images/services/pharmacy.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+    "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं",
+    "keywords": [
+      "फार्मेसी सेवाएँ",
+      "24x7 अस्पताल सेवाएं",
+      "सिनर्जी अस्पताल",
+      "सहायक सेवाएं गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं",
+      "url": "/hi/services/pharmacy",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/pharmacy.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/pharmacy"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं",
+      "images": [
+        "/images/services/pharmacy.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

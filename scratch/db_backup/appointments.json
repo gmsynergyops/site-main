@@ -1,0 +1,36 @@
+[
+  {
+    "_id": "6adf0b0202f9ec79e1187b02",
+    "patientName": "Test Patient Appointment",
+    "phoneNumber": "9876543210",
+    "email": "test@example.com",
+    "department": "Medical Oncology",
+    "emergency": false,
+    "status": "pending",
+    "createdAt": "2026-10-26T08:10:42.157Z",
+    "updatedAt": "2026-10-26T08:10:42.157Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adf0c4a02f9ec79e1187b05",
+    "patientName": "Developer",
+    "phoneNumber": "+919198704352",
+    "email": "being.ashutosh16.20@gmail.com",
+    "emergency": true,
+    "status": "confirmed",
+    "createdAt": "2026-10-26T08:16:10.295Z",
+    "updatedAt": "2026-10-26T08:22:22.663Z",
+    "__v": 0
+  },
+  {
+    "_id": "6adf0cb002f9ec79e1187b06",
+    "patientName": "Developer",
+    "phoneNumber": "+919198704352",
+    "email": "being.ashutosh16.20@gmail.com",
+    "emergency": false,
+    "status": "pending",
+    "createdAt": "2026-10-26T08:17:52.833Z",
+    "updatedAt": "2026-10-26T08:17:52.833Z",
+    "__v": 0
+  }
+]

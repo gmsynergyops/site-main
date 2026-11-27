@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Pediatrics | Synergy Hospital",
+    "description": "Dedicated care for infants, children, and adolescents by experienced pediatricians.",
+    "keywords": [
+      "Pediatrics",
+      "Child Specialist",
+      "Newborn Care",
+      "Vaccination"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Pediatrics | Synergy Hospital",
+      "description": "Dedicated care for infants, children, and adolescents by experienced pediatricians.",
+      "url": "/services/pediatrics",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/pediatrics.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Pediatrics | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/pediatrics"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Pediatrics | Synergy Hospital",
+      "description": "Dedicated care for infants, children, and adolescents by experienced pediatricians.",
+      "images": [
+        "/images/services/pediatrics.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "बाल रोग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+    "description": "बाल रोग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "keywords": [
+      "बाल रोग",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ डॉक्टर",
+      "चिकित्सा विभाग",
+      "कैंसर और सुपर स्पेशलिटी"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "बाल रोग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "बाल रोग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "url": "/hi/services/pediatrics",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/pediatrics.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "बाल रोग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/pediatrics"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "बाल रोग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "बाल रोग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "images": [
+        "/images/services/pediatrics.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

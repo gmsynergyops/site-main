@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Cervical Cancer Awareness | Synergy Hospital",
+    "description": "Understand the symptoms, preventive measures, HPV vaccine, and treatment options.",
+    "keywords": [
+      "Cervical Cancer",
+      "HPV",
+      "Women's Health"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cervical Cancer Awareness | Synergy Hospital",
+      "description": "Understand the symptoms, preventive measures, HPV vaccine, and treatment options.",
+      "url": "/health-library/cervical-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cervical-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cervical Cancer Awareness | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/cervical-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cervical Cancer Awareness | Synergy Hospital",
+      "description": "Understand the symptoms, preventive measures, HPV vaccine, and treatment options.",
+      "images": [
+        "/health-library/banner/cervical-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "सर्वाइकल कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "सर्वाइकल कैंसर, इसके कारणों, लक्षणों, जांच के तरीकों, उपचार के विकल्पों और उत्तरजीविता दृष्टिकोण के बारे में जानें।",
+    "keywords": [
+      "सर्वाइकल कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "सर्वाइकल कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "सर्वाइकल कैंसर, इसके कारणों, लक्षणों, जांच के तरीकों, उपचार के विकल्पों और उत्तरजीविता दृष्टिकोण के बारे में जानें।",
+      "url": "/hi/health-library/cervical-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cervical-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "सर्वाइकल कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/cervical-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "सर्वाइकल कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "सर्वाइकल कैंसर, इसके कारणों, लक्षणों, जांच के तरीकों, उपचार के विकल्पों और उत्तरजीविता दृष्टिकोण के बारे में जानें।",
+      "images": [
+        "/health-library/banner/cervical-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

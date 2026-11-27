@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Psychiatry Services | Synergy Hospital",
+    "description": "Mental health support and treatment for conditions like anxiety, depression, and more.",
+    "keywords": [
+      "Psychiatry",
+      "Mental Health",
+      "Depression",
+      "Anxiety",
+      "Therapy"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Psychiatry Services | Synergy Hospital",
+      "description": "Mental health support and treatment for conditions like anxiety, depression, and more.",
+      "url": "/services/psychiatry",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/psychiatry.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Psychiatry Services | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/psychiatry"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Psychiatry Services | Synergy Hospital",
+      "description": "Mental health support and treatment for conditions like anxiety, depression, and more.",
+      "images": [
+        "/images/services/psychiatry.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "मनोचिकित्सा (साइकाइट्री) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में मनोचिकित्सा (साइकाइट्री) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "मनोचिकित्सा (साइकाइट्री)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "मनोचिकित्सा (साइकाइट्री) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में मनोचिकित्सा (साइकाइट्री) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/psychiatry",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/psychiatry.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "मनोचिकित्सा (साइकाइट्री) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/psychiatry"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "मनोचिकित्सा (साइकाइट्री) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में मनोचिकित्सा (साइकाइट्री) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/psychiatry.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

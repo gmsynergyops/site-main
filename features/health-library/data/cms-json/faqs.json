@@ -1,0 +1,390 @@
+{
+  "en": {
+    "general": {
+      "id": "general",
+      "title": "General Questions",
+      "p1": "Find answers to common questions about our hospital, services, facilities, insurance, and more.",
+      "p2": "Synergy Super Speciality Hospital and Cancer Institute (SSSHCI) is committed to making cancer care accessible, affordable, and patient-centric. This section provides helpful information for understanding what we offer and how we operate.",
+      "questions": [
+        {
+          "id": "services",
+          "question": "What services does Synergy Super Speciality Hospital and Cancer Institute provide?",
+          "answer": "We offer a complete range of oncology services including Surgical, Medical, and Radiation Oncology, along with diagnostics, rehabilitation, pain management, and supportive care."
+        },
+        {
+          "id": "operational",
+          "question": "Is Synergy Cancer Hospital open 24/7?",
+          "answer": "Yes, our hospital is operational 24 hours a day, 7 days a week to ensure timely care for patients."
+        },
+        {
+          "id": "cancerTypes",
+          "question": "Do you treat all types of cancers?",
+          "answer": "Yes, we specialize in treating various forms of cancer including breast, lung, prostate, cervical, colorectal, blood cancers, and more."
+        },
+        {
+          "id": "walkIn",
+          "question": "Are walk-in consultations available?",
+          "answer": "While walk-ins are accepted, we recommend booking an appointment in advance to avoid waiting."
+        },
+        {
+          "id": "location",
+          "question": "How do I reach the hospital from the Gorakhpur railway station?",
+          "answer": "We are located a short drive from Gorakhpur Junction. You can use cab services, autos, or contact us for location assistance."
+        },
+        {
+          "id": "doctors",
+          "question": "Are the doctors certified and experienced in oncology?",
+          "answer": "Yes, all our oncologists are highly qualified and have advanced training in surgical, medical, and radiation oncology."
+        },
+        {
+          "id": "payment",
+          "question": "What are the available payment options?",
+          "answer": "We accept cash, credit/debit cards, UPI payments, and most major health insurance plans."
+        },
+        {
+          "id": "insurance",
+          "question": "Is insurance accepted at your hospital?",
+          "answer": "Yes, we work with multiple insurance providers. Please bring your insurance documents for smooth processing."
+        }
+      ]
+    },
+    "beforeVisit": {
+      "id": "before-visit",
+      "title": "Before You Visit",
+      "p1": "Get ready for your visit to Synergy Cancer Hospital with these commonly asked questions.",
+      "p2": "From how to book an appointment to what documents you should carry, this section helps you prepare with confidence before stepping into our care.",
+      "questions": [
+        {
+          "id": "appointment",
+          "question": "How can I schedule my first appointment?",
+          "answer": "You can call us directly or use the appointment booking form on our official website."
+        },
+        {
+          "id": "documents",
+          "question": "What documents should I carry for the first consultation?",
+          "answer": "Please bring a valid ID proof, referral letter (if any), past medical records, test results, and insurance documents."
+        },
+        {
+          "id": "secondOpinion",
+          "question": "Can I get a second opinion before starting treatment?",
+          "answer": "Yes, we encourage second opinions to ensure you're comfortable and confident with your treatment plan."
+        },
+        {
+          "id": "preparation",
+          "question": "How do I prepare for my first consultation?",
+          "answer": "Be ready with your medical history, a list of current medications, and any specific questions you have for the doctor."
+        },
+        {
+          "id": "cost",
+          "question": "Is there any cost for the first consultation?",
+          "answer": "Yes, consultation fees apply but may vary based on the specialist. You can call our helpdesk for the exact pricing."
+        },
+        {
+          "id": "fasting",
+          "question": "Do I need to fast or follow any dietary restrictions before my visit?",
+          "answer": "Only if you're scheduled for blood tests or scans that require fasting. Our team will inform you in advance."
+        },
+        {
+          "id": "familyMember",
+          "question": "Can a family member accompany me to my consultation?",
+          "answer": "Absolutely. We encourage a family member to join for support and to help remember important details."
+        },
+        {
+          "id": "parking",
+          "question": "Is parking available on-site?",
+          "answer": "Yes, we provide ample parking for patients and visitors free of charge."
+        }
+      ]
+    },
+    "duringTreatment": {
+      "id": "during-treatment",
+      "title": "During Treatment",
+      "p1": "Understand what to expect while undergoing treatment at SSSHCI.",
+      "p2": "Learn about procedures, side effects, day-to-day care, and support services provided throughout your treatment journey.",
+      "questions": [
+        {
+          "id": "chemotherapy",
+          "question": "What should I expect during chemotherapy?",
+          "answer": "Our staff will guide you through every step. Sessions may take a few hours and you might experience fatigue, nausea, or hair loss."
+        },
+        {
+          "id": "sideEffects",
+          "question": "Are side effects from treatment common?",
+          "answer": "Side effects are common but manageable. Our doctors will provide medications and support to reduce discomfort."
+        },
+        {
+          "id": "working",
+          "question": "Can I continue working during my treatment?",
+          "answer": "Depending on the treatment and your physical condition, many patients continue to work part-time. Discuss with your doctor for personalized advice."
+        },
+        {
+          "id": "admission",
+          "question": "Will I need to be admitted for treatment?",
+          "answer": "Some treatments are day-care procedures, while others may require admission. It varies based on your treatment plan."
+        },
+        {
+          "id": "meals",
+          "question": "Are meals provided during hospital stays?",
+          "answer": "Yes, we offer dietician-approved meals tailored for patients undergoing cancer treatment."
+        },
+        {
+          "id": "supportServices",
+          "question": "What support services are available during treatment?",
+          "answer": "We offer psychological counseling, nutritional support, pain management, and support groups."
+        },
+        {
+          "id": "familyVisits",
+          "question": "Can my family visit me during treatment?",
+          "answer": "Yes, family visits are allowed with some restrictions depending on your condition and COVID-19 protocols."
+        },
+        {
+          "id": "careCoordinator",
+          "question": "Will I have access to a dedicated care coordinator?",
+          "answer": "Yes, we assign case managers or coordinators to help guide patients through each stage of care."
+        }
+      ]
+    },
+    "afterTreatment": {
+      "id": "after-treatment",
+      "title": "After Treatment",
+      "p1": "Life after cancer treatment can bring new questions. This section helps you move forward with clarity.",
+      "p2": "Discover how we support your recovery, monitor your health, and help you regain a quality life beyond treatment.",
+      "questions": [
+        {
+          "id": "followUp",
+          "question": "How often do I need to follow up after treatment?",
+          "answer": "Follow-ups typically occur every 3 to 6 months initially and gradually decrease depending on your recovery and condition."
+        },
+        {
+          "id": "rehabilitation",
+          "question": "Are rehabilitation services provided post-treatment?",
+          "answer": "Yes, we offer physical therapy, occupational therapy, and psychological support to aid in recovery."
+        },
+        {
+          "id": "sideEffects",
+          "question": "Will I experience long-term side effects?",
+          "answer": "Some patients may experience fatigue, cognitive changes, or hormonal imbalances. Our team helps monitor and manage them."
+        },
+        {
+          "id": "lifestyle",
+          "question": "Is lifestyle counseling offered post-treatment?",
+          "answer": "Yes, we provide dietary advice, exercise routines, and mental wellness support to help you resume a healthy life."
+        },
+        {
+          "id": "recurrence",
+          "question": "Can cancer come back after treatment?",
+          "answer": "There is always a chance of recurrence. That's why regular follow-ups and scans are crucial to detect any changes early."
+        },
+        {
+          "id": "monitoring",
+          "question": "How can I monitor my health after treatment?",
+          "answer": "Stick to your follow-up schedule, report new symptoms promptly, and maintain a healthy lifestyle."
+        },
+        {
+          "id": "medication",
+          "question": "Will I need to take medication long-term?",
+          "answer": "Depending on the cancer type and treatment, you may be prescribed long-term maintenance medications."
+        },
+        {
+          "id": "emotional",
+          "question": "How do I deal with emotional challenges post-treatment?",
+          "answer": "We offer support groups and one-on-one counseling with psychologists to help patients transition emotionally post-treatment."
+        }
+      ]
+    }
+  },
+  "hi": {
+    "general": {
+      "id": "general",
+      "title": "सामान्य प्रश्न",
+      "p1": "हमारे अस्पताल, सेवाओं, सुविधाओं, बीमा और अन्य व्यवस्थाओं के बारे में अक्सर पूछे जाने वाले प्रश्नों के उत्तर प्राप्त करें।",
+      "p2": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल एंड कैंसर इंस्टीट्यूट (SSSHCI) कैंसर देखभाल को सुलभ, किफायती और रोगी-हितैषी बनाने के लिए प्रतिबद्ध है। यह अनुभाग हमारी सेवाओं को समझने में मदद करता है।",
+      "questions": [
+        {
+          "id": "services",
+          "question": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल और कैंसर इंस्टिट्यूट कौन सी सेवाएं प्रदान करता है?",
+          "answer": "हम सर्जिकल, मेडिकल और रेडिएशन ऑन्कोलॉजी के साथ-साथ डायग्नोस्टिक्स, पुनर्वास, दर्द प्रबंधन और सहायक देखभाल सहित ऑन्कोलॉजी सेवाओं की पूरी श्रृंखला प्रदान करते हैं।"
+        },
+        {
+          "id": "operational",
+          "question": "क्या सिनर्जी कैंसर हॉस्पिटल 24/7 खुला रहता है?",
+          "answer": "हां, हमारा अस्पताल रोगियों को समय पर देखभाल सुनिश्चित करने के लिए 24 घंटे, सप्ताह के 7 दिन काम करता है।"
+        },
+        {
+          "id": "cancerTypes",
+          "question": "क्या आप सभी प्रकार के कैंसर का इलाज करते हैं?",
+          "answer": "हां, हम स्तन, फेफड़े, प्रोस्टेट, सर्वाइकल, कोलोरेक्टल, ब्लड कैंसर और अन्य सहित विभिन्न प्रकार के कैंसर के इलाज में विशेषज्ञता रखते हैं।"
+        },
+        {
+          "id": "walkIn",
+          "question": "क्या वॉक-इन परामर्श उपलब्ध हैं?",
+          "answer": "हालांकि वॉक-इन स्वीकार किए जाते हैं, लेकिन प्रतीक्षा से बचने के लिए हम पहले से अपॉइंटमेंट बुक करने की सलाह देते हैं।"
+        },
+        {
+          "id": "location",
+          "question": "गोरखपुर रेलवे स्टेशन से अस्पताल तक कैसे पहुंचें?",
+          "answer": "हम गोरखपुर जंक्शन से थोड़ी दूरी पर स्थित हैं। आप कैब सेवाओं, ऑटो का उपयोग कर सकते हैं या स्थान सहायता के लिए हमसे संपर्क कर सकते हैं।"
+        },
+        {
+          "id": "doctors",
+          "question": "क्या डॉक्टर ऑन्कोलॉजी में प्रमाणित और अनुभवी हैं?",
+          "answer": "हां, हमारे सभी ऑन्कोलॉजिस्ट अत्यधिक योग्य हैं और सर्जिकल, मेडिकल और रेडिएशन ऑन्कोलॉजी में उन्नत प्रशिक्षण प्राप्त हैं।"
+        },
+        {
+          "id": "payment",
+          "question": "उपलब्ध भुगतान विकल्प क्या हैं?",
+          "answer": "हम नकद, क्रेडिट/डेबिट कार्ड, यूपीआई भुगतान और अधिकांश प्रमुख स्वास्थ्य बीमा योजनाओं को स्वीकार करते हैं।"
+        },
+        {
+          "id": "insurance",
+          "question": "क्या आपके अस्पताल में बीमा स्वीकार किया जाता है?",
+          "answer": "हां, हम कई बीमा प्रदाताओं के साथ काम करते हैं। सुचारू प्रसंस्करण के लिए कृपया अपने बीमा दस्तावेज लाएं।"
+        }
+      ]
+    },
+    "beforeVisit": {
+      "id": "before-visit",
+      "title": "अस्पताल आने से पहले",
+      "p1": "सिनर्जी कैंसर अस्पताल की अपनी यात्रा से पहले इन सामान्य सवालों के साथ पूरी तैयारी करें।",
+      "p2": "अपॉइंटमेंट कैसे बुक करें से लेकर कौन-से दस्तावेज साथ लाने हैं, यह अनुभाग आपको पूरी तैयारी और आत्मविश्वास के साथ आने में मदद करता है।",
+      "questions": [
+        {
+          "id": "appointment",
+          "question": "मैं अपनी पहली अपॉइंटमेंट कैसे शेड्यूल कर सकता/सकती हूं?",
+          "answer": "आप हमें सीधे कॉल कर सकते हैं या हमारी आधिकारिक वेबसाइट पर अपॉइंटमेंट बुकिंग फॉर्म का उपयोग कर सकते हैं।"
+        },
+        {
+          "id": "documents",
+          "question": "पहली कंसल्टेशन के लिए मुझे कौन से दस्तावेज लाने चाहिए?",
+          "answer": "कृपया एक वैध पहचान प्रमाण, रेफरल लेटर (यदि कोई हो), पिछले मेडिकल रिकॉर्ड, टेस्ट रिजल्ट और बीमा दस्तावेज लाएं।"
+        },
+        {
+          "id": "secondOpinion",
+          "question": "क्या मैं उपचार शुरू करने से पहले दूसरी राय ले सकता/सकती हूं?",
+          "answer": "हां, हम दूसरी राय लेने को प्रोत्साहित करते हैं ताकि आप अपने उपचार योजना के साथ सहज और आत्मविश्वासी महसूस करें।"
+        },
+        {
+          "id": "preparation",
+          "question": "मैं अपनी पहली कंसल्टेशन के लिए कैसे तैयारी करूं?",
+          "answer": "अपने मेडिकल इतिहास, वर्तमान दवाओं की सूची, और डॉक्टर से पूछने के लिए किसी भी विशेष प्रश्न के साथ तैयार रहें।"
+        },
+        {
+          "id": "cost",
+          "question": "क्या पहली कंसल्टेशन के लिए कोई शुल्क है?",
+          "answer": "हां, कंसल्टेशन शुल्क लागू होता है लेकिन विशेषज्ञ के आधार पर भिन्न हो सकता है। सटीक मूल्य के लिए आप हमारे हेल्पडेस्क को कॉल कर सकते हैं।"
+        },
+        {
+          "id": "fasting",
+          "question": "क्या मुझे अपनी यात्रा से पहले उपवास या कोई आहार प्रतिबंध का पालन करना होगा?",
+          "answer": "केवल तभी जब आप रक्त परीक्षण या स्कैन के लिए शेड्यूल किए गए हैं जिनके लिए उपवास की आवश्यकता होती है। हमारी टीम आपको पहले से सूचित करेगी।"
+        },
+        {
+          "id": "familyMember",
+          "question": "क्या कोई परिवार का सदस्य मेरी कंसल्टेशन में मेरे साथ आ सकता है?",
+          "answer": "बिल्कुल। हम सहायता के लिए और महत्वपूर्ण विवरणों को याद रखने में मदद के लिए परिवार के किसी सदस्य को शामिल होने के लिए प्रोत्साहित करते हैं।"
+        },
+        {
+          "id": "parking",
+          "question": "क्या साइट पर पार्किंग उपलब्ध है?",
+          "answer": "हां, हम रोगियों और आगंतुकों के लिए निःशुल्क पर्याप्त पार्किंग प्रदान करते हैं।"
+        }
+      ]
+    },
+    "duringTreatment": {
+      "id": "during-treatment",
+      "title": "उपचार के दौरान",
+      "p1": "सिनर्जी में उपचार के दौरान क्या अपेक्षा रखें, इसे विस्तार से समझें।",
+      "p2": "अपनी उपचार यात्रा के दौरान प्रक्रियाओं, संभावित दुष्प्रभावों, दैनिक देखभाल और सहायता सेवाओं के बारे में जानें।",
+      "questions": [
+        {
+          "id": "chemotherapy",
+          "question": "कीमोथेरेपी के दौरान मुझे क्या उम्मीद करनी चाहिए?",
+          "answer": "हमारा स्टाफ आपको हर कदम पर मार्गदर्शन करेगा। सत्र कुछ घंटों का हो सकता है और आपको थकान, मतली या बालों के झड़ने का अनुभव हो सकता है।"
+        },
+        {
+          "id": "sideEffects",
+          "question": "क्या उपचार के दौरान साइड इफेक्ट्स आम हैं?",
+          "answer": "साइड इफेक्ट्स आम हैं लेकिन प्रबंधनीय हैं। हमारे डॉक्टर असुविधा को कम करने के लिए दवाएं और सहायता प्रदान करेंगे।"
+        },
+        {
+          "id": "working",
+          "question": "क्या मैं उपचार के दौरान काम करना जारी रख सकता/सकती हूं?",
+          "answer": "उपचार और आपकी शारीरिक स्थिति के आधार पर, कई रोगी अंशकालिक काम करना जारी रखते हैं। व्यक्तिगत सलाह के लिए अपने डॉक्टर से चर्चा करें।"
+        },
+        {
+          "id": "admission",
+          "question": "क्या मुझे उपचार के लिए भर्ती होना होगा?",
+          "answer": "कुछ उपचार डे-केयर प्रक्रियाएं हैं, जबकि अन्य के लिए भर्ती की आवश्यकता हो सकती है। यह आपकी उपचार योजना के आधार पर भिन्न होता है।"
+        },
+        {
+          "id": "meals",
+          "question": "क्या अस्पताल में रहने के दौरान भोजन प्रदान किया जाता है?",
+          "answer": "हां, हम कैंसर उपचार से गुजर रहे रोगियों के लिए आहार विशेषज्ञ द्वारा अनुमोदित भोजन प्रदान करते हैं।"
+        },
+        {
+          "id": "supportServices",
+          "question": "उपचार के दौरान कौन सी सहायक सेवाएं उपलब्ध हैं?",
+          "answer": "हम मनोवैज्ञानिक परामर्श, पोषण सहायता, दर्द प्रबंधन और सहायता समूह प्रदान करते हैं।"
+        },
+        {
+          "id": "familyVisits",
+          "question": "क्या मेरा परिवार उपचार के दौरान मुझसे मिल सकता है?",
+          "answer": "हां, आपकी स्थिति और COVID-19 प्रोटोकॉल के आधार पर कुछ प्रतिबंधों के साथ परिवार की यात्राएं अनुमत हैं।"
+        },
+        {
+          "id": "careCoordinator",
+          "question": "क्या मेरे पास एक समर्पित केयर कोऑर्डिनेटर तक पहुंच होगी?",
+          "answer": "हां, हम रोगियों को देखभाल के प्रत्येक चरण के माध्यम से मार्गदर्शन करने में मदद करने के लिए केस मैनेजर या कोऑर्डिनेटर नियुक्त करते हैं।"
+        }
+      ]
+    },
+    "afterTreatment": {
+      "id": "after-treatment",
+      "title": "उपचार के बाद (फॉलो-अप)",
+      "p1": "कैंसर उपचार के बाद का जीवन नए सवाल ला सकता है। यह अनुभाग आपको स्पष्टता के साथ आगे बढ़ने में सहायता करता है।",
+      "p2": "जानें कि हम आपकी रिकवरी में कैसे सहायता करते हैं, आपके स्वास्थ्य की निगरानी कैसे करते हैं और उपचार के बाद बेहतर जीवन में मदद करते हैं।",
+      "questions": [
+        {
+          "id": "followUp",
+          "question": "उपचार के बाद मुझे कितनी बार फॉलो-अप करना होगा?",
+          "answer": "फॉलो-अप आमतौर पर शुरू में हर 3 से 6 महीने में होते हैं और आपकी रिकवरी और स्थिति के आधार पर धीरे-धीरे कम होते जाते हैं।"
+        },
+        {
+          "id": "rehabilitation",
+          "question": "क्या उपचार के बाद पुनर्वास सेवाएं प्रदान की जाती हैं?",
+          "answer": "हां, हम रिकवरी में सहायता के लिए फिजिकल थेरेपी, ऑक्यूपेशनल थेरेपी और मनोवैज्ञानिक सहायता प्रदान करते हैं।"
+        },
+        {
+          "id": "sideEffects",
+          "question": "क्या मुझे दीर्घकालिक साइड इफेक्ट्स का अनुभव होगा?",
+          "answer": "कुछ रोगियों को थकान, संज्ञानात्मक परिवर्तन या हार्मोनल असंतुलन का अनुभव हो सकता है। हमारी टीम उन्हें मॉनिटर और प्रबंधित करने में मदद करती है।"
+        },
+        {
+          "id": "lifestyle",
+          "question": "क्या उपचार के बाद जीवनशैली परामर्श प्रदान किया जाता है?",
+          "answer": "हां, हम स्वस्थ जीवन जीने में मदद के लिए आहार सलाह, व्यायाम दिनचर्या और मानसिक स्वास्थ्य सहायता प्रदान करते हैं।"
+        },
+        {
+          "id": "recurrence",
+          "question": "क्या उपचार के बाद कैंसर वापस आ सकता है?",
+          "answer": "पुनरावृत्ति की संभावना हमेशा रहती है। इसलिए किसी भी परिवर्तन का जल्द पता लगाने के लिए नियमित फॉलो-अप और स्कैन महत्वपूर्ण हैं।"
+        },
+        {
+          "id": "monitoring",
+          "question": "उपचार के बाद मैं अपने स्वास्थ्य की निगरानी कैसे कर सकता/सकती हूं?",
+          "answer": "अपने फॉलो-अप शेड्यूल का पालन करें, नए लक्षणों की तुरंत रिपोर्ट करें, और स्वस्थ जीवनशैली बनाए रखें।"
+        },
+        {
+          "id": "medication",
+          "question": "क्या मुझे दीर्घकालिक दवाएं लेनी होंगी?",
+          "answer": "कैंसर के प्रकार और उपचार के आधार पर, आपको दीर्घकालिक रखरखाव दवाएं निर्धारित की जा सकती हैं।"
+        },
+        {
+          "id": "emotional",
+          "question": "उपचार के बाद भावनात्मक चुनौतियों से कैसे निपटें?",
+          "answer": "हम रोगियों को उपचार के बाद भावनात्मक रूप से संक्रमण में मदद करने के लिए सहायता समूह और मनोवैज्ञानिकों के साथ एक-एक परामर्श प्रदान करते हैं।"
+        }
+      ]
+    }
+  }
+}

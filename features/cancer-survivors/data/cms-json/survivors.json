@@ -1,0 +1,286 @@
+{
+  "en": {
+    "megaArray": [
+      {
+        "slug": "cancer-survivor-mean",
+        "name": "Cancer Survivor Mean",
+        "heroTitle": "Stories of Strength, Hope, and Healing",
+        "heroSubtitle": "Every cancer journey is different. Behind every diagnosis, there is a person, a family, and a story of courage.",
+        "themeBgClass": "bg-linear-to-br from-rose-50/70 via-white to-orange-50/70",
+        "sections": [
+          {
+            "title": "WHAT DOES “CANCER SURVIVOR” MEAN?",
+            "description": [
+              "At Synergy, survivor stories remind us why we do what we do. They show that cancer treatment is not only about medicines or machines, but about people, support, and the will to move forward.",
+              "A cancer survivor is someone who has faced cancer and continues life with strength and resilience. Survivorship begins from the moment of diagnosis and continues through treatment, recovery, and beyond.",
+              "Every survivor’s journey is unique, but all are bound by hope and determination."
+            ]
+          },
+          {
+            "title": "REAL STORIES. REAL COURAGE.",
+            "description": [
+              "This section shares real experiences of patients who trusted Synergy for their cancer care.",
+              "These stories include:"
+            ],
+            "items": [
+              "Early diagnosis and timely treatment",
+              "Support during difficult phases",
+              "Recovery and return to daily life",
+              "Ongoing follow-up and care"
+            ]
+          },
+          {
+            "title": "JOURNEY FROM DIAGNOSIS TO RECOVERY",
+            "description": [
+              "Each story reflects the importance of early action, right guidance, and compassionate care.",
+              "Cancer treatment is a journey with many steps. At Synergy, survivors are supported through:"
+            ],
+            "items": [
+              "Clear explanation of diagnosis",
+              "Step-by-step treatment planning",
+              "Emotional and family support",
+              "Pain management and comfort care",
+              "Regular follow-ups after treatment"
+            ]
+          },
+          {
+            "title": "CARE BEYOND TREATMENT",
+            "description": [
+              "We believe healing continues even after treatment ends.",
+              "Survivorship is not just about being cancer-free. It is about living well after cancer. Our care focuses on:"
+            ],
+            "items": [
+              "Physical recovery",
+              "Emotional well-being",
+              "Lifestyle guidance",
+              "Managing long-term side effects",
+              "Continued medical monitoring"
+            ]
+          }
+        ],
+        "bannerImage": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "slug": "testimonials",
+        "name": "Patient Testimonials",
+        "heroTitle": "Words from Our Survivors",
+        "heroSubtitle": "Real experiences from patients who defeated cancer with courage and the right care.",
+        "themeBgClass": "bg-linear-to-br from-blue-50/70 via-white to-indigo-50/70",
+        "sections": [
+          {
+            "title": "WORDS FROM OUR SURVIVORS",
+            "isQuotes": true,
+            "items": [
+              "I was scared when I was diagnosed, but the doctors explained everything clearly and supported me throughout my treatment.",
+              "The team treated me like a person, not just a patient.",
+              "Today, I am back to my normal life, and I am grateful for the care I received."
+            ]
+          }
+        ],
+        "bannerImage": "/health-library/banner/treatment-options.png"
+      },
+      {
+        "slug": "support-for-families",
+        "name": "Support for Families and Caregivers",
+        "heroTitle": "Caring for the Caregivers",
+        "heroSubtitle": "Cancer affects not only the patient, but the entire family. We are here to support you too.",
+        "themeBgClass": "bg-linear-to-br from-teal-50/70 via-white to-emerald-50/70",
+        "sections": [
+          {
+            "title": "SUPPORT FOR FAMILIES AND CAREGIVERS",
+            "description": [
+              "Strong support systems help patients heal better. We support caregivers by:"
+            ],
+            "items": [
+              "Answering questions clearly",
+              "Helping them understand treatment steps",
+              "Providing emotional reassurance",
+              "Guiding them on home care and follow-ups"
+            ]
+          },
+          {
+            "title": "WHY SURVIVOR STORIES MATTER",
+            "description": [
+              "They remind us that cancer can be treated, managed, and overcome with the right approach.",
+              "Survivor stories help:"
+            ],
+            "items": [
+              "Reduce fear and uncertainty",
+              "Encourage early consultation",
+              "Build confidence in treatment",
+              "Inspire others to seek timely care"
+            ]
+          }
+        ],
+        "bannerImage": "/health-library/banner/cancer-prevention.png"
+      }
+    ],
+    "storiesOfHope": {
+      "tag": "Stories of Hope & Courage",
+      "title": "Real Patients, Real Victories",
+      "subtitle": "Heartfelt accounts from fighters who defeated cancer with courage and compassionate care."
+    },
+    "supportPrograms": {
+      "counseling": {
+        "title": "Counseling & Mental Health Support",
+        "subtitle": "Dedicated psycho-oncology support for patients and families navigating emotional well-being."
+      },
+      "rehab": {
+        "title": "Rehabilitation & Physical Therapy",
+        "subtitle": "Personalized physical conditioning, mobility restoration, and lymphedema management."
+      }
+    },
+    "getInvolved": {
+      "campaigns": {
+        "title": "Cancer Awareness Campaigns",
+        "subtitle": "Community screening drives, tobacco cessation, and early detection camps across UP."
+      },
+      "volunteer": {
+        "title": "Volunteer Program",
+        "subtitle": "Join our hands in guiding patients, mentoring fighters, and bringing hope to cancer warriors."
+      }
+    }
+  },
+  "hi": {
+    "megaArray": [
+      {
+        "slug": "cancer-survivor-mean",
+        "name": "कैंसर सर्वाइवर का मतलब",
+        "heroTitle": "ताकत, आशा और उपचार की कहानियाँ",
+        "heroSubtitle": "कैंसर का हर सफर अलग होता है। हर निदान के पीछे एक व्यक्ति, एक परिवार और साहस की एक कहानी होती है।",
+        "themeBgClass": "bg-linear-to-br from-rose-50/70 via-white to-orange-50/70",
+        "sections": [
+          {
+            "title": "कैंसर सर्वाइवर' का क्या अर्थ है?",
+            "description": [
+              "सिनर्जी में, सर्वाइवर की कहानियां हमें याद दिलाती हैं कि हम जो करते हैं वह क्यों करते हैं। वे दिखाती हैं कि कैंसर का उपचार केवल दवाओं या मशीनों के बारे में नहीं है, बल्कि लोगों, समर्थन और आगे बढ़ने की इच्छाशक्ति के बारे में है।",
+              "एक कैंसर सर्वाइवर वह है जिसने कैंसर का सामना किया है और ताकत और लचीलेपन के साथ जीवन जीना जारी रखा है। सर्वाइवरशिप निदान के क्षण से शुरू होती है और उपचार, पुनर्प्राप्ति और उसके बाद तक जारी रहती है।",
+              "हर सर्वाइवर का सफर अनूठा है, लेकिन सभी आशा और दृढ़ संकल्प से बंधे हैं।"
+            ]
+          },
+          {
+            "title": "सच्ची कहानियाँ। सच्चा साहस।",
+            "description": [
+              "यह खंड उन रोगियों के वास्तविक अनुभव साझा करता है जिन्होंने अपने कैंसर की देखभाल के लिए सिनर्जी पर भरोसा किया।",
+              "इन कहानियों में शामिल हैं:"
+            ],
+            "items": [
+              "शीघ्र निदान और समय पर उपचार",
+              "कठिन चरणों के दौरान समर्थन",
+              "पुनर्प्राप्ति और दैनिक जीवन में वापसी",
+              "निरंतर फॉलो-अप और देखभाल"
+            ]
+          },
+          {
+            "title": "निदान से पुनर्प्राप्ति तक का सफर",
+            "description": [
+              "प्रत्येक कहानी प्रारंभिक कार्रवाई, सही मार्गदर्शन और दयालु देखभाल के महत्व को दर्शाती है।",
+              "कैंसर का उपचार कई चरणों वाला एक सफर है। सिनर्जी में, सर्वाइवर्स को इनके माध्यम से समर्थित किया जाता है:"
+            ],
+            "items": [
+              "निदान की स्पष्ट व्याख्या",
+              "चरण-दर-चरण उपचार की योजना",
+              "भावनात्मक और पारिवारिक समर्थन",
+              "दर्द प्रबंधन और आराम की देखभाल",
+              "उपचार के बाद नियमित फॉलो-अप"
+            ]
+          },
+          {
+            "title": "उपचार के बाद की देखभाल",
+            "description": [
+              "हमारा मानना है कि उपचार समाप्त होने के बाद भी हीलिंग जारी रहती है।",
+              "सर्वाइवरशिप केवल कैंसर-मुक्त होने के बारे में नहीं है। यह कैंसर के बाद अच्छी तरह से जीने के बारे में है। हमारी देखभाल इन पर केंद्रित है:"
+            ],
+            "items": [
+              "शारीरिक रिकवरी",
+              "भावनात्मक कल्याण",
+              "जीवनशैली मार्गदर्शन",
+              "दीर्घकालिक दुष्प्रभावों का प्रबंधन",
+              "निरंतर चिकित्सा निगरानी"
+            ]
+          }
+        ],
+        "bannerImage": "/health-library/banner/cancer-wellness.png"
+      },
+      {
+        "slug": "testimonials",
+        "name": "रोगी प्रशंसापत्र",
+        "heroTitle": "हमारे सर्वाइवर्स के शब्द",
+        "heroSubtitle": "उन रोगियों के वास्तविक अनुभव जिन्होंने साहस और सही देखभाल के साथ कैंसर को हराया।",
+        "themeBgClass": "bg-linear-to-br from-blue-50/70 via-white to-indigo-50/70",
+        "sections": [
+          {
+            "title": "हमारे सर्वाइवर्स के शब्द",
+            "isQuotes": true,
+            "items": [
+              "जब मेरा निदान हुआ तो मैं डरा हुआ था, लेकिन डॉक्टरों ने सब कुछ स्पष्ट रूप से समझाया और मेरे पूरे उपचार के दौरान मेरा साथ दिया।",
+              "टीम ने मेरे साथ एक व्यक्ति की तरह व्यवहार किया, न कि केवल एक मरीज की तरह।",
+              "आज, मैं अपने सामान्य जीवन में वापस आ गया हूं, और मैं मुझे मिली देखभाल के लिए आभारी हूं।"
+            ]
+          }
+        ],
+        "bannerImage": "/health-library/banner/treatment-options.png"
+      },
+      {
+        "slug": "support-for-families",
+        "name": "परिवारों और देखभाल करने वालों के लिए समर्थन",
+        "heroTitle": "देखभाल करने वालों की देखभाल",
+        "heroSubtitle": "कैंसर न केवल रोगी को, बल्कि पूरे परिवार को प्रभावित करता है। हम आपका भी समर्थन करने के लिए यहाँ हैं।",
+        "themeBgClass": "bg-linear-to-br from-teal-50/70 via-white to-emerald-50/70",
+        "sections": [
+          {
+            "title": "परिवारों और देखभाल करने वालों के लिए समर्थन",
+            "description": [
+              "मजबूत समर्थन प्रणालियाँ रोगियों को बेहतर ढंग से ठीक होने में मदद करती हैं। हम देखभाल करने वालों का समर्थन इस प्रकार करते हैं:"
+            ],
+            "items": [
+              "प्रश्नों के स्पष्ट उत्तर देना",
+              "उन्हें उपचार के चरणों को समझने में मदद करना",
+              "भावनात्मक आश्वासन प्रदान करना",
+              "घर पर देखभाल और फॉलो-अप पर उनका मार्गदर्शन करना"
+            ]
+          },
+          {
+            "title": "सर्वाइवर की कहानियाँ क्यों मायने रखती हैं",
+            "description": [
+              "वे हमें याद दिलाते हैं कि सही दृष्टिकोण के साथ कैंसर का इलाज, प्रबंधन और उस पर काबू पाया जा सकता है।",
+              "सर्वाइवर की कहानियाँ मदद करती हैं:"
+            ],
+            "items": [
+              "डर और अनिश्चितता कम करने में",
+              "प्रारंभिक परामर्श को प्रोत्साहित करने में",
+              "उपचार में विश्वास बनाने में",
+              "दूसरों को समय पर देखभाल लेने के लिए प्रेरित करने में"
+            ]
+          }
+        ],
+        "bannerImage": "/health-library/banner/cancer-prevention.png"
+      }
+    ],
+    "storiesOfHope": {
+      "tag": "उम्मीद और साहस की सच्ची कहानियां",
+      "title": "कैंसर विजेताओं की विजय गाथा",
+      "subtitle": "वे वीर जिन्होंने साहस और सिनर्जी की समर्पित देखभाल से कैंसर को मात दी।"
+    },
+    "supportPrograms": {
+      "counseling": {
+        "title": "परामर्श एवं मानसिक स्वास्थ्य सहायता",
+        "subtitle": "कैंसर के दौरान और बाद में भावनात्मक मजबूती के लिए समर्पित साइको-ऑन्कोलॉजी परामर्श।"
+      },
+      "rehab": {
+        "title": "पुनर्वास एवं फिजियोथेरेपी कार्यक्रम",
+        "subtitle": "सर्जरी और कीमोथेरेपी के बाद शारीरिक शक्ति और सामान्य जीवनशैली की बहाली।"
+      }
+    },
+    "getInvolved": {
+      "campaigns": {
+        "title": "कैंसर जागरूकता अभियान",
+        "subtitle": "पूर्वांचल में शुरुआती जांच, तंबाकू मुक्ति और ग्रामीण जागरूकता शिविर।"
+      },
+      "volunteer": {
+        "title": "स्वयंसेवक कार्यक्रम",
+        "subtitle": "कैंसर पीड़ितों को सहारा देने और समाज में जागरूकता फैलाने के लिए हमसे जुड़ें।"
+      }
+    }
+  }
+}

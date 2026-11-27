@@ -1,0 +1,626 @@
+{
+  "en": [
+    {
+      "slug": "preventive-oncology",
+      "name": "Preventive Oncology",
+      "heroTitle": "Advanced Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "Because early detection saves lives",
+          "description": [
+            "Cancer prevention and early diagnosis play a very important role in successful treatment.",
+            "We help patients understand warning signs and take action before the disease progresses."
+          ]
+        },
+        {
+          "title": "Our preventive oncology services include:",
+          "items": [
+            "Cancer screening programs",
+            "Early detection tests",
+            "Risk assessment for high-risk individuals",
+            "Cancer awareness and education programs"
+          ]
+        },
+        {
+          "title": "When to consider screening:",
+          "items": [
+            "Family history of cancer",
+            "Unusual symptoms that do not go away",
+            "As advised by your doctor"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/preventive-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-teal-50 via-white to-emerald-50"
+    },
+    {
+      "slug": "surgical-oncology",
+      "name": "Surgical Oncology",
+      "heroTitle": "Advanced Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "Safe and precise cancer surgery",
+          "description": [
+            "Surgical oncology focuses on removing cancer safely while protecting healthy tissues.",
+            "Our surgeons work closely with medical and radiation oncologists to ensure the best outcome for every patient."
+          ]
+        },
+        {
+          "title": "What we offer:",
+          "items": [
+            "Organ-specific cancer surgeries",
+            "Minimally invasive surgical techniques",
+            "Planned surgeries with proper pre-evaluation",
+            "Post-surgery recovery and monitoring"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/surgical-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-blue-50 via-white to-indigo-50"
+    },
+    {
+      "slug": "medical-oncology-and-hemato-oncology",
+      "name": "Medical Oncology & Hemato-Oncology",
+      "heroTitle": "Advanced Medical, Hematology & Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "Comprehensive cancer & blood disorder care",
+          "description": [
+            "Medical oncology and hemato-oncology uses medicines, targeted treatments, and specialized cellular therapies to treat cancer and blood disorders.",
+            "We also focus strongly on managing side effects, infection control, and improving quality of life during treatment."
+          ]
+        },
+        {
+          "title": "Treatments available at Synergy:",
+          "items": [
+            "Chemotherapy",
+            "Immunotherapy",
+            "Targeted therapy",
+            "Hormonal therapy",
+            "Clinical Hematology",
+            "Hemato-Oncology",
+            "Bone Marrow Transplant (BMT) / Stem Cell Transplant"
+          ]
+        },
+        {
+          "title": "Treatment plans are customized based on:",
+          "items": [
+            "Type of cancer",
+            "Stage of disease",
+            "Patient’s overall health"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/medical-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-violet-50 via-white to-purple-50"
+    },
+    {
+      "slug": "radiation-oncology",
+      "name": "Radiation Oncology",
+      "heroTitle": "Advanced Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "Accurate treatment with advanced technology",
+          "description": [
+            "Radiation oncology uses high-precision radiation to destroy cancer cells while protecting surrounding healthy tissue.",
+            "Radiation therapy is often combined with surgery or medicines for better results."
+          ]
+        },
+        {
+          "title": "Our radiation services include:",
+          "items": [
+            "Advanced radiation planning",
+            "Precision-based treatment delivery",
+            "Safe and controlled radiation sessions",
+            "Continuous monitoring during treatment"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/radiation-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-orange-50 via-white to-amber-50"
+    },
+    {
+      "slug": "multidisciplinary-tumour-board",
+      "name": "Multidisciplinary Tumour Board",
+      "heroTitle": "Advanced Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "One patient. Multiple experts. One decision.",
+          "description": [
+            "One of the strongest pillars of our cancer care is the Tumour Board approach.",
+            "Recently conducted Tumour Board sessions reflect our commitment to structured and ethical cancer care."
+          ]
+        },
+        {
+          "title": "In Tumour Board meetings:",
+          "description": [
+            "Medical oncologists, Surgical oncologists, Radiation oncologists, Radiologists and pathologists come together to discuss each patient’s case."
+          ]
+        },
+        {
+          "title": "Why this matters:",
+          "items": [
+            "No single-doctor decision",
+            "Treatment planned from multiple expert perspectives",
+            "Personalized and evidence-based care"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/multidisciplinary-tumour-board.png",
+      "themeBgClass": "bg-linear-to-br from-sky-50 via-white to-blue-50"
+    },
+    {
+      "slug": "advanced-technology",
+      "name": "Advanced Technology",
+      "heroTitle": "Advanced Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "Built for safety, precision, and comfort",
+          "description": [
+            "Our infrastructure is designed to support complex cancer treatments safely.",
+            "Technology supports treatment, but care remains human-centered."
+          ]
+        },
+        {
+          "title": "Key highlights:",
+          "items": [
+            "Modern operation theatres",
+            "Advanced diagnostic support",
+            "Day-care chemotherapy facilities",
+            "ICU and critical care backup",
+            "Comfortable patient areas"
+          ]
+        },
+        {
+          "title": "WHAT “STATE-OF-THE-ART” MEANS AT SYNERGY",
+          "description": [
+            "State-of-the-art does not mean complicated treatment. It means right treatment, at the right time, in the safest way possible."
+          ],
+          "items": [
+            "Latest medical technology",
+            "Evidence-based treatment protocols",
+            "Multidisciplinary decision making",
+            "Patient-focused care at every step"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/advanced-technology.png",
+      "themeBgClass": "bg-linear-to-br from-slate-50 via-white to-gray-100"
+    },
+    {
+      "slug": "patient-centric-care",
+      "name": "Patient-Centric Care",
+      "heroTitle": "Advanced Cancer Care. All Under One Roof.",
+      "heroSubtitle": "At Synergy, cancer care is not just about treatment. It is about understanding the patient, planning the right approach, and providing complete support from diagnosis to recovery.",
+      "sections": [
+        {
+          "title": "We treat people, not just reports",
+          "description": [
+            "Cancer treatment can be emotionally and physically challenging.",
+            "Our team stays with patients throughout the treatment journey."
+          ]
+        },
+        {
+          "title": "That is why we focus on:",
+          "items": [
+            "Clear communication",
+            "Step-by-step guidance",
+            "Emotional and family support",
+            "Pain management and palliative care when required"
+          ]
+        },
+        {
+          "title": "Why Synergy Stands Apart",
+          "description": [
+            "\"Synergy is built to serve patients across Purvanchal and surrounding regions with trust and transparency.\""
+          ],
+          "items": [
+            "Complete cancer care at one center",
+            "Team-based treatment decisions",
+            "Experienced oncology specialists",
+            "Advanced yet patient-friendly approach",
+            "Services available in English and Hindi"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/patient-centric-care.png",
+      "themeBgClass": "bg-linear-to-br from-rose-50 via-white to-pink-50"
+    }
+  ],
+  "hi": [
+    {
+      "slug": "preventive-oncology",
+      "name": "प्रिवेंटिव ऑन्कोलॉजी",
+      "heroTitle": "उन्नत कैंसर केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "क्योंकि शीघ्र पहचान जीवन बचाती है",
+          "description": [
+            "सफल उपचार में कैंसर की रोकथाम और शीघ्र निदान बहुत महत्वपूर्ण भूमिका निभाते हैं।",
+            "हम मरीजों को चेतावनी के संकेतों को समझने और बीमारी के बढ़ने से पहले कार्रवाई करने में मदद करते हैं।"
+          ]
+        },
+        {
+          "title": "हमारी प्रिवेंटिव ऑन्कोलॉजी सेवाओं में शामिल हैं:",
+          "items": [
+            "कैंसर स्क्रीनिंग कार्यक्रम",
+            "शीघ्र पहचान परीक्षण (Early detection tests)",
+            "उच्च जोखिम वाले व्यक्तियों के लिए जोखिम मूल्यांकन",
+            "कैंसर जागरूकता और शिक्षा कार्यक्रम"
+          ]
+        },
+        {
+          "title": "स्क्रीनिंग पर कब विचार करें:",
+          "items": [
+            "कैंसर का पारिवारिक इतिहास होने पर",
+            "असामान्य लक्षण जो दूर नहीं हो रहे हों",
+            "आपके डॉक्टर द्वारा सलाह दिए जाने पर"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/preventive-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-teal-50 via-white to-emerald-50"
+    },
+    {
+      "slug": "surgical-oncology",
+      "name": "सर्जिकल ऑन्कोलॉजी",
+      "heroTitle": "उन्नत कैंसर केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "सुरक्षित और सटीक कैंसर सर्जरी",
+          "description": [
+            "सर्जिकल ऑन्कोलॉजी स्वस्थ ऊतकों की रक्षा करते हुए कैंसर को सुरक्षित रूप से हटाने पर केंद्रित है।",
+            "प्रत्येक रोगी के लिए सर्वोत्तम परिणाम सुनिश्चित करने के लिए हमारे सर्जन मेडिकल और रेडिएशन ऑन्कोलॉजिस्ट के साथ मिलकर काम करते हैं।"
+          ]
+        },
+        {
+          "title": "हम क्या प्रदान करते हैं:",
+          "items": [
+            "अंग-विशिष्ट कैंसर सर्जरी",
+            "न्यूनतम इनवेसिव (Minimally invasive) सर्जिकल तकनीक",
+            "उचित पूर्व-मूल्यांकन के साथ नियोजित सर्जरी",
+            "सर्जरी के बाद रिकवरी और निगरानी"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/surgical-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-blue-50 via-white to-indigo-50"
+    },
+    {
+      "slug": "medical-oncology-and-hemato-oncology",
+      "name": "मेडिकल ऑन्कोलॉजी और हेमेटो-ऑन्कोलॉजी",
+      "heroTitle": "उन्नत कैंसर, हेमेटोलॉजी और मेडिकल केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "दवाओं और उन्नत पद्धतियों के माध्यम से कैंसर व रक्त विकारों का इलाज",
+          "description": [
+            "मेडिकल ऑन्कोलॉजी और हेमेटो-ऑन्कोलॉजी कैंसर के इलाज, रक्त विकारों और इसके प्रसार को नियंत्रित करने के लिए दवाओं व सेलुलर थेरेपी का उपयोग करती है।",
+            "हम उपचार के दौरान दुष्प्रभावों (side effects) के प्रबंधन और जीवन की गुणवत्ता में सुधार करने पर भी दृढ़ता से ध्यान केंद्रित करते हैं।"
+          ]
+        },
+        {
+          "title": "सिनर्जी में उपलब्ध उपचार:",
+          "items": [
+            "कीमोथेरेपी",
+            "इम्यूनोथेरेपी",
+            "लक्षित थेरेपी (Targeted therapy)",
+            "हार्मोनल थेरेपी",
+            "क्लीनिकल हेमेटोलॉजी",
+            "हेमेटो-ऑन्कोलॉजी",
+            "बोन मैरो ट्रांसप्लांट (BMT)"
+          ]
+        },
+        {
+          "title": "उपचार योजनाएं इनके आधार पर अनुकूलित की जाती हैं:",
+          "items": [
+            "कैंसर का प्रकार",
+            "बीमारी का चरण (Stage)",
+            "रोगी का समग्र स्वास्थ्य"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/medical-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-violet-50 via-white to-purple-50"
+    },
+    {
+      "slug": "radiation-oncology",
+      "name": "रेडिएशन ऑन्कोलॉजी",
+      "heroTitle": "उन्नत कैंसर केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "उन्नत तकनीक के साथ सटीक उपचार",
+          "description": [
+            "रेडिएशन ऑन्कोलॉजी आस-पास के स्वस्थ ऊतकों की रक्षा करते हुए कैंसर कोशिकाओं को नष्ट करने के लिए उच्च-सटीक रेडिएशन का उपयोग करती है।",
+            "बेहतर परिणामों के लिए रेडिएशन थेरेपी को अक्सर सर्जरी या दवाओं के साथ जोड़ा जाता है।"
+          ]
+        },
+        {
+          "title": "हमारी रेडिएशन सेवाओं में शामिल हैं:",
+          "items": [
+            "उन्नत रेडिएशन योजना",
+            "सटीकता-आधारित उपचार वितरण",
+            "सुरक्षित और नियंत्रित रेडिएशन सत्र",
+            "उपचार के दौरान निरंतर निगरानी"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/radiation-oncology.png",
+      "themeBgClass": "bg-linear-to-br from-orange-50 via-white to-amber-50"
+    },
+    {
+      "slug": "multidisciplinary-tumour-board",
+      "name": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड",
+      "heroTitle": "उन्नत कैंसर केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "एक मरीज। कई विशेषज्ञ। एक निर्णय।",
+          "description": [
+            "हमारी कैंसर देखभाल के सबसे मजबूत स्तंभों में से एक ट्यूमर बोर्ड दृष्टिकोण है।",
+            "हाल ही में आयोजित ट्यूमर बोर्ड सत्र संरचित और नैतिक कैंसर देखभाल के प्रति हमारी प्रतिबद्धता को दर्शाते हैं।"
+          ]
+        },
+        {
+          "title": "ट्यूमर बोर्ड की बैठकों में:",
+          "description": [
+            "मेडिकल ऑन्कोलॉजिस्ट, सर्जिकल ऑन्कोलॉजिस्ट, रेडिएशन ऑन्कोलॉजिस्ट, रेडियोलॉजिस्ट और पैथोलॉजिस्ट प्रत्येक रोगी के मामले पर चर्चा करने के लिए एक साथ आते हैं।"
+          ]
+        },
+        {
+          "title": "यह क्यों मायने रखता है:",
+          "items": [
+            "कोई एक डॉक्टर का निर्णय नहीं",
+            "कई विशेषज्ञ दृष्टिकोणों से उपचार की योजना",
+            "व्यक्तिगत और साक्ष्य-आधारित देखभाल"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/multidisciplinary-tumour-board.png",
+      "themeBgClass": "bg-linear-to-br from-sky-50 via-white to-blue-50"
+    },
+    {
+      "slug": "advanced-technology",
+      "name": "उन्नत तकनीक",
+      "heroTitle": "उन्नत कैंसर केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "सुरक्षा, सटीकता और आराम के लिए निर्मित",
+          "description": [
+            "हमारा बुनियादी ढांचा जटिल कैंसर उपचारों को सुरक्षित रूप से समर्थन देने के लिए डिज़ाइन किया गया है।",
+            "प्रौद्योगिकी उपचार का समर्थन करती है, लेकिन देखभाल मानव-केंद्रित ही रहती है।"
+          ]
+        },
+        {
+          "title": "मुख्य आकर्षण:",
+          "items": [
+            "आधुनिक ऑपरेशन थिएटर",
+            "उन्नत नैदानिक समर्थन",
+            "डे-केयर कीमोथेरेपी सुविधाएं",
+            "आईसीयू और क्रिटिकल केयर बैकअप",
+            "आरामदायक रोगी क्षेत्र"
+          ]
+        },
+        {
+          "title": "सिनर्जी में \"अत्याधुनिक\" (State-of-the-art) का क्या अर्थ है",
+          "description": [
+            "अत्याधुनिक का मतलब जटिल उपचार नहीं है। इसका मतलब है सही समय पर, सबसे सुरक्षित तरीके से सही इलाज।"
+          ],
+          "items": [
+            "नवीनतम चिकित्सा प्रौद्योगिकी",
+            "साक्ष्य-आधारित उपचार प्रोटोकॉल",
+            "बहु-विषयक निर्णय लेना",
+            "हर कदम पर रोगी-केंद्रित देखभाल"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/advanced-technology.png",
+      "themeBgClass": "bg-linear-to-br from-slate-50 via-white to-gray-100"
+    },
+    {
+      "slug": "patient-centric-care",
+      "name": "रोगी-केंद्रित देखभाल",
+      "heroTitle": "उन्नत कैंसर केयर। सब कुछ एक ही छत के नीचे।",
+      "heroSubtitle": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "sections": [
+        {
+          "title": "हम लोगों का इलाज करते हैं, केवल रिपोर्ट का नहीं",
+          "description": [
+            "कैंसर का इलाज भावनात्मक और शारीरिक रूप से चुनौतीपूर्ण हो सकता है।",
+            "हमारी टीम पूरी उपचार यात्रा के दौरान मरीजों के साथ रहती है।"
+          ]
+        },
+        {
+          "title": "यही कारण है कि हम निम्न पर ध्यान केंद्रित करते हैं:",
+          "items": [
+            "स्पष्ट संचार (Clear communication)",
+            "चरण-दर-चरण मार्गदर्शन",
+            "भावनात्मक और पारिवारिक समर्थन",
+            "आवश्यकता पड़ने पर दर्द प्रबंधन और पैलिएटिव केयर"
+          ]
+        },
+        {
+          "title": "सिनर्जी क्यों अलग है",
+          "description": [
+            "\"सिनर्जी पूर्वांचल और आसपास के क्षेत्रों के मरीजों की विश्वास और पारदर्शिता के साथ सेवा करने के लिए बनाया गया है।\""
+          ],
+          "items": [
+            "एक ही केंद्र पर संपूर्ण कैंसर देखभाल",
+            "टीम-आधारित उपचार निर्णय",
+            "अनुभवी ऑन्कोलॉजी विशेषज्ञ",
+            "उन्नत लेकिन रोगी-अनुकूल दृष्टिकोण",
+            "अंग्रेजी और हिंदी में उपलब्ध सेवाएं"
+          ]
+        }
+      ],
+      "bannerImage": "/cancer-care/patient-centric-care.png",
+      "themeBgClass": "bg-linear-to-br from-rose-50 via-white to-pink-50"
+    }
+  ]
+}

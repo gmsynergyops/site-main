@@ -1,0 +1,64 @@
+{
+  "en": {
+    "items": [
+      {
+        "id": "dr-alok-tiwari",
+        "name": "Dr. Alok Tiwari",
+        "role": "Managing Director & Senior Surgical Oncologist",
+        "description": "MBBS (Gold Medalist), MS (Gen Surgery), KGMU Lucknow, DNB Superspeciality (Surgical Oncology), ESSO (Breast Oncoplasty), FMAS, FALS (Colorectal), Dip MAS, daVinciXi Certified Robotic Onco Surgeon",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-alok-tiwari-card.webp",
+        "onDownload": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-alok-tiwari.webp",
+        "onReadMore": "/leadership/Dr-Alok-Tiwari"
+      },
+      {
+        "id": "dr-anjali-jain",
+        "name": "Dr. Anjali Jain",
+        "role": "Director & Head – Gynae Oncology",
+        "description": "Dr. Anjali Jain Director and Head, Department of Gynae & Oncology. Dr. Anjali Jain is a renowned gynae oncologist, laparoscopic and robotic surgeon, presently working at Synergy Super Speciality Hospital & Cancer Institute.",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-anjali-jain-card.webp",
+        "onDownload": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-anjali-jain.webp",
+        "onReadMore": "/leadership/Dr-Anjali-Jain"
+      },
+      {
+        "id": "dr-saurabh-mishra",
+        "name": "Dr. Saurabh Mishra",
+        "role": "Medical Director & CEO | Senior Medical Oncologist",
+        "description": "Director – Synergy Superspeciality Hospital and Cancer Institute. M.B.B.S. (KGMU), M.D. (Internal Medicine), ECMO, D.N.B. Superspeciality (Medical Oncology).",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-saurabh-mishra-card.webp",
+        "onDownload": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-saurabh-mishra.webp",
+        "onReadMore": "/leadership/Dr-Saurabh-Mishra"
+      }
+    ]
+  },
+  "hi": {
+    "items": [
+      {
+        "id": "dr-alok-tiwari",
+        "name": "डॉ. आलोक तिवारी",
+        "role": "प्रबंध निदेशक एवं वरिष्ठ सर्जिकल ऑन्कोलॉजिस्ट",
+        "description": "एमबीबीएस (गोल्ड मेडलिस्ट), एमएस (जनरल सर्जरी), केजीएमयू लखनऊ, डीएनबी सुपरस्पेशलिटी (सर्जिकल ऑन्कोलॉजी), ईएसएसओ (ब्रेस्ट ऑन्कोप्लास्टी), एफएमएएस, एफएएलएस (कोलोरेक्टल), डिप एमएएस, डा विंचीएक्सआई प्रमाणित रोबोटिक ऑन्को सर्जन",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-alok-tiwari-card.webp",
+        "onDownload": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-alok-tiwari.webp",
+        "onReadMore": "/leadership/Dr-Alok-Tiwari"
+      },
+      {
+        "id": "dr-anjali-jain",
+        "name": "डॉ. अंजलि जैन",
+        "role": "निदेशक और प्रमुख – गाइन ऑन्कोलॉजी",
+        "description": "डॉ. अंजलि जैन निदेशक और प्रमुख, गाइन और ऑन्कोलॉजी विभाग। डॉ. अंजलि जैन एक प्रसिद्ध गाइन ऑन्कोलॉजिस्ट, लैप्रोस्कोपिक और रोबोटिक सर्जन हैं, वर्तमान में सिनर्जी सुपरस्पेशलिटी हॉस्पिटल और कैंसर इंस्टिट्यूट में कार्यरत हैं।",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-anjali-jain-card.webp",
+        "onDownload": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-anjali-jain.webp",
+        "onReadMore": "/leadership/Dr-Anjali-Jain"
+      },
+      {
+        "id": "dr-saurabh-mishra",
+        "name": "डॉ. सौरभ मिश्रा",
+        "role": "चिकित्सा निदेशक एवं सीईओ | वरिष्ठ मेडिकल ऑन्कोलॉजिस्ट",
+        "description": "निदेशक – सिनर्जी सुपरस्पेशलिटी हॉस्पिटल और कैंसर इंस्टिट्यूट। एम.बी.बी.एस. (केजीएमयू), एम.डी. (इंटरनल मेडिसिन), ईसीएमओ, ड.एन.बी. सुपरस्पेशलिटी (मेडिकल ऑन्कोलॉजी)।",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-saurabh-mishra-card.webp",
+        "onDownload": "https://ik.imagekit.io/synergycancer/synergy-hospital/leaders/doc-saurabh-mishra.webp",
+        "onReadMore": "/leadership/Dr-Saurabh-Mishra"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Preventive Health Check-Up Packages | Synergy Hospital",
+    "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases.",
+    "keywords": [
+      "Health Check-Up Packages",
+      "Preventive Health Screening",
+      "Full Body Checkup",
+      "Cancer Screening",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Preventive Health Check-Up Packages | Synergy Hospital",
+      "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases.",
+      "url": "/patient-care/health-checks",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/health-checks.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Preventive Health Check-Up Packages | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/patient-care/health-checks"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Preventive Health Check-Up Packages | Synergy Hospital",
+      "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases.",
+      "images": [
+        "/images/patient-care/health-checks.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर",
+    "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज।",
+    "keywords": [
+      "स्वास्थ्य जांच पैकेज",
+      "फुल बॉडी चेकअप",
+      "निवारक स्वास्थ्य",
+      "कैंसर स्क्रीनिंग",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर",
+      "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज।",
+      "url": "/hi/patient-care/health-checks",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/health-checks.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/patient-care/health-checks"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर",
+      "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज।",
+      "images": [
+        "/images/patient-care/health-checks.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

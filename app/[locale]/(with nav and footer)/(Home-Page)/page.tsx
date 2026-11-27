@@ -1,77 +1,69 @@
 // app/page.tsx
 
-import { Homepage } from "./_components/homepage";
+import { Homepage } from "@features/home/components/homepage";
 import dynamic from "next/dynamic";
+import type { Metadata } from "next";
+import seoData from "@features/home/data/seo/home.json";
+import { getCmsPageData } from "@features/cms/lib/cms-db";
+import { getMediaCenterFromDb } from "@features/media-center/lib/media-center-db";
+import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
 
 const InsurancePartners = dynamic(
-    () => import('@/components/global/InsurancePartners'),
+    () => import('@features/patient-care/components/InsurancePartners'),
     { ssr: true }
 );
 
+export async function generateMetadata(props: {
+    params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+    const { locale } = await props.params;
+    const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof seoData;
+    const data = seoData[currentLocale] || seoData.en;
 
-export const metadata = {
-    title: "Synergy Super Speciality Hospital - Best Cancer Treatment in Gorakhpur",
-    description:
-        "Synergy Super Speciality Hospital is Gorakhpur's leading cancer hospital offering advanced, affordable cancer care with a compassionate touch.",
-    keywords: [
-        "Synergy Hospital Gorakhpur",
-        "Cancer hospital Gorakhpur",
-        "Best cancer treatment UP",
-        "Affordable cancer care",
-        "Oncology specialist Gorakhpur",
-        "Synergy Super Speciality",
-        "Top cancer doctors Gorakhpur",
-    ],
-    authors: [{ name: "Synergy Super Speciality Hospital" }],
-    openGraph: {
-        title: "Synergy Super Speciality Hospital - Best Cancer Hospital in Gorakhpur",
-        description:
-            "Get world-class cancer treatment at Synergy Hospital, Gorakhpur. Our expert oncologists and modern facilities offer hope and healing.",
-        url: "https://synergy-website-alpha.vercel.app/",
-        siteName: "Synergy Super Speciality Hospital",
-        images: [
-            {
-                url: "/og-image-home.jpg", // Add this image in /public
-                width: 1200,
-                height: 630,
-                alt: "Synergy Hospital Gorakhpur",
+    // Fetch site URL from env (.env NEXT_PUBLIC_SITE_URL) with production fallback
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+    
+    // Resolve dynamic canonical URL based on locale and siteUrl
+    const canonicalPath = data.alternates?.canonical === "/" ? "" : data.alternates?.canonical || (locale === "hi" ? "/hi" : "");
+    const canonicalUrl = `${siteUrl}${canonicalPath}`;
+
+    return {
+        ...data,
+        alternates: {
+            ...data.alternates,
+            canonical: canonicalUrl,
+            languages: {
+                en: `${siteUrl}`,
+                hi: `${siteUrl}/hi`,
             },
-        ],
-        locale: "en_US",
-        type: "website",
-    },
-    robots: {
-        index: true,
-        follow: true,
-        googleBot: {
-            index: true,
-            follow: true,
         },
-    },
-    alternates: {
-        canonical: "https://synergy-website-alpha.vercel.app/",
-    },
-    icons: {
-        icon: "/favicon.ico",
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: "Synergy Super Speciality Hospital - Best Cancer Hospital in Gorakhpur",
-        description:
-            "Get advanced cancer treatment from experienced oncologists at Synergy Hospital, Gorakhpur.",
-        images: ["/og-image-home.jpg"],
-        creator: "@synergy_hospital",
-    },
-};
+        openGraph: {
+            ...data.openGraph,
+            url: canonicalUrl,
+            images: data.openGraph?.images?.map((img: any) => ({
+                ...img,
+                url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
+            })),
+        },
+    } as unknown as Metadata;
+}
 
-
-export default function Home() {
+export default async function Home(props: {
+    params: Promise<{ locale: string }>;
+}) {
+    const { locale } = await props.params;
+    const [homeData, mediaData, tpaData] = await Promise.all([
+        getCmsPageData("home", locale),
+        getMediaCenterFromDb(locale),
+        getCmsPageData("tpa-insurance", locale),
+    ]);
 
     return (
-        <main>
-            <Homepage />
-            <InsurancePartners />
-        </main>
-
+        <CmsDataProvider initialData={{ home: homeData, "media-center": mediaData, "tpa-insurance": tpaData }}>
+            <main>
+                <Homepage />
+                <InsurancePartners />
+            </main>
+        </CmsDataProvider>
     );
 }

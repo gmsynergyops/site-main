@@ -1,0 +1,176 @@
+{
+  "en": {
+    "admissionDischarge": {
+      "id": "admission-and-discharge",
+      "slug": "admission-and-discharge",
+      "title": "Admission & Discharge",
+      "heroImage": "/images/patient-care/in-patient.jpg",
+      "features": [
+        {
+          "id": "admission",
+          "title": "Admission Process",
+          "description": "Streamlined admission procedures for patients with our digital forms and verification system.",
+          "icon": "🏥"
+        },
+        {
+          "id": "discharge",
+          "title": "Discharge Planning",
+          "description": "Comprehensive discharge summaries and follow-up care coordination.",
+          "icon": "📋"
+        },
+        {
+          "id": "bed",
+          "title": "Bed Management",
+          "description": "Real-time bed availability tracking and allocation system.",
+          "icon": "🛏️"
+        }
+      ],
+      "support": {
+        "title": "24/7 Admission Support",
+        "description": "Our team is available round the clock to assist with admissions and discharges.",
+        "button": "Contact Admission Desk",
+        "phoneKey": "admissionDesk"
+      }
+    },
+    "medicalRecords": {
+      "id": "medical-records",
+      "slug": "medical-records",
+      "title": "Medical Records",
+      "heroImage": "/images/services/laboratory.jpg",
+      "secure": {
+        "title": "Secure Medical Records",
+        "description": "Your health information is kept strictly confidential and safe. Our Medical Records Department (MRD) provides verified access, copies, and record transfers in compliance with healthcare regulations."
+      },
+      "services": [
+        {
+          "id": "records",
+          "title": "Records Request",
+          "description": "Request official copies of your medical records and discharge summaries for personal use or health providers.",
+          "icon": "📄"
+        },
+        {
+          "id": "certificates",
+          "title": "Certificates & Verification",
+          "description": "Obtain verified medical certificates, birth/death records, and institutional documentation directly from MRD.",
+          "icon": "📜"
+        },
+        {
+          "id": "authorization",
+          "title": "Release Authorization",
+          "description": "Authorize the official release of your medical information to designated family members or insurance providers.",
+          "icon": "✍️"
+        }
+      ],
+      "desk": {
+        "title": "Medical Records Request Desk (MRD)",
+        "description": "Medical records, discharge summaries, and certificates can be requested directly at our Medical Records Department counter. Please present valid government photo identification and hospital UHID/Registration details.",
+        "requirements": [
+          {
+            "id": "id",
+            "title": "Required Identification",
+            "desc": "Patient Photo ID & UHID Card / Discharge Slip"
+          },
+          {
+            "id": "time",
+            "title": "Processing Time",
+            "desc": "24 to 48 working hours following verification"
+          },
+          {
+            "id": "thirdParty",
+            "title": "Third-Party Requests",
+            "desc": "Signed Consent Letter & Representative Photo ID"
+          }
+        ],
+        "directionsButton": "Visit MRD Desk / Directions",
+        "callButton": "Call MRD Helpdesk"
+      }
+    }
+  },
+  "hi": {
+    "admissionDischarge": {
+      "id": "admission-and-discharge",
+      "slug": "admission-and-discharge",
+      "title": "भर्ती एवं डिस्चार्ज",
+      "heroImage": "/images/patient-care/in-patient.jpg",
+      "features": [
+        {
+          "id": "admission",
+          "title": "भर्ती प्रक्रिया",
+          "description": "हमारे डिजिटल फॉर्म और सत्यापन प्रणाली के साथ रोगियों के लिए सुव्यवस्थित और त्वरित प्रवेश प्रक्रिया।",
+          "icon": "🏥"
+        },
+        {
+          "id": "discharge",
+          "title": "डिस्चार्ज योजना",
+          "description": "विस्तृत डिस्चार्ज सारांश और आगे की स्वास्थ्य देखभाल का संपूर्ण समन्वय।",
+          "icon": "📋"
+        },
+        {
+          "id": "bed",
+          "title": "बेड प्रबंधन",
+          "description": "रीयल-टाइम बेड उपलब्धता ट्रैकिंग और पारदर्शी आवंटन प्रणाली।",
+          "icon": "🛏️"
+        }
+      ],
+      "support": {
+        "title": "24/7 एडमिशन सहायता",
+        "description": "हमारी समर्पित टीम भर्ती और डिस्चार्ज से जुड़ी सहायता के लिए 24 घंटे उपलब्ध है।",
+        "button": "एडमिशन डेस्क से संपर्क करें",
+        "phoneKey": "admissionDesk"
+      }
+    },
+    "medicalRecords": {
+      "id": "medical-records",
+      "slug": "medical-records",
+      "title": "चिकित्सा रिकॉर्ड (MRD)",
+      "heroImage": "/images/services/laboratory.jpg",
+      "secure": {
+        "title": "सुरक्षित एवं गोपनीय चिकित्सा रिकॉर्ड",
+        "description": "आपकी स्वास्थ्य संबंधी जानकारी पूरी तरह से गोपनीय और सुरक्षित रखी जाती है। हमारा मेडिकल रिकॉर्ड्स विभाग (MRD) स्वास्थ्य सेवा विनियमों के अनुपालन में सत्यापित प्रतियां और रिकॉर्ड ट्रांसफर प्रदान करता है।"
+      },
+      "services": [
+        {
+          "id": "records",
+          "title": "रिकॉर्ड अनुरोध",
+          "description": "व्यक्तिगत उपयोग या अन्य चिकित्सकों के संदर्भ हेतु अपने मेडिकल रिकॉर्ड और डिस्चार्ज सारांश की आधिकारिक प्रतियां प्राप्त करें।",
+          "icon": "📄"
+        },
+        {
+          "id": "certificates",
+          "title": "प्रमाण पत्र एवं सत्यापन",
+          "description": "एमआरडी विभाग से सीधे सत्यापित मेडिकल सर्टिफिकेट, जन्म/मृत्यु रिकॉर्ड और आधिकारिक दस्तावेज प्राप्त करें।",
+          "icon": "📜"
+        },
+        {
+          "id": "authorization",
+          "title": "प्राधिकरण अनुमति",
+          "description": "अपने परिवार के सदस्यों या बीमा प्रदाताओं को अपनी मेडिकल जानकारी साझा करने के लिए आधिकारिक रूप से अधिकृत करें।",
+          "icon": "✍️"
+        }
+      ],
+      "desk": {
+        "title": "मेडिकल रिकॉर्ड्स अनुरोध डेस्क (MRD)",
+        "description": "मेडिकल रिकॉर्ड, डिस्चार्ज सारांश और प्रमाणपत्र सीधे हमारे मेडिकल रिकॉर्ड्स विभाग के काउंटर पर मांगे जा सकते हैं। कृपया वैध सरकारी फोटो पहचान पत्र और अस्पताल यूएचआईडी/पंजीकरण विवरण साथ लाएं।",
+        "requirements": [
+          {
+            "id": "id",
+            "title": "आवश्यक पहचान पत्र",
+            "desc": "रोगी का फोटो पहचान पत्र और UHID कार्ड / डिस्चार्ज पर्ची"
+          },
+          {
+            "id": "time",
+            "title": "प्रसंस्करण समय",
+            "desc": "सत्यापन के उपरांत 24 से 48 कार्य घंटे"
+          },
+          {
+            "id": "thirdParty",
+            "title": "अन्य व्यक्ति द्वारा अनुरोध",
+            "desc": "हस्ताक्षरित सहमति पत्र और प्रतिनिधि का फोटो पहचान पत्र"
+          }
+        ],
+        "directionsButton": "एमआरडी डेस्क / दिशा-निर्देश",
+        "callButton": "एमआरडी हेल्पडेस्क को कॉल करें"
+      }
+    }
+  }
+}

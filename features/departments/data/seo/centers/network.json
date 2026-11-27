@@ -1,0 +1,114 @@
+{
+  "en": {
+    "title": "Our Centers & Network - Synergy Hospital Gorakhpur",
+    "description": "Explore Synergy's network of cancer care centres in Gorakhpur, including our Main Hospital and specialized Radiation & Day Care facility.",
+    "keywords": [
+      "Synergy Hospital Centers",
+      "Cancer Centers Gorakhpur",
+      "Synergy Main Hospital Chhatrasangh",
+      "Synergy Cancer Care Khajanchi",
+      "Radiation Center Gorakhpur",
+      "Synergy Network"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Our Centers & Network - Synergy Super Speciality Hospital",
+      "description": "Cancer care close to you. Synergy operates two advanced centres in Gorakhpur providing comprehensive outpatient, inpatient, and radiation oncology services.",
+      "url": "/centers/network",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Hospital Centers Network"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/centers/network"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Our Centers & Network - Synergy Hospital Gorakhpur",
+      "description": "Find our cancer care centres in Gorakhpur. Specialized oncology, surgery, and day-care facilities.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "हमारे केंद्र और नेटवर्क - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+    "description": "गोरखपुर में सिनर्जी के कैंसर देखभाल केंद्रों का अन्वेषण करें, जिसमें हमारा मुख्य अस्पताल और विशेष रेडिएशन एवं डे-केयर सुविधा शामिल हैं।",
+    "keywords": [
+      "सिनर्जी अस्पताल केंद्र",
+      "कैंसर केंद्र गोरखपुर",
+      "सिनर्जी मुख्य अस्पताल छात्रसंघ",
+      "सिनर्जी कैंसर केयर खजांची",
+      "रेडिएशन सेंटर गोरखपुर",
+      "सिनर्जी नेटवर्क"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "हमारे केंद्र और नेटवर्क - सिनर्जी अस्पताल",
+      "description": "कैंसर केयर, आपके करीब। सिनर्जी गोरखपुर में दो उन्नत केंद्रों का संचालन करता है जो बाह्य रोगी, भर्ती रोगी और रेडिएशन सेवाएं प्रदान करते हैं।",
+      "url": "/hi/centers/network",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी अस्पताल केंद्र नेटवर्क"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/centers/network"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "हमारे केंद्र और नेटवर्क - सिनर्जी अस्पताल",
+      "description": "गोरखपुर में हमारे कैंसर देखभाल केंद्र खोजें। विशेषज्ञ ऑन्कोलॉजी, सर्जरी और डे-केयर सुविधाएं।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

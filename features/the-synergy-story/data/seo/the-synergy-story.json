@@ -1,0 +1,121 @@
+{
+  "en": {
+    "title": "Synergy Super Speciality Hospital | Our Mission & Vision",
+    "description": "Discover Synergy's mission to offer affordable, compassionate, and comprehensive cancer care in Gorakhpur and beyond.",
+    "keywords": [
+      "Cancer hospital in Gorakhpur",
+      "Synergy Super Speciality Hospital",
+      "Oncology",
+      "Cancer treatment",
+      "Comprehensive care",
+      "Cancer surgery",
+      "chemotherapy",
+      "immunotherapy",
+      "radiation oncology",
+      "super speciality healthcare Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital and Cancer Institute"
+      }
+    ],
+    "openGraph": {
+      "title": "Synergy Super Speciality Hospital | Our Mission & Vision",
+      "description": "Discover Synergy's mission to offer affordable, compassionate, and comprehensive cancer care in Gorakhpur and beyond.",
+      "url": "/the-synergy-story",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Super Speciality Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/the-synergy-story"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Synergy Super Speciality Hospital | Our Mission & Vision",
+      "description": "Discover Synergy's mission to offer affordable, compassionate, and comprehensive cancer care in Gorakhpur and beyond.",
+      "images": [
+        "/og-image.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल | हमारा मिशन और विजन",
+    "description": "गोरखपुर और आसपास के क्षेत्रों में सस्ती, करुणामय और व्यापक कैंसर देखभाल प्रदान करने के सिनर्जी के मिशन की खोज करें।",
+    "keywords": [
+      "गोरखपुर में कैंसर अस्पताल",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "ऑन्कोलॉजी",
+      "कैंसर उपचार",
+      "व्यापक देखभाल",
+      "कैंसर सर्जरी",
+      "कीमोथेरेपी",
+      "इम्यूनोथेरेपी",
+      "रेडिएशन ऑन्कोलॉजी"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान"
+      }
+    ],
+    "openGraph": {
+      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल | हमारा मिशन और विजन",
+      "description": "गोरखपुर और आसपास के क्षेत्रों में सस्ती, करुणामय और व्यापक कैंसर देखभाल प्रदान करने के सिनर्जी के मिशन की खोज करें।",
+      "url": "/hi/the-synergy-story",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/the-synergy-story"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल | हमारा मिशन और विजन",
+      "description": "गोरखपुर और आसपास के क्षेत्रों में सस्ती, करुणामय और व्यापक कैंसर देखभाल प्रदान करने के सिनर्जी के मिशन की खोज करें।",
+      "images": [
+        "/og-image.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

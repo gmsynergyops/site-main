@@ -1,9 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
-import { withAuth } from "@/lib/api-guard";
-import { PERMISSIONS } from "@/lib/rbac";
-import { connectDB } from "@/lib/mongodb";
-import { Testimonial } from "@/models/Testimonial";
+import { withAuth } from "@features/users/lib/api-guard";
+import { PERMISSIONS } from "@features/users/lib/rbac";
+import { connectDB } from "@shared/lib/mongodb";
+import { Testimonial } from "@features/testimonials/models/Testimonial";
 import { revalidatePath } from "next/cache";
+import { syncTestimonialsToNormJson } from "@features/testimonials/lib/testimonials-sync";
 
 const DEFAULT_TESTIMONIALS = [
   {
@@ -149,7 +150,7 @@ export const POST = withAuth(
         savedTestimonial = await Testimonial.findByIdAndUpdate(
           _id,
           { ...rest, updatedBy: user.name },
-          { new: true, runValidators: true }
+          { returnDocument: "after", runValidators: true }
         );
       } else {
         savedTestimonial = await Testimonial.create({
@@ -159,6 +160,7 @@ export const POST = withAuth(
         });
       }
 
+      await syncTestimonialsToNormJson();
       revalidatePath("/");
       return NextResponse.json({ success: true, testimonial: savedTestimonial });
     } catch (err: any) {
@@ -182,6 +184,7 @@ export const DELETE = withAuth(
       }
 
       await Testimonial.findByIdAndDelete(id);
+      await syncTestimonialsToNormJson();
       revalidatePath("/");
       return NextResponse.json({ success: true });
     } catch (err: any) {

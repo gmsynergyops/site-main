@@ -25,7 +25,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Switch } from "@/components/ui/switch";
 import { toast } from "sonner";
-import { AdminSearchInput } from "@/components/admin/admin-search-input";
+import { AdminSearchInput } from "@shared/components/admin/admin-search-input";
 import {
   Search,
   Plus,
@@ -53,7 +53,7 @@ import {
   BookOpen,
   Award,
 } from "lucide-react";
-import ImageKitUploader from "@/components/admin/ImageKitUploader";
+import ImageKitUploader from "@features/media/components/admin/ImageKitUploader";
 
 const DRAFT_KEY = "admin_seo_page_draft_v1";
 

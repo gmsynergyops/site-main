@@ -1,12 +1,11 @@
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import {
-  getLocalizedPressReleaseById,
-  getLocalizedPressReleases,
   PressReleaseItem,
   pressReleasesDataEn,
-} from "@/data/mediaCenterData";
-import { ImageWithFallback } from "@/components/global/ImageWithFallback";
+} from "@features/media-center/data/cms-json/useMediaCenterData";
+import { getMediaCenterFromDb } from "@features/media-center/lib/media-center-db";
+import { ImageWithFallback } from "@shared/components/ImageWithFallback";
 import { Link } from "@/i18n/navigation";
 import {
   Calendar,
@@ -19,8 +18,7 @@ import {
   Tag,
   ArrowRight,
 } from "lucide-react";
-import ShareButton from "@/components/global/ShareButton";
-import { getTranslations } from "next-intl/server";
+import ShareButton from "@shared/components/ShareButton";
 
 export async function generateMetadata({
   params,
@@ -28,7 +26,13 @@ export async function generateMetadata({
   params: Promise<{ id: string; locale: string }>;
 }): Promise<Metadata> {
   const awaitedParams = await params;
-  const release = getLocalizedPressReleaseById(awaitedParams.id, awaitedParams.locale || "en");
+  const locale = awaitedParams.locale || "en";
+  const mediaData = await getMediaCenterFromDb(locale);
+  const allReleases = mediaData.pressReleases.items;
+  const release =
+    mediaData.pressReleases.featured?.id === awaitedParams.id
+      ? mediaData.pressReleases.featured
+      : allReleases.find((r) => r.id === awaitedParams.id);
 
   if (!release) {
     return {
@@ -60,11 +64,25 @@ export default async function PressReleaseDetailPage({
 }) {
   const awaitedParams = await params;
   const locale = awaitedParams.locale || "en";
-  const release = getLocalizedPressReleaseById(awaitedParams.id, locale);
+  const mediaData = await getMediaCenterFromDb(locale);
+  const allReleases = mediaData.pressReleases.items;
+  const release =
+    mediaData.pressReleases.featured?.id === awaitedParams.id
+      ? mediaData.pressReleases.featured
+      : allReleases.find((r) => r.id === awaitedParams.id);
 
   if (!release) return notFound();
 
-  const t = await getTranslations({ locale, namespace: "mediaCenter.PressReleases" });
+  // Press release labels live in the Media Center JSON, not in next-intl messages.
+  const ui = mediaData.pressReleases.ui;
+  const t = (key: string): string => {
+    const parts = key.split(".");
+    let current: any = ui;
+    for (const part of parts) {
+      current = current?.[part];
+    }
+    return typeof current === "string" ? current : key;
+  };
 
   const typeColorMap: Record<
     PressReleaseItem["type"],
@@ -103,7 +121,6 @@ export default async function PressReleaseDetailPage({
   };
 
   const badge = typeColorMap[release.type] || typeColorMap.innovation;
-  const allReleases = getLocalizedPressReleases(locale);
   const otherReleases = allReleases
     .filter((r) => r.id !== release.id)
     .slice(0, 3);

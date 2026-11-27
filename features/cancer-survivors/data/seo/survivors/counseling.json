@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Counseling & Mental Health Support",
+    "description": "Emotional and psychological support services for patients, survivors, and families.",
+    "keywords": [
+      "Cancer Counseling",
+      "Mental Health",
+      "Emotional Support"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Counseling & Mental Health Support",
+      "description": "Emotional and psychological support services for patients, survivors, and families.",
+      "url": "/survivors/counseling",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Counseling & Mental Health Support"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/counseling"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Counseling & Mental Health Support",
+      "description": "Emotional and psychological support services for patients, survivors, and families.",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल",
+    "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श।",
+    "keywords": [
+      "मानसिक स्वास्थ्य सहायता",
+      "कैंसर काउंसलिंग",
+      "तनाव प्रबंधन",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल",
+      "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श।",
+      "url": "/hi/survivors/counseling",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/counseling"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल",
+      "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श।",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

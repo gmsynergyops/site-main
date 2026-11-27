@@ -1,0 +1,350 @@
+{
+  "en": {
+    "ui": {
+      "ourCentres": "Our Centres",
+      "careWhereItMatters": "Care, where it matters.",
+      "centresIntro": "Synergy currently operates two centres in Gorakhpur, helping patients access specialised cancer care closer to home.",
+      "address": "Address",
+      "getDirections": "Get Directions",
+      "callUs": "Call Us",
+      "centreBadge": "Centre",
+      "pageNotFound": "Page Not Found",
+      "centreNotFoundDesc": "The requested centre page does not exist.",
+      "ctaNotSureTitle": "Not sure where to start?",
+      "ctaFindCenterTitle": "Still not sure where to begin?",
+      "ctaOutstationTitle": "Planning your visit to Gorakhpur?",
+      "ctaDefaultDesc": "Our team will help you find the right centre and guide you through the next steps.",
+      "ctaOutstationDesc": "Speak with our care team before you travel and let us help coordinate your visit.",
+      "talkToCareTeam": "Talk to Our Care Team",
+      "viewOurCentres": "View Our Centres",
+      "viewCentreDetails": "View Centre Details",
+      "findCenterTag": "Find Your Centre",
+      "findCenterTitle": "Which Synergy Centre Is Right For You?",
+      "findCenterSubtitle": "Synergy currently operates two centres in Gorakhpur. Choose the location based on the type of care or treatment you need.",
+      "comprehensiveCareTitle": "Comprehensive Cancer Care",
+      "mainHospitalDesc": "Our main hospital provides comprehensive cancer care with outpatient, inpatient and surgical services under one roof.",
+      "opdConsultations": "OPD consultations",
+      "ipdCare": "IPD care",
+      "surgicalCare": "Surgical care",
+      "radiationDayCareTitle": "Radiation & Day Care",
+      "radiationCenterDesc": "Our radiation centre and day-care facility extends specialised cancer care closer to patients in Gorakhpur.",
+      "radiationCare": "Radiation care",
+      "dayCareServices": "Day-care services",
+      "specialisedCancerCare": "Specialised cancer care",
+      "outstationTag": "Outstation Support",
+      "outstationTitle": "Your Care Journey, Coordinated.",
+      "outstationSubtitle": "Coming to Gorakhpur from another city or town? Our team helps coordinate your visit so you can focus on your care rather than the logistics.",
+      "beforeYouTravel": "Before You Travel",
+      "beforeYouTravelDesc": "Prepare your visit before making the journey to Gorakhpur.",
+      "appointmentScheduling": "Appointment scheduling support",
+      "treatmentPlanning": "Treatment planning before travel",
+      "guidanceCenter": "Guidance on the appropriate Synergy centre",
+      "whenYouReach": "When You Reach Synergy",
+      "whenYouReachDesc": "Our team helps coordinate your visit and guide you towards the appropriate care team.",
+      "coordinationCareTeam": "Coordination with the appropriate Synergy care team",
+      "consultationCoordination": "Consultation and treatment coordination",
+      "clearGuidance": "Clear guidance on the next steps",
+      "followUpContinuity": "Follow-up & Continuity",
+      "followUpDesc": "Your care journey continues after your visit. Our team can help coordinate future visits and follow-up.",
+      "guidanceFollowUp": "Guidance for follow-up visits",
+      "coordinationLocalMain": "Coordination between local centres and the main hospital",
+      "supportPlanning": "Support with planning future visits",
+      "beyondHospital": "Beyond The Hospital",
+      "communityOutreach": "Community Outreach & Screening",
+      "communityOutreachDesc": "Synergy takes cancer awareness and early detection beyond hospital walls through regular screening camps and education programmes across Eastern UP and Bihar.",
+      "cancerScreening": "Cancer screening",
+      "earlyDetection": "Early detection",
+      "awarenessEducation": "Awareness & education",
+      "initialConsultation": "Initial consultation & referral"
+    },
+    "pages": [
+      {
+        "slug": "network",
+        "name": "Our Centres",
+        "heroTitle": "Cancer Care, Close to You",
+        "heroSubtitle": "Synergy currently operates two centres in Gorakhpur, bringing specialised cancer care and treatment closer to the people who need it.",
+        "themeBgClass": "bg-linear-to-br from-blue-50 via-white to-sky-50",
+        "centers": [
+          {
+            "id": "main-hospital",
+            "number": "01",
+            "name": "Synergy Superspeciality Hospital & Cancer Institute",
+            "shortName": "Main Hospital",
+            "tag": "OPD · IPD · Surgery",
+            "address": "Chhatrasangh Chauraha, Gorakhpur, 273001",
+            "description": "Our main hospital provides comprehensive cancer care with outpatient, inpatient and surgical services under one roof.",
+            "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4606.804128672125!2d83.37676587624873!3d26.745450367257032!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145b0d013cef1%3A0xc7d8e7bab401f8fe!2sSynergy%20Superspeciality%20Hospital%20and%20Cancer%20Institute!5e1!3m2!1sen!2sin!4v1785839951905!5m2!1sen!2sin",
+            "accent": "blue"
+          },
+          {
+            "id": "radiation-center",
+            "number": "02",
+            "name": "Synergy Cancer Care",
+            "shortName": "Radiation Center",
+            "tag": "Radiation Center · Day Care",
+            "address": "GNFT Tower, 1st Floor, Khajanchi Chauraha, Gorakhpur, 273001",
+            "description": "Our radiation center and day-care facility extends specialised cancer care closer to patients in Gorakhpur.",
+            "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4604.753588999132!2d83.38487609678955!3d26.796013099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145006280f7e9%3A0xae494a8b47b69ad3!2sSynergy%20Cancer%20Care!5e1!3m2!1sen!2sin!4v1785840069439!5m2!1sen!2sin",
+            "accent": "pink"
+          }
+        ],
+        "sections": [],
+        "bannerImage": "https://ik.imagekit.io/synergycancer/synergy-hospital/fallback-image.webp"
+      },
+      {
+        "slug": "outstation-support",
+        "name": "Outstation Support",
+        "heroTitle": "Cancer Care Without the Travel Confusion",
+        "heroSubtitle": "Coming to Gorakhpur from another city or town? Our team helps coordinate your appointments, treatment planning and follow-up so you can focus on your care.",
+        "themeBgClass": "bg-linear-to-br from-teal-50 via-white to-emerald-50",
+        "sections": [
+          {
+            "title": "BEFORE YOU TRAVEL",
+            "description": [
+              "Planning your cancer treatment journey from another city can feel overwhelming. Our team helps you prepare before you make the trip to Gorakhpur."
+            ],
+            "items": [
+              "Appointment scheduling support",
+              "Treatment planning before travel",
+              "Guidance on the appropriate Synergy centre for your visit"
+            ]
+          },
+          {
+            "title": "WHEN YOU REACH SYNERGY",
+            "description": [
+              "Our team helps coordinate your visit so that you know where to go and what the next step in your care journey is."
+            ],
+            "items": [
+              "Coordination with the appropriate Synergy care team",
+              "Consultation and treatment coordination",
+              "Clear guidance on the next steps"
+            ]
+          },
+          {
+            "title": "FOLLOW-UP & CONTINUITY OF CARE",
+            "description": [
+              "Your care journey does not end when you leave the hospital. Our team can help coordinate follow-up visits and communication between the appropriate care points."
+            ],
+            "items": [
+              "Guidance for follow-up visits",
+              "Coordination between local centres and the main hospital",
+              "Support with planning future visits"
+            ]
+          },
+          {
+            "title": "COMMUNITY OUTREACH",
+            "description": [
+              "Synergy also takes cancer awareness and early-detection initiatives beyond the hospital through community outreach programmes and screening activities."
+            ],
+            "items": [
+              "Cancer awareness",
+              "Screening",
+              "Early detection",
+              "Initial consultation and referral"
+            ]
+          }
+        ],
+        "bannerImage": "https://ik.imagekit.io/synergycancer/synergy-hospital/fallback-image.webp"
+      },
+      {
+        "slug": "find-center",
+        "name": "Find a Centre",
+        "heroTitle": "Which Synergy Centre Is Right For You?",
+        "heroSubtitle": "Two centres. Different roles. Our team can help you understand where to begin your cancer care journey.",
+        "themeBgClass": "bg-linear-to-br from-indigo-50 via-white to-violet-50",
+        "sections": [
+          {
+            "title": "OUR TWO CENTRES",
+            "description": [
+              "Synergy currently operates two centres in Gorakhpur. The right centre for you depends on the type of care or treatment you need."
+            ]
+          },
+          {
+            "title": "NOT SURE WHERE TO START?",
+            "description": [
+              "You do not have to figure it out alone. Contact our care team and we will help guide you towards the appropriate centre and next step."
+            ],
+            "items": [
+              "Call our care team",
+              "Contact us on WhatsApp",
+              "View all Synergy centres"
+            ]
+          }
+        ],
+        "bannerImage": "https://ik.imagekit.io/synergycancer/synergy-hospital/fallback-image.webp"
+      }
+    ]
+  },
+  "hi": {
+    "ui": {
+      "ourCentres": "हमारे केंद्र",
+      "careWhereItMatters": "देखभाल, जहां यह मायने रखती है।",
+      "centresIntro": "सिनर्जी वर्तमान में गोरखपुर में दो केंद्रों का संचालन करता है, जिससे मरीजों को घर के करीब विशेष कैंसर देखभाल प्राप्त करने में मदद मिलती है।",
+      "address": "पता",
+      "getDirections": "दिशा-निर्देश प्राप्त करें",
+      "callUs": "कॉल करें",
+      "centreBadge": "केंद्र",
+      "pageNotFound": "पृष्ठ नहीं मिला",
+      "centreNotFoundDesc": "अनुरोधित केंद्र पृष्ठ मौजूद नहीं है।",
+      "ctaNotSureTitle": "शुरुआत कहाँ से करें, समझ नहीं आ रहा?",
+      "ctaFindCenterTitle": "अभी भी निश्चित नहीं हैं कि कहाँ से शुरू करें?",
+      "ctaOutstationTitle": "गोरखपुर यात्रा की योजना बना रहे हैं?",
+      "ctaDefaultDesc": "हमारी टीम आपको सही केंद्र खोजने और अगले कदमों में मार्गदर्शन करने में मदद करेगी।",
+      "ctaOutstationDesc": "यात्रा करने से पहले हमारी केयर टीम से बात करें और हमें अपनी यात्रा में मदद करने दें।",
+      "talkToCareTeam": "हमारी केयर टीम से बात करें",
+      "viewOurCentres": "हमारे केंद्र देखें",
+      "viewCentreDetails": "केंद्र का विवरण देखें",
+      "findCenterTag": "अपना केंद्र खोजें",
+      "findCenterTitle": "आपके लिए कौन सा सिनर्जी केंद्र सही है?",
+      "findCenterSubtitle": "सिनर्जी वर्तमान में गोरखपुर में दो केंद्रों का संचालन करता है। अपनी जरूरत के अनुसार स्थान चुनें।",
+      "comprehensiveCareTitle": "व्यापक कैंसर देखभाल",
+      "mainHospitalDesc": "हमारा मुख्य अस्पताल एक ही छत के नीचे ओपीडी, आईपीडी और सर्जिकल सेवाओं के साथ व्यापक कैंसर देखभाल प्रदान करता है।",
+      "opdConsultations": "ओपीडी परामर्श",
+      "ipdCare": "आईपीडी देखभाल",
+      "surgicalCare": "सर्जिकल देखभाल",
+      "radiationDayCareTitle": "रेडिएशन एवं डे केयर",
+      "radiationCenterDesc": "हमारा रेडिएशन सेंटर और डे-केयर सुविधा गोरखपुर में मरीजों के करीब विशेष कैंसर देखभाल प्रदान करती है।",
+      "radiationCare": "रेडिएशन देखभाल",
+      "dayCareServices": "डे-केयर सेवाएं",
+      "specialisedCancerCare": "विशेष कैंसर देखभाल",
+      "outstationTag": "आउटस्टेशन सहायता",
+      "outstationTitle": "आपकी उपचार यात्रा, समन्वित।",
+      "outstationSubtitle": "किसी अन्य शहर या कस्बे से गोरखपुर आ रहे हैं? हमारी टीम आपकी यात्रा का समन्वय करने में मदद करती है ताकि आप यात्रा की चिंता किए बिना अपनी देखभाल पर ध्यान केंद्रित कर सकें।",
+      "beforeYouTravel": "यात्रा से पहले",
+      "beforeYouTravelDesc": "गोरखपुर की यात्रा करने से पहले अपनी तैयारी करें।",
+      "appointmentScheduling": "अपॉइंटमेंट शेड्यूलिंग सहायता",
+      "treatmentPlanning": "यात्रा से पहले उपचार योजना",
+      "guidanceCenter": "उपयुक्त सिनर्जी केंद्र पर मार्गदर्शन",
+      "whenYouReach": "जब आप सिनर्जी पहुंचें",
+      "whenYouReachDesc": "हमारी टीम आपकी यात्रा का समन्वय करने और उपयुक्त केयर टीम तक आपका मार्गदर्शन करने में मदद करती है।",
+      "coordinationCareTeam": "उपयुक्त सिनर्जी केयर टीम के साथ समन्वय",
+      "consultationCoordination": "परामर्श और उपचार समन्वय",
+      "clearGuidance": "अगले कदमों पर स्पष्ट मार्गदर्शन",
+      "followUpContinuity": "फॉलो-अप और निरंतरता",
+      "followUpDesc": "आपकी देखभाल यात्रा अस्पताल के बाद भी जारी रहती है। हमारी टीम भविष्य की मुलाकातों और फॉलो-अप के समन्वय में मदद कर सकती है।",
+      "guidanceFollowUp": "फॉलो-अप मुलाकातों के लिए मार्गदर्शन",
+      "coordinationLocalMain": "स्थानीय केंद्रों और मुख्य अस्पताल के बीच समन्वय",
+      "supportPlanning": "भविष्य की मुलाकातों की योजना बनाने में सहायता",
+      "beyondHospital": "अस्पताल की दीवारों से परे",
+      "communityOutreach": "सामुदायिक आउटरीच एवं स्क्रीनिंग",
+      "communityOutreachDesc": "सिनर्जी पूर्वी यूपी और बिहार में नियमित स्क्रीनिंग शिविरों और शिक्षा कार्यक्रमों के माध्यम से अस्पताल की दीवारों से परे कैंसर जागरूकता और शीघ्र निदान का कार्य करता है।",
+      "cancerScreening": "कैंसर स्क्रीनिंग",
+      "earlyDetection": "शीघ्र निदान",
+      "awarenessEducation": "जागरूकता एवं शिक्षा",
+      "initialConsultation": "प्रारंभिक परामर्श एवं रेफरल"
+    },
+    "pages": [
+      {
+        "slug": "network",
+        "name": "हमारे केंद्र",
+        "heroTitle": "कैंसर केयर, आपके करीब",
+        "heroSubtitle": "सिनर्जी वर्तमान में गोरखपुर में दो केंद्रों का संचालन करता है, जो कैंसर की विशेष देखभाल और उपचार को उन लोगों के करीब लाता है जिन्हें इसकी आवश्यकता है।",
+        "themeBgClass": "bg-linear-to-br from-blue-50 via-white to-sky-50",
+        "sections": [],
+        "centers": [
+          {
+            "id": "main-hospital",
+            "number": "01",
+            "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+            "shortName": "मुख्य अस्पताल",
+            "tag": "ओपीडी · आईपीडी · सर्जरी",
+            "address": "छात्रसंघ चौराहा, गोरखपुर, 273001",
+            "description": "हमारा मुख्य अस्पताल एक ही छत के नीचे बाह्य रोगी (ओपीडी), भर्ती रोगी (आईपीडी) और सर्जिकल सेवाओं के साथ व्यापक कैंसर देखभाल प्रदान करता है।",
+            "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4606.804128672125!2d83.37676587624873!3d26.745450367257032!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145b0d013cef1%3A0xc7d8e7bab401f8fe!2sSynergy%20Superspeciality%20Hospital%20and%20Cancer%20Institute!5e1!3m2!1sen!2sin!4v1785839951905!5m2!1sen!2sin",
+            "accent": "blue"
+          },
+          {
+            "id": "radiation-center",
+            "number": "02",
+            "name": "सिनर्जी कैंसर केयर",
+            "shortName": "रेडिएशन सेंटर",
+            "tag": "रेडिएशन सेंटर · डे केयर",
+            "address": "जीएनएफटी टॉवर, पहली मंजिल, खजांची चौराहा, गोरखपुर, 273001",
+            "description": "हमारा रेडिएशन सेंटर और डे-केयर सुविधा गोरखपुर में मरीजों के और करीब विशेष कैंसर देखभाल का विस्तार करती है।",
+            "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4604.753588999132!2d83.38487609678955!3d26.796013099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145006280f7e9%3A0xae494a8b47b69ad3!2sSynergy%20Cancer%20Care!5e1!3m2!1sen!2sin!4v1785840069439!5m2!1sen!2sin",
+            "accent": "pink"
+          }
+        ],
+        "bannerImage": "https://ik.imagekit.io/synergycancer/synergy-hospital/fallback-image.webp"
+      },
+      {
+        "slug": "outstation-support",
+        "name": "आउटस्टेशन समर्थन और देखभाल समन्वय",
+        "heroTitle": "आउटस्टेशन समर्थन और देखभाल",
+        "heroSubtitle": "क्योंकि यात्रा के कारण इलाज में देरी नहीं होनी चाहिए। हमारी टीम अनावश्यक यात्रा को कम करने में मदद करती है और देखभाल की निरंतरता सुनिश्चित करती है।",
+        "themeBgClass": "bg-linear-to-br from-teal-50 via-white to-emerald-50",
+        "sections": [
+          {
+            "title": "आउटस्टेशन समर्थन और देखभाल समन्वय",
+            "description": [
+              "अन्य शहरों या कस्बों से आने वाले रोगियों के लिए, सिनर्जी संरचित आउटस्टेशन सहायता प्रदान करता है। इसमें शामिल हैं:"
+            ],
+            "items": [
+              "अपॉइंटमेंट शेड्यूलिंग में सहायता",
+              "यात्रा से पहले उपचार की योजना",
+              "स्थानीय केंद्रों और मुख्य अस्पताल के बीच समन्वय",
+              "अनुवर्ती यात्राओं (फॉलो-अप) के लिए मार्गदर्शन"
+            ]
+          },
+          {
+            "title": "आउटरीच शिविर और सामुदायिक कार्यक्रम",
+            "description": [
+              "अस्पताल की दीवारों से परे कैंसर की देखभाल ले जाना।",
+              "सिनर्जी प्रारंभिक पहचान और जागरूकता का समर्थन करने के लिए नियमित रूप से विभिन्न शहरों और कस्बों में आउटरीच शिविर आयोजित करता है। ये शिविर मुख्य रूप से इन पर केंद्रित हैं:"
+            ],
+            "items": [
+              "कैंसर स्क्रीनिंग",
+              "शीघ्र निदान",
+              "जागरूकता और शिक्षा",
+              "प्रारंभिक परामर्श और रेफरल"
+            ]
+          },
+          {
+            "title": "आगामी आउटरीच शिविर",
+            "description": [
+              "(यह अनुभाग गतिशील होगा और नियमित रूप से अपडेट किया जाएगा)",
+              "यह पहल रोगियों को उनके घर के करीब विशेषज्ञ सलाह तक पहुंचने में मदद करती है।"
+            ],
+            "items": [
+              "सिद्धार्थनगर – कैंसर जागरूकता और स्क्रीनिंग शिविर | 15 मार्च",
+              "गोरखपुर – कैंसर परामर्श शिविर | 22 मार्च"
+            ]
+          }
+        ],
+        "bannerImage": "https://ik.imagekit.io/synergycancer/synergy-hospital/fallback-image.webp"
+      },
+      {
+        "slug": "find-center",
+        "name": "एक केंद्र खोजें",
+        "heroTitle": "अपने आस-पास एक केंद्र खोजें",
+        "heroSubtitle": "सरल। स्पष्ट। सुलभ। कैंसर की देखभाल पहुंच के भीतर होनी चाहिए, पहुंच से बाहर नहीं।",
+        "themeBgClass": "bg-linear-to-br from-indigo-50 via-white to-violet-50",
+        "sections": [
+          {
+            "title": "अपने आस-पास एक केंद्र खोजें",
+            "description": [
+              "मरीज आसानी से कर सकते हैं:"
+            ],
+            "items": [
+              "निकटतम सिनर्जी केंद्र खोजें",
+              "प्रत्येक स्थान पर उपलब्ध सेवाओं की जाँच करें",
+              "अपॉइंटमेंट के लिए सीधे केंद्र से संपर्क करें"
+            ]
+          },
+          {
+            "title": "केंद्र का विवरण",
+            "description": [
+              "इस अनुभाग में शामिल होंगे:"
+            ],
+            "items": [
+              "स्थान-वार सूची",
+              "प्रदान की जाने वाली सेवाएँ",
+              "संपर्क विवरण"
+            ]
+          }
+        ],
+        "bannerImage": "https://ik.imagekit.io/synergycancer/synergy-hospital/fallback-image.webp"
+      }
+    ]
+  }
+}

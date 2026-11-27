@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Victory Stories of Hope and Healing",
+    "description": "Real-life journeys of patients who fought cancer and emerged victorious.",
+    "keywords": [
+      "Cancer Victory",
+      "Healing Journeys",
+      "Success Stories"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Victory Stories of Hope and Healing",
+      "description": "Real-life journeys of patients who fought cancer and emerged victorious.",
+      "url": "/survivors/victory-stories",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/treatment-options.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Victory Stories of Hope and Healing"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/victory-stories"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Victory Stories of Hope and Healing",
+      "description": "Real-life journeys of patients who fought cancer and emerged victorious.",
+      "images": [
+        "/health-library/banner/treatment-options.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल",
+    "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां।",
+    "keywords": [
+      "कैंसर विजय कहानियां",
+      "सर्वाइवर कहानियां",
+      "उम्मीद और हौसला",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल",
+      "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां।",
+      "url": "/hi/survivors/victory-stories",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/treatment-options.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/victory-stories"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल",
+      "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां।",
+      "images": [
+        "/health-library/banner/treatment-options.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

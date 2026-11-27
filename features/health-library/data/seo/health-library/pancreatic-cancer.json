@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Pancreatic Cancer Care & Surgical Oncology | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pancreatic cancer.",
+    "keywords": [
+      "Pancreatic Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Pancreatic Cancer Care & Surgical Oncology | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pancreatic cancer.",
+      "url": "/health-library/pancreatic-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/pancreatic-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Pancreatic Cancer Care & Surgical Oncology | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/pancreatic-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Pancreatic Cancer Care & Surgical Oncology | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pancreatic cancer.",
+      "images": [
+        "/health-library/banner/pancreatic-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "पैंक्रियाज कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "अग्न्याशय का कैंसर अग्न्याशय में शुरू होता है और अक्सर इसका निदान उन्नत चरण में होता है। इसके कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+    "keywords": [
+      "पैंक्रियाज कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "पैंक्रियाज कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "अग्न्याशय का कैंसर अग्न्याशय में शुरू होता है और अक्सर इसका निदान उन्नत चरण में होता है। इसके कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "url": "/hi/health-library/pancreatic-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/pancreatic-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "पैंक्रियाज कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/pancreatic-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "पैंक्रियाज कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "अग्न्याशय का कैंसर अग्न्याशय में शुरू होता है और अक्सर इसका निदान उन्नत चरण में होता है। इसके कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "images": [
+        "/health-library/banner/pancreatic-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,19 +1,38 @@
-import CareerForm from '@/components/forms/CareerForm'
 import { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 import React from 'react'
 import { FaHeartPulse, FaGraduationCap, FaHandsHoldingChild, FaHospitalUser } from "react-icons/fa6"
+import CareersVacanciesSection, { VacancyItem } from '@features/careers/components/CareersVacanciesSection'
+import defaultVacancies from "@features/careers/data/cms-json/vacancies.json"
+import careersSeo from "@features/careers/data/seo/careers.json"
+import { getCmsPageData } from "@features/cms/lib/cms-db"
 
 export async function generateMetadata(props: {
     params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-    const { locale } = await props.params;
-    const t = await getTranslations({ locale, namespace: "CareersPage.metadata" });
+    const { locale = "en" } = await props.params;
+    const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof careersSeo;
+    const data = careersSeo[currentLocale] || careersSeo.en;
+
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+    const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/careers" : "/careers");
+    const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 
     return {
-        title: t("title"),
-        description: t("description"),
-    };
+        ...data,
+        alternates: {
+            ...data.alternates,
+            canonical: canonicalUrl,
+            languages: {
+                en: `${siteUrl}/careers`,
+                hi: `${siteUrl}/hi/careers`,
+            },
+        },
+        openGraph: {
+            ...data.openGraph,
+            url: canonicalUrl,
+        },
+    } as unknown as Metadata;
 }
 
 const valueIcons = [FaHeartPulse, FaGraduationCap, FaHospitalUser, FaHandsHoldingChild];
@@ -33,53 +52,100 @@ const PulseDivider = () => (
     </div>
 );
 
+async function getVacancies(locale: string): Promise<VacancyItem[]> {
+    try {
+        const { connectDB } = await import("@shared/lib/mongodb");
+        const { JobVacancy } = await import("@features/careers/models/JobVacancy");
+        await connectDB();
+        const records = await JobVacancy.find({ status: "active" })
+            .sort({ isFeatured: -1, createdAt: -1 })
+            .lean();
+
+        if (records && records.length > 0) {
+            return JSON.parse(JSON.stringify(records));
+        }
+    } catch {
+        // Fallback to local JSON on connection issue
+    }
+
+    const fallbackList = defaultVacancies[locale === "hi" ? "hi" : "en"] || defaultVacancies.en;
+    return fallbackList as unknown as VacancyItem[];
+}
+
 const CareersPage = async (props: {
     params: Promise<{ locale: string }>;
 }) => {
     const { locale } = await props.params;
     const t = await getTranslations({ locale, namespace: "CareersPage" });
-    const valueItems: Array<{ title: string; description: string }> = t.raw("values.items");
-    const departments: string[] = t.raw("departments.list");
+    const [careersCms, vacancies] = await Promise.all([
+        getCmsPageData("careers-page", locale),
+        getVacancies(locale),
+    ]);
+
+    const heroTag = careersCms?.hero?.tag || t("hero.tag");
+    const heroTitle = careersCms?.hero?.title || t("hero.title");
+    const heroSubtitle = careersCms?.hero?.subtitle || t("hero.subtitle");
+    const heroApplyNow = careersCms?.hero?.applyNow || t("hero.applyNow");
+    const valuesTitle = careersCms?.values?.title || t("values.title");
+    const valueItems: Array<{ title: string; description: string }> =
+        Array.isArray(careersCms?.values?.items) && careersCms.values.items.length > 0
+            ? careersCms.values.items
+            : t.raw("values.items");
+    const departmentsTitle = careersCms?.departments?.title || t("departments.title");
+    const departments: string[] =
+        Array.isArray(careersCms?.departments?.list) && careersCms.departments.list.length > 0
+            ? careersCms.departments.list
+            : t.raw("departments.list");
 
     return (
         <main className="min-h-screen bg-[#F6F8F6]" style={{ fontFamily: "'Inter', system-ui, sans-serif" }}>
 
             {/* Hero */}
-            <section className="border-b border-[#E1E8E3]">
+            <section className="border-b border-[#E1E8E3] bg-gradient-to-b from-white to-[#F6F8F6]">
                 <div className="max-w-5xl mx-auto px-6 pt-20 pb-14">
                     <span
-                        className="inline-block text-xs tracking-[0.18em] uppercase text-synergy-blue/70 mb-5"
-                        style={{ fontFamily: "'IBM Plex Mono', monospace" }}
+                        className="inline-block text-xs tracking-[0.18em] uppercase text-synergy-blue/70 mb-5 font-mono"
                     >
-                        {t("hero.tag")}
+                        {heroTag}
                     </span>
                     <h1
-                        className="text-4xl sm:text-5xl leading-[1.1] text-synergy-blue mb-5 max-w-2xl"
-                        style={{ fontFamily: "'Fraunces', serif", fontWeight: 600 }}
+                        className="text-4xl sm:text-5xl leading-[1.1] text-synergy-blue mb-5 max-w-2xl font-bold"
                     >
-                        {t("hero.title")}
+                        {heroTitle}
                     </h1>
                     <p className="text-synergy-blue/80 text-base sm:text-lg max-w-xl mb-9">
-                        {t("hero.subtitle")}
+                        {heroSubtitle}
                     </p>
-                    <a
-                        href="#apply"
-                        className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-synergy-blue/95 text-white text-sm font-medium hover:bg-[#163F33] transition-colors"
-                    >
-                        {t("hero.applyNow")}
-                    </a>
+                    <div className="flex flex-wrap items-center gap-3">
+                        <a
+                            href="#vacancies"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-synergy-blue text-white text-sm font-semibold hover:bg-synergy-pink transition-colors shadow-sm"
+                        >
+                            {locale === "hi" ? "रिक्तियां देखें" : "View Open Vacancies"} ({vacancies.length})
+                        </a>
+                        <a
+                            href="#apply"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-gray-300 text-synergy-blue text-sm font-semibold hover:bg-gray-50 transition-colors"
+                        >
+                            {heroApplyNow}
+                        </a>
+                    </div>
                 </div>
             </section>
+
+            <PulseDivider />
+
+            {/* Vacancies Explorer & Interactive Application */}
+            <CareersVacanciesSection initialVacancies={vacancies} locale={locale} />
 
             <PulseDivider />
 
             {/* Why join us */}
             <section className="max-w-5xl mx-auto px-6 py-14">
                 <h2
-                    className="text-2xl sm:text-3xl text-synergy-blue mb-8"
-                    style={{ fontFamily: "'Fraunces', serif", fontWeight: 600 }}
+                    className="text-2xl sm:text-3xl text-synergy-blue mb-8 font-bold"
                 >
-                    {t("values.title")}
+                    {valuesTitle}
                 </h2>
                 <div className="grid sm:grid-cols-2 gap-4">
                     {valueItems.map(({ title, description }, index) => {
@@ -92,7 +158,7 @@ const CareersPage = async (props: {
                                 className={`rounded-2xl bg-white border border-[#e2e1e8] p-5 flex gap-4 ${isOdd
                                         ? "border-l-synergy-blue"
                                         : "border-l-synergy-pink"
-                                    } border-l-4`}
+                                    } border-l-4 shadow-2xs`}
                             >
                                 <span
                                     className={`shrink-0 w-11 h-11 rounded-full flex items-center justify-center ${isOdd
@@ -138,16 +204,15 @@ const CareersPage = async (props: {
             {/* Departments */}
             <section className="max-w-5xl mx-auto px-6 pb-14">
                 <p
-                    className="text-xs uppercase tracking-wide text-synergy-blue/85 mb-4"
-                    style={{ fontFamily: "'IBM Plex Mono', monospace" }}
+                    className="text-xs uppercase tracking-wide text-synergy-blue/85 mb-4 font-mono font-semibold"
                 >
-                    {t("departments.title")}
+                    {departmentsTitle}
                 </p>
                 <div className="flex flex-wrap gap-2">
                     {departments.map((dept) => (
                         <span
                             key={dept}
-                            className="px-4 py-2 rounded-full bg-white border border-[#E1E8E3] text-sm text-[#3A483F]"
+                            className="px-4 py-2 rounded-full bg-white border border-[#E1E8E3] text-sm text-[#3A483F] font-medium"
                         >
                             {dept}
                         </span>
@@ -155,27 +220,8 @@ const CareersPage = async (props: {
                 </div>
             </section>
 
-            <PulseDivider />
-
-            {/* Application form */}
-            <section id="apply" className="max-w-3xl mx-auto px-6 py-16 scroll-mt-10">
-                <h2
-                    className="text-2xl sm:text-3xl text-synergy-blue mb-2"
-                    style={{ fontFamily: "'Fraunces', serif", fontWeight: 600 }}
-                >
-                    {t("formSection.title")}
-                </h2>
-                <p className="text-synergy-blue/80 mb-8">
-                    {t("formSection.subtitle")}
-                </p>
-
-                <div className="rounded-2xl bg-white border border-[#E1E8E3] p-6 sm:p-8">
-                    <CareerForm />
-                </div>
-            </section>
-
             {/* Footer strip */}
-            <footer className="border-t border-[#e2e1e8] py-8">
+            <footer className="border-t border-[#e2e1e8] py-8 bg-white">
                 <div className="max-w-5xl mx-auto px-6 text-xs text-synergy-blue/85 flex flex-col sm:flex-row justify-between gap-2">
                     <span>{t("hospitalName")}</span>
                     <span>{t("footer.location")}</span>

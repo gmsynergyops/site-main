@@ -1,4 +1,4 @@
-import { FloatingBarWrapper } from '@/components/global/FloatingBarWrapper'
+import { FloatingBarWrapper } from '@features/website/components/FloatingBarWrapper'
 import { PropsWithChildren } from 'react'
 
 const SectionLayout = ({children}: PropsWithChildren) => {

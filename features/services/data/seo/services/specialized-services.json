@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Specialized Medical Services | Synergy Super Speciality",
+    "description": "Explore our specialized medical treatments and super-speciality departments at Synergy Hospital.",
+    "keywords": [
+      "Specialized Services",
+      "Super Speciality Care",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Specialized Medical Services | Synergy Super Speciality",
+      "description": "Explore our specialized medical treatments and super-speciality departments at Synergy Hospital.",
+      "url": "/services/specialized-services",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/all.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Specialized Medical Services | Synergy Super Speciality"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/specialized-services"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Specialized Medical Services | Synergy Super Speciality",
+      "description": "Explore our specialized medical treatments and super-speciality departments at Synergy Hospital.",
+      "images": [
+        "/images/services/all.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल",
+    "description": "क्रिटिकल केयर, आधुनिक आईसीयू, मॉड्यूलर ऑपरेशन थिएटर और एडवांस्ड ऑनको-केयर।",
+    "keywords": [
+      "विशिष्ट सेवाएं",
+      "आईसीयू",
+      "ऑपरेशन थिएटर",
+      "क्रिटिकल केयर",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल",
+      "description": "क्रिटिकल केयर, आधुनिक आईसीयू, मॉड्यूलर ऑपरेशन थिएटर और एडवांस्ड ऑनको-केयर।",
+      "url": "/hi/services/specialized-services",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/all.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/specialized-services"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल",
+      "description": "क्रिटिकल केयर, आधुनिक आईसीयू, मॉड्यूलर ऑपरेशन थिएटर और एडवांस्ड ऑनको-केयर।",
+      "images": [
+        "/images/services/all.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

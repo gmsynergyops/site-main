@@ -1,78 +1,67 @@
-import { OurExcellence } from '@/components/the-synergy-story/OurExcellence';
-import { OurLeaders } from '@/components/the-synergy-story/OurLeaders';
-import { OurMission } from '@/components/the-synergy-story/OurMission';
-import { OurVision } from '@/components/the-synergy-story/OurVision';
-import { RestSections } from '@/components/the-synergy-story/RestSections';
-
-
-// app/the-synergy-story/page.tsx
-
-import { getTranslations } from 'next-intl/server';
-import { Metadata } from 'next';
+import { OurExcellence } from "@features/the-synergy-story/components/OurExcellence";
+import { OurLeaders } from "@features/the-synergy-story/components/OurLeaders";
+import { OurMission } from "@features/the-synergy-story/components/OurMission";
+import { OurVision } from "@features/the-synergy-story/components/OurVision";
+import { RestSections } from "@features/the-synergy-story/components/RestSections";
+import type { Metadata } from "next";
+import seoData from "@features/the-synergy-story/data/seo/the-synergy-story.json";
+import { getCmsPageData } from "@features/cms/lib/cms-db";
+import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
 
 export async function generateMetadata(props: {
-    params: Promise<{ locale: string }>;
+  params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-    const { locale } = await props.params;
-    const t = await getTranslations({ locale, namespace: 'TheSynergyStory.metadata' });
+  const { locale } = await props.params;
+  const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof seoData;
+  const data = seoData[currentLocale] || seoData.en;
 
-    return {
-        title: t('title'),
-        description: t('description'),
-        keywords: [
-            "Cancer hospital in Gorakhpur",
-            "Synergy Super Speciality Hospital",
-            "Oncology",
-            "Cancer treatment",
-            "Comprehensive care",
-            "Cancer surgery",
-            "chemotherapy",
-            "immunotherapy",
-        ],
-        authors: [{ name: "Synergy Super Speciality Hospital and Cancer Institute" }],
-        openGraph: {
-            title: t('title'),
-            description: t('description'),
-            url: `https://synergy-website-alpha.vercel.app/${locale}/the-synergy-story`,
-            siteName: "Synergy Super Speciality Hospital",
-            images: [
-                {
-                    url: "/og-image.jpg",
-                    width: 1200,
-                    height: 630,
-                    alt: "Synergy Super Speciality Hospital",
-                },
-            ],
-            locale: locale === "hi" ? "hi_IN" : "en_US",
-            type: "website",
-        },
-        robots: {
-            index: true,
-            follow: true,
-            googleBot: {
-                index: true,
-                follow: true,
-            },
-        },
-        alternates: {
-            canonical: `https://synergy-website-alpha.vercel.app/${locale}/the-synergy-story`,
-        },
-    };
+  // Fetch site URL from env (.env NEXT_PUBLIC_SITE_URL) with production fallback
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+
+  // Resolve dynamic canonical URL based on locale and siteUrl
+  const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/the-synergy-story" : "/the-synergy-story");
+  const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
+
+  return {
+    ...data,
+    alternates: {
+      ...data.alternates,
+      canonical: canonicalUrl,
+      languages: {
+        en: `${siteUrl}/the-synergy-story`,
+        hi: `${siteUrl}/hi/the-synergy-story`,
+      },
+    },
+    openGraph: {
+      ...data.openGraph,
+      url: canonicalUrl,
+      images: data.openGraph?.images?.map((img: any) => ({
+        ...img,
+        url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
+      })),
+    },
+  } as unknown as Metadata;
 }
 
+const TheSynergyStory = async (props: {
+  params: Promise<{ locale: string }>;
+}) => {
+  const { locale } = await props.params;
+  const storyData = await getCmsPageData("the-synergy-story", locale);
 
-const TheSynergyStory = () => {
-    return (
-        <main id='Overview' className='-mt-5 bg-mauve-100'>
-            <div className="max-w-7xl relative left-1/2 -translate-x-1/2 flex flex-col items-center justify-center">
-            <OurMission/>
-            <OurVision/>
-            <OurExcellence/>
-            <OurLeaders/>
-            <RestSections/>
-            </div>
-        </main>
-    )
-}
+  return (
+    <CmsDataProvider initialData={{ "the-synergy-story": storyData }}>
+      <main id="Overview" className="-mt-5 bg-mauve-100">
+        <div className="max-w-7xl relative left-1/2 -translate-x-1/2 flex flex-col items-center justify-center">
+          <OurMission />
+          <OurVision />
+          <OurExcellence />
+          <OurLeaders />
+          <RestSections />
+        </div>
+      </main>
+    </CmsDataProvider>
+  );
+};
 
-export default TheSynergyStory
+export default TheSynergyStory;

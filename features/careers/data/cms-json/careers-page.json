@@ -1,0 +1,96 @@
+{
+  "en": {
+    "hero": {
+      "tag": "Careers",
+      "title": "Build a career that shows up in someone's recovery.",
+      "subtitle": "Synergy Superspeciality Hospital & Cancer Institute is hiring across clinical and non-clinical roles at both our Gorakhpur centres. Tell us a little about yourself and we'll take it from there.",
+      "applyNow": "Apply now ↓"
+    },
+    "values": {
+      "title": "Why work here",
+      "items": [
+        {
+          "title": "Purpose-driven work",
+          "description": "Every role here — clinical or not — shows up in a patient's outcome."
+        },
+        {
+          "title": "Room to grow",
+          "description": "Structured training, certifications, and internal mobility across departments."
+        },
+        {
+          "title": "Modern facilities",
+          "description": "Two well-equipped centres, current protocols, and a team that keeps learning."
+        },
+        {
+          "title": "A team that looks out for you",
+          "description": "Fair scheduling, respectful leadership, and colleagues who cover for each other."
+        }
+      ]
+    },
+    "departments": {
+      "title": "We're hiring across",
+      "list": [
+        "Operations",
+        "Reception",
+        "Nursing",
+        "Maintenance",
+        "Marketing",
+        "I.T.",
+        "TPA",
+        "TeleCaller",
+        "Other"
+      ]
+    },
+    "formSection": {
+      "title": "Apply now",
+      "subtitle": "Fill in your details and attach your resume — it takes about two minutes."
+    }
+  },
+  "hi": {
+    "hero": {
+      "tag": "करियर",
+      "title": "एक ऐसा करियर बनाएं जो किसी के स्वास्थ्य लाभ में काम आए।",
+      "subtitle": "सिनर्जी सुपर स्पेशियलिटी अस्पताल एवं कैंसर संस्थान गोरखपुर स्थित अपने दोनों केंद्रों पर क्लिनिकल और गैर-क्लिनिकल पदों के लिए नियुक्तियां कर रहा है। अपने बारे में हमें बताएं और आगे की प्रक्रिया हम संभालेंगे।",
+      "applyNow": "अभी आवेदन करें ↓"
+    },
+    "values": {
+      "title": "हमारे साथ काम क्यों करें",
+      "items": [
+        {
+          "title": "उद्देश्यपूर्ण कार्य",
+          "description": "यहाँ हर भूमिका — चाहे क्लिनिकल हो या गैर-क्लिनिकल — मरीज के स्वास्थ्य सुधार में महत्वपूर्ण योगदान देती है।"
+        },
+        {
+          "title": "आगे बढ़ने के अवसर",
+          "description": "संरचित प्रशिक्षण, प्रमाणन और विभागों के बीच आंतरिक पदोन्नति के अवसर।"
+        },
+        {
+          "title": "आधुनिक सुविधाएं",
+          "description": "दो सुसज्जित केंद्र, नवीनतम प्रोटोकॉल और निरंतर सीखने वाली एक समर्पित टीम।"
+        },
+        {
+          "title": "सहयोगी टीम",
+          "description": "उचित कार्य-समय, सम्मानजनक नेतृत्व और एक-दूसरे का सहयोग करने वाले सहयोगी।"
+        }
+      ]
+    },
+    "departments": {
+      "title": "हम इन विभागों में नियुक्तियां कर रहे हैं",
+      "list": [
+        "ऑपरेशंस",
+        "रिसेप्शन",
+        "नर्सिंग",
+        "मेंटेनेंस",
+        "मार्केटिंग",
+        "आई.टी.",
+        "टीपीए",
+        "टेली-कॉलर",
+        "अन्य"
+      ]
+    },
+    "formSection": {
+      "title": "अभी आवेदन करें",
+      "subtitle": "अपना विवरण भरें और अपना बायोडाटा (रिज्यूमे) संलग्न करें — इसमें केवल दो मिनट लगते हैं।"
+    }
+  }
+}

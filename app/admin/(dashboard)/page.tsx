@@ -1,14 +1,14 @@
-import { connectDB } from "@/lib/mongodb";
-import { getSession } from "@/lib/auth";
-import { canAccessModule } from "@/lib/rbac";
-import { Appointment } from "@/models/Appointment";
-import { CallbackRequest } from "@/models/CallbackRequest";
-import { CareerSubmission } from "@/models/CareerSubmission";
-import { MediaAsset } from "@/models/MediaAsset";
-import { SEOMetadata } from "@/models/SEOMetadata";
-import { Leader } from "@/models/Leader";
-import { Testimonial } from "@/models/Testimonial";
-import { User } from "@/models/User";
+import { connectDB } from "@shared/lib/mongodb";
+import { getSession } from "@features/users/lib/auth";
+import { canAccessModule } from "@features/users/lib/rbac";
+import { Appointment } from "@features/appointments/models/Appointment";
+import { CallbackRequest } from "@features/callbacks/models/CallbackRequest";
+import { CareerSubmission } from "@features/careers/models/CareerSubmission";
+import { MediaAsset } from "@features/media/models/MediaAsset";
+import { SEOMetadata } from "@features/seo/models/SEOMetadata";
+import { Leader } from "@features/leadership/models/Leader";
+import { Testimonial } from "@features/testimonials/models/Testimonial";
+import { User } from "@features/users/models/User";
 import {
   CalendarCheck,
   PhoneCall,
@@ -35,7 +35,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { DashboardCharts } from "@/components/admin/dashboard-charts";
+import { DashboardCharts } from "@shared/components/admin/dashboard-charts";
 import {
   Table,
   TableBody,

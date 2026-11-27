@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
-import { withAuth } from "@/lib/api-guard";
-import { CareerSubmission } from "@/models/CareerSubmission";
-import { PERMISSIONS } from "@/lib/rbac";
+import { withAuth } from "@features/users/lib/api-guard";
+import { CareerSubmission } from "@features/careers/models/CareerSubmission";
+import { PERMISSIONS } from "@features/users/lib/rbac";
 
 // PATCH /api/admin/careers/[id]
 export const PATCH = withAuth(
@@ -12,7 +12,7 @@ export const PATCH = withAuth(
     const updated = await CareerSubmission.findByIdAndUpdate(
       id,
       { $set: body },
-      { new: true }
+      { returnDocument: "after" }
     );
 
     if (!updated) {

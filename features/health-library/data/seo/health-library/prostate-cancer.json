@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Prostate Cancer Overview | Synergy Hospital",
+    "description": "Comprehensive information on prostate cancer including early signs, screening, and therapies.",
+    "keywords": [
+      "Prostate Cancer",
+      "Men's Health",
+      "Cancer Screening"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Prostate Cancer Overview | Synergy Hospital",
+      "description": "Comprehensive information on prostate cancer including early signs, screening, and therapies.",
+      "url": "/health-library/prostate-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/prostate-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Prostate Cancer Overview | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/prostate-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Prostate Cancer Overview | Synergy Hospital",
+      "description": "Comprehensive information on prostate cancer including early signs, screening, and therapies.",
+      "images": [
+        "/health-library/banner/prostate-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "प्रोस्टेट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "प्रोस्टेट कैंसर पुरुषों में सबसे आम प्रकार के कैंसर में से एक है। इसके कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+    "keywords": [
+      "प्रोस्टेट कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "प्रोस्टेट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "प्रोस्टेट कैंसर पुरुषों में सबसे आम प्रकार के कैंसर में से एक है। इसके कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "url": "/hi/health-library/prostate-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/prostate-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "प्रोस्टेट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/prostate-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "प्रोस्टेट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "प्रोस्टेट कैंसर पुरुषों में सबसे आम प्रकार के कैंसर में से एक है। इसके कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "images": [
+        "/health-library/banner/prostate-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

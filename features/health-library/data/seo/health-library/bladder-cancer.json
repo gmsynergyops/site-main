@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Bladder Cancer Diagnosis & Treatment Options | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bladder cancer.",
+    "keywords": [
+      "Bladder Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Bladder Cancer Diagnosis & Treatment Options | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bladder cancer.",
+      "url": "/health-library/bladder-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/bladder-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Bladder Cancer Diagnosis & Treatment Options | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/bladder-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Bladder Cancer Diagnosis & Treatment Options | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bladder cancer.",
+      "images": [
+        "/health-library/banner/bladder-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "ब्लैडर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "ब्लैडर कैंसर के कारण, लक्षण, निदान और उपचार के विकल्पों का अन्वेषण करें।",
+    "keywords": [
+      "ब्लैडर कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "ब्लैडर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "ब्लैडर कैंसर के कारण, लक्षण, निदान और उपचार के विकल्पों का अन्वेषण करें।",
+      "url": "/hi/health-library/bladder-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/bladder-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "ब्लैडर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/bladder-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "ब्लैडर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "ब्लैडर कैंसर के कारण, लक्षण, निदान और उपचार के विकल्पों का अन्वेषण करें।",
+      "images": [
+        "/health-library/banner/bladder-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

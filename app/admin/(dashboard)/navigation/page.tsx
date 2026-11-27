@@ -9,8 +9,8 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { toast } from "sonner";
-import { useUnsavedChanges } from "@/hooks/use-unsaved-changes";
-import { ConfirmDialog } from "@/components/admin/confirm-dialog";
+import { useUnsavedChanges } from "@shared/hooks/use-unsaved-changes";
+import { ConfirmDialog } from "@shared/components/admin/confirm-dialog";
 import {
   Accordion,
   AccordionItem,

@@ -1,0 +1,114 @@
+{
+  "en": {
+    "title": "Contact Us | Synergy Super Speciality Hospital & Cancer Institute",
+    "description": "Get in touch with Synergy Hospital Gorakhpur for appointments, 24x7 emergency care, outstation patient support, directions, or inquiries.",
+    "keywords": [
+      "Contact Synergy Hospital",
+      "Synergy Hospital phone number",
+      "Synergy Hospital Gorakhpur address",
+      "emergency hospital Gorakhpur",
+      "book appointment Synergy",
+      "Synergy Cancer Care contact"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Contact Us | Synergy Super Speciality Hospital & Cancer Institute",
+      "description": "Reach out to Synergy Hospital Gorakhpur for appointments, emergency care, or visit our main hospital and radiation center.",
+      "url": "/contact",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Contact Synergy Super Speciality Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/contact"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Contact Us | Synergy Super Speciality Hospital & Cancer Institute",
+      "description": "Reach out to Synergy Hospital Gorakhpur for appointments, emergency care, or visit our main hospital and radiation center.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "संपर्क करें | सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+    "description": "अपॉइंटमेंट, 24x7 आपातकालीन देखभाल, आउटस्टेशन सहायता, दिशा-निर्देशों या पूछताछ के लिए सिनर्जी अस्पताल गोरखपुर से संपर्क करें।",
+    "keywords": [
+      "सिनर्जी अस्पताल संपर्क",
+      "सिनर्जी अस्पताल फ़ोन नंबर",
+      "सिनर्जी अस्पताल गोरखपुर पता",
+      "आपातकालीन अस्पताल गोरखपुर",
+      "अपॉइंटमेंट बुक करें सिनर्जी",
+      "सिनर्जी कैंसर केयर संपर्क"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "संपर्क करें | सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+      "description": "अपॉइंटमेंट, आपातकालीन देखभाल या हमारे मुख्य अस्पताल और रेडिएशन केंद्र पर आने के लिए सिनर्जी अस्पताल से संपर्क करें।",
+      "url": "/hi/contact",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल संपर्क"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/contact"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "संपर्क करें | सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+      "description": "अपॉइंटमेंट, आपातकालीन देखभाल या हमारे मुख्य अस्पताल और रेडिएशन केंद्र पर आने के लिए सिनर्जी अस्पताल से संपर्क करें।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

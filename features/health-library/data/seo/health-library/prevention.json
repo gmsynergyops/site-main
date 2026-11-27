@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Cancer Prevention Tips & Healthy Living | Synergy Health Library",
+    "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital.",
+    "keywords": [
+      "Cancer Prevention",
+      "Healthy Lifestyle",
+      "Preventive Care",
+      "Early Detection",
+      "Synergy Hospital Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Prevention Tips & Healthy Living | Synergy Health Library",
+      "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital.",
+      "url": "/health-library/prevention",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Prevention Tips & Healthy Living | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/prevention"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Prevention Tips & Healthy Living | Synergy Health Library",
+      "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी",
+    "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन।",
+    "keywords": [
+      "कैंसर रोकथाम",
+      "स्वस्थ जीवनशैली",
+      "निवारक देखभाल",
+      "शुरुआती जांच",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन।",
+      "url": "/hi/health-library/prevention",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/prevention"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

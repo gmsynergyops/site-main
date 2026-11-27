@@ -56,7 +56,7 @@ import {
   DialogFooter,
 } from "@/components/ui/dialog";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { ImageKitUploader } from "@/components/admin/ImageKitUploader";
+import { ImageKitUploader } from "@features/media/components/admin/ImageKitUploader";
 import { toast } from "sonner";
 
 export interface LeaderItem {

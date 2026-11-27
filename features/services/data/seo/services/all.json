@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Comprehensive Medical Services | Synergy Hospital",
+    "description": "Explore our wide range of medical services, from cancer care to general health and wellness.",
+    "keywords": [
+      "Medical Services",
+      "Healthcare",
+      "Cancer Treatment",
+      "General Health",
+      "Wellness"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Comprehensive Medical Services | Synergy Hospital",
+      "description": "Explore our wide range of medical services, from cancer care to general health and wellness.",
+      "url": "/services/all",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/all.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Comprehensive Medical Services | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/all"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Comprehensive Medical Services | Synergy Hospital",
+      "description": "Explore our wide range of medical services, from cancer care to general health and wellness.",
+      "images": [
+        "/images/services/all.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल में ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी सहित व्यापक चिकित्सा सेवाएं।",
+    "keywords": [
+      "चिकित्सा सेवाएं",
+      "सुपर स्पेशलिटी अस्पताल",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "सर्वोत्तम उपचार"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल में ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी सहित व्यापक चिकित्सा सेवाएं।",
+      "url": "/hi/services/all",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/all.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/all"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल में ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी सहित व्यापक चिकित्सा सेवाएं।",
+      "images": [
+        "/images/services/all.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

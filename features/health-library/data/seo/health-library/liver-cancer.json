@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Liver Cancer Symptoms & Multidisciplinary Care | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for liver cancer.",
+    "keywords": [
+      "Liver Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Liver Cancer Symptoms & Multidisciplinary Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for liver cancer.",
+      "url": "/health-library/liver-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/liver-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Liver Cancer Symptoms & Multidisciplinary Care | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/liver-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Liver Cancer Symptoms & Multidisciplinary Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for liver cancer.",
+      "images": [
+        "/health-library/banner/liver-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "लीवर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "लीवर कैंसर के कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+    "keywords": [
+      "लीवर कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "लीवर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "लीवर कैंसर के कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "url": "/hi/health-library/liver-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/liver-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "लीवर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/liver-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "लीवर कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "लीवर कैंसर के कारणों, लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "images": [
+        "/health-library/banner/liver-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

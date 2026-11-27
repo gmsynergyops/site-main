@@ -1,0 +1,1635 @@
+[
+  {
+    "_id": "6adb45988a576d4c03eefa4a",
+    "slug": "dr-anjali-jain",
+    "nameEn": "Dr. Anjali Jain",
+    "nameHi": "डॉ. अंजलि जैन",
+    "departmentSlug": "gynecology-obstetrics",
+    "departmentEn": "Gynecology & Obstetrics",
+    "departmentHi": "स्त्री रोग एवं प्रसूति विज्ञान",
+    "qualificationEn": "MBBS, DGO, DNB, FMAS, FARIS, Fellowship in Advanced Robotic and Innovative Surgery Royal College of Surgeons of Edinburgh, Fellowship in Gynae Oncology (ESGO Certified Gynae Oncologist), C.O.: Massachusetts General Hospital, Boston, U.S., C.O.: Gemelli Hospital, Rome, Italy",
+    "qualificationHi": "एमबीबीएस, डीजीओ, डीएनबी, एफएमएएस, एफएआरआईएस, फेलोशिप इन एडवांस्ड रोबोटिक एंड इनोवेटिव सर्जरी रॉयल कॉलेज ऑफ सर्जन्स ऑफ एडिनबर्ग, फेलोशिप इन गाइने ऑन्कोलॉजी (ईएसजीओ प्रमाणित गाइने ऑन्कोलॉजिस्ट), सी.ओ.: मैसाचुसेट्स जनरल अस्पताल, बोस्टन, यूएस, सी.ओ.: जेमेली अस्पताल, रोम, इटली",
+    "experienceYears": "14+ years",
+    "image": "/doctors/dr-anjali-jain-1.jpeg",
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809c4"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809c5"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809c6"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809c7"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809c8"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809c9"
+      }
+    ],
+    "isSenior": true,
+    "order": 3,
+    "isActive": true,
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "updatedBy": "",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:31:36.402Z",
+    "updatedAt": "2026-10-26T08:42:57.919Z",
+    "status": "published"
+  },
+  {
+    "_id": "6adb45988a576d4c03eefa3d",
+    "slug": "dr-alok-tiwari",
+    "nameEn": "Dr. Alok Tiwari",
+    "nameHi": "डॉ. आलोक तिवारी",
+    "departmentSlug": "surgical-oncology",
+    "departmentEn": "Surgical Oncology",
+    "departmentHi": "सर्जिकल ऑन्कोलॉजी",
+    "qualificationEn": "Chief Surgical Oncologist, MBBS (Gold Medalist), MS (Gen Surgery) KGMU Lucknow, DNB, Dip MAS, daVinciXi Certified Robotic Onco Surgeon, Surgical Oncology, ESSO (Breast Oncoplasty), FMAS, FALS (Colorectal)",
+    "qualificationHi": "चीफ सर्जिकल ऑन्कोलॉजिस्ट, एमबीबीएस (स्वर्ण पदक विजेता), एमएस (जनरल सर्जरी) केजीएमयू लखनऊ, डीएनबी, डिप एमएएस, दाविंची एक्सआई प्रमाणित रोबोटिक ऑन्को सर्जन, सर्जिकल ऑन्कोलॉजी, ईएसएसओ (ब्रेस्ट ऑन्कोप्लास्टी), एफएमएएस, एफएएलएस (कोलोरेक्टल)",
+    "experienceYears": "14+ years",
+    "image": "/doctors/dr-alok-tiwari.webp",
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809ae"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809af"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809b0"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809b1"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809b2"
+      }
+    ],
+    "isSenior": true,
+    "order": 1,
+    "isActive": true,
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "updatedBy": "",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:31:36.400Z",
+    "updatedAt": "2026-10-26T08:42:57.209Z",
+    "status": "published"
+  },
+  {
+    "_id": "6adb45988a576d4c03eefa43",
+    "slug": "dr-saurabh-mishra",
+    "nameEn": "Dr. Saurabh Mishra",
+    "nameHi": "डॉ. सौरभ मिश्रा",
+    "departmentSlug": "medical-oncology",
+    "departmentEn": "Medical Oncology",
+    "departmentHi": "मेडिकल ऑन्कोलॉजी",
+    "qualificationEn": "Medical Oncologist & Haemat Oncologist, Director Synergy Super Speciality Hospital & Cancer Institute, MBBS (KGMU), MD (Internal Medicine), ECMO, DNB",
+    "qualificationHi": "मेडिकल ऑन्कोलॉजिस्ट एवं हेमेटो ऑन्कोलॉजिस्ट, निदेशक सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान, एमबीबीएस (केजीएमयू), एमडी (इंटरनल मेडिसिन), ईसीएमओ, डीएनबी",
+    "experienceYears": "14+ years",
+    "image": "/doctors/dr-saurabh-mishra.webp",
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809b8"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809b9"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809ba"
+      }
+    ],
+    "isSenior": true,
+    "order": 2,
+    "isActive": true,
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "updatedBy": "Ashutosh Sharan",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:31:36.402Z",
+    "updatedAt": "2026-10-26T10:49:32.027Z",
+    "status": "published"
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e2",
+    "slug": "dr-vishrut-bharti",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809d0"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809d1"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809d2"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809d3"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809d4"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12912b779f9f88c809d5"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:57.967Z",
+    "departmentEn": "Urology",
+    "departmentHi": "यूरोलॉजी",
+    "departmentSlug": "urology",
+    "experienceYears": "12 years",
+    "image": "/doctors/dr-vishrut-bharti.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Vishrut Bharti",
+    "nameHi": "डॉ. विश्रुत भारती",
+    "opdRoom": "",
+    "order": 4,
+    "qualificationEn": "M.B.B.S, M.S (General Surgery), MCH (Urologist) Gold Medalist",
+    "qualificationHi": "एम.बी.बी.एस, एम.एस (जनरल सर्जरी), एमसीएच (यूरोलॉजिस्ट) स्वर्ण पदक विजेता",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:57.967Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e3",
+    "slug": "dr-md-tarique-anwer",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809dc"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809dd"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809de"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809df"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809e0"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809e1"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.084Z",
+    "departmentEn": "Head & Neck Surgical Oncology",
+    "departmentHi": "हेड एवं नेक सर्जिकल ऑन्कोलॉजी",
+    "departmentSlug": "head-neck-surgical-oncology",
+    "experienceYears": "6+ years",
+    "image": "/doctors/dr-tarik-anwar.png",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Md. Tarique Anwer",
+    "nameHi": "डॉ. मो. तारिक अनवर",
+    "opdRoom": "",
+    "order": 5,
+    "qualificationEn": "BDS, MDS Maxillofacial Surgeon, Ex. Senior Lecturer S.B.B. Dental College, Ghaziabad, Fellowship in Head & Neck Surgical Oncology, AOMSI Faculty (Fellow Mentor), Consultant in Head & Neck Oncology in Synergy Super Speciality Hospital & Cancer Institute",
+    "qualificationHi": "बीडीएस, एमडीएस मैक्सिलोफेशियल सर्जन, पूर्व सीनियर लेक्चरर एस.बी.बी. डेंटल कॉलेज, गाजियाबाद, फेलोशिप इन हेड एंड नेक सर्जिकल ऑन्कोलॉजी, एओएमएसआई फैकल्टी (फेलो मेंटर), कंसल्टेंट हेड एंड नेक ऑन्कोलॉजी सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.084Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e4",
+    "slug": "dr-vishal-mishra",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809e8"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809e9"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809ea"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809eb"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809ec"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809ed"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.166Z",
+    "departmentEn": "Head & Neck Surgical Oncology",
+    "departmentHi": "हेड एवं नेक सर्जिकल ऑन्कोलॉजी",
+    "departmentSlug": "head-neck-surgical-oncology",
+    "experienceYears": "2+ years",
+    "image": "/doctors/dr-vishal-mishra.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Vishal Mishra",
+    "nameHi": "डॉ. विशाल मिश्रा",
+    "opdRoom": "",
+    "order": 6,
+    "qualificationEn": "MDS, Ex Registrar in HCG Cancer Centre, Ahmedabad, Ex Fellow Rohilkhand Cancer Institute, Bareilly, Associate Consultant in Head & Neck Oncology in Synergy Super Speciality Hospital & Cancer Institute",
+    "qualificationHi": "एमडीएस, पूर्व रजिस्ट्रार एचसीजी कैंसर सेंटर, अहमदाबाद, पूर्व फेलो रोहिलखंड कैंसर संस्थान, बरेली, एसोसिएट कंसल्टेंट हेड एंड नेक ऑन्कोलॉजी सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.166Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e5",
+    "slug": "dr-anil-srivastava",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809f4"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809f5"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809f6"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809f7"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809f8"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c809f9"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.329Z",
+    "departmentEn": "Orthopedics",
+    "departmentHi": "ऑर्थोपेडिक्स",
+    "departmentSlug": "orthopedics",
+    "experienceYears": "10 years",
+    "image": "/doctors/dr-anil-srivastava.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Anil Srivastava",
+    "nameHi": "डॉ. अनिल श्रीवास्तव",
+    "opdRoom": "",
+    "order": 7,
+    "qualificationEn": "M.B.B.S, MS Ortho",
+    "qualificationHi": "एम.बी.बी.एस, एमएस ऑर्थो",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.329Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e6",
+    "slug": "dr-anurag-singh",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a00"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a01"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a02"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a03"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a04"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a05"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.414Z",
+    "departmentEn": "Neurology",
+    "departmentHi": "न्यूरोलॉजी",
+    "departmentSlug": "neurology",
+    "experienceYears": "10 years",
+    "image": "/doctors/dr-anurag-singh.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Anurag Singh",
+    "nameHi": "डॉ. अनुराग सिंह",
+    "opdRoom": "",
+    "order": 8,
+    "qualificationEn": "M.B.B.S, MD (Medicine), DM (Neurology)",
+    "qualificationHi": "एम.बी.बी.एस, एमडी (मेडिसिन), डीएम (न्यूरोलॉजी)",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.414Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e7",
+    "slug": "dr-rohit-kumar-singh",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a0c"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a0d"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a0e"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a0f"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a10"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a11"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.466Z",
+    "departmentEn": "Urology",
+    "departmentHi": "यूरोलॉजी",
+    "departmentSlug": "urology",
+    "experienceYears": "12 years",
+    "image": "/doctors/dr-rohit-kumar-singh.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Rohit Kumar Singh",
+    "nameHi": "डॉ. रोहित कुमार सिंह",
+    "opdRoom": "",
+    "order": 9,
+    "qualificationEn": "M.B.B.S, M.S, MCh Urology, daVinci Certified Robotic Uro Surgeon",
+    "qualificationHi": "एम.बी.बी.एस, एम.एस, एमसीएच यूरोलॉजी, दाविंची प्रमाणित रोबोटिक यूरो सर्जन",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.466Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42e9",
+    "slug": "dr-amritansh-pandey",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a18"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a19"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a1a"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a1b"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a1c"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a1d"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.578Z",
+    "departmentEn": "Onco-Anaesthesiologist",
+    "departmentHi": "ऑन्को-एनेस्थीसियोलॉजिस्ट",
+    "departmentSlug": "onco-anaesthesiologist",
+    "experienceYears": "10+ years",
+    "image": "/doctors/dr-amritansh-pandey-1.jpeg",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Amritansh Pandey",
+    "nameHi": "डॉ. अमृतांश पाण्डेय",
+    "opdRoom": "",
+    "order": 10,
+    "qualificationEn": "M.B.B.S, MD - Anaesthesia & Critical Care",
+    "qualificationHi": "एम.बी.बी.एस, एमडी - एनेस्थीसिया एवं क्रिटिकल केयर",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.578Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42ea",
+    "slug": "dr-vijay-pandey",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a24"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a25"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a26"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a27"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a28"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a29"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.659Z",
+    "departmentEn": "General Medicine",
+    "departmentHi": "जनरल मेडिसिन",
+    "departmentSlug": "general-medicine",
+    "experienceYears": "30 years",
+    "image": "/doctors/dr-vijay-pandey.png",
+    "isActive": true,
+    "isSenior": true,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Vijay Pandey",
+    "nameHi": "डॉ. विजय पाण्डेय",
+    "opdRoom": "",
+    "order": 11,
+    "qualificationEn": "MBBS, MD (General Medicine)",
+    "qualificationHi": "एमबीबीएस, एमडी (जनरल मेडिसिन)",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.659Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42ec",
+    "slug": "dr-sahana-punneshetty",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a30"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a31"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a32"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a33"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a34"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a35"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.742Z",
+    "departmentEn": "Gynae Oncology",
+    "departmentHi": "गाइनी ऑन्कोलॉजी",
+    "departmentSlug": "gynae-oncology",
+    "experienceYears": "15 years",
+    "image": "/doctors/dr-sahana-punneshetty.webp",
+    "isActive": true,
+    "isSenior": true,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Sahana Punneshetty",
+    "nameHi": "डॉ. सहाना पुन्नेशेट्टी",
+    "opdRoom": "",
+    "order": 12,
+    "qualificationEn": "MBBS, MS (OBG), MCh Gynecology Oncology",
+    "qualificationHi": "एमबीबीएस, एमएस (ओबीजी), एमसीएच गाइनेकोलॉजी ऑन्कोलॉजी",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.742Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12919b06666e67ea42ed",
+    "slug": "dr-d-p-singh",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a3c"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a3d"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a3e"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a3f"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a40"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a41"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.790Z",
+    "departmentEn": "General Surgery",
+    "departmentHi": "जनरल सर्जरी",
+    "departmentSlug": "general-surgery",
+    "experienceYears": "16 years",
+    "image": "/doctors/dr-dp-singh.webp",
+    "isActive": true,
+    "isSenior": true,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. D.P. Singh",
+    "nameHi": "डॉ. डी.पी. सिंह",
+    "opdRoom": "",
+    "order": 13,
+    "qualificationEn": "M.B.B.S, MS (Surgery), GI Surgery",
+    "qualificationHi": "एम.बी.बी.एस, एमएस (सर्जरी), जीआई सर्जरी",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.790Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42ee",
+    "slug": "dr-anindya-biswas",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a48"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a49"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a4a"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a4b"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a4c"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12922b779f9f88c80a4d"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:58.988Z",
+    "departmentEn": "Nephrology",
+    "departmentHi": "नेफ्रोलॉजी",
+    "departmentSlug": "nephrology",
+    "experienceYears": "15+ years",
+    "image": "/doctors/dr-anindya-biswas.webp",
+    "isActive": true,
+    "isSenior": true,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Anindya Biswas",
+    "nameHi": "डॉ. अनिंद्य बिस्वास",
+    "opdRoom": "",
+    "order": 14,
+    "qualificationEn": "MBBS, DNB (Nephrology), Department of Nephrology",
+    "qualificationHi": "एमबीबीएस, डीएनबी (नेफ्रोलॉजी), नेफ्रोलॉजी विभाग",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:58.988Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42ef",
+    "slug": "dr-vineeta-singh",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a54"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a55"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a56"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a57"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a58"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a59"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.184Z",
+    "departmentEn": "Medical Oncology & Hematology-Oncology",
+    "departmentHi": "मेडिकल ऑन्कोलॉजी एवं हेमेटोलॉजी-ऑन्कोलॉजी",
+    "departmentSlug": "medical-oncology-hematology-oncology",
+    "experienceYears": "5+ years",
+    "image": "/doctors/dr-vineeta-singh.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Vineeta Singh",
+    "nameHi": "डॉ. विनीता सिंह",
+    "opdRoom": "",
+    "order": 15,
+    "qualificationEn": "MBBS, MD (Pediatrics), Fellowship Pediatric Hematology & Oncology, IMS BHU, TMC BBCI, Guwahati",
+    "qualificationHi": "एमबीबीएस, एमडी (बाल रोग), फेलोशिप पीडियाट्रिक हेमेटोलॉजी एवं ऑन्कोलॉजी, आईएमएस बीएचयू, टीएमसी बीबीसीआई, गुवाहाटी",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.184Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42f0",
+    "slug": "dr-shashank-srivastava",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a60"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a61"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a62"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a63"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a64"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a65"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.240Z",
+    "departmentEn": "Orthopedics",
+    "departmentHi": "ऑर्थोपेडिक्स",
+    "departmentSlug": "orthopedics",
+    "experienceYears": "10+ years",
+    "image": "/doctors/dr-shashank-srivastava.jpg",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Shashank Srivastava",
+    "nameHi": "डॉ. शशांक श्रीवास्तव",
+    "opdRoom": "",
+    "order": 16,
+    "qualificationEn": "MBBS, MS Ortho (JIPMER), Trauma, Joint Replacement, Arthroscopy and Orthoonco Surgeon",
+    "qualificationHi": "एमबीबीएस, एमएस ऑर्थो (जिपमर), ट्रॉमा, जॉइंट रिप्लेसमेंट, आर्थ्रोस्कोपी एवं ऑर्थो-ऑन्को सर्जन",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.240Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42f1",
+    "slug": "dr-arpit-tripathi",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a6c"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a6d"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a6e"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a6f"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a70"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a71"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.291Z",
+    "departmentEn": "Head & Neck Surgical Oncology",
+    "departmentHi": "हेड एवं नेक सर्जिकल ऑन्कोलॉजी",
+    "departmentSlug": "head-neck-surgical-oncology",
+    "experienceYears": "2.5+ years",
+    "image": "/doctors/dr-arpit-tripathi.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Arpit Tripathi",
+    "nameHi": "डॉ. अर्पित त्रिपाठी",
+    "opdRoom": "",
+    "order": 17,
+    "qualificationEn": "BDS, MDS, Fellowship in Head & Neck Oncology, Attending Consultant in Head & Neck Oncology",
+    "qualificationHi": "बीडीएस, एमडीएस, फेलोशिप इन हेड एंड नेक ऑन्कोलॉजी, अटेंडिंग कंसल्टेंट हेड एंड नेक ऑन्कोलॉजी",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.291Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42f2",
+    "slug": "dr-devshree-sathee",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a78"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a79"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a7a"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a7b"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a7c"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a7d"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.407Z",
+    "departmentEn": "Emergency & Critical Care",
+    "departmentHi": "इमरजेंसी एवं क्रिटिकल केयर",
+    "departmentSlug": "emergency-critical-care",
+    "experienceYears": "2.5+ years",
+    "image": "/doctors/dr-devshree-sathee.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Devshree Sathee",
+    "nameHi": "डॉ. देवश्री साथी",
+    "opdRoom": "",
+    "order": 18,
+    "qualificationEn": "MBBS, DNB Anaesthesiology, Critical Care Department",
+    "qualificationHi": "एमबीबीएस, डीएनबी एनेस्थीसियोलॉजी, क्रिटिकल केयर विभाग",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.407Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42f3",
+    "slug": "dr-varun-shukla",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a84"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a85"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a86"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a87"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a88"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a89"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.486Z",
+    "departmentEn": "Burn & Plastic Surgery",
+    "departmentHi": "बर्न एवं प्लास्टिक सर्जरी",
+    "departmentSlug": "burn-plastic-surgery",
+    "experienceYears": "3+ years",
+    "image": "/doctors/dr-varun-shukla.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Varun Shukla",
+    "nameHi": "डॉ. वरुण शुक्ला",
+    "opdRoom": "",
+    "order": 19,
+    "qualificationEn": "MBBS, MCh Plastic Surgeon, Department of Plastic Craniofacial & Microvascular & Reconstructive Surgery",
+    "qualificationHi": "एमबीबीएस, एमसीएच, प्लास्टिक सर्जन, प्लास्टिक क्रेनियोफेशियल, माइक्रोवास्कुलर एवं रिकंस्ट्रक्टिव सर्जरी विभाग",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.486Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42f4",
+    "slug": "dr-c-p-awasthi",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a90"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a91"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a92"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a93"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a94"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a95"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.647Z",
+    "departmentEn": "Radiation Oncology",
+    "departmentHi": "रेडिएशन ऑन्कोलॉजी",
+    "departmentSlug": "radiation-oncology",
+    "experienceYears": "10+ years",
+    "image": "/doctors/dr-c-p-awasthi.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. C.P. Awasthi",
+    "nameHi": "डॉ. सी.पी. अवस्थी",
+    "opdRoom": "",
+    "order": 20,
+    "qualificationEn": "MBBS, MD KGMU Lucknow, Ex. Sr. KGMU Lucknow, Ex. Sr. AIIMS Raipur, Ex. Ass. Prof. GMC Datia, Ex. Sr. Consultant HPPCH & RI Gorakhpur, Clinical & Radiation Oncologist",
+    "qualificationHi": "एमबीबीएस, एमडी केजीएमयू लखनऊ, पूर्व सीनियर केजीएमयू लखनऊ, पूर्व सीनियर एम्स रायपुर, पूर्व सहायक प्राध्यापक जीएमसी दतिया, पूर्व सीनियर कंसल्टेंट एचपीपीसीएच एवं आरआई गोरखपुर, क्लिनिकल एवं रेडिएशन ऑन्कोलॉजिस्ट",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.647Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12929b06666e67ea42f5",
+    "slug": "dr-ritesh-nayak",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a9c"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a9d"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a9e"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80a9f"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aa0"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aa1"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.825Z",
+    "departmentEn": "Diagnostic Imaging & Radiology",
+    "departmentHi": "डायग्नोस्टिक इमेजिंग एवं रेडियोलॉजी",
+    "departmentSlug": "diagnostic-imaging-radiology",
+    "experienceYears": "12+ years",
+    "image": "/doctors/fallback-male-doctor.png",
+    "isActive": true,
+    "isSenior": true,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Ritesh Nayak",
+    "nameHi": "डॉ. रितेश नायक",
+    "opdRoom": "",
+    "order": 21,
+    "qualificationEn": "M.B.B.S, MD Radiology, Neuroimaging Specialist",
+    "qualificationHi": "एम.बी.बी.एस, एमडी रेडियोलॉजी, न्यूरोइमेजिंग स्पेशलिस्ट",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.825Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12939b06666e67ea42f6",
+    "slug": "dr-saurabh-kumar-mishra",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aa8"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aa9"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aaa"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aab"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aac"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80aad"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.893Z",
+    "departmentEn": "Gastroenterology",
+    "departmentHi": "गैस्ट्रोएंटरोलॉजी",
+    "departmentSlug": "gastroenterology",
+    "experienceYears": "10+ years Clinical",
+    "image": "/doctors/fallback-male-doctor.png",
+    "isActive": true,
+    "isSenior": true,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Saurabh Kumar Mishra",
+    "nameHi": "डॉ. सौरभ कुमार मिश्रा",
+    "opdRoom": "",
+    "order": 22,
+    "qualificationEn": "M.B.B.S, MD, DM (Gastroenterology)",
+    "qualificationHi": "एम.बी.बी.एस, एमडी, डीएम (गैस्ट्रोएंटरोलॉजी)",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.893Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12939b06666e67ea42f7",
+    "slug": "dr-shubham-srivastava",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80ab4"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80ab5"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80ab6"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80ab7"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80ab8"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12932b779f9f88c80ab9"
+      }
+    ],
+    "createdAt": "2026-10-26T08:42:59.975Z",
+    "departmentEn": "Cardiology",
+    "departmentHi": "कार्डियोलॉजी",
+    "departmentSlug": "cardiology",
+    "experienceYears": "4+ years",
+    "image": "/doctors/dr-shubham-srivastava.webp",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Shubham Srivastava",
+    "nameHi": "डॉ. शुभम श्रीवास्तव",
+    "opdRoom": "",
+    "order": 23,
+    "qualificationEn": "MBBS (AIIMS), MD Medicine (KGMU), DM Cardiology (SGPGI)",
+    "qualificationHi": "एमबीबीएस (एम्स), एमडी मेडिसिन (केजीएमयू), डीएम कार्डियोलॉजी (एसजीपीजीआई)",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:42:59.975Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12939b06666e67ea42f8",
+    "slug": "dr-a-mishra",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ac0"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ac1"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ac2"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ac3"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ac4"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ac5"
+      }
+    ],
+    "createdAt": "2026-10-26T08:43:00.181Z",
+    "departmentEn": "Surgical Oncology",
+    "departmentHi": "सर्जिकल ऑन्कोलॉजी",
+    "departmentSlug": "surgical-oncology",
+    "experienceYears": "5+ years",
+    "image": "/doctors/fallback-male-doctor.png",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. A. Mishra",
+    "nameHi": "डॉ. ए. मिश्रा",
+    "opdRoom": "",
+    "order": 24,
+    "qualificationEn": "MBBS, MS, MCH, Surgical Oncologist",
+    "qualificationHi": "एमबीबीएस, एमएस, एमसीएच, सर्जिकल ऑन्कोलॉजिस्ट",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:43:00.181Z",
+    "updatedBy": ""
+  },
+  {
+    "_id": "6adf12939b06666e67ea42f9",
+    "slug": "dr-afreen-ali",
+    "__v": 0,
+    "availability": [
+      {
+        "day": "Mon",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80acc"
+      },
+      {
+        "day": "Tue",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80acd"
+      },
+      {
+        "day": "Wed",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ace"
+      },
+      {
+        "day": "Thu",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80acf"
+      },
+      {
+        "day": "Fri",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ad0"
+      },
+      {
+        "day": "Sat",
+        "timeEn": "10:00 AM - 5:00 PM",
+        "timeHi": "10:00 AM - 5:00 PM",
+        "_id": "6adf12942b779f9f88c80ad1"
+      }
+    ],
+    "createdAt": "2026-10-26T08:43:00.242Z",
+    "departmentEn": "Gastroenterology",
+    "departmentHi": "गैस्ट्रोएंटरोलॉजी",
+    "departmentSlug": "gastroenterology",
+    "experienceYears": "9+ years",
+    "image": "/doctors/dr-afreen-ali.png",
+    "isActive": true,
+    "isSenior": false,
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "nameEn": "Dr. Afreen Ali",
+    "nameHi": "डॉ. अफरीन अली",
+    "opdRoom": "",
+    "order": 25,
+    "qualificationEn": "FNB (Minimal Access Surgery & Oncosurgery), MS (General Surgery), MBBS, FIAGES, FALS (Hernia), MCLS, Training in Abdominal Wall Reconstruction & Anal Sphincter Repair",
+    "qualificationHi": "एफएनबी (मिनिमल एक्सेस सर्जरी और ऑन्कोसर्जरी), एमएस (जनरल सर्जरी), एमबीबीएस, एफआईएजीईएस, एफएएलएस (हर्निया), एमसीएलएस, एब्डोमिनल वॉल रिकंस्ट्रक्शन और एनल स्फिंक्टर रिपेयर में प्रशिक्षण",
+    "shortBioEn": "",
+    "shortBioHi": "",
+    "specialties": [],
+    "status": "published",
+    "updatedAt": "2026-10-26T08:43:00.242Z",
+    "updatedBy": ""
+  }
+]

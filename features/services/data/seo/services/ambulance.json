@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "24/7 Emergency Ambulance Services | Synergy",
+    "description": "Fast-response ACLS/BLS ambulance service for critical patient transport.",
+    "keywords": [
+      "Ambulance Service",
+      "Emergency Transport",
+      "Synergy Ambulance"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "24/7 Emergency Ambulance Services | Synergy",
+      "description": "Fast-response ACLS/BLS ambulance service for critical patient transport.",
+      "url": "/services/ambulance",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/ambulance-services.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "24/7 Emergency Ambulance Services | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/ambulance"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "24/7 Emergency Ambulance Services | Synergy",
+      "description": "Fast-response ACLS/BLS ambulance service for critical patient transport.",
+      "images": [
+        "/images/ambulance-services.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+    "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा",
+    "keywords": [
+      "एम्बुलेंस सेवाएँ",
+      "24x7 अस्पताल सेवाएं",
+      "सिनर्जी अस्पताल",
+      "सहायक सेवाएं गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा",
+      "url": "/hi/services/ambulance",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/ambulance-services.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/ambulance"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा",
+      "images": [
+        "/images/ambulance-services.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

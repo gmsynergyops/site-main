@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Patient-Centric Cancer Care | Synergy",
+    "description": "We treat people, not just reports. Experience step-by-step guidance, emotional support, and palliative care.",
+    "keywords": [
+      "Patient-Centric Care",
+      "Cancer Support",
+      "Palliative Care"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Patient-Centric Cancer Care | Synergy",
+      "description": "We treat people, not just reports. Experience step-by-step guidance, emotional support, and palliative care.",
+      "url": "/cancer-care/patient-centric-care",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/cancer-care/patient-centric-care.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Patient-Centric Cancer Care | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/cancer-care/patient-centric-care"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Patient-Centric Cancer Care | Synergy",
+      "description": "We treat people, not just reports. Experience step-by-step guidance, emotional support, and palliative care.",
+      "images": [
+        "/cancer-care/patient-centric-care.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "रोगी-केंद्रित देखभाल - सिनर्जी कैंसर संस्थान गोरखपुर",
+    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+    "keywords": [
+      "रोगी-केंद्रित देखभाल",
+      "कैंसर उपचार गोरखपुर",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "ऑन्कोलॉजी विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "रोगी-केंद्रित देखभाल - सिनर्जी कैंसर संस्थान गोरखपुर",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "url": "/hi/cancer-care/patient-centric-care",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/cancer-care/patient-centric-care.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "रोगी-केंद्रित देखभाल - सिनर्जी कैंसर संस्थान गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/cancer-care/patient-centric-care"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "रोगी-केंद्रित देखभाल - सिनर्जी कैंसर संस्थान गोरखपुर",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "images": [
+        "/cancer-care/patient-centric-care.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Oral & Mouth Cancer Prevention & Surgical Care | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for oral cancer.",
+    "keywords": [
+      "Oral Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Oral & Mouth Cancer Prevention & Surgical Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for oral cancer.",
+      "url": "/health-library/oral-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/oral-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Oral & Mouth Cancer Prevention & Surgical Care | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/oral-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Oral & Mouth Cancer Prevention & Surgical Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for oral cancer.",
+      "images": [
+        "/health-library/banner/oral-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "मुँह के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "मौखिक कैंसर के बारे में जानें, जो मुंह, होंठ, जीभ, मसूड़ों और मौखिक गुहा के अन्य हिस्सों को प्रभावित करता है।",
+    "keywords": [
+      "मुँह के कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "मुँह के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "मौखिक कैंसर के बारे में जानें, जो मुंह, होंठ, जीभ, मसूड़ों और मौखिक गुहा के अन्य हिस्सों को प्रभावित करता है।",
+      "url": "/hi/health-library/oral-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/oral-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "मुँह के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/oral-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "मुँह के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "मौखिक कैंसर के बारे में जानें, जो मुंह, होंठ, जीभ, मसूड़ों और मौखिक गुहा के अन्य हिस्सों को प्रभावित करता है।",
+      "images": [
+        "/health-library/banner/oral-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

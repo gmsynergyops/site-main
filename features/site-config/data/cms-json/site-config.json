@@ -1,0 +1,1222 @@
+{
+  "en": {
+    "navbar": {
+      "categories": {
+        "discoverSynergy": "discover synergy",
+        "medicalServices": "medical services",
+        "healthLibrary": "health library",
+        "cancerSurvivors": "cancer survivors",
+        "cancerCare": "CANCER CARE",
+        "institute": "INSTITUTE",
+        "centersNetwork": "CENTERS & OUTSTATION NETWORK",
+        "careers": "Careers"
+      },
+      "sections": {
+        "synergyStory": {
+          "name": "Synergy Story",
+          "links": {
+            "overview": "Overview",
+            "ourVision": "Our Vision",
+            "ourMission": "Our Mission",
+            "leadership": "Leadership",
+            "achievements": "See What Synergy Achieved",
+            "milestones": "Milestones",
+            "awards": "Awards",
+            "lifeAtSynergy": "Life at Synergy"
+          }
+        },
+        "ourDoctors": {
+          "name": "Our Doctors",
+          "links": {
+            "drAlokTiwari": "Dr. Alok Tiwari",
+            "drSaurabhMishra": "Dr. Saurabh Mishra",
+            "drAnjaliJain": "Dr. Anjali Jain",
+            "seeAll": "See All Our Doctors"
+          }
+        },
+        "centersDetails": {
+          "name": "Centers & Outstation Network",
+          "links": {
+            "centersNetwork": "Centers & Network",
+            "outstationSupport": "Outstation Support",
+            "findCenter": "Find a Center"
+          }
+        },
+        "mediaCenter": {
+          "name": "Media Center",
+          "links": {
+            "inTheNews": "In the News",
+            "pressReleases": "Press Releases",
+            "events": "Events & Conferences",
+            "mediaGallery": "Media Gallery",
+            "mediaContact": "Media Contact"
+          },
+          "synergyInTheNews": {
+            "title": "Synergy in the News",
+            "description": "Stay updated with our latest achievements, breakthroughs, and contributions to healthcare innovation.",
+            "awardWinningCare": {
+              "title": "Award-Winning Care",
+              "description": "Recognized nationally for excellence"
+            },
+            "mediaFeatures": {
+              "title": "Media Features",
+              "description": "Featured in leading healthcare publications"
+            },
+            "viewAllMedia": "View All Media Coverage"
+          }
+        },
+        "termsPrivacy": {
+          "name": "Terms & Privacy",
+          "links": {
+            "privacyPolicy": "Your Privacy is Our Policy",
+            "termsConditions": "Our Terms and Conditions"
+          }
+        },
+        "contactUs": {
+          "name": "Contact Us",
+          "links": {
+            "synergyContacts": "Synergy Contacts"
+          }
+        },
+        "careers": {
+          "name": "Careers",
+          "links": {
+            "joinSynergy": "Join Synergy"
+          }
+        },
+        "specialties": {
+          "name": "Our Specialties",
+          "links": {
+            "surgicalOncology": "Surgical Oncology",
+            "medicalOncology": "Medical Oncology & Hemato-Oncology",
+            "radiationOncology": "Radiation Oncology",
+            "pediatrics": "Pediatrics Oncology",
+            "gynecology": "Gynae Oncology",
+            "urology": "Uro-Oncology",
+            "neurology": "Neurology",
+            "neurosurgery": "Neurosurgery",
+            "gastroenterology": "Gastroenterology",
+            "cardiology": "Cardiology",
+            "nephrology": "Nephrology",
+            "orthopedics": "Orthopedics",
+            "anesthesia": "Anesthesia",
+            "generalSurgery": "General Surgery",
+            "headNeck": "Head & Neck Surgery",
+            "emergency": "Emergency & Critical Care",
+            "palliativeCare": "Pain & Palliative Care",
+            "viewAll": "View All"
+          }
+        },
+        "supportServices": {
+          "name": "Support Services",
+          "links": {
+            "pharmacy": "Pharmacy",
+            "bloodBank": "Blood Bank",
+            "dietary": "Dietary",
+            "security": "Security",
+            "ambulance": "Ambulance Services",
+            "viewAll": "View All"
+          }
+        },
+        "diagnosticServices": {
+          "name": "Diagnostic Services",
+          "links": {
+            "diagnosticImaging": "Diagnostic Imaging",
+            "dialysis": "Dialysis Unit",
+            "radiology": "Radiology",
+            "pathology": "Pathology",
+            "microbiology": "Microbiology",
+            "biochemistry": "Biochemistry",
+            "viewAll": "View All"
+          }
+        },
+        "specializedServices": {
+          "name": "Specialized Services",
+          "links": {
+            "icu": "ICU (Intensive Care Unit)",
+            "nicu": "NICU (Neonatal Intensive Care Unit)",
+            "ot": "OT (Operation Theater)",
+            "endoscopy": "Endoscopy",
+            "physiotherapy": "Physiotherapy",
+            "viewAll": "View All"
+          }
+        },
+        "administrativeServices": {
+          "name": "Administrative Services",
+          "links": {
+            "admission": "Admission & Discharge",
+            "billing": "Billing & Insurance",
+            "medicalRecords": "Medical Records"
+          }
+        },
+        "patientCare": {
+          "name": "Patient Care",
+          "links": {
+            "secondOpinion": "Second Opinion",
+            "emergency": "24x7 Emergency",
+            "inPatient": "In-Patient Facilities",
+            "outPatient": "Outpatient Clinics",
+            "healthChecks": "Health Check Packages"
+          }
+        },
+        "insurance": {
+          "name": "Insurance",
+          "links": {
+            "insuranceServices": "Insurance & TPA Services"
+          }
+        },
+        "cancerTypes": {
+          "name": "Cancer Types",
+          "links": {
+            "adrenalCancer": "Adrenal Cancer",
+            "analCancer": "Anal Cancer",
+            "bileDuctCancer": "Bile Duct Cancer",
+            "bladderCancer": "Bladder Cancer",
+            "bloodCancer": "Blood Cancer",
+            "boneCancer": "Bone Cancer",
+            "brainCancer": "Brain Cancer",
+            "breastCancer": "Breast Cancer",
+            "breastCancerMen": "Breast Cancer in Men",
+            "cervicalCancer": "Cervical Cancer",
+            "colonRectalCancer": "Colon/Rectal Cancer",
+            "endometrialCancer": "Endometrial Cancer",
+            "esophagealCancer": "Esophageal Cancer",
+            "eyeCancer": "Eye Cancer",
+            "gallbladderCancer": "Gallbladder Cancer",
+            "gastricCancer": "Gastric Cancer",
+            "headNeckCancer": "Head and Neck Cancer",
+            "kidneyCancer": "Kidney Cancer",
+            "laryngealCancer": "Laryngeal Cancer",
+            "liverCancer": "Liver Cancer",
+            "lungCancer": "Lung Cancer",
+            "multipleMyeloma": "Multiple Myeloma",
+            "neuroendocrineTumors": "Neuroendocrine Tumors",
+            "nonHodgkinLymphoma": "Non-Hodgkin Lymphoma",
+            "oralCancer": "Oral Cancer",
+            "ovarianCancer": "Ovarian Cancer",
+            "pancreaticCancer": "Pancreatic Cancer",
+            "penileCancer": "Penile Cancer",
+            "pituitaryTumors": "Pituitary Tumors",
+            "prostateCancer": "Prostate Cancer",
+            "salivaryGlandCancer": "Salivary Gland Cancer",
+            "skinCancer": "Skin Cancer",
+            "stomachCancer": "Stomach Cancer",
+            "uterineCancer": "Uterine Cancer"
+          }
+        },
+        "patientEducation": {
+          "name": "Patient Education",
+          "links": {
+            "prevention": "Cancer Prevention",
+            "diagnosis": "Diagnosis & Staging",
+            "treatments": "Treatment Options",
+            "nutrition": "Nutrition & Wellness"
+          }
+        },
+        "faqs": {
+          "name": "FAQs",
+          "links": {
+            "general": "General Questions",
+            "beforeVisit": "Before Your Visit",
+            "duringTreatment": "During Treatment",
+            "afterTreatment": "After Treatment"
+          }
+        },
+        "cancerCareComplete": {
+          "name": "Complete Treatment",
+          "links": {
+            "preventiveOncology": "Preventive Oncology",
+            "surgicalOncology": "Surgical Oncology",
+            "medicalOncology": "Medical Oncology & Hemato-Oncology",
+            "radiationOncology": "Radiation Oncology"
+          }
+        },
+        "cancerCarePillars": {
+          "name": "Our Core Pillars",
+          "links": {
+            "tumourBoard": "Multidisciplinary Tumour Board",
+            "advancedTech": "Advanced Technology & Infrastructure",
+            "patientCentric": "Patient-Centric Care"
+          }
+        },
+        "storiesOfHope": {
+          "name": "Stories of Hope",
+          "links": {
+            "cancerSurvivorMean": "Cancer Survivor Mean",
+            "supportForFamilies": "Support for Families",
+            "testimonials": "Patient Testimonials",
+            "victoryStories": "Victory Stories"
+          }
+        },
+        "supportPrograms": {
+          "name": "Support Programs",
+          "links": {
+            "counseling": "Counseling & Mental Health",
+            "rehab": "Rehabilitation Programs"
+          }
+        },
+        "instituteEducation": {
+          "name": "Synergy Education",
+          "links": {
+            "overview": "Overview",
+            "vision": "Vision & Goals"
+          }
+        }
+      }
+    },
+    "footer": {
+      "viewMore": "View more",
+      "copyright": "Synergy Super Speciality Hospital & Cancer Institute © 2026 All Rights Reserved",
+      "developedBy": "Developed & Designed By",
+      "developer": "Viacam Productions",
+      "requestCallback": {
+        "title": "Request A Callback",
+        "fullName": "Full Name",
+        "namePlaceholder": "Enter your full name",
+        "phone": "Phone Number",
+        "phonePlaceholder": "Enter 10-digit phone number",
+        "submit": "Request Callback",
+        "submitting": "Submitting...",
+        "validation": {
+          "nameMin": "Name must be at least 3 characters",
+          "nameMax": "Name is too long",
+          "phoneMin": "Number must be at least 10 digits",
+          "phoneMax": "Number is too long",
+          "phoneInvalid": "Must be a valid number"
+        },
+        "toast": {
+          "success": "Callback request submitted successfully!",
+          "successDesc": "We'll contact you shortly.",
+          "error": "Failed to submit the form. Please try again."
+        }
+      }
+    },
+    "contact": {
+      "hospitalName": "Synergy Superspeciality Hospital & Cancer Institute",
+      "email": "synergycancer1@gmail.com",
+      "phoneNumbers": {
+        "primary": "+917234006595",
+        "primaryFormatted": "+91 7234006595",
+        "secondary": "+917234006597",
+        "secondaryFormatted": "+91 7234006597",
+        "emergency": "18005706595",
+        "emergencyFormatted": "1800-570-6595",
+        "ambulance": "+917234006597",
+        "ambulanceFormatted": "+91-7234006597",
+        "admissionDesk": "+917234001617",
+        "admissionDeskFormatted": "+91 7234001610"
+      },
+      "whatsapp": {
+        "number": "917234006595",
+        "url": "https://wa.me/917234006595"
+      },
+      "socialUrls": {
+        "instagram": "https://www.instagram.com/synergycancergkp/",
+        "youtube": "https://www.youtube.com/@Synergycancer1",
+        "facebook": "https://www.facebook.com/synergysuperspecialityhospital",
+        "googleMaps": "https://maps.app.goo.gl/MXM5snovbSDPidJy5"
+      },
+      "locations": [
+        {
+          "id": "main-hospital",
+          "label": "Synergy Superspeciality Hospital & Cancer Institute",
+          "tag": "OPD · IPD · Surgery",
+          "address": "Chhatrasangh Chauraha, Gorakhpur, 273001",
+          "mapURL": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4606.804128672125!2d83.37676587624873!3d26.745450367257032!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145b0d013cef1%3A0xc7d8e7bab401f8fe!2sSynergy%20Superspeciality%20Hospital%20and%20Cancer%20Institute!5e1!3m2!1sen!2sin!4v1785839951905!5m2!1sen!2sin",
+          "directMapURL": "https://www.google.com/maps/place/Synergy+Superspeciality+Hospital+and+Cancer+Institute/@26.7450524,83.3793673,17.1z/data=!4m15!1m8!3m7!1s0x399145b0d013cef1:0xc7d8e7bab401f8fe!2sSynergy+Superspeciality+Hospital+and+Cancer+Institute!8m2!3d26.7452875!4d83.3791698!10e5!16s%2Fg%2F11qg18_33b!3m5!1s0x399145b0d013cef1:0xc7d8e7bab401f8fe!8m2!3d26.7452875!4d83.3791698!16s%2Fg%2F11qg18_33b?entry=ttu&g_ep=EgoyMDI1MDQyOC4wIKXMDSoJLDEwMjExNDUzSAFQAw%3D%3D",
+          "accent": "synergy-blue",
+          "bg": "bg-synergy-blue/15",
+          "text": "text-synergy-blue",
+          "border": "border-l-synergy-blue"
+        },
+        {
+          "id": "cancer-care",
+          "label": "Synergy Cancer Care - Radiation Center & Day Care",
+          "tag": "GNFT Tower · 1st Floor",
+          "address": "Khajanchi Chauraha, Gorakhpur, 273001",
+          "mapURL": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4604.753588999132!2d83.38487609678955!3d26.796013099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145006280f7e9%3A0xae494a8b47b69ad3!2sSynergy%20Cancer%20Care!5e1!3m2!1sen!2sin!4v1785840069439!5m2!1sen!2sin",
+          "directMapURL": "https://maps.app.goo.gl/MXM5snovbSDPidJy5",
+          "accent": "synergy-pink",
+          "bg": "bg-synergy-pink/15",
+          "text": "text-synergy-pink",
+          "border": "border-l-synergy-pink"
+        }
+      ],
+      "socialLinks": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/synergycancergkp/",
+          "iconKey": "FaInstagram",
+          "description": "Behind the scenes, projects & creative inspiration.",
+          "color": "#E1306C"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/@Synergycancer1",
+          "iconKey": "AiFillYoutube",
+          "description": "Case studies, tutorials & creative showcases.",
+          "color": "#FF0000"
+        },
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/synergysuperspecialityhospital",
+          "iconKey": "FaFacebookSquare",
+          "description": "Community updates, events & team stories.",
+          "color": "#1877F2"
+        },
+        {
+          "name": "WhatsApp",
+          "url": "https://wa.me/917234006595",
+          "iconKey": "FaWhatsapp",
+          "description": "Chat with our team for a quick consultation.",
+          "color": "#25D366"
+        },
+        {
+          "name": "Email",
+          "url": "mailto:synergycancer1@gmail.com",
+          "iconKey": "MdOutlineAlternateEmail",
+          "description": "For inquiries, collaborations & general questions.",
+          "color": "#777777"
+        }
+      ],
+      "pageContent": {
+        "hero": {
+          "tag": "Contact Us",
+          "title": "We're here whenever you need us.",
+          "subtitle": "Reach out for appointments, enquiries, emergency assistance or directions to any of our centres in Gorakhpur.",
+          "callHospital": "Call Hospital",
+          "whatsapp": "WhatsApp",
+          "emailUs": "Email Us"
+        },
+        "quickContact": {
+          "title": "Contact Information",
+          "reception": "Reception",
+          "appointments": "Appointments",
+          "email": "Email"
+        },
+        "locations": {
+          "title": "Visit Our Centres",
+          "subtitle": "Whether you're visiting our main hospital or radiation centre, you'll receive the same compassionate care and expert guidance.",
+          "openInMaps": "Open in Google Maps",
+          "getDirections": "Get Directions →",
+          "items": {
+            "main-hospital": {
+              "tag": "OPD · IPD · Surgery",
+              "label": "Synergy Superspeciality Hospital & Cancer Institute",
+              "address": "Chhatrasangh Chauraha, Gorakhpur, 273001"
+            },
+            "cancer-care": {
+              "tag": "GNFT Tower · 1st Floor",
+              "label": "Synergy Cancer Care - Radiation Center & Day Care",
+              "address": "Khajanchi Chauraha, Gorakhpur, 273001"
+            }
+          }
+        },
+        "social": {
+          "title": "Stay Connected",
+          "subtitle": "Follow our latest updates, patient stories and health awareness initiatives, or reach out directly through your preferred platform.",
+          "items": {
+            "Instagram": {
+              "name": "Instagram",
+              "description": "Behind the scenes, projects & creative inspiration."
+            },
+            "YouTube": {
+              "name": "YouTube",
+              "description": "Case studies, tutorials & creative showcases."
+            },
+            "Facebook": {
+              "name": "Facebook",
+              "description": "Community updates, events & team stories."
+            },
+            "WhatsApp": {
+              "name": "WhatsApp",
+              "description": "Chat with our team for a quick consultation."
+            },
+            "Email": {
+              "name": "Email",
+              "description": "For inquiries, collaborations & general questions."
+            }
+          }
+        },
+        "cta": {
+          "tag": "Need Immediate Assistance?",
+          "title": "We're only a phone call away.",
+          "subtitle": "Whether it's booking an appointment, asking a question or finding the right specialist, our team is ready to help.",
+          "callHospital": "Call Hospital",
+          "whatsappUs": "WhatsApp Us"
+        },
+        "footer": {
+          "hospitalName": "Synergy Superspeciality Hospital & Cancer Institute",
+          "location": "Gorakhpur, Uttar Pradesh · 273001"
+        }
+      }
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "publishedOn": "Published On:",
+      "publishedDate": "February 18, 2025",
+      "introP1": "{hospitalName} (\"SYNERGY\") is committed to respecting the privacy of every person who shares information with SYNERGY. Your privacy is important to us, and we strive to take reasonable care and protection of the information we receive from you, the User. In this regard, we adhere to the applicable governing laws in India.",
+      "introP2": "This Privacy Policy (“Privacy Policy”) applies to the collection, storage, processing, disclosure and transfer of your Personal Information (defined below) when you use our website operated by SYNERGY.",
+      "sections": {
+        "access": {
+          "title": "1. Access",
+          "p1": "We collect your Personal Information directly from you, from third parties, and automatically through our Website. This includes device type, login times, IP address, and other details (see Clause 5). You can write to <emailLink>{email}</emailLink> to access or update your information."
+        },
+        "consent": {
+          "title": "2. Consent",
+          "p1": "By using the Website or services, you consent to the collection, use, and transfer of your information in accordance with this policy. You confirm that you are voluntarily sharing this information."
+        },
+        "control": {
+          "title": "3. Control Over Your Personal Information",
+          "p1": "You may withdraw your consent at any time by emailing <emailLink>{email}</emailLink>. Upon withdrawal, SYNERGY may not be able to provide services."
+        },
+        "changes": {
+          "title": "4. Changes to the Privacy Policy",
+          "p1": "We may update this Privacy Policy from time to time. The last update date will be shown at the top of this page."
+        },
+        "collected": {
+          "title": "5. Personal Information Collected",
+          "items": [
+            "Name, birth date/age, gender, address, contact details",
+            "Health and medical records",
+            "Financial information and payment history",
+            "Usage patterns and system information",
+            "Cookies, IP address, browser type, and related technical data"
+          ]
+        },
+        "howWeCollect": {
+          "title": "6. How We Collect Personal Information",
+          "items": [
+            "Registration forms",
+            "Interactions with healthcare professionals",
+            "Website usage and third-party integrations",
+            "Cookies (see Clause 9)"
+          ]
+        },
+        "use": {
+          "title": "7. Use of Personal Information",
+          "p1": "We use your Personal Information to provide services, conduct research, improve functionality, communicate with you, promote services, and for legal obligations."
+        },
+        "sharing": {
+          "title": "8. Sharing and Transferring of Personal Information",
+          "p1": "Your data may be shared across borders with cloud providers, affiliates, service providers, and banks. We ensure that all third parties handle data per this Policy."
+        },
+        "cookies": {
+          "title": "9. Use of Cookies",
+          "p1": "We use cookies to enhance user experience. You can manage cookie settings via your browser. We are not responsible for third-party cookies or sites."
+        },
+        "security": {
+          "title": "10. Security",
+          "p1": "We use security practices like role-based access, MFA, and encryption. However, the internet is not 100% secure. We are not liable for breaches beyond our control."
+        },
+        "thirdParty": {
+          "title": "11. Third Party References and Links",
+          "p1": "Links to third-party sites do not imply endorsement. Please read their privacy policies independently."
+        },
+        "rectification": {
+          "title": "12. Rectification/Correction of Personal Information",
+          "p1": "To correct or update your data, email us at <emailLink>{email}</emailLink>. We will process your request promptly."
+        },
+        "compliance": {
+          "title": "13. Compliance with Laws",
+          "p1": "Do not use the Website if this Privacy Policy conflicts with your country’s laws."
+        },
+        "storage": {
+          "title": "14. Term of Storage of Personal Information",
+          "p1": "We store your information for a minimum of three years from the last interaction or longer if required by law."
+        },
+        "grievance": {
+          "title": "15. Grievance Officer",
+          "p1": "If you have any concerns, please contact our Grievance Officer at: <emailLink>{email}</emailLink>."
+        }
+      }
+    },
+    "termsAndConditions": {
+      "title": "Terms and Conditions",
+      "publishedOn": "Published On:",
+      "publishedDate": "February 18, 2025",
+      "introP1": "Welcome to the official website of Synergy Super Speciality Hospital and Cancer Institute (\"SYNERGY\", \"we\", \"our\", or \"us\"). These Terms and Conditions govern your access to and use of our website, digital portals, appointment scheduling systems, and any related digital health services.",
+      "introP2": "By accessing, browsing, or utilizing this website, you acknowledge that you have read, understood, and agreed to be legally bound by these Terms and Conditions and our Privacy Policy. If you do not agree with any part of these terms, please refrain from using our digital services.",
+      "sections": [
+        {
+          "id": "medicalDisclaimer",
+          "title": "1. No Doctor-Patient Relationship & Medical Disclaimer",
+          "paragraphs": [
+            "The informational content, graphics, articles, FAQs, and materials published on this website are provided strictly for general public educational and informational purposes. Nothing on this website constitutes professional medical advice, clinical diagnosis, or a prescribed course of treatment.",
+            "Browsing this website or communicating with our staff via web forms or email does not establish a formal doctor-patient relationship. In case of a medical emergency, acute trauma, chest pain, or life-threatening symptoms, immediately visit our 24x7 Emergency & Trauma Center at Chhatrasangh Chauraha, Gorakhpur, or call our emergency hotline at 1800-570-6595."
+          ]
+        },
+        {
+          "id": "appointmentsAndConsultations",
+          "title": "2. Appointments, Scheduling & Payments",
+          "paragraphs": [
+            "Online appointment booking requests submitted through this website or WhatsApp are subject to confirmation and doctor availability. While we make every attempt to adhere to scheduled consultation times, emergency triage and clinical priorities may occasionally cause unexpected scheduling delays.",
+            "Consultation fees, diagnostic investigation fees, and procedure charges must be settled as per hospital billing schedules. Official payment receipts are provided for all transactions at the billing counters."
+          ]
+        },
+        {
+          "id": "intellectualProperty",
+          "title": "3. Intellectual Property Rights",
+          "paragraphs": [
+            "All website content, including but not limited to text, medical graphics, doctor biographies, video testimonials, layout designs, trademarks, and logos, are the proprietary intellectual property of Synergy Super Speciality Hospital and Cancer Institute.",
+            "Reproduction, redistribution, framing, crawling, or commercial exploitation of any site content without prior written authorization from the hospital administration is strictly prohibited."
+          ]
+        },
+        {
+          "id": "userConduct",
+          "title": "4. User Conduct and Restrictions",
+          "paragraphs": [
+            "When using our digital platforms, you agree not to submit false, misleading, defamatory, or unlawful medical information, or impersonate any individual.",
+            "You agree not to introduce malicious code, viruses, automated spiders, or scrapers, or attempt unauthorized access to our digital patient records, servers, or hosting infrastructure."
+          ]
+        },
+        {
+          "id": "limitationOfLiability",
+          "title": "5. Limitation of Liability",
+          "paragraphs": [
+            "To the fullest extent permitted by applicable Indian laws, Synergy Super Speciality Hospital and its directors, doctors, employees, and technological partners shall not be held liable for any indirect, incidental, consequential, or punitive damages arising from the use or inability to use this website.",
+            "We strive for 100% website uptime and accurate information, but do not warrant uninterrupted, error-free operation or absolute immunity against external cyber risks beyond reasonable security controls."
+          ]
+        },
+        {
+          "id": "thirdPartyLinks",
+          "title": "6. External Links and Third-Party Portals",
+          "paragraphs": [
+            "Our website may contain hyperlinks to third-party services, such as Google Maps, TPA insurance portals, and payment gateway providers. These external sites operate under their own independent terms and privacy protocols, and Synergy bears no responsibility for their content or data practices."
+          ]
+        },
+        {
+          "id": "governingLaw",
+          "title": "7. Governing Law and Legal Jurisdiction",
+          "paragraphs": [
+            "These Terms and Conditions shall be governed by, construed, and enforced in accordance with the laws of the Republic of India.",
+            "Any legal dispute, action, or proceeding arising out of or related to these terms or your use of the website shall fall under the exclusive jurisdiction of the competent courts in Gorakhpur, Uttar Pradesh, India."
+          ]
+        },
+        {
+          "id": "contactAndInquiries",
+          "title": "8. Grievances and Inquiries",
+          "paragraphs": [
+            "If you have questions, feedback, or legal notices concerning these Terms and Conditions, please contact our hospital administrative office in writing at synergycancer1@gmail.com or visit our main hospital at Chhatrasangh Chauraha, Gorakhpur, UP 273001."
+          ]
+        }
+      ]
+    },
+    "announcementBar": {
+      "enabled": false,
+      "badge": "Urgent Notice",
+      "text": "24x7 Cancer Emergency and Advanced Trauma Centre Operational in Gorakhpur.",
+      "link": "/contact"
+    }
+  },
+  "hi": {
+    "navbar": {
+      "categories": {
+        "discoverSynergy": "डिस्कवर सिनर्जी",
+        "medicalServices": "चिकित्सा सेवाएं",
+        "healthLibrary": "हेल्थ लाइब्रेरी",
+        "cancerSurvivors": "कैंसर सर्वाइवर्स",
+        "cancerCare": "कैंसर केयर",
+        "institute": "संस्थान",
+        "centersNetwork": "केंद्र और आउटस्टेशन नेटवर्क",
+        "careers": "करियर"
+      },
+      "sections": {
+        "synergyStory": {
+          "name": "सिनर्जी की कहानी",
+          "links": {
+            "overview": "अवलोकन",
+            "ourVision": "हमारी दृष्टि",
+            "ourMission": "हमारा मिशन",
+            "leadership": "लीडर्स",
+            "achievements": "सिनर्जी की उपलब्धियां देखें",
+            "milestones": "मील के पत्थर",
+            "awards": "पुरस्कार",
+            "lifeAtSynergy": "सिनर्जी में जीवन"
+          }
+        },
+        "ourDoctors": {
+          "name": "हमारे डॉक्टर",
+          "links": {
+            "drAlokTiwari": "डॉ. आलोक तिवारी",
+            "drSaurabhMishra": "डॉ. सौरभ मिश्रा",
+            "drAnjaliJain": "डॉ. अंजलि जैन",
+            "seeAll": "सभी डॉक्टर देखें"
+          }
+        },
+        "centersDetails": {
+          "name": "केंद्र और आउटस्टेशन नेटवर्क",
+          "links": {
+            "centersNetwork": "केंद्र और नेटवर्क",
+            "outstationSupport": "आउटस्टेशन समर्थन",
+            "findCenter": "एक केंद्र खोजें"
+          }
+        },
+        "mediaCenter": {
+          "name": "मीडिया केंद्र",
+          "links": {
+            "inTheNews": "समाचारों में",
+            "pressReleases": "प्रेस विज्ञप्तियां",
+            "events": "कार्यक्रम और सम्मेलन",
+            "mediaGallery": "मीडिया गैलरी",
+            "mediaContact": "मीडिया संपर्क"
+          },
+          "synergyInTheNews": {
+            "title": "सिनर्जी न्यूज में",
+            "description": "स्वास्थ्य सेवा नवाचार में हमारी नवीनतम उपलब्धियों, सफल प्रयासों, और योगदान के साथ अपडेट रहें।",
+            "awardWinningCare": {
+              "title": "पुरस्कार विजेता देखभाल",
+              "description": "उत्कृष्टता के लिए राष्ट्रीय स्तर पर मान्यता प्राप्त"
+            },
+            "mediaFeatures": {
+              "title": "मीडिया फीचर्स",
+              "description": "प्रमुख स्वास्थ्य सेवा प्रकाशनों में प्रदर्शित"
+            },
+            "viewAllMedia": "सभी मीडिया कवरेज देखें"
+          }
+        },
+        "termsPrivacy": {
+          "name": "नियम और गोपनीयता",
+          "links": {
+            "privacyPolicy": "आपकी गोपनीयता हमारी नीति है",
+            "termsConditions": "हमारे नियम और शर्तें"
+          }
+        },
+        "contactUs": {
+          "name": "संपर्क करें",
+          "links": {
+            "synergyContacts": "सिनर्जी संपर्क"
+          }
+        },
+        "careers": {
+          "name": "करियर",
+          "links": {
+            "joinSynergy": "सिनर्जी से जुड़ें"
+          }
+        },
+        "specialties": {
+          "name": "हमारी विशेषताएं",
+          "links": {
+            "medicalOncology": "मेडिकल ऑन्कोलॉजी और हेमेटो-ऑन्कोलॉजी",
+            "surgicalOncology": "सर्जिकल ऑन्कोलॉजी",
+            "gynecology": "स्त्री रोग और प्रसूति",
+            "neurology": "न्यूरोलॉजी",
+            "neurosurgery": "न्यूरोसर्जरी",
+            "gastroenterology": "गैस्ट्रोएंटरोलॉजी",
+            "cardiology": "हृदय रोग विज्ञान",
+            "nephrology": "नेफ्रोलॉजी",
+            "urology": "यूरोलॉजी",
+            "orthopedics": "ऑर्थोपेडिक्स",
+            "anesthesia": "एनेस्थेसिया",
+            "generalSurgery": "सामान्य सर्जरी",
+            "pediatrics": "बाल रोग",
+            "headNeck": "सिर और गर्दन सर्जरी",
+            "emergency": "आपातकालीन और गंभीर देखभाल",
+            "palliativeCare": "दर्द और पैलिएटिव केयर",
+            "viewAll": "सभी देखें",
+            "radiationOncology": "रेडिएशन ऑन्कोलॉजी"
+          }
+        },
+        "supportServices": {
+          "name": "सहायक सेवाएं",
+          "links": {
+            "pharmacy": "फार्मेसी",
+            "bloodBank": "रक्त बैंक",
+            "dietary": "आहार",
+            "security": "सुरक्षा",
+            "ambulance": "एम्बुलेंस सेवाएं",
+            "viewAll": "सभी देखें"
+          }
+        },
+        "diagnosticServices": {
+          "name": "डायग्नोस्टिक सेवाएं",
+          "links": {
+            "diagnosticImaging": "डायग्नोस्टिक इमेजिंग",
+            "dialysis": "डायलिसिस यूनिट",
+            "radiology": "रेडियोलॉजी",
+            "pathology": "पैथोलॉजी",
+            "microbiology": "माइक्रोबायोलॉजी",
+            "biochemistry": "बायोकेमिस्ट्री",
+            "viewAll": "सभी देखें"
+          }
+        },
+        "specializedServices": {
+          "name": "विशेष सेवाएं",
+          "links": {
+            "icu": "आईसीयू (इंटेंसिव केयर यूनिट)",
+            "nicu": "एनआईसीयू (नवजात गहन देखभाल इकाई)",
+            "ot": "ओटी (ऑपरेशन थिएटर)",
+            "endoscopy": "एंडोस्कोपी",
+            "physiotherapy": "फिजियोथेरेपी",
+            "viewAll": "सभी देखें"
+          }
+        },
+        "administrativeServices": {
+          "name": "प्रशासनिक सेवाएं",
+          "links": {
+            "admission": "भर्ती और छुट्टी",
+            "billing": "बिलिंग और बीमा",
+            "medicalRecords": "चिकित्सा रिकॉर्ड"
+          }
+        },
+        "patientCare": {
+          "name": "रोगी देखभाल",
+          "links": {
+            "secondOpinion": "दूसरी राय",
+            "emergency": "24x7 आपातकालीन",
+            "inPatient": "इन-पेशेंट सुविधाएं",
+            "outPatient": "आउट-पेशेंट क्लीनिक",
+            "healthChecks": "स्वास्थ्य जांच पैकेज"
+          }
+        },
+        "insurance": {
+          "name": "बीमा",
+          "links": {
+            "insuranceServices": "बीमा और टीपीए सेवाएं"
+          }
+        },
+        "cancerTypes": {
+          "name": "कैंसर के प्रकार",
+          "links": {
+            "adrenalCancer": "एड्रेनल कैंसर",
+            "analCancer": "एनल कैंसर",
+            "bileDuctCancer": "बाइल डक्ट कैंसर",
+            "bladderCancer": "ब्लैडर कैंसर",
+            "bloodCancer": "ब्लड कैंसर",
+            "boneCancer": "बोन कैंसर",
+            "brainCancer": "ब्रेन कैंसर",
+            "breastCancer": "ब्रेस्ट कैंसर",
+            "breastCancerMen": "पुरुषों में ब्रेस्ट कैंसर",
+            "cervicalCancer": "सर्वाइकल कैंसर",
+            "colonRectalCancer": "कोलोरेक्टल कैंसर",
+            "endometrialCancer": "एंडोमेट्रियल कैंसर",
+            "esophagealCancer": "एसोफैगल कैंसर",
+            "eyeCancer": "आई कैंसर",
+            "gallbladderCancer": "गॉलब्लैडर कैंसर",
+            "gastricCancer": "गैस्ट्रिक कैंसर",
+            "headNeckCancer": "हेड एंड नेक कैंसर",
+            "kidneyCancer": "किडनी कैंसर",
+            "laryngealCancer": "लैरिंजियल कैंसर",
+            "liverCancer": "लिवर कैंसर",
+            "lungCancer": "लंग कैंसर",
+            "multipleMyeloma": "मल्टीपल मायलोमा",
+            "neuroendocrineTumors": "न्यूरोएंडोक्राइन ट्यूमर",
+            "nonHodgkinLymphoma": "नॉन-हॉजकिन लिंफोमा",
+            "oralCancer": "ओरल कैंसर",
+            "ovarianCancer": "ओवेरियन कैंसर",
+            "pancreaticCancer": "पैंक्रियाटिक कैंसर",
+            "penileCancer": "पेनाइल कैंसर",
+            "pituitaryTumors": "पिट्यूटरी ट्यूमर",
+            "prostateCancer": "प्रोस्टेट कैंसर",
+            "salivaryGlandCancer": "सलाइवरी ग्लैंड कैंसर",
+            "skinCancer": "स्किन कैंसर",
+            "stomachCancer": "स्टमक कैंसर",
+            "uterineCancer": "यूटरिन कैंसर"
+          }
+        },
+        "patientEducation": {
+          "name": "रोगी शिक्षा",
+          "links": {
+            "prevention": "कैंसर की रोकथाम",
+            "diagnosis": "निदान और स्टेजिंग",
+            "treatments": "उपचार विकल्प",
+            "nutrition": "पोषण और कल्याण"
+          }
+        },
+        "faqs": {
+          "name": "अक्सर पूछे जाने वाले प्रश्न",
+          "links": {
+            "general": "सामान्य प्रश्न",
+            "beforeVisit": "अपनी यात्रा से पहले",
+            "duringTreatment": "उपचार के दौरान",
+            "afterTreatment": "उपचार के बाद"
+          }
+        },
+        "cancerCareComplete": {
+          "name": "संपूर्ण उपचार",
+          "links": {
+            "preventiveOncology": "प्रिवेंटिव ऑन्कोलॉजी",
+            "surgicalOncology": "सर्जिकल ऑन्कोलॉजी",
+            "medicalOncology": "मेडिकल ऑन्कोलॉजी और हेमेटो-ऑन्कोलॉजी",
+            "radiationOncology": "रेडिएशन ऑन्कोलॉजी"
+          }
+        },
+        "cancerCarePillars": {
+          "name": "हमारे मुख्य स्तंभ",
+          "links": {
+            "tumourBoard": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड",
+            "advancedTech": "उन्नत तकनीक और बुनियादी ढांचा",
+            "patientCentric": "रोगी-केंद्रित देखभाल"
+          }
+        },
+        "storiesOfHope": {
+          "name": "आशा की कहानियां",
+          "links": {
+            "cancerSurvivorMean": "कैंसर सर्वाइवर का मतलब",
+            "supportForFamilies": "परिवारों के लिए समर्थन",
+            "testimonials": "रोगी प्रशंसापत्र",
+            "victoryStories": "विजय की कहानियां"
+          }
+        },
+        "supportPrograms": {
+          "name": "सहायता कार्यक्रम",
+          "links": {
+            "counseling": "परामर्श और मानसिक स्वास्थ्य",
+            "rehab": "पुनर्वास कार्यक्रम"
+          }
+        },
+        "instituteEducation": {
+          "name": "सिनर्जी शिक्षा",
+          "links": {
+            "overview": "अवलोकन",
+            "vision": "विजन और लक्ष्य"
+          }
+        }
+      }
+    },
+    "footer": {
+      "viewMore": "और देखें",
+      "copyright": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल एवं कैंसर इंस्टीट्यूट © 2026 सर्वाधिकार सुरक्षित",
+      "developedBy": "द्वारा विकसित एवं डिज़ाइन किया गया",
+      "developer": "Viacam Productions",
+      "requestCallback": {
+        "title": "कॉलबैक का अनुरोध करें",
+        "fullName": "पूरा नाम",
+        "namePlaceholder": "अपना पूरा नाम दर्ज करें",
+        "phone": "फ़ोन नंबर",
+        "phonePlaceholder": "10 अंकों का फ़ोन नंबर दर्ज करें",
+        "submit": "कॉलबैक अनुरोध भेजें",
+        "submitting": "जमा हो रहा है...",
+        "validation": {
+          "nameMin": "नाम कम से कम 3 अक्षरों का होना चाहिए",
+          "nameMax": "नाम बहुत लंबा है",
+          "phoneMin": "नंबर कम से कम 10 अंकों का होना चाहिए",
+          "phoneMax": "नंबर बहुत लंबा है",
+          "phoneInvalid": "कृपया एक वैध फ़ोन नंबर दर्ज करें"
+        },
+        "toast": {
+          "success": "कॉलबैक अनुरोध सफलतापूर्वक जमा हो गया!",
+          "successDesc": "हम शीघ्र ही आपसे संपर्क करेंगे।",
+          "error": "फ़ॉर्म जमा करने में विफल। कृपया पुनः प्रयास करें।"
+        }
+      }
+    },
+    "contact": {
+      "hospitalName": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+      "email": "synergycancer1@gmail.com",
+      "phoneNumbers": {
+        "primary": "+917234006595",
+        "primaryFormatted": "+91 7234006595",
+        "secondary": "+917234006597",
+        "secondaryFormatted": "+91 7234006597",
+        "emergency": "18005706595",
+        "emergencyFormatted": "1800-570-6595",
+        "ambulance": "+917234006597",
+        "ambulanceFormatted": "+91-7234006597",
+        "admissionDesk": "+917234001617",
+        "admissionDeskFormatted": "+91 7234001610"
+      },
+      "whatsapp": {
+        "number": "917234006595",
+        "url": "https://wa.me/917234006595"
+      },
+      "socialUrls": {
+        "instagram": "https://www.instagram.com/synergycancergkp/",
+        "youtube": "https://www.youtube.com/@Synergycancer1",
+        "facebook": "https://www.facebook.com/synergysuperspecialityhospital",
+        "googleMaps": "https://maps.app.goo.gl/MXM5snovbSDPidJy5"
+      },
+      "locations": [
+        {
+          "id": "main-hospital",
+          "label": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+          "tag": "ओपीडी · आईपीडी · सर्जरी",
+          "address": "छात्रसंघ चौराहा, गोरखपुर, 273001",
+          "mapURL": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4606.804128672125!2d83.37676587624873!3d26.745450367257032!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145b0d013cef1%3A0xc7d8e7bab401f8fe!2sSynergy%20Superspeciality%20Hospital%20and%20Cancer%20Institute!5e1!3m2!1sen!2sin!4v1785839951905!5m2!1sen!2sin",
+          "directMapURL": "https://www.google.com/maps/place/Synergy+Superspeciality+Hospital+and+Cancer+Institute/@26.7450524,83.3793673,17.1z/data=!4m15!1m8!3m7!1s0x399145b0d013cef1:0xc7d8e7bab401f8fe!2sSynergy+Superspeciality+Hospital+and+Cancer+Institute!8m2!3d26.7452875!4d83.3791698!10e5!16s%2Fg%2F11qg18_33b!3m5!1s0x399145b0d013cef1:0xc7d8e7bab401f8fe!8m2!3d26.7452875!4d83.3791698!16s%2Fg%2F11qg18_33b?entry=ttu&g_ep=EgoyMDI1MDQyOC4wIKXMDSoJLDEwMjExNDUzSAFQAw%3D%3D",
+          "accent": "synergy-blue",
+          "bg": "bg-synergy-blue/15",
+          "text": "text-synergy-blue",
+          "border": "border-l-synergy-blue"
+        },
+        {
+          "id": "cancer-care",
+          "label": "सिनर्जी कैंसर केयर - रेडिएशन सेंटर एवं डे केयर",
+          "tag": "जीएनएफटी टॉवर · पहली मंजिल",
+          "address": "खजांची चौराहा, गोरखपुर, 273001",
+          "mapURL": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4604.753588999132!2d83.38487609678955!3d26.796013099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399145006280f7e9%3A0xae494a8b47b69ad3!2sSynergy%20Cancer%20Care!5e1!3m2!1sen!2sin!4v1785840069439!5m2!1sen!2sin",
+          "directMapURL": "https://maps.app.goo.gl/MXM5snovbSDPidJy5",
+          "accent": "synergy-pink",
+          "bg": "bg-synergy-pink/15",
+          "text": "text-synergy-pink",
+          "border": "border-l-synergy-pink"
+        }
+      ],
+      "socialLinks": [
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/synergycancergkp/",
+          "iconKey": "FaInstagram",
+          "description": "अपडेट्स, स्वास्थ्य टिप्स एवं प्रेरणादायक कहानियाँ।",
+          "color": "#E1306C"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/@Synergycancer1",
+          "iconKey": "AiFillYoutube",
+          "description": "विशेषज्ञ वार्ता, रोगी अनुभव एवं स्वास्थ्य मार्गदर्शन।",
+          "color": "#FF0000"
+        },
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/synergysuperspecialityhospital",
+          "iconKey": "FaFacebookSquare",
+          "description": "सामुदायिक अपडेट, स्वास्थ्य शिविर एवं कार्यक्रम।",
+          "color": "#1877F2"
+        },
+        {
+          "name": "WhatsApp",
+          "url": "https://wa.me/917234006595",
+          "iconKey": "FaWhatsapp",
+          "description": "त्वरित परामर्श एवं सहायता के लिए हमारी टीम से चैट करें।",
+          "color": "#25D366"
+        },
+        {
+          "name": "Email",
+          "url": "mailto:synergycancer1@gmail.com",
+          "iconKey": "MdOutlineAlternateEmail",
+          "description": "पूछताछ, मार्गदर्शन एवं सामान्य प्रश्नों के लिए।",
+          "color": "#777777"
+        }
+      ],
+      "pageContent": {
+        "hero": {
+          "tag": "संपर्क करें",
+          "title": "जब भी आपको हमारी ज़रूरत हो, हम आपके साथ हैं।",
+          "subtitle": "अपॉइंटमेंट, पूछताछ, आपातकालीन सहायता या गोरखपुर में हमारे किसी भी केंद्र के दिशा-निर्देशों के लिए संपर्क करें।",
+          "callHospital": "अस्पताल को कॉल करें",
+          "whatsapp": "व्हाट्सएप",
+          "emailUs": "ईमेल करें"
+        },
+        "quickContact": {
+          "title": "संपर्क जानकारी",
+          "reception": "रिसेप्शन",
+          "appointments": "अपॉइंटमेंट्स",
+          "email": "ईमेल"
+        },
+        "locations": {
+          "title": "हमारे केंद्रों पर आएं",
+          "subtitle": "चाहे आप हमारे मुख्य अस्पताल आ रहे हों या रेडिएशन सेंटर, आपको समान संवेदनशील देखभाल और विशेषज्ञ मार्गदर्शन मिलेगा।",
+          "openInMaps": "गूगल मैप्स में खोलें",
+          "getDirections": "दिशा-निर्देश प्राप्त करें →",
+          "items": {
+            "main-hospital": {
+              "tag": "ओपीडी · आईपीडी · सर्जरी",
+              "label": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+              "address": "छात्रसंघ चौराहा, गोरखपुर, 273001"
+            },
+            "cancer-care": {
+              "tag": "जीएनएफटी टॉवर · पहली मंजिल",
+              "label": "सिनर्जी कैंसर केयर - रेडिएशन सेंटर एवं डे केयर",
+              "address": "खजांची चौराहा, गोरखपुर, 273001"
+            }
+          }
+        },
+        "social": {
+          "title": "हमसे जुड़े रहें",
+          "subtitle": "हमारे नवीनतम अपडेट, रोगियों की कहानियों और स्वास्थ्य जागरूकता पहलों को देखें, या अपने पसंदीदा प्लेटफॉर्म के माध्यम से सीधे संपर्क करें।",
+          "items": {
+            "Instagram": {
+              "name": "इंस्टाग्राम",
+              "description": "अपडेट्स, स्वास्थ्य टिप्स एवं प्रेरणादायक कहानियाँ।"
+            },
+            "YouTube": {
+              "name": "यूट्यूब",
+              "description": "विशेषज्ञ वार्ता, रोगी अनुभव एवं स्वास्थ्य मार्गदर्शन।"
+            },
+            "Facebook": {
+              "name": "फेसबुक",
+              "description": "सामुदायिक अपडेट, स्वास्थ्य शिविर एवं कार्यक्रम।"
+            },
+            "WhatsApp": {
+              "name": "व्हाट्सएप",
+              "description": "त्वरित परामर्श एवं सहायता के लिए हमारी टीम से चैट करें।"
+            },
+            "Email": {
+              "name": "ईमेल",
+              "description": "पूछताछ, मार्गदर्शन एवं सामान्य प्रश्नों के लिए।"
+            }
+          }
+        },
+        "cta": {
+          "tag": "तत्काल सहायता चाहिए?",
+          "title": "हम बस एक फोन कॉल की दूरी पर हैं।",
+          "subtitle": "चाहे अपॉइंटमेंट बुक करना हो, कोई प्रश्न पूछना हो या सही विशेषज्ञ ढूंढना हो, हमारी टीम हमेशा मदद के लिए तैयार है।",
+          "callHospital": "अस्पताल को कॉल करें",
+          "whatsappUs": "व्हाट्सएप करें"
+        },
+        "footer": {
+          "hospitalName": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+          "location": "गोरखपुर, उत्तर प्रदेश · 273001"
+        }
+      }
+    },
+    "privacyPolicy": {
+      "title": "गोपनीयता नीति",
+      "publishedOn": "प्रकाशित तिथि:",
+      "publishedDate": "18 फरवरी, 2025",
+      "introP1": "{hospitalName} (\"सिनर्जी\") सिनर्जी के साथ जानकारी साझा करने वाले प्रत्येक व्यक्ति की गोपनीयता का सम्मान करने के लिए प्रतिबद्ध है। आपकी गोपनीयता हमारे लिए महत्वपूर्ण है, और हम आपसे (उपयोगकर्ता) प्राप्त जानकारी की उचित देखभाल और सुरक्षा सुनिश्चित करने का प्रयास करते हैं। इस संबंध में, हम भारत में लागू शासी कानूनों का पूर्णतः पालन करते हैं।",
+      "introP2": "यह गोपनीयता नीति (“गोपनीयता नीति”) सिनर्जी द्वारा संचालित हमारी वेबसाइट का उपयोग करते समय आपकी व्यक्तिगत जानकारी (नीचे परिभाषित) के संग्रह, भंडारण, प्रसंस्करण, प्रकटीकरण और हस्तांतरण पर लागू होती है।",
+      "sections": {
+        "access": {
+          "title": "1. पहुँच (Access)",
+          "p1": "हम आपकी व्यक्तिगत जानकारी सीधे आपसे, तीसरे पक्षों से और हमारी वेबसाइट के माध्यम से स्वचालित रूप से एकत्र करते हैं। इसमें डिवाइस का प्रकार, लॉगिन समय, आईपी पता और अन्य विवरण शामिल हैं (धारा 5 देखें)। अपनी जानकारी तक पहुँचने या उसे अपडेट करने के लिए आप <emailLink>{email}</emailLink> पर लिख सकते हैं।"
+        },
+        "consent": {
+          "title": "2. सहमति (Consent)",
+          "p1": "वेबसाइट या सेवाओं का उपयोग करके, आप इस नीति के अनुसार अपनी जानकारी के संग्रह, उपयोग और हस्तांतरण के लिए सहमति देते हैं। आप पुष्टि करते हैं कि आप यह जानकारी स्वेच्छा से साझा कर रहे हैं।"
+        },
+        "control": {
+          "title": "3. आपकी व्यक्तिगत जानकारी पर नियंत्रण",
+          "p1": "आप किसी भी समय <emailLink>{email}</emailLink> पर ईमेल करके अपनी सहमति वापस ले सकते हैं। सहमति वापस लेने पर, सिनर्जी सेवाएँ प्रदान करने में असमर्थ हो सकता है।"
+        },
+        "changes": {
+          "title": "4. गोपनीयता नीति में परिवर्तन",
+          "p1": "हम समय-समय पर इस गोपनीयता नीति को अपडेट कर सकते हैं। अंतिम अपडेट की तारीख इस पृष्ठ के शीर्ष पर प्रदर्शित की जाएगी।"
+        },
+        "collected": {
+          "title": "5. एकत्रित की जाने वाली व्यक्तिगत जानकारी",
+          "items": [
+            "नाम, जन्म तिथि/आयु, लिंग, पता, संपर्क विवरण",
+            "स्वास्थ्य और चिकित्सीय रिकॉर्ड",
+            "वित्तीय जानकारी और भुगतान इतिहास",
+            "उपयोग पैटर्न और सिस्टम जानकारी",
+            "कुकीज़, आईपी पता, ब्राउज़र का प्रकार और संबंधित तकनीकी डेटा"
+          ]
+        },
+        "howWeCollect": {
+          "title": "6. हम व्यक्तिगत जानकारी कैसे एकत्र करते हैं",
+          "items": [
+            "पंजीकरण फॉर्म",
+            "स्वास्थ्य सेवा पेशेवरों के साथ बातचीत",
+            "वेबसाइट का उपयोग और तृतीय-पक्ष एकीकरण",
+            "कुकीज़ (धारा 9 देखें)"
+          ]
+        },
+        "use": {
+          "title": "7. व्यक्तिगत जानकारी का उपयोग",
+          "p1": "हम आपकी व्यक्तिगत जानकारी का उपयोग सेवाएँ प्रदान करने, अनुसंधान करने, कार्यक्षमता में सुधार करने, आपसे संवाद करने, सेवाओं को बढ़ावा देने और कानूनी दायित्वों के पालन के लिए करते हैं।"
+        },
+        "sharing": {
+          "title": "8. व्यक्तिगत जानकारी का साझाकरण और हस्तांतरण",
+          "p1": "आपका डेटा क्लाउड प्रदाताओं, सहयोगियों, सेवा प्रदाताओं और बैंकों के साथ सीमा पार साझा किया जा सकता है। हम सुनिश्चित करते हैं कि सभी तीसरे पक्ष इस नीति के अनुसार डेटा को संभालें।"
+        },
+        "cookies": {
+          "title": "9. कुकीज़ का उपयोग",
+          "p1": "हम उपयोगकर्ता अनुभव को बेहतर बनाने के लिए कुकीज़ का उपयोग करते हैं। आप अपने ब्राउज़र के माध्यम से कुकी सेटिंग्स को प्रबंधित कर सकते हैं। हम तृतीय-पक्ष कुकीज़ या साइटों के लिए ज़िम्मेदार नहीं हैं।"
+        },
+        "security": {
+          "title": "10. सुरक्षा",
+          "p1": "हम भूमिका-आधारित पहुँच, एमएफए और एन्क्रिप्शन जैसी सुरक्षा प्रथाओं का उपयोग करते हैं। हालाँकि, इंटरनेट 100% सुरक्षित नहीं है। हम अपने नियंत्रण से परे किसी भी उल्लंघन के लिए उत्तरदायी नहीं हैं।"
+        },
+        "thirdParty": {
+          "title": "11. तृतीय पक्ष संदर्भ और लिंक",
+          "p1": "तृतीय-पक्ष साइटों के लिंक उनके समर्थन का संकेत नहीं देते हैं। कृपया उनकी गोपनीयता नीतियों को स्वतंत्र रूप से पढ़ें।"
+        },
+        "rectification": {
+          "title": "12. व्यक्तिगत जानकारी का सुधार/संशोधन",
+          "p1": "अपने डेटा को सही या अपडेट करने के लिए, हमें <emailLink>{email}</emailLink> पर ईमेल करें। हम आपके अनुरोध पर तुरंत कार्रवाई करेंगे।"
+        },
+        "compliance": {
+          "title": "13. कानूनों का अनुपालन",
+          "p1": "यदि यह गोपनीयता नीति आपके देश के कानूनों के प्रतिकूल है, तो वेबसाइट का उपयोग न करें।"
+        },
+        "storage": {
+          "title": "14. व्यक्तिगत जानकारी के भंडारण की अवधि",
+          "p1": "हम आपकी जानकारी को अंतिम बातचीत से न्यूनतम तीन वर्ष तक या कानून द्वारा आवश्यक होने पर अधिक समय तक संग्रहीत करते हैं।"
+        },
+        "grievance": {
+          "title": "15. शिकायत अधिकारी",
+          "p1": "यदि आपको कोई चिंता या शिकायत है, तो कृपया हमारे शिकायत अधिकारी से संपर्क करें: <emailLink>{email}</emailLink>।"
+        }
+      }
+    },
+    "termsAndConditions": {
+      "title": "नियम और शर्तें",
+      "publishedOn": "प्रकाशित तिथि:",
+      "publishedDate": "18 फरवरी, 2025",
+      "introP1": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान (\"सिनर्जी\", \"हम\", या \"हमारा\") की आधिकारिक वेबसाइट पर आपका स्वागत है। ये नियम और शर्तें हमारी वेबसाइट, डिजिटल पोर्टल्स, अपॉइंटमेंट शेड्यूलिंग सिस्टम और संबंधित डिजिटल स्वास्थ्य सेवाओं के आपके उपयोग को नियंत्रित करती हैं।",
+      "introP2": "इस वेबसाइट को ब्राउज़ करके या उपयोग करके, आप स्वीकार करते हैं कि आपने इन नियमों और शर्तों तथा हमारी गोपनीयता नीति को पढ़, समझ लिया है और कानूनी रूप से बाध्य होने की सहमति देते हैं। यदि आप इन शर्तों से असहमत हैं, तो कृपया हमारी डिजिटल सेवाओं का उपयोग न करें।",
+      "sections": [
+        {
+          "id": "medicalDisclaimer",
+          "title": "1. कोई डॉक्टर-रोगी संबंध नहीं एवं चिकित्सीय अस्वीकरण",
+          "paragraphs": [
+            "इस वेबसाइट पर प्रकाशित सभी सूचनात्मक सामग्री, लेख, अक्सर पूछे जाने वाले प्रश्न और संसाधन केवल सामान्य जन जागरूकता और शैक्षिक उद्देश्यों के लिए प्रदान किए जाते हैं। वेबसाइट पर उपलब्ध कोई भी सामग्री व्यक्तिगत चिकित्सीय सलाह, औपचारिक निदान या निर्धारित उपचार का विकल्प नहीं है।",
+            "वेबसाइट ब्राउज़ करने या संपर्क फ़ॉर्म/ईमेल के माध्यम से संवाद करने से कोई डॉक्टर-रोगी संबंध स्थापित नहीं होता है। किसी भी चिकित्सीय आपात स्थिति, गंभीर आघात या सीने में दर्द की स्थिति में तुरंत हमारे 24x7 आपातकालीन एवं ट्रॉमा सेंटर (छात्रसंघ चौराहा, गोरखपुर) पर आएँ या हमारी आपातकालीन हेल्पलाइन 1800-570-6595 पर कॉल करें।"
+          ]
+        },
+        {
+          "id": "appointmentsAndConsultations",
+          "title": "2. अपॉइंटमेंट्स, समय-निर्धारण एवं भुगतान",
+          "paragraphs": [
+            "वेबसाइट या व्हाट्सएप के माध्यम से भेजे गए ऑनलाइन अपॉइंटमेंट अनुरोध डॉक्टरों की उपलब्धता एवं अस्पताल की पुष्टि के अधीन हैं। यद्यपि हम निर्धारित समय का पालन करने का पूर्ण प्रयास करते हैं, गंभीर आपातकालीन मरीजों की प्राथमिकता के कारण परामर्श समय में अप्रत्याशित बदलाव हो सकता है।",
+            "परामर्श शुल्क, जांच शुल्क एवं उपचार संबंधी भुगतान अस्पताल के बिलिंग काउंटर पर लागू दरों के अनुसार देय हैं। सभी भुगतानों के लिए अस्पताल द्वारा आधिकारिक रसीद प्रदान की जाती है।"
+          ]
+        },
+        {
+          "id": "intellectualProperty",
+          "title": "3. बौद्धिक संपदा अधिकार",
+          "paragraphs": [
+            "वेबसाइट की समस्त सामग्री—जिसमें पाठ, चित्र, डॉक्टरों के प्रोफाइल, वीडियो प्रशंसापत्र, लोगो, डिज़ाइन और ट्रेडमार्क शामिल हैं—सिनर्जी सुपर स्पेशलिटी अस्पताल की बौद्धिक संपदा हैं।",
+            "अस्पताल प्रशासन की पूर्व लिखित अनुमति के बिना किसी भी सामग्री की नकल, पुनर्प्रकाशन, वाणिज्यिक उपयोग या वितरण पूर्णतः प्रतिबंधित है।"
+          ]
+        },
+        {
+          "id": "userConduct",
+          "title": "4. उपयोगकर्ता आचरण और प्रतिबंध",
+          "paragraphs": [
+            "डिजिटल सेवाओं का उपयोग करते समय, आप सहमति देते हैं कि आप कोई भी भ्रामक, असत्य, आपत्तिजनक या गैर-कानूनी जानकारी प्रस्तुत नहीं करेंगे और न ही किसी अन्य व्यक्ति के रूप में प्रतिरूपण करेंगे।",
+            "वेबसाइट को किसी भी प्रकार के वायरस, दुर्भावनापूर्ण सॉफ़्टवेयर या ऑटोमेटेड बॉट्स/स्क्रैपर्स से नुकसान पहुँचाने का प्रयास करना कानूनन दंडनीय अपराध है।"
+          ]
+        },
+        {
+          "id": "limitationOfLiability",
+          "title": "5. दायित्व की सीमा",
+          "paragraphs": [
+            "भारतीय कानूनों के अंतर्गत अनुमत अधिकतम सीमा तक, सिनर्जी सुपर स्पेशलिटी अस्पताल, इसके निदेशक, चिकित्सक एवं कर्मचारी वेबसाइट के उपयोग अथवा अनुपलब्धता से उत्पन्न किसी भी अप्रत्यक्ष या परिणामी नुकसान के लिए उत्तरदायी नहीं होंगे।",
+            "हम सुरक्षित और निरंतर सेवा प्रदान करने का हरसंभव प्रयास करते हैं, किन्तु इंटरनेट एवं सर्वर से जुड़े किसी भी अप्रत्याशित तकनीकी व्यवधान के लिए अस्पताल उत्तरदायी नहीं होगा।"
+          ]
+        },
+        {
+          "id": "thirdPartyLinks",
+          "title": "6. बाहरी लिंक एवं तृतीय-पक्ष सेवाएँ",
+          "paragraphs": [
+            "हमारी वेबसाइट में गूगल मैप्स, बीमा टीपीए एवं भुगतान गेटवे जैसे तृतीय-पक्ष पोर्टल्स के लिंक शामिल हो सकते हैं। इन बाहरी साइटों की अपनी अलग नीतियां होती हैं, और सिनर्जी उनके कामकाज या डेटा प्रथाओं के लिए उत्तरदायी नहीं है।"
+          ]
+        },
+        {
+          "id": "governingLaw",
+          "title": "7. लागू कानून और क्षेत्राधिकार",
+          "paragraphs": [
+            "ये नियम और शर्तें भारत गणराज्य के कानूनों के अनुसार शासित और व्याख्यायित होंगी।",
+            "इन शर्तों या वेबसाइट के उपयोग से उत्पन्न होने वाले किसी भी विवाद का निपटारा विशेष रूप से गोरखपुर, उत्तर प्रदेश, भारत में स्थित सक्षम न्यायालयों के क्षेत्राधिकार के तहत होगा।"
+          ]
+        },
+        {
+          "id": "contactAndInquiries",
+          "title": "8. शिकायतें और संपर्क",
+          "paragraphs": [
+            "यदि आपके पास इन नियमों और शर्तों से संबंधित कोई प्रश्न, शिकायत या कानूनी नोटिस है, तो कृपया हमें लिखित रूप में synergycancer1@gmail.com पर ईमेल करें या हमारे मुख्य अस्पताल (छात्रसंघ चौराहा, गोरखपुर, उप्र 273001) पर संपर्क करें।"
+          ]
+        }
+      ]
+    },
+    "announcementBar": {
+      "enabled": false,
+      "badge": "महत्वपूर्ण सूचना",
+      "text": "24x7 कैंसर इमरजेंसी और उन्नत ट्रॉमा केंद्र गोरखपुर में पूरी तरह सक्रिय है।",
+      "link": "/contact"
+    }
+  }
+}

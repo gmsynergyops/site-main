@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Bone Cancer Symptoms, Types & Advanced Therapies | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bone cancer.",
+    "keywords": [
+      "Bone Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Bone Cancer Symptoms, Types & Advanced Therapies | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bone cancer.",
+      "url": "/health-library/bone-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/bone-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Bone Cancer Symptoms, Types & Advanced Therapies | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/bone-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Bone Cancer Symptoms, Types & Advanced Therapies | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bone cancer.",
+      "images": [
+        "/health-library/banner/bone-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "हड्डी के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "ऑस्टियोसारकोमा और इविंग सारकोमा सहित हड्डियों को प्रभावित करने वाले कैंसर के कारणों, लक्षणों, निदान और उपचार का अन्वेषण करें।",
+    "keywords": [
+      "हड्डी के कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "हड्डी के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "ऑस्टियोसारकोमा और इविंग सारकोमा सहित हड्डियों को प्रभावित करने वाले कैंसर के कारणों, लक्षणों, निदान और उपचार का अन्वेषण करें।",
+      "url": "/hi/health-library/bone-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/bone-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "हड्डी के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/bone-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "हड्डी के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "ऑस्टियोसारकोमा और इविंग सारकोमा सहित हड्डियों को प्रभावित करने वाले कैंसर के कारणों, लक्षणों, निदान और उपचार का अन्वेषण करें।",
+      "images": [
+        "/health-library/banner/bone-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

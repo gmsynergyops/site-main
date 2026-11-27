@@ -1,0 +1,113 @@
+{
+  "en": {
+    "title": "Cancer Treatment Options & Advanced Therapies | Synergy Health Library",
+    "description": "Explore advanced surgical oncology, robotic surgery, targeted chemotherapy, immunotherapy, and radiotherapy at Synergy Hospital.",
+    "keywords": [
+      "Cancer Treatment",
+      "Chemotherapy",
+      "Radiation Oncology",
+      "Surgical Oncology",
+      "Immunotherapy",
+      "Synergy Hospital Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Treatment Options & Advanced Therapies | Synergy Health Library",
+      "description": "Explore advanced surgical oncology, robotic surgery, targeted chemotherapy, immunotherapy, and radiotherapy at Synergy Hospital.",
+      "url": "/health-library/treatments",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Treatment Options & Advanced Therapies | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/treatments"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Treatment Options & Advanced Therapies | Synergy Health Library",
+      "description": "Explore advanced surgical oncology, robotic surgery, targeted chemotherapy, immunotherapy, and radiotherapy at Synergy Hospital.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर उपचार के विकल्प | सिनर्जी हेल्थ लाइब्रेरी",
+    "description": "सर्जरी, कीमोथेरेपी, रेडिएशन और टारगेटेड थेरेपी सहित विभिन्न कैंसर उपचार विकल्पों की संपूर्ण जानकारी।",
+    "keywords": [
+      "कैंसर उपचार",
+      "कीमोथेरेपी",
+      "रेडिएशन ऑन्कोलॉजी",
+      "सर्जिकल ऑन्कोलॉजी",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर उपचार के विकल्प | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "सर्जरी, कीमोथेरेपी, रेडिएशन और टारगेटेड थेरेपी सहित विभिन्न कैंसर उपचार विकल्पों की संपूर्ण जानकारी।",
+      "url": "/hi/health-library/treatments",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर उपचार के विकल्प | सिनर्जी हेल्थ लाइब्रेरी"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/treatments"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर उपचार के विकल्प | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "सर्जरी, कीमोथेरेपी, रेडिएशन और टारगेटेड थेरेपी सहित विभिन्न कैंसर उपचार विकल्पों की संपूर्ण जानकारी।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

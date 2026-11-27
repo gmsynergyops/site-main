@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Dermatology Services | Synergy Hospital",
+    "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections.",
+    "keywords": [
+      "Dermatology",
+      "Skin Specialist",
+      "Acne Treatment",
+      "Hair Loss",
+      "Eczema"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Dermatology Services | Synergy Hospital",
+      "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections.",
+      "url": "/services/dermatology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/dermatology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Dermatology Services | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/dermatology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Dermatology Services | Synergy Hospital",
+      "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections.",
+      "images": [
+        "/images/services/dermatology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में त्वचा रोग (डर्मेटोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "त्वचा रोग (डर्मेटोलॉजी)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में त्वचा रोग (डर्मेटोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/dermatology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/dermatology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/dermatology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में त्वचा रोग (डर्मेटोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/dermatology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

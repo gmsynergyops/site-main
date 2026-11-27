@@ -1,0 +1,208 @@
+[
+  {
+    "_id": "6ade7ddce2971dc9f497e501",
+    "title": "Radiation Therapy Technologist (RTT)",
+    "department": "Radiation Oncology",
+    "location": "Gorakhpur (Radiation Centre)",
+    "type": "Full-time",
+    "experience": "1 - 3 Years",
+    "openings": 2,
+    "salary": "Attractive CTC based on experience",
+    "overview": "Responsible for delivering precise radiotherapy fractions using advanced linear accelerators under the supervision of Radiation Oncologists and Medical Physicists.",
+    "responsibilities": [
+      "Position and immobilize patients accurately according to simulation protocols (IMRT, VMAT, SRS/SBRT)",
+      "Operate linear accelerators and record daily dose delivery in Oncology Information Systems",
+      "Execute daily equipment warm-ups and coordinate quality assurance checks",
+      "Provide reassurance and support to cancer patients during treatment sessions"
+    ],
+    "qualifications": [
+      "B.Sc. in Radiotherapy Technology or AERB-approved Diploma in Radiotherapy",
+      "Valid AERB e-LORA registration",
+      "Hands-on familiarity with modern Linac controls and multi-leaf collimators (MLC)",
+      "Attention to detail and radiation safety protocols"
+    ],
+    "benefits": [
+      "Exposure to cutting-edge stereotactic radiation equipment",
+      "Continuous radiation safety monitoring and dosimeter allowances",
+      "Healthcare benefits for self and dependents"
+    ],
+    "status": "active",
+    "isFeatured": true,
+    "slug": "radiation-therapy-technologist",
+    "__v": 0,
+    "createdAt": "2026-10-25T22:08:28.229Z",
+    "updatedAt": "2026-10-26T08:52:28.400Z"
+  },
+  {
+    "_id": "6ade7ddce2971dc9f497e500",
+    "title": "Staff Nurse - ICU & Critical Care",
+    "department": "Critical Care / Nursing",
+    "location": "Gorakhpur (Main Hospital)",
+    "type": "Full-time",
+    "experience": "1 - 4 Years",
+    "openings": 6,
+    "salary": "Competitive + Shift Allowances",
+    "overview": "Synergy Hospital is looking for competent and compassionate ICU Staff Nurses to manage critically ill onco-surgical and medical patients in our 24/7 high-dependency units.",
+    "responsibilities": [
+      "Continuous monitoring of vital signs, hemodynamics, and ventilator parameters",
+      "Administer IV medications, chemotherapeutic drips, and blood transfusions under protocol",
+      "Maintain strict aseptic techniques, infection control, and central line care",
+      "Assist intensivists and surgeons during emergency bedside procedures",
+      "Maintain accurate, real-time nursing documentation and handover reports"
+    ],
+    "qualifications": [
+      "B.Sc. Nursing or GNM from an INC recognized nursing college",
+      "Valid UP State Nursing Council registration",
+      "Prior experience in Medical/Surgical ICU, CCU, or Oncology ward is preferred",
+      "Basic Life Support (BLS) certification (ACLS is an added advantage)"
+    ],
+    "benefits": [
+      "Subsidized hospital accommodation / transport allowance",
+      "Night shift allowances and overtime pay",
+      "In-house advanced life support and critical care training programs",
+      "Health insurance and annual medical checkups"
+    ],
+    "status": "active",
+    "isFeatured": true,
+    "slug": "staff-nurse-icu-critical-care",
+    "__v": 0,
+    "createdAt": "2026-10-25T22:08:28.228Z",
+    "updatedAt": "2026-10-26T08:52:15.937Z"
+  },
+  {
+    "_id": "6ade7ddce2971dc9f497e4ff",
+    "title": "Consultant / Senior Medical Oncologist",
+    "department": "Medical Oncology",
+    "location": "Gorakhpur (Main Hospital)",
+    "type": "Full-time",
+    "experience": "2+ Years Post DM/DNB",
+    "openings": 2,
+    "salary": "Best in Industry / Negotiable",
+    "overview": "We are seeking a dedicated and compassionate Medical Oncologist to join our multidisciplinary cancer institute. You will collaborate with surgical, radiation oncologists, and tumor boards to deliver state-of-the-art chemotherapy, immunotherapy, and targeted treatments.",
+    "responsibilities": [
+      "Conduct outpatient and inpatient consultations for solid tumors and hematological malignancies",
+      "Formulate personalized chemotherapy, immunotherapy, and targeted therapy protocols",
+      "Participate actively in weekly Multidisciplinary Tumor Board (MDT) discussions",
+      "Manage cancer treatment-related adverse reactions and medical emergencies",
+      "Mentor resident medical officers, clinical fellows, and nursing teams"
+    ],
+    "qualifications": [
+      "DM or DNB in Medical Oncology from an NMC/MCI recognized institution",
+      "Valid registration with State Medical Council / NMC",
+      "Experience with modern infusion protocols and clinical trials is preferred",
+      "Demonstrated empathy and strong communication skills"
+    ],
+    "benefits": [
+      "State-of-the-art day-care chemotherapy and BMT facilities",
+      "Generous CME allowance and research publication support",
+      "Comprehensive family health insurance coverage",
+      "Performance-based clinical incentives"
+    ],
+    "status": "active",
+    "isFeatured": true,
+    "slug": "consultant-medical-oncologist",
+    "__v": 0,
+    "createdAt": "2026-10-25T22:08:28.226Z",
+    "updatedAt": "2026-10-26T08:52:15.277Z"
+  },
+  {
+    "_id": "6ade7ddce2971dc9f497e502",
+    "title": "Operation Theatre (OT) Technician",
+    "department": "Surgical Oncology",
+    "location": "Gorakhpur (Main Hospital)",
+    "type": "Full-time",
+    "experience": "2 - 5 Years",
+    "openings": 3,
+    "salary": "Competitive salary + OT allowances",
+    "overview": "Join our advanced surgical suites assisting senior onco-surgeons during complex open, laparoscopic, and robotic oncology procedures.",
+    "responsibilities": [
+      "Prepare modular operation theatres, sterile drapes, and surgical instrument trays",
+      "Handle and maintain specialized surgical gear: cautery units, lap towers, harmonic scalpels",
+      "Assist the surgical team with intraoperative requirements while upholding sterility",
+      "Ensure timely dispatch of surgical specimens to pathology with chain-of-custody documentation"
+    ],
+    "qualifications": [
+      "Diploma or B.Sc. in Operation Theatre Technology (OTT)",
+      "Minimum 2 years experience in a multispecialty or cancer hospital OT",
+      "Sound understanding of CSSD sterilization and infection prevention"
+    ],
+    "benefits": [
+      "Opportunity to work with cutting-edge surgical oncology technologies",
+      "Shift incentives, meal facility during emergency calls",
+      "Full medical coverage"
+    ],
+    "status": "active",
+    "isFeatured": false,
+    "slug": "ot-technician-surgical-oncology",
+    "__v": 0,
+    "createdAt": "2026-10-25T22:08:28.229Z",
+    "updatedAt": "2026-10-26T08:52:16.208Z"
+  },
+  {
+    "_id": "6ade7ddce2971dc9f497e503",
+    "title": "Patient Relationship & Care Coordinator",
+    "department": "Patient Relations & Administration",
+    "location": "Gorakhpur (Main Hospital)",
+    "type": "Full-time",
+    "experience": "1 - 3 Years",
+    "openings": 2,
+    "salary": "Attractive CTC + Incentive Structure",
+    "overview": "Serve as the primary liaison for outstation and local patients navigating cancer care, admissions, counseling, and hospital formalities.",
+    "responsibilities": [
+      "Guide incoming patients through OPD registration, doctor consultations, and diagnostic investigations",
+      "Explain treatment plans, admission workflows, and estimate sheets with high empathy",
+      "Resolve patient queries and coordinate with nursing, TPA, and pharmacy desks",
+      "Gather feedback and facilitate seamless patient discharge and follow-up scheduling"
+    ],
+    "qualifications": [
+      "Graduate in Healthcare Management, Hospital Administration, or Hospitality/PR",
+      "Fluency in Hindi and working knowledge of English; Bhojpuri is an added advantage",
+      "High emotional quotient, patience, and empathetic communication skills",
+      "Proficiency in hospital information systems (HIS) and MS Office"
+    ],
+    "benefits": [
+      "Dynamic, patient-centric work culture",
+      "Performance-driven recognition and awards",
+      "Family medical health coverage"
+    ],
+    "status": "active",
+    "isFeatured": true,
+    "slug": "patient-care-coordinator-pro",
+    "__v": 0,
+    "createdAt": "2026-10-25T22:08:28.229Z",
+    "updatedAt": "2026-10-26T08:52:16.346Z"
+  },
+  {
+    "_id": "6ade7ddce2971dc9f497e504",
+    "title": "Billing & TPA Executive",
+    "department": "Billing & Insurance Desk",
+    "location": "Gorakhpur (Main Hospital)",
+    "type": "Full-time",
+    "experience": "2 - 4 Years",
+    "openings": 2,
+    "salary": "Competitive as per industry standard",
+    "overview": "Coordinate cashless hospitalization claims, Ayushman Bharat processing, queries with TPA desks, and final billing settlement.",
+    "responsibilities": [
+      "Verify insurance eligibility and upload pre-authorization requests to TPA insurance portals",
+      "Coordinate with treating doctors for queries, query replies, and justification letters",
+      "Process Ayushman Bharat (PM-JAY) cards, TMS portal approvals, and documentation",
+      "Generate final inpatient bills, audit tariff packages, and expedite cashless settlement"
+    ],
+    "qualifications": [
+      "Bachelor's degree in Commerce, Administration, or Hospital Management",
+      "At least 2 years experience in hospital insurance billing and TPA claims",
+      "Proficiency with major TPA web portals and Ayushman Bharat TMS portal"
+    ],
+    "benefits": [
+      "Structured corporate incentives",
+      "Health insurance and medical benefits",
+      "Professional growth in a rapidly expanding cancer hospital network"
+    ],
+    "status": "active",
+    "isFeatured": false,
+    "slug": "billing-and-tpa-executive",
+    "__v": 0,
+    "createdAt": "2026-10-25T22:08:28.229Z",
+    "updatedAt": "2026-10-26T08:52:16.434Z"
+  }
+]

@@ -1,0 +1,292 @@
+{
+  "en": {
+    "hero": {
+      "title": "Insurance and TPA Services",
+      "subtitle": "We partner with leading insurance providers and accept Ayushmaan Bharat Card for seamless healthcare access."
+    },
+    "overview": {
+      "title": "Streamlined Insurance Processing",
+      "p1": "Our dedicated insurance desk works directly with multiple providers to ensure quick claim approvals and cashless treatment facilities. We handle all paperwork and coordination with your insurance provider.",
+      "p2": "From document verification to final settlement, our team guides you through every step of the insurance process."
+    },
+    "steps": {
+      "title": "Using Insurance in 5 Simple Steps",
+      "subtitle": "Follow these easy steps to get cashless treatment effortlessly.",
+      "items": [
+        {
+          "title": "Visit Insurance Desk",
+          "description": "Go to the hospital’s insurance help desk with your Ayushmaan card and ID proof."
+        },
+        {
+          "title": "Provide Details",
+          "description": "Submit your identification and card number to verify your eligibility."
+        },
+        {
+          "title": "Get Authorization",
+          "description": "The staff will process the authorization with the PM-JAY system for your treatment."
+        },
+        {
+          "title": "Receive Treatment",
+          "description": "Once approved, receive free and cashless treatment at the empanelled hospital."
+        },
+        {
+          "title": "Post-Treatment Support",
+          "description": "Collect discharge summary and necessary documents. Follow-up support is also provided."
+        }
+      ]
+    },
+    "support": {
+      "title": "Insurance Support",
+      "location": "Ground Floor, Main Lobby - Insurance Desk",
+      "button": "Need Immediate Help?"
+    },
+    "ayushmanBharat": {
+      "title": "Ayushman Bharat PM-JAY Empanelled Hospital",
+      "subtitle": "Free and cashless treatment up to ₹5 Lakhs per family per year for eligible beneficiaries.",
+      "badge": "Government Healthcare Scheme",
+      "logo": "/insurance-companies/PMJAY.png",
+      "benefits": [
+        "100% Cashless secondary and tertiary hospitalization",
+        "Pre and post-hospitalization expense coverage",
+        "Dedicated Ayushman Mitra assistance desk",
+        "Fast authorization and zero out-of-pocket stress"
+      ]
+    },
+    "partnersSection": {
+      "title": "Our Empanelled TPA & Insurance Partners",
+      "subtitle": "We work directly with major health insurance companies and Third Party Administrators (TPAs) for hassle-free cashless hospitalization.",
+      "companies": [
+        {
+          "name": "ICICI Lombard General Insurance",
+          "logo": "/insurance-companies/ICICI-Lombard_Insurance.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "HDFC ERGO General Insurance",
+          "logo": "/insurance-companies/HDFC-Ergo.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Aditya Birla Health Insurance",
+          "logo": "/insurance-companies/Aditya_Birla_Health_Insurance.svg.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Genins TPA Pvt Ltd",
+          "logo": "/insurance-companies/Genins_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Family Health Plan TPA (FHPL TPA)",
+          "logo": "/insurance-companies/FHPL.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Link-K TPA Pvt Ltd",
+          "logo": "/insurance-companies/Link-K_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Park Mediclaim TPA Pvt Ltd",
+          "logo": "/insurance-companies/Park_Mediclaim_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "SBI General Insurance Company",
+          "logo": "/insurance-companies/SBI_General_Insurance.webp",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Chola Mandalam General Insurance",
+          "logo": "/insurance-companies/Chola_MS_Insurance_Company.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Star Health & Allied Insurance Company",
+          "logo": "/insurance-companies/Star_Health_and_Allied_Insurance.svg.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Heritage TPA Pvt Ltd",
+          "logo": "/insurance-companies/Heritage_Health_Insurance.svg.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Paramount TPA Pvt Ltd",
+          "logo": "/insurance-companies/PHS.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Ericson TPA Pvt Ltd",
+          "logo": "/insurance-companies/ericson.webp",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Universal Sompo General Insurance TPA",
+          "logo": "/insurance-companies/USGI.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Niva Bupa Health Insurance",
+          "logo": "/insurance-companies/Niva_Bupa_Health_Insurance.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Health Assist TPA Pvt Ltd (Safeway TPA)",
+          "logo": "/insurance-companies/Health_Assist_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Galaxy General Insurance",
+          "logo": "/insurance-companies/Galaxy_Health_Insurance.webp",
+          "type": "Insurance Company"
+        }
+      ]
+    }
+  },
+  "hi": {
+    "hero": {
+      "title": "बीमा एवं टीपीए (TPA) सेवाएँ",
+      "subtitle": "हम प्रमुख बीमा प्रदाताओं के साथ साझेदारी करते हैं और सहज कैशलेस उपचार के लिए आयुष्मान भारत कार्ड स्वीकार करते हैं।"
+    },
+    "overview": {
+      "title": "सुव्यवस्थित एवं पारदर्शी बीमा प्रक्रिया",
+      "p1": "हमारा समर्पित बीमा डेस्क त्वरित दावा अनुमोदन और कैशलेस उपचार सुविधाओं को सुनिश्चित करने के लिए सभी बीमा प्रदाताओं के साथ समन्वय करता है। हम कागजी कार्रवाई और दावों को सुचारू रूप से संभालते हैं।",
+      "p2": "दस्तावेजों के प्रारंभिक सत्यापन से लेकर अंतिम बिल निपटान तक, हमारी विशेषज्ञ टीम बीमा प्रक्रिया के हर चरण में आपका मार्गदर्शन करती है।"
+    },
+    "steps": {
+      "title": "5 सरल चरणों में कैशलेस बीमा का लाभ उठाएं",
+      "subtitle": "सहज और परेशानी मुक्त कैशलेस उपचार प्राप्त करने के लिए इन आसान चरणों का पालन करें।",
+      "items": [
+        {
+          "title": "बीमा डेस्क पर संपर्क करें",
+          "description": "अपने आयुष्मान कार्ड / स्वास्थ्य बीमा पॉलिसी और वैध पहचान पत्र के साथ अस्पताल के बीमा सहायता डेस्क पर जाएं।"
+        },
+        {
+          "title": "विवरण प्रदान करें",
+          "description": "अपनी पात्रता और कवरेज सत्यापित करने के लिए अपनी पहचान और पॉलिसी कार्ड नंबर जमा करें।"
+        },
+        {
+          "title": "पूर्व-प्राधिकरण प्राप्त करें",
+          "description": "हमारा स्टाफ आपके उपचार के लिए बीमा कंपनी या पीएम-जय (PM-JAY) प्रणाली से पूर्व-अनुमोदन प्राप्त करेगा।"
+        },
+        {
+          "title": "कैशलेस उपचार प्राप्त करें",
+          "description": "अनुमोदन प्राप्त होने पर, अस्पताल में तनावमुक्त और कैशलेस उपचार प्राप्त करें।"
+        },
+        {
+          "title": "उपचार उपरांत सहायता",
+          "description": "डिस्चार्ज सारांश और सभी आवश्यक रिपोर्ट प्राप्त करें। आगे की फॉलो-अप सहायता भी प्रदान की जाती है।"
+        }
+      ]
+    },
+    "support": {
+      "title": "बीमा सहायता डेस्क",
+      "location": "ग्राउंड फ्लोर, मुख्य लॉबी - इंश्योरेंस हेल्पडेस्क",
+      "button": "तत्काल सहायता चाहिए?"
+    },
+    "ayushmanBharat": {
+      "title": "आयुष्मान भारत (PM-JAY) संबद्ध अस्पताल",
+      "subtitle": "पात्र लाभार्थियों के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का निःशुल्क एवं कैशलेस उपचार।",
+      "badge": "सरकारी स्वास्थ्य सेवा योजना",
+      "logo": "/insurance-companies/PMJAY.png",
+      "benefits": [
+        "100% कैशलेस अस्पताल भर्ती एवं गंभीर उपचार",
+        "भर्ती से पहले और बाद के खर्चों का कवरेज",
+        "समर्पित आयुष्मान मित्र सहायता केंद्र",
+        "त्वरित अनुमोदन एवं सहज उपचार प्रक्रिया"
+      ]
+    },
+    "partnersSection": {
+      "title": "हमारे संबद्ध टीपीए एवं बीमा भागीदार",
+      "subtitle": "सुगम कैशलेस उपचार के लिए हम प्रमुख स्वास्थ्य बीमा कंपनियों और टीपीए (थर्ड पार्टी एडमिनिस्ट्रेटर) के साथ मिलकर काम करते हैं।",
+      "companies": [
+        {
+          "name": "ICICI Lombard General Insurance",
+          "logo": "/insurance-companies/ICICI-Lombard_Insurance.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "HDFC ERGO General Insurance",
+          "logo": "/insurance-companies/HDFC-Ergo.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Aditya Birla Health Insurance",
+          "logo": "/insurance-companies/Aditya_Birla_Health_Insurance.svg.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Genins TPA Pvt Ltd",
+          "logo": "/insurance-companies/Genins_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Family Health Plan TPA (FHPL TPA)",
+          "logo": "/insurance-companies/FHPL.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Link-K TPA Pvt Ltd",
+          "logo": "/insurance-companies/Link-K_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Park Mediclaim TPA Pvt Ltd",
+          "logo": "/insurance-companies/Park_Mediclaim_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "SBI General Insurance Company",
+          "logo": "/insurance-companies/SBI_General_Insurance.webp",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Chola Mandalam General Insurance",
+          "logo": "/insurance-companies/Chola_MS_Insurance_Company.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Star Health & Allied Insurance Company",
+          "logo": "/insurance-companies/Star_Health_and_Allied_Insurance.svg.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Heritage TPA Pvt Ltd",
+          "logo": "/insurance-companies/Heritage_Health_Insurance.svg.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Paramount TPA Pvt Ltd",
+          "logo": "/insurance-companies/PHS.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Ericson TPA Pvt Ltd",
+          "logo": "/insurance-companies/ericson.webp",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Universal Sompo General Insurance TPA",
+          "logo": "/insurance-companies/USGI.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Niva Bupa Health Insurance",
+          "logo": "/insurance-companies/Niva_Bupa_Health_Insurance.png",
+          "type": "Insurance Company"
+        },
+        {
+          "name": "Health Assist TPA Pvt Ltd (Safeway TPA)",
+          "logo": "/insurance-companies/Health_Assist_TPA.png",
+          "type": "Third Party Administrator (TPA)"
+        },
+        {
+          "name": "Galaxy General Insurance",
+          "logo": "/insurance-companies/Galaxy_Health_Insurance.webp",
+          "type": "Insurance Company"
+        }
+      ]
+    }
+  }
+}

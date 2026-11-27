@@ -4,10 +4,10 @@ import React, { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
-import { SessionPayload } from "@/lib/auth";
-import { canAccessModule } from "@/lib/rbac";
+import { SessionPayload } from "@features/users/lib/auth";
+import { canAccessModule } from "@features/users/lib/rbac";
 import { useTheme } from "next-themes";
-import CommandPalette from "@/components/admin/command-palette";
+import CommandPalette from "@shared/components/admin/command-palette";
 
 // Official shadcn Sidebar components
 import {
@@ -77,8 +77,12 @@ import {
   ChevronsUpDown,
   Tv,
   Sliders,
+  BookOpen,
+  GraduationCap,
+  CircleHelp,
+  HeartPulse,
 } from "lucide-react";
-import { AdminCountsProvider, useAdminCounts } from "@/components/admin/admin-counts-context";
+import { AdminCountsProvider, useAdminCounts } from "@shared/components/admin/admin-counts-context";
 
 interface AdminShellProps {
   user: SessionPayload;
@@ -198,6 +202,30 @@ function AdminShellInner({ user, children }: AdminShellProps) {
           module: "content",
         },
         {
+          label: "Cancer Types",
+          href: "/admin/cancer-types",
+          icon: BookOpen,
+          module: "content",
+        },
+        {
+          label: "Patient Education",
+          href: "/admin/patient-education",
+          icon: GraduationCap,
+          module: "content",
+        },
+        {
+          label: "Health FAQs",
+          href: "/admin/faqs",
+          icon: CircleHelp,
+          module: "content",
+        },
+        {
+          label: "Cancer Care Pages",
+          href: "/admin/cancer-care",
+          icon: HeartPulse,
+          module: "content",
+        },
+        {
           label: "Media Center",
           href: "/admin/media-center",
           icon: Tv,
@@ -258,6 +286,10 @@ function AdminShellInner({ user, children }: AdminShellProps) {
       path.startsWith("/admin/departments") ||
       path.startsWith("/admin/doctors") ||
       path.startsWith("/admin/leadership") ||
+      path.startsWith("/admin/cancer-types") ||
+      path.startsWith("/admin/patient-education") ||
+      path.startsWith("/admin/faqs") ||
+      path.startsWith("/admin/cancer-care") ||
       path.startsWith("/admin/navigation") ||
       path.startsWith("/admin/testimonials")
     ) {

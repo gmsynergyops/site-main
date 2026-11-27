@@ -1,5 +1,5 @@
-import { connectDB } from "@/lib/mongodb"
-import { Appointment } from "@/models/Appointment"
+import { connectDB } from "@shared/lib/mongodb"
+import { Appointment } from "@features/appointments/models/Appointment"
 import { NextRequest, NextResponse } from "next/server"
 
 type Params = {
@@ -22,7 +22,7 @@ export async function PATCH(req: NextRequest, context: Params) {
     const appointment = await Appointment.findByIdAndUpdate(
       id,
       { status },
-      { new: true }
+      { returnDocument: "after" }
     )
 
     if (!appointment) {

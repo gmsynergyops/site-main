@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Neurosurgery | Synergy Hospital",
+    "description": "Expert surgical interventions for brain and spinal cord disorders.",
+    "keywords": [
+      "Neurosurgery",
+      "Brain Surgery",
+      "Spine Surgery",
+      "Neuro Intervention"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Neurosurgery | Synergy Hospital",
+      "description": "Expert surgical interventions for brain and spinal cord disorders.",
+      "url": "/services/neurosurgery",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/neurosurgery.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Neurosurgery | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/neurosurgery"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Neurosurgery | Synergy Hospital",
+      "description": "Expert surgical interventions for brain and spinal cord disorders.",
+      "images": [
+        "/images/services/neurosurgery.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+    "description": "न्यूरोसर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "keywords": [
+      "न्यूरोसर्जरी",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ डॉक्टर",
+      "चिकित्सा विभाग",
+      "कैंसर और सुपर स्पेशलिटी"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "न्यूरोसर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "url": "/hi/services/neurosurgery",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/neurosurgery.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/neurosurgery"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "न्यूरोसर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "images": [
+        "/images/services/neurosurgery.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

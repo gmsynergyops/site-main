@@ -20,6 +20,7 @@ export async function POST(request: NextRequest) {
         const name = formData.get("name")?.toString() ?? "";
         const sex = formData.get("sex")?.toString() ?? "";
         const department = formData.get("department")?.toString() ?? "";
+        const jobTitle = formData.get("jobTitle")?.toString() ?? "";
         const number = formData.get("number")?.toString() ?? "";
         const email = formData.get("email")?.toString() ?? "";
         const resume = formData.get("resume") as File | null;
@@ -55,20 +56,66 @@ export async function POST(request: NextRequest) {
 
         const resumeBuffer = Buffer.from(await resume.arrayBuffer());
 
-        const transporter = nodemailer.createTransport({
-            service: "gmail",
-            auth: {
-                user: process.env.GMAIL_USER,
-                pass: process.env.GMAIL_APP_PASSWORD, // Gmail App Password, not the account password
-            },
-        });
+        // 1. Upload Resume to ImageKit CDN
+        let resumeUrl = "";
+        let resumeFileId = "";
 
-        await transporter.sendMail({
-            from: `"Synergy Careers" <${process.env.GMAIL_USER}>`,
-            to: HR_EMAIL,
-            replyTo: email,
-            subject: `New Career Application — ${name} (${department})`,
-           html: `
+        try {
+            const { imagekit } = await import("@features/media/lib/imagekit");
+            const cleanFileName = (resume.name || "resume.pdf").replace(/[^a-zA-Z0-9._-]/g, "_");
+            const uploadRes = await imagekit.upload({
+                file: resumeBuffer.toString("base64"),
+                fileName: cleanFileName,
+                folder: "/hospital-cms/resumes",
+                useUniqueFileName: true,
+            });
+
+            if (uploadRes && uploadRes.url) {
+                resumeUrl = uploadRes.url;
+                resumeFileId = uploadRes.fileId;
+            }
+        } catch (uploadErr) {
+            console.error("ImageKit resume upload error:", uploadErr);
+        }
+
+        // 2. Save Application to MongoDB
+        try {
+            const { connectDB } = await import("@shared/lib/mongodb");
+            const { CareerSubmission } = await import("@features/careers/models/CareerSubmission");
+            await connectDB();
+            await CareerSubmission.create({
+                name,
+                sex,
+                department,
+                jobTitle,
+                number,
+                email,
+                resumeFileName: resume.name,
+                resumeFileId,
+                resumeUrl,
+                status: "new",
+            });
+        } catch (dbErr) {
+            console.error("Failed to save career submission to DB:", dbErr);
+        }
+
+        // 3. Send Notification Email to HR (safely wrapped)
+        try {
+            if (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD) {
+                const transporter = nodemailer.createTransport({
+                    service: "gmail",
+                    auth: {
+                        user: process.env.GMAIL_USER,
+                        pass: process.env.GMAIL_APP_PASSWORD,
+                    },
+                });
+
+                await transporter.sendMail({
+                    from: `"Synergy Careers" <${process.env.GMAIL_USER}>`,
+                    to: HR_EMAIL,
+                    replyTo: email,
+                    subject: `New Career Application — ${name} (${department})`,
+                    html: `
   <div style="margin:0; padding:0; background-color:#f4f7f9; font-family:Arial, Helvetica, sans-serif; color:#263238;">
     <div style="max-width:680px; margin:40px auto; background:#ffffff; border:1px solid #e2e8ec; border-radius:12px; overflow:hidden;">
 
@@ -146,8 +193,9 @@ export async function POST(request: NextRequest) {
         <!-- Resume Notice -->
         <div style="margin-top:28px; padding:18px 20px; background:#f0f8f8; border-left:4px solid #0f8b8d; border-radius:6px;">
           <p style="margin:0; font-size:14px; color:#31565a; line-height:1.6;">
-            <strong style="color:#0f5c68;">Resume Attached</strong><br />
-            The applicant's resume has been attached to this email for review.
+            <strong style="color:#0f5c68;">Resume Attached &amp; Uploaded</strong><br />
+            ${resumeUrl ? `<a href="${resumeUrl}" target="_blank" style="color:#0f8b8d; font-weight:600; text-decoration:underline;">Click here to view online on Cloud CDN</a><br />` : ''}
+            The applicant's resume is also attached to this email.
           </p>
         </div>
 
@@ -173,16 +221,20 @@ export async function POST(request: NextRequest) {
     </div>
   </div>
 `,
-            attachments: [
-                {
-                    filename: resume.name,
-                    content: resumeBuffer,
-                    contentType: resume.type,
-                },
-            ],
-        });
+                    attachments: [
+                        {
+                            filename: resume.name,
+                            content: resumeBuffer,
+                            contentType: resume.type,
+                        },
+                    ],
+                });
+            }
+        } catch (emailErr) {
+            console.warn("Could not dispatch career notification email:", emailErr);
+        }
 
-        return NextResponse.json({ success: true });
+        return NextResponse.json({ success: true, resumeUrl });
     } catch (error) {
         console.error("Career form submission error:", error);
         return NextResponse.json(

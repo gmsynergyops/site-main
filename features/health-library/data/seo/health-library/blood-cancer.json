@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Blood Cancer Types and Treatments | Synergy Hospital",
+    "description": "Explore different types of blood cancers such as leukemia, lymphoma, and myeloma.",
+    "keywords": [
+      "Blood Cancer",
+      "Leukemia",
+      "Lymphoma",
+      "Myeloma"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Blood Cancer Types and Treatments | Synergy Hospital",
+      "description": "Explore different types of blood cancers such as leukemia, lymphoma, and myeloma.",
+      "url": "/health-library/blood-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/blood-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Blood Cancer Types and Treatments | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/blood-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Blood Cancer Types and Treatments | Synergy Hospital",
+      "description": "Explore different types of blood cancers such as leukemia, lymphoma, and myeloma.",
+      "images": [
+        "/health-library/banner/blood-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "ब्लड कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "ल्यूकेमिया, लिम्फोमा और मायलोमा सहित ब्लड कैंसर और उनके लक्षणों, निदान और उपचार के बारे में जानें।",
+    "keywords": [
+      "ब्लड कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "ब्लड कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "ल्यूकेमिया, लिम्फोमा और मायलोमा सहित ब्लड कैंसर और उनके लक्षणों, निदान और उपचार के बारे में जानें।",
+      "url": "/hi/health-library/blood-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/blood-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "ब्लड कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/blood-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "ब्लड कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "ल्यूकेमिया, लिम्फोमा और मायलोमा सहित ब्लड कैंसर और उनके लक्षणों, निदान और उपचार के बारे में जानें।",
+      "images": [
+        "/health-library/banner/blood-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

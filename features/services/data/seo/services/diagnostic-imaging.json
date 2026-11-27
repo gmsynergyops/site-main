@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Diagnostic Imaging | Synergy Hospital",
+    "description": "Accurate and advanced imaging for early cancer detection and treatment planning.",
+    "keywords": [
+      "Diagnostic Imaging",
+      "CT Scan",
+      "Digital X-Ray",
+      "Cancer Detection"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Diagnostic Imaging | Synergy Hospital",
+      "description": "Accurate and advanced imaging for early cancer detection and treatment planning.",
+      "url": "/services/diagnostic-imaging",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/diagnostic-imaging.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Diagnostic Imaging | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/diagnostic-imaging"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Diagnostic Imaging | Synergy Hospital",
+      "description": "Accurate and advanced imaging for early cancer detection and treatment planning.",
+      "images": [
+        "/images/services/diagnostic-imaging.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+    "description": "डायग्नोस्टिक इमेजिंग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "keywords": [
+      "डायग्नोस्टिक इमेजिंग",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ डॉक्टर",
+      "चिकित्सा विभाग",
+      "कैंसर और सुपर स्पेशलिटी"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "डायग्नोस्टिक इमेजिंग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "url": "/hi/services/diagnostic-imaging",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/diagnostic-imaging.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/diagnostic-imaging"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "डायग्नोस्टिक इमेजिंग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "images": [
+        "/images/services/diagnostic-imaging.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

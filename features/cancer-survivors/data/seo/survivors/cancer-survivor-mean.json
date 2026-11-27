@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "What is a Cancer Survivor? | Synergy",
+    "description": "Discover the true meaning of a cancer survivor and find stories of strength, hope, and healing at Synergy.",
+    "keywords": [
+      "Cancer Survivor Meaning",
+      "Cancer Hope",
+      "Synergy Oncology"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "What is a Cancer Survivor? | Synergy",
+      "description": "Discover the true meaning of a cancer survivor and find stories of strength, hope, and healing at Synergy.",
+      "url": "/survivors/cancer-survivor-mean",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "What is a Cancer Survivor? | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/cancer-survivor-mean"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "What is a Cancer Survivor? | Synergy",
+      "description": "Discover the true meaning of a cancer survivor and find stories of strength, hope, and healing at Synergy.",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर सर्वाइवर का वास्तविक अर्थ - सिनर्जी अस्पताल",
+    "description": "कैंसर पर विजय प्राप्त करने वाले वीरों की प्रेरणादायक यात्रा, जीवनशैली और सिनर्जी का समर्पित सर्वाइवरशिप समर्थन।",
+    "keywords": [
+      "कैंसर सर्वाइवर",
+      "कैंसर से जंग",
+      "उम्मीद और उपचार",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर सर्वाइवर का वास्तविक अर्थ - सिनर्जी अस्पताल",
+      "description": "कैंसर पर विजय प्राप्त करने वाले वीरों की प्रेरणादायक यात्रा, जीवनशैली और सिनर्जी का समर्पित सर्वाइवरशिप समर्थन।",
+      "url": "/hi/survivors/cancer-survivor-mean",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर सर्वाइवर का वास्तविक अर्थ - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/cancer-survivor-mean"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर सर्वाइवर का वास्तविक अर्थ - सिनर्जी अस्पताल",
+      "description": "कैंसर पर विजय प्राप्त करने वाले वीरों की प्रेरणादायक यात्रा, जीवनशैली और सिनर्जी का समर्पित सर्वाइवरशिप समर्थन।",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

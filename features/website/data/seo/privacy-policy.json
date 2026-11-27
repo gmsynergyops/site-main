@@ -1,0 +1,114 @@
+{
+  "en": {
+    "title": "Privacy Policy | Synergy Super Speciality Hospital",
+    "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information in accordance with Indian healthcare regulations.",
+    "keywords": [
+      "Synergy Hospital privacy policy",
+      "hospital data protection Gorakhpur",
+      "patient privacy policy",
+      "Synergy healthcare data security",
+      "medical information consent",
+      "Synergy Super Speciality Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Privacy Policy | Synergy Super Speciality Hospital",
+      "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information.",
+      "url": "/privacy-policy",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Super Speciality Hospital Privacy Policy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/privacy-policy"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Privacy Policy | Synergy Super Speciality Hospital",
+      "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "गोपनीयता नीति | सिनर्जी सुपर स्पेशलिटी अस्पताल",
+    "description": "जानें कि सिनर्जी अस्पताल भारतीय स्वास्थ्य सेवा नियमों के अनुसार आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है।",
+    "keywords": [
+      "सिनर्जी अस्पताल गोपनीयता नीति",
+      "अस्पताल डेटा सुरक्षा गोरखपुर",
+      "रोगी गोपनीयता नीति",
+      "सिनर्जी स्वास्थ्य डेटा सुरक्षा",
+      "चिकित्सा सूचना सहमति",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "गोपनीयता नीति | सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "जानें कि सिनर्जी अस्पताल आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है।",
+      "url": "/hi/privacy-policy",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोपनीयता नीति"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/privacy-policy"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "गोपनीयता नीति | सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "जानें कि सिनर्जी अस्पताल आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

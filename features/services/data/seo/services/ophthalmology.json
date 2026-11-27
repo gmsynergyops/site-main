@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Ophthalmology Services | Synergy Hospital",
+    "description": "Advanced eye care including cataract surgery, vision correction, and eye exams.",
+    "keywords": [
+      "Ophthalmology",
+      "Eye Specialist",
+      "Cataract",
+      "LASIK",
+      "Vision Care"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Ophthalmology Services | Synergy Hospital",
+      "description": "Advanced eye care including cataract surgery, vision correction, and eye exams.",
+      "url": "/services/ophthalmology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/ophthalmology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Ophthalmology Services | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/ophthalmology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Ophthalmology Services | Synergy Hospital",
+      "description": "Advanced eye care including cataract surgery, vision correction, and eye exams.",
+      "images": [
+        "/images/services/ophthalmology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में नेत्र रोग (ऑप्थल्मोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "नेत्र रोग (ऑप्थल्मोलॉजी)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में नेत्र रोग (ऑप्थल्मोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/ophthalmology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/ophthalmology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/ophthalmology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में नेत्र रोग (ऑप्थल्मोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/ophthalmology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "en": [
+    {
+      "slug": "overview",
+      "name": "Synergy Institute for Cancer Education",
+      "heroTitle": "Building Knowledge. Creating Future Cancer Care Experts.",
+      "heroSubtitle": "Cancer care does not improve with treatment alone. It improves when doctors, healthcare professionals, and communities are informed, trained, and aware.",
+      "themeBgClass": "bg-linear-to-br from-blue-50 via-white to-sky-50",
+      "sections": [
+        {
+          "title": "WHAT IS THE SYNERGY INSTITUTE FOR CANCER EDUCATION?",
+          "description": [
+            "The Synergy Institute for Cancer Education is an upcoming initiative focused on education, training, and awareness in the field of cancer care.",
+            "This institute is being developed to support learning, research, and skill development related to oncology in Purvanchal and surrounding regions.",
+            "It is a planned academic and training platform dedicated to cancer-related education. Its purpose is to:"
+          ],
+          "items": [
+            "Improve understanding of cancer",
+            "Support professional training",
+            "Promote ethical and evidence-based cancer care",
+            "Strengthen the future of oncology services in the region"
+          ]
+        },
+        {
+          "title": "WHAT THE INSTITUTE WILL FOCUS ON",
+          "description": [
+            "This initiative reflects Synergy’s long-term commitment to education alongside patient care. The institute is designed to work across three key areas:"
+          ],
+          "items": [
+            "Cancer Awareness & Education (Community programs, prevention, caregiver guidance)",
+            "Professional Training (Programs for doctors/nurses, skill development, modern practices)",
+            "Academic Growth (Structured learning, continuous medical education, discussion platform)"
+          ]
+        },
+        {
+          "title": "WHO THIS INSTITUTE IS FOR",
+          "description": [
+            "The Synergy Institute for Cancer Education aims to support:"
+          ],
+          "items": [
+            "Healthcare professionals",
+            "Medical and nursing students",
+            "Paramedical staff",
+            "Community health workers",
+            "Individuals interested in cancer awareness"
+          ]
+        }
+      ],
+      "bannerImage": "/fallback-image.webp"
+    },
+    {
+      "slug": "vision",
+      "name": "Vision of the Institute",
+      "heroTitle": "Vision & Future Goals",
+      "heroSubtitle": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+      "themeBgClass": "bg-linear-to-br from-indigo-50 via-white to-purple-50",
+      "sections": [
+        {
+          "title": "VISION OF THE INSTITUTE",
+          "description": [
+            "The vision of the institute is to help build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+            "By strengthening education, the institute aims to:"
+          ],
+          "items": [
+            "Improve early detection",
+            "Enhance quality of treatment",
+            "Support long-term cancer care development in Purvanchal"
+          ]
+        },
+        {
+          "title": "STATUS UPDATE: Launching Soon",
+          "description": [
+            "The Synergy Institute for Cancer Education is currently under development.",
+            "Details about programs, timelines, and participation will be shared as the institute becomes operational."
+          ]
+        },
+        {
+          "title": "WHY EDUCATION MATTERS IN CANCER CARE",
+          "description": [
+            "Education is a key pillar in improving cancer care for the future."
+          ],
+          "items": [
+            "Better awareness leads to early diagnosis",
+            "Trained professionals improve treatment outcomes",
+            "Informed patients feel more confident and supported"
+          ]
+        }
+      ],
+      "bannerImage": "/fallback-image.webp"
+    }
+  ],
+  "hi": [
+    {
+      "slug": "overview",
+      "name": "सिनर्जी इंस्टीट्यूट फॉर कैंसर एजुकेशन",
+      "heroTitle": "ज्ञान का निर्माण। भविष्य के कैंसर देखभाल विशेषज्ञ तैयार करना।",
+      "heroSubtitle": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं।",
+      "themeBgClass": "bg-linear-to-br from-blue-50 via-white to-sky-50",
+      "sections": [
+        {
+          "title": "सिनर्जी इंस्टीट्यूट फॉर कैंसर एजुकेशन क्या है?",
+          "description": [
+            "सिनर्जी इंस्टीट्यूट फॉर कैंसर एजुकेशन कैंसर देखभाल के क्षेत्र में शिक्षा, प्रशिक्षण और जागरूकता पर केंद्रित एक आगामी पहल है।",
+            "इस संस्थान को पूर्वांचल और आसपास के क्षेत्रों में ऑन्कोलॉजी से संबंधित सीखने, अनुसंधान और कौशल विकास का समर्थन करने के लिए विकसित किया जा रहा है।",
+            "यह कैंसर से संबंधित शिक्षा के लिए एक नियोजित शैक्षणिक और प्रशिक्षण मंच है। इसका उद्देश्य है:"
+          ],
+          "items": [
+            "कैंसर की समझ में सुधार करना",
+            "पेशेवर प्रशिक्षण का समर्थन करना",
+            "नैतिक और साक्ष्य-आधारित कैंसर देखभाल को बढ़ावा देना",
+            "क्षेत्र में ऑन्कोलॉजी सेवाओं के भविष्य को मजबूत करना"
+          ]
+        },
+        {
+          "title": "संस्थान किन बातों पर ध्यान केंद्रित करेगा",
+          "description": [
+            "यह पहल रोगी की देखभाल के साथ-साथ शिक्षा के प्रति सिनर्जी की दीर्घकालिक प्रतिबद्धता को दर्शाती है। संस्थान को तीन प्रमुख क्षेत्रों में काम करने के लिए डिज़ाइन किया गया है:"
+          ],
+          "items": [
+            "कैंसर जागरूकता और शिक्षा (सामुदायिक कार्यक्रम, रोकथाम, देखभालकर्ता मार्गदर्शन)",
+            "पेशेवर प्रशिक्षण (डॉक्टरों/नर्सों के लिए कार्यक्रम, कौशल विकास, आधुनिक प्रथाएँ)",
+            "शैक्षणिक विकास (संरचित शिक्षा, निरंतर चिकित्सा शिक्षा, चर्चा मंच)"
+          ]
+        },
+        {
+          "title": "यह संस्थान किसके लिए है",
+          "description": [
+            "सिनर्जी इंस्टीट्यूट फॉर कैंसर एजुकेशन का उद्देश्य निम्नलिखित का समर्थन करना है:"
+          ],
+          "items": [
+            "स्वास्थ्य देखभाल पेशेवर",
+            "चिकित्सा और नर्सिंग के छात्र",
+            "पैरामेडिकल स्टाफ",
+            "सामुदायिक स्वास्थ्य कार्यकर्ता",
+            "कैंसर जागरूकता में रुचि रखने वाले व्यक्ति"
+          ]
+        }
+      ],
+      "bannerImage": "/fallback-image.webp"
+    },
+    {
+      "slug": "vision",
+      "name": "संस्थान का विजन",
+      "heroTitle": "विजन और भविष्य के लक्ष्य",
+      "heroSubtitle": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+      "themeBgClass": "bg-linear-to-br from-indigo-50 via-white to-purple-50",
+      "sections": [
+        {
+          "title": "संस्थान का दृष्टिकोण (विजन)",
+          "description": [
+            "संस्थान का दृष्टिकोण ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना है।",
+            "शिक्षा को मजबूत करके, संस्थान का लक्ष्य है:"
+          ],
+          "items": [
+            "शीघ्र पहचान (Early detection) में सुधार करना",
+            "उपचार की गुणवत्ता बढ़ाना",
+            "पूर्वांचल में दीर्घकालिक कैंसर देखभाल विकास का समर्थन करना"
+          ]
+        },
+        {
+          "title": "स्थिति अपडेट: जल्द ही लॉन्च हो रहा है",
+          "description": [
+            "सिनर्जी इंस्टीट्यूट फॉर कैंसर एजुकेशन वर्तमान में विकास के अधीन है।",
+            "जैसे ही संस्थान चालू होगा, कार्यक्रमों, समय-सीमा और भागीदारी के बारे में विस्तृत जानकारी साझा की जाएगी।"
+          ]
+        },
+        {
+          "title": "कैंसर की देखभाल में शिक्षा क्यों मायने रखती है",
+          "description": [
+            "भविष्य के लिए कैंसर देखभाल में सुधार के लिए शिक्षा एक प्रमुख स्तंभ है।"
+          ],
+          "items": [
+            "बेहतर जागरूकता से शीघ्र निदान होता है",
+            "प्रशिक्षित पेशेवर उपचार परिणामों में सुधार करते हैं",
+            "सूचित रोगी अधिक आत्मविश्वासी और समर्थित महसूस करते हैं"
+          ]
+        }
+      ],
+      "bannerImage": "/fallback-image.webp"
+    }
+  ]
+}

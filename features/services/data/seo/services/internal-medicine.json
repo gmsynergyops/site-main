@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Internal Medicine | Synergy Hospital",
+    "description": "Comprehensive care for adult diseases with a focus on diagnosis and prevention.",
+    "keywords": [
+      "Internal Medicine",
+      "General Physician",
+      "Chronic Disease Management"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Internal Medicine | Synergy Hospital",
+      "description": "Comprehensive care for adult diseases with a focus on diagnosis and prevention.",
+      "url": "/services/internal-medicine",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/internal-medicine.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Internal Medicine | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/internal-medicine"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Internal Medicine | Synergy Hospital",
+      "description": "Comprehensive care for adult diseases with a focus on diagnosis and prevention.",
+      "images": [
+        "/images/services/internal-medicine.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "इंटरनल मेडिसिन (जनरल फिजिशियन) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में इंटरनल मेडिसिन (जनरल फिजिशियन) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "इंटरनल मेडिसिन (जनरल फिजिशियन)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "इंटरनल मेडिसिन (जनरल फिजिशियन) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में इंटरनल मेडिसिन (जनरल फिजिशियन) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/internal-medicine",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/internal-medicine.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "इंटरनल मेडिसिन (जनरल फिजिशियन) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/internal-medicine"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "इंटरनल मेडिसिन (जनरल फिजिशियन) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में इंटरनल मेडिसिन (जनरल फिजिशियन) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/internal-medicine.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

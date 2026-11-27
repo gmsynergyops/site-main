@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Campus Safety & Security | Synergy Hospital",
+    "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital.",
+    "keywords": [
+      "Hospital Security",
+      "Patient Safety",
+      "Synergy Security"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Campus Safety & Security | Synergy Hospital",
+      "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital.",
+      "url": "/services/security",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/security-services.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Campus Safety & Security | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/security"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Campus Safety & Security | Synergy Hospital",
+      "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital.",
+      "images": [
+        "/images/security-services.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+    "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना",
+    "keywords": [
+      "सुरक्षा सेवाएँ",
+      "24x7 अस्पताल सेवाएं",
+      "सिनर्जी अस्पताल",
+      "सहायक सेवाएं गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना",
+      "url": "/hi/services/security",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/security-services.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/security"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना",
+      "images": [
+        "/images/security-services.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

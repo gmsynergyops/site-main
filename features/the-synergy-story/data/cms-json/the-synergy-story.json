@@ -1,0 +1,502 @@
+{
+  "en": {
+    "ourMission": {
+      "title": "Our Mission",
+      "paragraphs": [
+        "At Synergy Super Speciality Hospital & Cancer Institute, our mission is to transform healthcare by delivering world-class, evidence-based, and compassionate medical care through clinical excellence, advanced technology, and a patient-first approach.",
+        "We are committed to providing accessible, affordable, and ethical healthcare across a wide range of super-speciality services, with a strong focus on comprehensive cancer care. Every patient is treated with dignity, empathy, respect, and personalized attention, ensuring the highest standards of safety and quality throughout their healthcare journey.",
+        "Our mission is to continuously advance medical excellence by investing in cutting-edge technology, highly skilled healthcare professionals, continuous research, innovation, and education. We strive to create an environment where healing is driven by compassion, trust, and excellence.",
+        "As a leading healthcare institution serving Eastern Uttar Pradesh, Western Bihar, and Southern Nepal, we aspire to become the region's most trusted destination for advanced medical care by improving patient outcomes, enhancing quality of life, and making healthcare accessible to every individual who needs it.",
+        "Healing with Compassion. Caring with Excellence. Inspiring Hope."
+      ],
+      "imageAlt": "Doctors treating cancer patients at Synergy Super Specialty Hospital",
+      "image": "https://ik.imagekit.io/synergycancer/hospital-cms/the-synergy-story/fallback-image_aKpBiwBXB.webp"
+    },
+    "ourVision": {
+      "title": "Synergy Super Specialty Hospital & Cancer Institute: A Beacon of Hope in the Fight Against Cancer",
+      "paragraphs": [
+        "At Synergy Super Speciality Hospital & Cancer Institute, our vision is to build a future where cancer is no longer feared, no life is lost due to lack of timely treatment, and no patient's journey to healing is interrupted because of financial constraints.",
+        "We envision becoming one of India's most trusted and respected centers of excellence in comprehensive cancer care and super speciality healthcare, delivering world-class, evidence-based, compassionate, and affordable medical services to every individual who needs them.",
+        "Our vision is to ensure that every patient receives timely access to advanced diagnostics, cutting-edge treatment, multidisciplinary expertise, and personalized care with dignity, empathy, and hope. We are committed to breaking barriers to quality healthcare by making advanced treatment accessible, ethical, and affordable for all.",
+        "Through continuous innovation, clinical excellence, research, education, advanced technology, and an unwavering commitment to patient safety, we aspire to redefine healthcare standards and improve lives across Eastern Uttar Pradesh, Western Bihar, Southern Nepal, and beyond.",
+        "We believe that every life is precious, every patient deserves hope, and every family deserves the chance to see their loved ones healed.",
+        "Our Vision is simple yet profound:"
+      ],
+      "visionPoints": [
+        "No life should be lost to cancer because treatment was delayed.",
+        "No patient's treatment should stop because of financial hardship.",
+        "No family should lose hope when quality healthcare can make a difference."
+      ],
+      "conclusion1": "Together, we envision a healthier tomorrow—where healing is driven by compassion, excellence, innovation, and the unwavering belief that every life matters.",
+      "conclusion2": "Saving Lives. Restoring Hope. Caring Beyond Boundaries.",
+      "imageAlt": "Our Vision at Synergy Hospital",
+      "image": "https://ik.imagekit.io/synergycancer/hospital-cms/the-synergy-story/fallback-image_NMco3UDm4.webp",
+      "coreValues": {
+        "title": "Our core values:",
+        "values": [
+          "Saviour",
+          "Youthfully",
+          "Nirvana",
+          "Excellence",
+          "Respect",
+          "Gutsy",
+          "Yours"
+        ]
+      }
+    },
+    "ourExcellence": {
+      "title": "Synergy Excellence",
+      "subtitle": "A Journey of Compassion, Quality, and Comprehensive Cancer Care",
+      "description": "Synergy Super Speciality Hospital and Cancer Institute (SSSHCI) is committed to offering world-class, affordable, and comprehensive cancer care. With a team of passionate oncology specialists and a focus on innovation and empathy, we provide cutting-edge treatments tailored to each patient's needs.",
+      "items": [
+        {
+          "question": "How does Synergy ensure the highest clinical quality and patient safety?",
+          "answer": "Synergy is NABH Accredited and QCI Empanelled. We adhere strictly to international patient safety protocols, standard infection control procedures, and rigorous clinical governance to provide dependable healthcare outcomes."
+        },
+        {
+          "question": "What is the Multidisciplinary Tumor Board (MTB) approach?",
+          "answer": "Every complex oncology case is reviewed collaboratively by our panel of surgical oncologists, medical oncologists, radiation oncologists, radiologists, and pathologists to devise the most effective, personalized treatment path."
+        },
+        {
+          "question": "How does Synergy make advanced healthcare affordable?",
+          "answer": "We are fully empanelled with Ayushman Bharat (PM-JAY) and major private insurance providers. We provide cashless treatment options and transparent treatment estimates with zero hidden fees."
+        },
+        {
+          "question": "What holistic and compassionate support is provided to families?",
+          "answer": "From dedicated patient navigators and clinical psychologists to nutritional oncologists and rehabilitation therapists, we support the mental, physical, and emotional health of both patients and their families."
+        },
+        {
+          "question": "What advanced technologies and facilities are available at Synergy?",
+          "answer": "Our facilities include high-precision Linear Accelerators for radiation therapy, advanced modular operation theatres, dedicated intensive critical care units (ICU), and on-site specialized cancer diagnostics."
+        }
+      ]
+    },
+    "ourLeaders": {
+      "title": "Meet Our Leadership",
+      "subtitle": "Guided by a team of experienced professionals dedicated to driving innovation, compassion, and excellence in healthcare.",
+      "description": "Synergy Super Speciality Hospital provides world-class, affordable cancer care with a team of passionate oncology specialists.",
+      "defaultName": "Leader Name",
+      "defaultRole": "Senior Doctor",
+      "defaultDescription": "No description provided"
+    },
+    "restSections": {
+      "accolades": {
+        "badge": "Recognition & Quality",
+        "title": "Quality & Accolades",
+        "description": "Milestones that reflect Synergy's commitment to standardized, quality-driven, and patient-centric healthcare.",
+        "items": [
+          {
+            "date": "September 2025",
+            "title": "QCI Empanelment",
+            "description": "Successfully achieved Quality Council of India (QCI) Empanelment, reflecting the hospital's commitment to standardized, quality-driven, and patient-centric healthcare services."
+          },
+          {
+            "date": "May 2026",
+            "title": "NABH Accreditation",
+            "description": "Successfully received NABH (National Accreditation Board for Hospitals & Healthcare Providers) Accreditation, one of India's highest quality certifications for healthcare institutions."
+          }
+        ]
+      },
+      "timeline": {
+        "badge": "2023 — 2026",
+        "title": "Our Journey of Excellence",
+        "description": "From the foundation of a tertiary care hospital to a growing regional healthcare network, every milestone reflects Synergy's commitment to accessible, advanced and comprehensive healthcare.",
+        "items": [
+          {
+            "date": "July 2023",
+            "title": "Foundation of Excellence",
+            "description": "Synergy Super Speciality Hospital & Cancer Institute was established as a 100-bedded tertiary care hospital in Gorakhpur with the vision of providing comprehensive, affordable, and advanced healthcare services under one roof.",
+            "points": [
+              "Commenced operations with multidisciplinary specialties, critical care services, advanced operation theatres, diagnostics, and emergency care."
+            ]
+          },
+          {
+            "date": "October 2023",
+            "title": "Expansion of Super Speciality Services",
+            "description": "To strengthen comprehensive patient care, three new super speciality departments were introduced.",
+            "points": [
+              "Urology & Andrology",
+              "Orthopaedics & Joint Replacement",
+              "Plastic & Reconstructive Surgery"
+            ]
+          },
+          {
+            "date": "February 2024",
+            "title": "Launch of First Peripheral OPD",
+            "description": "Established the first Peripheral OPD Centre in Ayodhya, extending specialist consultation and cancer care closer to patients residing outside Gorakhpur.",
+            "points": [
+              "Marked the beginning of Synergy's regional healthcare outreach program."
+            ]
+          },
+          {
+            "date": "September 2025",
+            "title": "QCI Empanelment",
+            "description": "Successfully achieved Quality Council of India (QCI) Empanelment, reflecting the hospital's commitment to standardized, quality-driven, and patient-centric healthcare services."
+          },
+          {
+            "date": "February 2026",
+            "title": "Commissioning of Advanced Radiation Oncology Centre",
+            "description": "Started the State-of-the-Art Radiation Therapy Centre, offering advanced radiation treatment for cancer patients.",
+            "points": [
+              "Enabled complete cancer care — from diagnosis to surgery, chemotherapy, and radiation — under one roof."
+            ]
+          },
+          {
+            "date": "May 2026",
+            "title": "NABH Accreditation",
+            "description": "Successfully received NABH (National Accreditation Board for Hospitals & Healthcare Providers) Accreditation, one of India's highest quality certifications for healthcare institutions.",
+            "points": [
+              "Reaffirmed Synergy's commitment to patient safety, clinical excellence, infection control, and international quality standards."
+            ]
+          },
+          {
+            "date": "May 2026",
+            "title": "Dedicated Pediatric Oncology Unit",
+            "description": "Inaugurated a Specialized Pediatric Oncology Unit, providing comprehensive diagnosis, chemotherapy, supportive care, and holistic treatment for children battling cancer in a child-friendly environment."
+          },
+          {
+            "date": "June 2026",
+            "title": "Advanced Trauma & Emergency Centre",
+            "description": "Launched a 24×7 Advanced Trauma Centre equipped with dedicated trauma specialists, modular operation theatres, emergency critical care, and rapid response services for accident and emergency patients."
+          },
+          {
+            "date": "2026 — Present",
+            "title": "Regional Healthcare Network Expansion",
+            "description": "Expanded from 1 Peripheral OPD Centre to 6 Peripheral OPDs across six districts, bringing specialist consultation, cancer screening, follow-up care, and diagnostic services closer to underserved communities."
+          }
+        ]
+      },
+      "centreOfExcellence": {
+        "badge": "A Centre of Excellence",
+        "title": "Growing with purpose.\nCaring with excellence.",
+        "description": "Synergy Super Speciality Hospital & Cancer Institute has evolved into one of Eastern Uttar Pradesh's leading tertiary care institutions.",
+        "items": [
+          "100+ Bedded Super Speciality Hospital",
+          "Comprehensive Cancer Care",
+          "Advanced Radiation Oncology",
+          "Medical, Surgical & Pediatric Oncology",
+          "24x7 Trauma & Emergency Centre",
+          "13-Bedded ICU & Critical Care Services",
+          "Advanced Modular Operation Theatres",
+          "Peripheral OPD Network Across Six Districts",
+          "NABH Accredited Hospital",
+          "QCI Empanelled Healthcare Institution",
+          "Highly Experienced Consultants & Multidisciplinary Care",
+          "Patient-Centric, Ethical & Evidence-Based Healthcare"
+        ]
+      },
+      "futureVision": {
+        "badge": "Vision for the Future",
+        "description": "Continuing to expand advanced healthcare infrastructure, academic programs, and innovative treatment technologies, Synergy aims to become India's most trusted destination for comprehensive super speciality and cancer care, ensuring that quality healthcare is accessible, affordable, and available to every patient regardless of geography or financial status."
+      },
+      "dayAtSynergy": {
+        "title": "A Day at Synergy",
+        "subtitle": "Daily Rhythm",
+        "description": "Our hospital operates like a well-coordinated symphony where expertise meets empathy.",
+        "summary": "Every day at Synergy brings new challenges, new breakthroughs, and most importantly — new hope.",
+        "cards": [
+          {
+            "icon": "👨‍⚕️",
+            "color": "blue",
+            "title": "Clinical Excellence",
+            "description": "200+ specialists conducting 150+ procedures daily"
+          },
+          {
+            "icon": "❤️",
+            "color": "green",
+            "title": "Patient Interactions",
+            "description": "500+ outpatients receive personalized care"
+          },
+          {
+            "icon": "🔬",
+            "color": "purple",
+            "title": "Innovation",
+            "description": "15+ ongoing clinical trials"
+          }
+        ],
+        "schedule": [
+          {
+            "time": "9:00 AM – 9:30 AM",
+            "activity": "Theater Sessions Begin",
+            "description": "Robotic, laparoscopic and open surgeries conducted simultaneously"
+          },
+          {
+            "time": "9:30 AM – 10:30 AM",
+            "activity": "Morning Rounds",
+            "description": "Doctors review overnight patient progress with nursing teams"
+          },
+          {
+            "time": "11:00 AM – 12:00 PM",
+            "activity": "Patient Education Sessions",
+            "description": "Interactive workshops on treatment plans and recovery"
+          },
+          {
+            "time": "4:00 PM – 5:00 PM",
+            "activity": "Multidisciplinary Tumor Board",
+            "description": "Oncology experts collaborate on complex cancer cases"
+          },
+          {
+            "time": "5:00 PM – 5:30 PM",
+            "activity": "Research Meetings",
+            "description": "Clinical trial teams review progress on innovative therapies"
+          },
+          {
+            "time": "6:00 PM – 7:00 PM",
+            "activity": "Evening Visits",
+            "description": "Consultants check on post-op patients with personalized attention"
+          }
+        ]
+      }
+    }
+  },
+  "hi": {
+    "ourMission": {
+      "title": "हमारा मिशन",
+      "paragraphs": [
+        "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान में, हमारा मिशन क्लिनिकल उत्कृष्टता, उन्नत तकनीक और रोगी-प्रथम दृष्टिकोण के माध्यम से विश्वस्तरीय, साक्ष्य-आधारित और करुणामय चिकित्सा देखभाल प्रदान करके स्वास्थ्य सेवा को बदलना है।",
+        "हम व्यापक कैंसर देखभाल पर विशेष ध्यान देने के साथ, सुपर-स्पेशियलिटी सेवाओं की एक विस्तृत श्रृंखला में सुलभ, सस्ती और नैतिक स्वास्थ्य सेवा प्रदान करने के लिए प्रतिबद्ध हैं। प्रत्येक मरीज के साथ गरिमा, सहानुभूति, सम्मान और व्यक्तिगत ध्यान के साथ व्यवहार किया जाता है, जिससे उनकी स्वास्थ्य सेवा यात्रा के दौरान सुरक्षा और गुणवत्ता के उच्चतम मानक सुनिश्चित होते हैं।",
+        "हमारा मिशन अत्याधुनिक तकनीक, अत्यधिक कुशल स्वास्थ्य देखभाल पेशेवरों, निरंतर अनुसंधान, नवाचार और शिक्षा में निवेश करके चिकित्सा उत्कृष्टता को लगातार आगे बढ़ाना है। हम एक ऐसा वातावरण बनाने का प्रयास करते हैं जहां उपचार करुणा, विश्वास और उत्कृष्टता से प्रेरित हो।",
+        "पूर्वी उत्तर प्रदेश, पश्चिमी बिहार और दक्षिणी नेपाल की सेवा करने वाले एक प्रमुख स्वास्थ्य संस्थान के रूप में, हम रोगी के परिणामों में सुधार करके, जीवन की गुणवत्ता बढ़ाकर और इसे जरूरतमंद हर व्यक्ति के लिए सुलभ बनाकर उन्नत चिकित्सा देखभाल के लिए क्षेत्र का सबसे भरोसेमंद गंतव्य बनने की आकांक्षा रखते हैं।",
+        "करुणा के साथ उपचार। उत्कृष्टता के साथ देखभाल। आशा की प्रेरणा।"
+      ],
+      "imageAlt": "सिनर्जी सुपर स्पेशलिटी अस्पताल में कैंसर रोगियों का इलाज करते डॉक्टर",
+      "image": "/mission-hor977izontal.webp"
+    },
+    "ourVision": {
+      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान: कैंसर के खिलाफ लड़ाई में आशा की एक किरण",
+      "paragraphs": [
+        "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान में, हमारा दृष्टिकोण एक ऐसा भविष्य बनाना है जहां कैंसर का कोई डर न हो, समय पर इलाज न मिलने के कारण कोई जान न जाए, और वित्तीय बाधाओं के कारण किसी भी मरीज की ठीक होने की यात्रा बाधित न हो।",
+        "हम व्यापक कैंसर देखभाल और सुपर स्पेशियलिटी स्वास्थ्य सेवा में भारत के सबसे भरोसेमंद और सम्मानित उत्कृष्टता केंद्रों में से एक बनने की कल्पना करते हैं, जो जरूरतमंद हर व्यक्ति को विश्वस्तरीय, साक्ष्य-आधारित, करुणामय और सस्ती चिकित्सा सेवाएं प्रदान करता है।",
+        "हमारा विजन यह सुनिश्चित करना है कि प्रत्येक मरीज को गरिमा, सहानुभूति और आशा के साथ उन्नत निदान, अत्याधुनिक उपचार, बहु-विषयक विशेषज्ञता और व्यक्तिगत देखभाल तक समय पर पहुंच प्राप्त हो। हम सभी के लिए उन्नत उपचार को सुलभ, नैतिक और किफायती बनाकर गुणवत्तापूर्ण स्वास्थ्य सेवा की बाधाओं को तोड़ने के लिए प्रतिबद्ध हैं।",
+        "निरंतर नवाचार, नैदानिक ​​उत्कृष्टता, अनुसंधान, शिक्षा, उन्नत तकनीक और रोगी सुरक्षा के प्रति अटूट प्रतिबद्धता के माध्यम से, हम स्वास्थ्य सेवा के मानकों को फिर से परिभाषित करने और पूर्वी उत्तर प्रदेश, पश्चिमी बिहार, दक्षिणी नेपाल और उससे आगे के जीवन को बेहतर बनाने की आकांक्षा रखते हैं।",
+        "हमारा मानना ​​है कि हर जीवन अनमोल है, हर मरीज आशा का हकदार है, और हर परिवार अपने प्रियजनों को स्वस्थ देखने का अवसर पाने का हकदार है।",
+        "हमारा दृष्टिकोण सरल लेकिन गहन है:"
+      ],
+      "visionPoints": [
+        "कैंसर से किसी की जान इसलिए नहीं जानी चाहिए क्योंकि इलाज में देरी हुई।",
+        "वित्तीय कठिनाई के कारण किसी भी मरीज का इलाज नहीं रुकना चाहिए।",
+        "जब गुणवत्तापूर्ण स्वास्थ्य सेवा बदलाव ला सकती है तो किसी भी परिवार को आशा नहीं खोनी चाहिए।"
+      ],
+      "conclusion1": "साथ मिलकर, हम एक स्वस्थ कल की कल्पना करते हैं - जहां उपचार करुणा, उत्कृष्टता, नवाचार और इस अटूट विश्वास से प्रेरित होता है कि हर जीवन मायने रखता है।",
+      "conclusion2": "जीवन बचाना। आशा को पुनर्स्थापित करना। सीमाओं से परे देखभाल।",
+      "imageAlt": "सिनर्जी अस्पताल में हमारा विजन",
+      "image": "/vision-horizon86tal.webp",
+      "coreValues": {
+        "title": "हमारे मूल मूल्य:",
+        "values": [
+          "रक्षक (Saviour)",
+          "युवा उत्साह (Youthfully)",
+          "परम शांति (Nirvana)",
+          "उत्कृष्टता (Excellence)",
+          "सम्मान (Respect)",
+          "साहसी (Gutsy)",
+          "आपका अपना (Yours)"
+        ]
+      }
+    },
+    "ourExcellence": {
+      "title": "सिनर्जी उत्कृष्टता",
+      "subtitle": "दया, गुणवत्ता, और व्यापक कैंसर देखभाल की एक यात्रा",
+      "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल और कैंसर संस्थान (एसएसएएसआई) का संकल्प है कि विश्व-स्तरीय, सस्ती, और व्यापक कैंसर देखभाल प्रदान करें। हमारे एक प्रेमानुरागी ऑन्कोलॉजी विशेषज्ञों की टीम और नवाचार और सहानुभूति पर ध्यान केंद्रित करते हुए, हम प्रत्येक रोगी की आवश्यकताओं के अनुसार तेजी से बदलते उपचार प्रदान करते हैं।",
+      "items": [
+        {
+          "question": "सिनर्जी उच्च गुणवत्ता और रोगी सुरक्षा कैसे सुनिश्चित करता है?",
+          "answer": "सिनर्जी एनएबीएच (NABH) मान्यता प्राप्त और क्यूसीआई (QCI) पैनलबद्ध है। हम विश्वसनीय स्वास्थ्य परिणामों के लिए सख्त अंतरराष्ट्रीय रोगी सुरक्षा प्रोटोकॉल और संक्रमण नियंत्रण मानकों का पालन करते हैं।"
+        },
+        {
+          "question": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड (MTB) दृष्टिकोण क्या है?",
+          "answer": "प्रत्येक जटिल ऑन्कोलॉजी मामले की समीक्षा हमारे सर्जिकल, मेडिकल और रेडिएशन ऑन्कोलॉजिस्ट, रेडियोलॉजिस्ट और पैथोलॉजिस्ट के पैनल द्वारा सामूहिक रूप से की जाती है ताकि सर्वोत्तम व्यक्तिगत उपचार योजना बनाई जा सके।"
+        },
+        {
+          "question": "सिनर्जी उन्नत स्वास्थ्य सेवा को किफायती कैसे बनाता है?",
+          "answer": "हम आयुष्मान भारत (पीएम-जेएवाई) और प्रमुख बीमा प्रदाताओं के साथ पूरी तरह से पैनलबद्ध हैं। हम कैशलेस उपचार विकल्प और बिना किसी छिपे शुल्क के पारदर्शी अनुमान प्रदान करते हैं।"
+        },
+        {
+          "question": "मरीजों और परिवारों को क्या समग्र सहायता प्रदान की जाती है?",
+          "answer": "मरीज नेविगेटर और क्लिनिकल मनोवैज्ञानिकों से लेकर पोषण ऑन्कोलॉजिस्ट और पुनर्वास चिकित्सकों तक, हम मरीजों और उनके परिवारों के मानसिक और शारीरिक स्वास्थ्य का पूरा ध्यान रखते हैं।"
+        },
+        {
+          "question": "सिनर्जी में कौन सी अत्याधुनिक तकनीकें उपलब्ध हैं?",
+          "answer": "हमारी सुविधाओं में रेडिएशन थेरेपी के लिए उच्च-सटीक लीनियर एक्सेलेरेटर, उन्नत मॉड्यूलर ऑपरेशन थिएटर, समर्पित आईसीयू और इन-हाउस कैंसर डायग्नोस्टिक्स शामिल हैं।"
+        }
+      ]
+    },
+    "ourLeaders": {
+      "title": "हमारे लीडर्स से मिलें",
+      "subtitle": "स्वास्थ्य सेवा में नवाचार, करुणा और उत्कृष्टता को बढ़ावा देने के लिए समर्पित अनुभवी पेशेवरों की एक टीम द्वारा मार्गदर्शित।",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल समर्पित ऑन्कोलॉजी विशेषज्ञों की टीम के साथ विश्व-स्तरीय, सस्ती और व्यापक कैंसर देखभाल प्रदान करता है।",
+      "defaultName": "नेतृत्वकर्ता का नाम",
+      "defaultRole": "वरिष्ठ चिकित्सक",
+      "defaultDescription": "कोई विवरण उपलब्ध नहीं"
+    },
+    "restSections": {
+      "accolades": {
+        "badge": "मान्यता एवं गुणवत्ता",
+        "title": "गुणवत्ता और सम्मान",
+        "description": "वे उपलब्धियां जो मानकीकृत, गुणवत्ता-संचालित और रोगी-केंद्रित स्वास्थ्य सेवा के प्रति सिनर्जी की प्रतिबद्धता को दर्शाती हैं।",
+        "items": [
+          {
+            "date": "सितंबर 2025",
+            "title": "क्यूसीआई (QCI) पैनलबद्धता",
+            "description": "भारतीय गुणवत्ता परिषद (QCI) की पैनलबद्धता सफलतापूर्वक प्राप्त की, जो मानकीकृत, गुणवत्ता-संचालित और रोगी-केंद्रित स्वास्थ्य सेवाओं के प्रति अस्पताल की प्रतिबद्धता को दर्शाती है।"
+          },
+          {
+            "date": "मई 2026",
+            "title": "एनएबीएच (NABH) मान्यता",
+            "description": "एनएबीएच (नेशनल एक्रिडिटेशन बोर्ड फॉर हॉस्पिटल्स एंड हेल्थकेयर प्रोवाइडर्स) मान्यता सफलतापूर्वक प्राप्त की, जो स्वास्थ्य संस्थानों के लिए भारत के सर्वोच्च गुणवत्ता प्रमाणपत्रों में से एक है।"
+          }
+        ]
+      },
+      "timeline": {
+        "badge": "2023 — 2026",
+        "title": "हमारी उत्कृष्टता की यात्रा",
+        "description": "एक तृतीयक देखभाल अस्पताल की स्थापना से लेकर एक बढ़ते क्षेत्रीय स्वास्थ्य नेटवर्क तक, हर मील का पत्थर सुलभ, उन्नत और व्यापक स्वास्थ्य सेवा के प्रति सिनर्जी की प्रतिबद्धता को दर्शाता है।",
+        "items": [
+          {
+            "date": "जुलाई 2023",
+            "title": "उत्कृष्टता की नींव",
+            "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान की स्थापना गोरखपुर में 100 बिस्तरों वाले तृतीयक देखभाल अस्पताल के रूप में एक ही छत के नीचे व्यापक, सस्ती और उन्नत स्वास्थ्य सेवाएं प्रदान करने के दृष्टिकोण से की गई थी।",
+            "points": [
+              "बहु-विषयक विशिष्टताओं, गहन देखभाल सेवाओं, उन्नत ऑपरेशन थिएटर, डायग्नोस्टिक्स और आपातकालीन देखभाल के साथ संचालन शुरू किया।"
+            ]
+          },
+          {
+            "date": "अक्टूबर 2023",
+            "title": "सुपर स्पेशियलिटी सेवाओं का विस्तार",
+            "description": "व्यापक रोगी देखभाल को मजबूत करने के लिए, तीन नए सुपर स्पेशियलिटी विभाग शुरू किए गए।",
+            "points": [
+              "यूरोलॉजी और एंड्रोलॉजी",
+              "ऑर्थोपेडिक्स और जोड़ प्रत्यारोपण",
+              "प्लास्टिक और पुनर्निर्माण सर्जरी"
+            ]
+          },
+          {
+            "date": "फरवरी 2024",
+            "title": "पहली पेरिफेरल ओपीडी का शुभारंभ",
+            "description": "अयोध्या में पहले पेरिफेरल ओपीडी केंद्र की स्थापना की, जिससे गोरखपुर के बाहर रहने वाले मरीजों तक विशेषज्ञ परामर्श और कैंसर देखभाल पहुंची।",
+            "points": [
+              "सिनर्जी के क्षेत्रीय स्वास्थ्य सेवा आउटरीच कार्यक्रम की शुरुआत हुई।"
+            ]
+          },
+          {
+            "date": "सितंबर 2025",
+            "title": "क्यूसीआई (QCI) पैनलबद्धता",
+            "description": "भारतीय गुणवत्ता परिषद (QCI) की पैनलबद्धता सफलतापूर्वक प्राप्त की, जो मानकीकृत, गुणवत्ता-संचालित और रोगी-केंद्रित स्वास्थ्य सेवाओं के प्रति अस्पताल की प्रतिबद्धता को दर्शाती है।"
+          },
+          {
+            "date": "फरवरी 2026",
+            "title": "उन्नत रेडिएशन ऑन्कोलॉजी केंद्र की शुरुआत",
+            "description": "अत्याधुनिक रेडिएशन थेरेपी केंद्र शुरू किया, जो कैंसर रोगियों के लिए उन्नत रेडिएशन उपचार प्रदान करता है।",
+            "points": [
+              "निदान से लेकर सर्जरी, कीमोथेरेपी और रेडिएशन तक - एक ही छत के नीचे पूर्ण कैंसर देखभाल को सक्षम बनाया।"
+            ]
+          },
+          {
+            "date": "मई 2026",
+            "title": "एनएबीएच (NABH) मान्यता",
+            "description": "एनएबीएच (नेशनल एक्रिडिटेशन बोर्ड फॉर हॉस्पिटल्स एंड हेल्थकेयर प्रोवाइडर्स) मान्यता सफलतापूर्वक प्राप्त की, जो स्वास्थ्य संस्थानों के लिए भारत के सर्वोच्च गुणवत्ता प्रमाणपत्रों में से एक है।",
+            "points": [
+              "रोगी सुरक्षा, क्लिनिकल उत्कृष्टता, संक्रमण नियंत्रण और अंतर्राष्ट्रीय गुणवत्ता मानकों के प्रति सिनर्जी की प्रतिबद्धता की पुष्टि की।"
+            ]
+          },
+          {
+            "date": "मई 2026",
+            "title": "समर्पित बाल कैंसर इकाई (पीडियाट्रिक ऑन्कोलॉजी)",
+            "description": "एक विशेष बाल ऑन्कोलॉजी इकाई का उद्घाटन किया गया, जो बच्चों के अनुकूल वातावरण में कैंसर से जूझ रहे बच्चों के लिए व्यापक निदान, कीमोथेरेपी, सहायक देखभाल और समग्र उपचार प्रदान करती है।"
+          },
+          {
+            "date": "जून 2026",
+            "title": "उन्नत ट्रॉमा एवं आपातकालीन केंद्र",
+            "description": "समर्पित ट्रॉमा विशेषज्ञों, मॉड्यूलर ऑपरेशन थिएटर, आपातकालीन क्रिटिकल केयर और दुर्घटना व आपातकालीन रोगियों के लिए त्वरित प्रतिक्रिया सेवाओं से सुसज्जित 24×7 उन्नत ट्रॉमा केंद्र शुरू किया।"
+          },
+          {
+            "date": "2026 — वर्तमान",
+            "title": "क्षेत्रीय स्वास्थ्य नेटवर्क का विस्तार",
+            "description": "1 पेरिफेरल ओपीडी केंद्र से छह जिलों में 6 पेरिफेरल ओपीडी तक विस्तार किया गया, जिससे विशेषज्ञ परामर्श, कैंसर जांच, फॉलो-अप देखभाल और नैदानिक ​​सेवाएं जरूरतमंद समुदायों के करीब पहुंचीं।"
+          }
+        ]
+      },
+      "centreOfExcellence": {
+        "badge": "एक उत्कृष्टता केंद्र",
+        "title": "उद्देश्य के साथ प्रगति।\nउत्कृष्टता के साथ देखभाल।",
+        "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान पूर्वी उत्तर प्रदेश के अग्रणी तृतीयक देखभाल संस्थानों में से एक बन गया है।",
+        "items": [
+          "100+ बिस्तरों वाला सुपर स्पेशियलिटी अस्पताल",
+          "व्यापक कैंसर देखभाल",
+          "उन्नत रेडिएशन ऑन्कोलॉजी",
+          "मेडिकल, सर्जिकल और बाल ऑन्कोलॉजी",
+          "24x7 ट्रॉमा और आपातकालीन केंद्र",
+          "13-बिस्तरों वाला आईसीयू और क्रिटिकल केयर सेवाएं",
+          "उन्नत मॉड्यूलर ऑपरेशन थिएटर",
+          "छह जिलों में पेरिफेरल ओपीडी नेटवर्क",
+          "एनएबीएच (NABH) मान्यता प्राप्त अस्पताल",
+          "क्यूसीआई (QCI) पैनलबद्ध स्वास्थ्य संस्थान",
+          "अत्यधिक अनुभवी विशेषज्ञ और बहु-विषयक देखभाल",
+          "रोगी-केंद्रित, नैतिक और साक्ष्य-आधारित स्वास्थ्य सेवा"
+        ]
+      },
+      "futureVision": {
+        "badge": "भविष्य का विजन",
+        "description": "उन्नत स्वास्थ्य सेवा के बुनियादी ढांचे, शैक्षणिक कार्यक्रमों और नवीन उपचार प्रौद्योगिकियों का लगातार विस्तार करते हुए, सिनर्जी का लक्ष्य व्यापक सुपर स्पेशियलिटी और कैंसर देखभाल के लिए भारत का सबसे भरोसेमंद गंतव्य बनना है, यह सुनिश्चित करते हुए कि गुणवत्तापूर्ण स्वास्थ्य सेवा भूगोल या वित्तीय स्थिति की परवाह किए बिना प्रत्येक मरीज के लिए सुलभ, सस्ती और उपलब्ध हो।"
+      },
+      "dayAtSynergy": {
+        "title": "सिनर्जी में एक दिन",
+        "subtitle": "दैनिक लय",
+        "description": "हमारा अस्पताल एक अच्छी तरह से समन्वित सिम्फनी की तरह काम करता है जहां विशेषज्ञता संवेदना से मिलती है।",
+        "summary": "सिनर्जी में हर दिन नई चुनौतियां, नई सफल प्राप्तियां, और सबसे महत्वपूर्ण — नई उम्मीदें लाता है।",
+        "cards": [
+          {
+            "icon": "👨‍⚕️",
+            "color": "blue",
+            "title": "क्लिनिकल उत्कृष्टता",
+            "description": "150+ प्रक्रियाएं दैनिक 200+ विशेषज्ञ कार्य करते हैं।"
+          },
+          {
+            "icon": "❤️",
+            "color": "green",
+            "title": "मरीज इंटरैक्शन",
+            "description": "500+ आउटपेशेंट्स व्यक्तिगत देखभाल प्राप्त करते हैं।"
+          },
+          {
+            "icon": "🔬",
+            "color": "purple",
+            "title": "नवाचार",
+            "description": "15+ जारी क्लिनिकल ट्रायल"
+          }
+        ],
+        "schedule": [
+          {
+            "time": "9:00 AM – 9:30 AM",
+            "activity": "ऑपरेशन थिएटर सत्र शुरू होते हैं",
+            "description": "रोबोटिक, लैप्रोस्कोपिक और ओपन सर्जरी एक साथ की जाती हैं।"
+          },
+          {
+            "time": "9:30 AM – 10:30 AM",
+            "activity": "सुबह के दौरे",
+            "description": "डॉक्टर रात भर के मरीजों की प्रगति की समीक्षा नर्सिंग टीमों के साथ करते हैं"
+          },
+          {
+            "time": "11:00 AM – 12:00 PM",
+            "activity": "मरीज शिक्षा सत्र",
+            "description": "उपचार योजनाओं और पुनर्प्राप्ति पर इंटरएक्टिव कार्यशालाएं"
+          },
+          {
+            "time": "4:00 PM – 5:00 PM",
+            "activity": "बहुविशेषज्ञ ट्यूमर बोर्ड",
+            "description": "ऑन्कोलॉजी विशेषज्ञ जटिल कैंसर मामलों पर सहयोग करते हैं।"
+          },
+          {
+            "time": "5:00 PM – 5:30 PM",
+            "activity": "अनुसंधान बैठकें",
+            "description": "क्लिनिकल ट्रायल टीमें नवीन चिकित्साओं पर प्रगति की समीक्षा करती हैं।"
+          },
+          {
+            "time": "6:00 PM – 7:00 PM",
+            "activity": "संध्या के दौरे",
+            "description": "सहायक डॉक्टर्स पोस्ट-ऑप मरीजों की व्यक्तिगत देखभाल करते हैं।"
+          }
+        ]
+      }
+    }
+  }
+}

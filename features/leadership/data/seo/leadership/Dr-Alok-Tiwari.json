@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Dr. Alok Tiwari - Managing Director & Chief Surgical Oncologist | Synergy Hospital",
+    "description": "Dr. Alok Tiwari is Managing Director & Chief Surgical Oncologist at Synergy Super Speciality Hospital Gorakhpur. Gold Medalist & Certified Robotic Onco Surgeon.",
+    "keywords": [
+      "Dr Alok Tiwari",
+      "Surgical Oncologist Gorakhpur",
+      "Robotic Onco Surgeon",
+      "Cancer Surgeon Purvanchal",
+      "Synergy Hospital Director"
+    ],
+    "authors": [
+      {
+        "name": "Dr. Alok Tiwari"
+      }
+    ],
+    "openGraph": {
+      "title": "Dr. Alok Tiwari - Managing Director & Chief Surgical Oncologist | Synergy Hospital",
+      "description": "Dr. Alok Tiwari is Managing Director & Chief Surgical Oncologist at Synergy Super Speciality Hospital Gorakhpur. Gold Medalist & Certified Robotic Onco Surgeon.",
+      "url": "/leadership/Dr-Alok-Tiwari",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/doctors/dr-alok-tiwari.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Dr. Alok Tiwari - Managing Director & Chief Surgical Oncologist"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/leadership/Dr-Alok-Tiwari"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Dr. Alok Tiwari - Managing Director & Chief Surgical Oncologist | Synergy Hospital",
+      "description": "Dr. Alok Tiwari is Managing Director & Chief Surgical Oncologist at Synergy Super Speciality Hospital Gorakhpur. Gold Medalist & Certified Robotic Onco Surgeon.",
+      "images": [
+        "/doctors/dr-alok-tiwari.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "डॉ. आलोक तिवारी - प्रबंध निदेशक एवं मुख्य सर्जिकल ऑन्कोलॉजिस्ट | सिनर्जी अस्पताल",
+    "description": "डॉ. आलोक तिवारी सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर के प्रबंध निदेशक और मुख्य सर्जिकल ऑन्कोलॉजिस्ट हैं। स्वर्ण पदक विजेता एवं प्रमाणित रोबोटिक ऑन्को सर्जन।",
+    "keywords": [
+      "डॉ. आलोक तिवारी",
+      "सर्जिकल ऑन्कोलॉजिस्ट गोरखपुर",
+      "रोबोटिक ऑन्को सर्जन",
+      "कैंसर सर्जन पूर्वांचल",
+      "सिनर्जी अस्पताल निदेशक"
+    ],
+    "authors": [
+      {
+        "name": "डॉ. आलोक तिवारी"
+      }
+    ],
+    "openGraph": {
+      "title": "डॉ. आलोक तिवारी - प्रबंध निदेशक एवं मुख्य सर्जिकल ऑन्कोलॉजिस्ट | सिनर्जी अस्पताल",
+      "description": "डॉ. आलोक तिवारी सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर के प्रबंध निदेशक और मुख्य सर्जिकल ऑन्कोलॉजिस्ट हैं। स्वर्ण पदक विजेता एवं प्रमाणित रोबोटिक ऑन्को सर्जन।",
+      "url": "/hi/leadership/Dr-Alok-Tiwari",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/doctors/dr-alok-tiwari.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "डॉ. आलोक तिवारी"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/leadership/Dr-Alok-Tiwari"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डॉ. आलोक तिवारी - प्रबंध निदेशक एवं मुख्य सर्जिकल ऑन्कोलॉजिस्ट | सिनर्जी अस्पताल",
+      "description": "डॉ. आलोक तिवारी सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर के प्रबंध निदेशक और मुख्य सर्जिकल ऑन्कोलॉजिस्ट हैं।",
+      "images": [
+        "/doctors/dr-alok-tiwari.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

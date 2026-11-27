@@ -1,0 +1,116 @@
+{
+  "en": {
+    "title": "Synergy Super Speciality Hospital - Best Cancer Treatment in Gorakhpur",
+    "description": "Synergy Super Speciality Hospital is Gorakhpur's leading cancer hospital offering advanced, affordable cancer care with a compassionate touch.",
+    "keywords": [
+      "Synergy Hospital Gorakhpur",
+      "Cancer hospital Gorakhpur",
+      "Best cancer treatment UP",
+      "Affordable cancer care",
+      "Oncology specialist Gorakhpur",
+      "Synergy Super Speciality",
+      "Top cancer doctors Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Synergy Super Speciality Hospital - Best Cancer Hospital in Gorakhpur",
+      "description": "Get world-class cancer treatment at Synergy Hospital, Gorakhpur. Our expert oncologists and modern facilities offer hope and healing.",
+      "url": "/",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Hospital Gorakhpur"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Synergy Super Speciality Hospital - Best Cancer Hospital in Gorakhpur",
+      "description": "Get advanced cancer treatment from experienced oncologists at Synergy Hospital, Gorakhpur.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल - गोरखपुर में सर्वश्रेष्ठ कैंसर उपचार",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर का प्रमुख कैंसर अस्पताल है जो सहानुभूतिपूर्ण देखभाल के साथ उन्नत, किफायती कैंसर उपचार प्रदान करता है।",
+    "keywords": [
+      "सिनर्जी अस्पताल गोरखपुर",
+      "कैंसर अस्पताल गोरखपुर",
+      "सर्वश्रेष्ठ कैंसर उपचार यूपी",
+      "किफायती कैंसर देखभाल",
+      "ऑन्कोलॉजी विशेषज्ञ गोरखपुर",
+      "सिनर्जी सुपर स्पेशलिटी",
+      "शीर्ष कैंसर डॉक्टर गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल - गोरखपुर में सर्वश्रेष्ठ कैंसर अस्पताल",
+      "description": "सिनर्जी अस्पताल, गोरखपुर में विश्व स्तरीय कैंसर उपचार प्राप्त करें। हमारे विशेषज्ञ ऑन्कोलॉजिस्ट और आधुनिक सुविधाएं आशा और उपचार प्रदान करती हैं।",
+      "url": "/hi",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल - गोरखपुर में सर्वश्रेष्ठ कैंसर अस्पताल",
+      "description": "सिनर्जी अस्पताल, गोरखपुर में अनुभवी ऑन्कोलॉजिस्ट से उन्नत कैंसर उपचार प्राप्त करें।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

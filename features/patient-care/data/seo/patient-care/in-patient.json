@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital",
+    "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care.",
+    "keywords": [
+      "In-Patient Facilities",
+      "Hospital Rooms",
+      "Patient Admission Care",
+      "Synergy Hospital Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital",
+      "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care.",
+      "url": "/patient-care/in-patient",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/in-patient.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/patient-care/in-patient"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital",
+      "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care.",
+      "images": [
+        "/images/patient-care/in-patient.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल",
+    "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल।",
+    "keywords": [
+      "इन-पेशेंट सुविधाएं",
+      "अस्पताल में भर्ती",
+      "प्राइवेट रूम",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल",
+      "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल।",
+      "url": "/hi/patient-care/in-patient",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/in-patient.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/patient-care/in-patient"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल",
+      "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल।",
+      "images": [
+        "/images/patient-care/in-patient.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

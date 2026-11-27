@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Cancer Second Opinion Program | Synergy Super Speciality Hospital",
+    "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board.",
+    "keywords": [
+      "Cancer Second Opinion",
+      "Tumor Board Consultation",
+      "Oncology Second Opinion",
+      "Treatment Validation",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Second Opinion Program | Synergy Super Speciality Hospital",
+      "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board.",
+      "url": "/patient-care/second-opinion",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/second-opinion.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Second Opinion Program | Synergy Super Speciality Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/patient-care/second-opinion"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Second Opinion Program | Synergy Super Speciality Hospital",
+      "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board.",
+      "images": [
+        "/images/patient-care/second-opinion.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+    "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें।",
+    "keywords": [
+      "कैंसर सेकंड ओपिनियन",
+      "ट्यूमर बोर्ड परामर्श",
+      "ऑन्कोलॉजी विशेषज्ञ",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें।",
+      "url": "/hi/patient-care/second-opinion",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/second-opinion.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/patient-care/second-opinion"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें।",
+      "images": [
+        "/images/patient-care/second-opinion.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

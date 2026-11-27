@@ -1,0 +1,232 @@
+{
+  "en": {
+    "sectionTitle": "Patient Speaks & Victory Stories",
+    "sectionSubtitle": "Real recovery journeys and heartfelt feedback from our brave cancer warriors and their families.",
+    "items": [
+      {
+        "id": "t-1",
+        "type": "written",
+        "name": "Mohammad Waris Ali",
+        "title": "Gallbladder Laparoscopic Surgery",
+        "category": "Surgical Oncology",
+        "description": "My patient's name is Jahir Ahmad whose surgery was done by Dr. Alok Tiwari sir. Now my patient is completely fine. Lap cholecystectomy was performed with utmost precision.",
+        "image": "/patients/anita.jpeg"
+      },
+      {
+        "id": "t-2",
+        "type": "video",
+        "name": "Mrs. Saroj Devi",
+        "title": "Overcoming Oral Cancer",
+        "category": "Radiation Oncology",
+        "description": "Mrs. Saroj Devi shares her inspiring recovery story through targeted radiotherapy at Synergy Cancer Institute.",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/patients/mrs-saroj-devi.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mrs-saroj-devi.mp4",
+        "duration": "3:24"
+      },
+      {
+        "id": "t-3",
+        "type": "written",
+        "name": "Parmatma Mishra",
+        "title": "Pediatric Critical Care & Ulcer Treatment",
+        "category": "General Surgery",
+        "description": "I came with my child who had a severe ulcer complaint. Dr. Vishal Mishra and Dr. Alok Tiwari treated him very well. My child is now completely healthy and smiling.",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-4",
+        "type": "video",
+        "name": "Mahaveeram",
+        "title": "Successful Onco-Surgery Recovery",
+        "category": "Surgical Oncology",
+        "description": "Mahaveeram shares how Synergy's surgical oncology team gave him a new lease on life.",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/patients/mahaveeram.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mahaveeram.mp4",
+        "duration": "4:12"
+      },
+      {
+        "id": "t-5",
+        "type": "video",
+        "name": "Mrs. Neetu",
+        "title": "Breast Cancer Battle Won",
+        "category": "Medical Oncology",
+        "description": "Mrs. Neetu recounts her journey through chemotherapy and compassionate oncology support at Synergy Hospital.",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/patients/mrs-neetu.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mrs-neetu.mp4",
+        "duration": "3:45"
+      },
+      {
+        "id": "t-6",
+        "type": "written",
+        "name": "Sohan Paswan",
+        "title": "Complex Abdominal Surgery",
+        "category": "Surgical Oncology",
+        "description": "My patient Ramesh underwent a major surgery performed by Dr. Alok Tiwari. His stitches have healed cleanly, and his follow-ups show complete recovery.",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-7",
+        "type": "written",
+        "name": "Govind Verma",
+        "title": "Thoracic & Chest Condition Recovery",
+        "category": "Internal Medicine",
+        "description": "My uncle Ramkishun Verma had severe chronic chest pain and heavy coughing. Under the dedicated care of Dr. Saurabh Mishra, he is completely cured now.",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-8",
+        "type": "video",
+        "name": "Siddhi Mishra",
+        "title": "Cervical Cancer Survivor Story",
+        "category": "Gynae Oncology",
+        "description": "A heart-touching story of courage and recovery under Dr. Anjali Jain's expert gynecologic oncology care.",
+        "image": "/patients/siddhi-mishra.png",
+        "videoUrl": "/videos/testimonials/siddhi-mishra.mp4",
+        "duration": "4:05"
+      },
+      {
+        "id": "t-9",
+        "type": "written",
+        "name": "Tiger Kumar",
+        "title": "Severe Sepsis & Hypoalbuminemia",
+        "category": "Critical Care",
+        "description": "My patient Kunti Devi was in a critical condition with sepsis. Synergy's ICU team and doctors worked around the clock to bring her back safely.",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-10",
+        "type": "video",
+        "name": "Mr. Naresh Ram",
+        "title": "GI Cancer Surgery Success",
+        "category": "Surgical Oncology",
+        "description": "Mr. Naresh Ram explains his surgical experience and how the multidisciplinary tumor board guided his treatment.",
+        "image": "/patients/mr-naresh-ram.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mr-naresh-ram.mp4",
+        "duration": "3:18"
+      },
+      {
+        "id": "t-11",
+        "type": "written",
+        "name": "Arman Ali",
+        "title": "Uterine Tumor Resection",
+        "category": "Gynae Oncology",
+        "description": "My mother Nooraisa Begam suffered from a large uterine tumor for months. Dr. Anjali Jain performed the surgery with great expertise. She is fully recovered now.",
+        "image": "/patients/suresh.jpeg"
+      }
+    ]
+  },
+  "hi": {
+    "sectionTitle": "हमारे रोगी क्या कहते हैं और विजय की कहानियां",
+    "sectionSubtitle": "हमारे साहसी कैंसर योद्धाओं और उनके परिवारों की प्रेरणादायक स्वस्थ होने की कहानियां।",
+    "items": [
+      {
+        "id": "t-1",
+        "type": "written",
+        "name": "मोहम्मद वारिस अली",
+        "title": "पित्ताशय की लेप्रोस्कोपिक सर्जरी",
+        "category": "सर्जिकल ऑन्कोलॉजी",
+        "description": "मेरे मरीज का नाम जाहिर अहमद है जिसकी सर्जरी डॉ. आलोक तिवारी सर ने की। अब मेरा मरीज पूरी तरह से ठीक है। लैप कोलेसिस्टेक्टॉमी सफलतापूर्वक की गई थी।",
+        "image": "/patients/anita.jpeg"
+      },
+      {
+        "id": "t-2",
+        "type": "video",
+        "name": "श्रीमती सरोज देवी",
+        "title": "ओरल कैंसर पर विजय की गाथा",
+        "category": "रेडिएशन ऑन्कोलॉजी",
+        "description": "श्रीमती सरोज देवी ने सिनर्जी कैंसर संस्थान में सटीक रेडियोथेरेपी द्वारा कैंसर से स्वस्थ होने का अनुभव साझा किया।",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/patients/mrs-saroj-devi.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mrs-saroj-devi.mp4",
+        "duration": "3:24"
+      },
+      {
+        "id": "t-3",
+        "type": "written",
+        "name": "परमात्मा मिश्रा",
+        "title": "बाल चिकित्सा एवं अल्सर उपचार",
+        "category": "सामान्य सर्जरी",
+        "description": "मैं अपने बच्चे को लेकर आया था जिसे गंभीर अल्सर की शिकायत थी। डॉ. विशाल मिश्रा और डॉ. आलोक तिवारी ने उसका बहुत ही आत्मीयता से इलाज किया। बच्चा अब पूर्ण स्वस्थ है।",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-4",
+        "type": "video",
+        "name": "महावीरम",
+        "title": "सफल कैंसर सर्जरी और स्वस्थ जीवन",
+        "category": "सर्जिकल ऑन्कोलॉजी",
+        "description": "महावीरम बताते हैं कि कैसे सिनर्जी के सर्जिकल ऑन्कोलॉजिस्ट्स ने उनके जीवन को एक नया जीवनदान दिया।",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/patients/mahaveeram.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mahaveeram.mp4",
+        "duration": "4:12"
+      },
+      {
+        "id": "t-5",
+        "type": "video",
+        "name": "श्रीमती नीतू",
+        "title": "ब्रेस्ट कैंसर पर साहसी जीत",
+        "category": "मेडिकल ऑन्कोलॉजी",
+        "description": "श्रीमती नीतू सिनर्जी अस्पताल में कीमोथेरेपी और डॉक्टरों के भावनात्मक सहयोग से कैंसर मुक्त होने का सफर बताती हैं।",
+        "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/patients/mrs-neetu.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mrs-neetu.mp4",
+        "duration": "3:45"
+      },
+      {
+        "id": "t-6",
+        "type": "written",
+        "name": "सोहन पासवान",
+        "title": "जटिल एब्डोमिनल सर्जरी",
+        "category": "सर्जिकल ऑन्कोलॉजी",
+        "description": "मेरे मरीज रमेश की सर्जरी डॉ. आलोक सर द्वारा की गई। वे अब पूरी तरह ठीक हैं, घाव भर चुके हैं और उनकी रिपोर्ट सामान्य है।",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-7",
+        "type": "written",
+        "name": "गोविंद वर्मा",
+        "title": "फेफड़ों और सीने के दर्द से मुक्ति",
+        "category": "इंटरनल मेडिसिन",
+        "description": "मेरे चाचा रामकिशुन वर्मा को लंबे समय से सीने में दर्द और खांसी थी। डॉ. सौरभ मिश्रा सर के मार्गदर्शन और उपचार से चाचा अब बिल्कुल स्वस्थ हैं।",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-8",
+        "type": "video",
+        "name": "सिद्धि मिश्रा",
+        "title": "सर्वाइकल कैंसर सर्वाइवर की कहानी",
+        "category": "गाइन ऑन्कोलॉजी",
+        "description": "डॉ. अंजलि जैन के कुशल गाइनोकॉलोजी ऑनको उपचार से नई जिंदगी पाने वाली सिद्धि मिश्रा का प्रेरक संदेश।",
+        "image": "/patients/siddhi-mishra.png",
+        "videoUrl": "/videos/testimonials/siddhi-mishra.mp4",
+        "duration": "4:05"
+      },
+      {
+        "id": "t-9",
+        "type": "written",
+        "name": "टाइगर कुमार",
+        "title": "गंभीर सेप्सिस से जीवन रक्षा",
+        "category": "क्रिटिकल केयर",
+        "description": "मेरी मरीज कुंती देवी सेप्सिस की गंभीर स्थिति में थीं। सिनर्जी आईसीयू टीम और डॉक्टरों की चौबीसों घंटे की मेहनत से वे पूरी तरह स्वस्थ होकर लौटीं।",
+        "image": "/patients/suresh.jpeg"
+      },
+      {
+        "id": "t-10",
+        "type": "video",
+        "name": "श्री नरेश राम",
+        "title": "जीआई कैंसर सर्जरी में सफलता",
+        "category": "सर्जिकल ऑन्कोलॉजी",
+        "description": "श्री नरेश राम ने बताया कि सिनर्जी के मल्टी-डिसिप्लिनरी ट्यूमर बोर्ड और रोबोटिक सर्जिकल सुविधाओं ने कैसे उनका सफल उपचार किया।",
+        "image": "/patients/mr-naresh-ram.png",
+        "videoUrl": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/testimonials/mr-naresh-ram.mp4",
+        "duration": "3:18"
+      },
+      {
+        "id": "t-11",
+        "type": "written",
+        "name": "अरमान अली",
+        "title": "गर्भाशय ट्यूमर सर्जरी",
+        "category": "गाइन ऑन्कोलॉजी",
+        "description": "मेरी मां नूराइसा बेगम को गर्भाशय में ट्यूमर था। सिनर्जी में डॉ. अंजलि जैन से सर्जरी कराई और अब मेरी मां बिल्कुल ठीक हैं। पूरे स्टाफ को धन्यवाद।",
+        "image": "/patients/suresh.jpeg"
+      }
+    ]
+  }
+}

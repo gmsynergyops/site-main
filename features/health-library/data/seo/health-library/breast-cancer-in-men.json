@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Male Breast Cancer Awareness & Care | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for breast cancer in men.",
+    "keywords": [
+      "Breast Cancer In Men",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Male Breast Cancer Awareness & Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for breast cancer in men.",
+      "url": "/health-library/breast-cancer-in-men",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/breast-cancer-men.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Male Breast Cancer Awareness & Care | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/breast-cancer-in-men"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Male Breast Cancer Awareness & Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for breast cancer in men.",
+      "images": [
+        "/health-library/banner/breast-cancer-men.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "पुरुषों में ब्रेस्ट कैंसर - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "पुरुषों में ब्रेस्ट कैंसर की दुर्लभ लेकिन गंभीर स्थिति को समझें - इसके संकेत, जोखिम कारक, निदान और उपचार।",
+    "keywords": [
+      "पुरुषों में ब्रेस्ट कैंसर",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "पुरुषों में ब्रेस्ट कैंसर - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "पुरुषों में ब्रेस्ट कैंसर की दुर्लभ लेकिन गंभीर स्थिति को समझें - इसके संकेत, जोखिम कारक, निदान और उपचार।",
+      "url": "/hi/health-library/breast-cancer-in-men",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/breast-cancer-men.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "पुरुषों में ब्रेस्ट कैंसर - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/breast-cancer-in-men"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "पुरुषों में ब्रेस्ट कैंसर - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "पुरुषों में ब्रेस्ट कैंसर की दुर्लभ लेकिन गंभीर स्थिति को समझें - इसके संकेत, जोखिम कारक, निदान और उपचार।",
+      "images": [
+        "/health-library/banner/breast-cancer-men.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Support for Families and Caregivers",
+    "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients.",
+    "keywords": [
+      "Caregiver Support",
+      "Cancer Family Help",
+      "Synergy Support"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Support for Families and Caregivers",
+      "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients.",
+      "url": "/survivors/support-for-families",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-prevention.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Support for Families and Caregivers"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/support-for-families"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Support for Families and Caregivers",
+      "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients.",
+      "images": [
+        "/health-library/banner/cancer-prevention.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल",
+    "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं।",
+    "keywords": [
+      "देखभालकर्ता सहायता",
+      "मरीज परिवार परामर्श",
+      "कैंसर सहायता",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल",
+      "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं।",
+      "url": "/hi/survivors/support-for-families",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-prevention.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/support-for-families"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल",
+      "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं।",
+      "images": [
+        "/health-library/banner/cancer-prevention.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

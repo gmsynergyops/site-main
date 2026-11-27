@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Rehabilitation Programs for Cancer Survivors",
+    "description": "Comprehensive rehab services to help survivors regain strength and quality of life.",
+    "keywords": [
+      "Cancer Rehab",
+      "Survivor Care",
+      "Post-Treatment Recovery"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Rehabilitation Programs for Cancer Survivors",
+      "description": "Comprehensive rehab services to help survivors regain strength and quality of life.",
+      "url": "/survivors/rehab",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Rehabilitation Programs for Cancer Survivors"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/rehab"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Rehabilitation Programs for Cancer Survivors",
+      "description": "Comprehensive rehab services to help survivors regain strength and quality of life.",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल",
+    "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता।",
+    "keywords": [
+      "कैंसर पुनर्वास",
+      "फिजियोथेरेपी",
+      "लिम्फेडेमा देखभाल",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल",
+      "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता।",
+      "url": "/hi/survivors/rehab",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-wellness.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/rehab"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल",
+      "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता।",
+      "images": [
+        "/health-library/banner/cancer-wellness.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

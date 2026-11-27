@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Medical Records & Health Information | Synergy",
+    "description": "Secure medical records management and health information desk for patient history and reports.",
+    "keywords": [
+      "Medical Records",
+      "Patient Reports",
+      "Health Records",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Medical Records & Health Information | Synergy",
+      "description": "Secure medical records management and health information desk for patient history and reports.",
+      "url": "/services/medical-records",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/laboratory.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Medical Records & Health Information | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/medical-records"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Medical Records & Health Information | Synergy",
+      "description": "Secure medical records management and health information desk for patient history and reports.",
+      "images": [
+        "/images/services/laboratory.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल",
+    "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता।",
+    "keywords": [
+      "चिकित्सा रिकॉर्ड",
+      "MRD",
+      "डिस्चार्ज समरी",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल",
+      "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता।",
+      "url": "/hi/services/medical-records",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/laboratory.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/medical-records"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल",
+      "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता।",
+      "images": [
+        "/images/services/laboratory.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

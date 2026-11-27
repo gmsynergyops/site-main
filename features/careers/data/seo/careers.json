@@ -1,0 +1,113 @@
+{
+  "en": {
+    "title": "Careers at Synergy Hospital - Medical & Healthcare Job Vacancies",
+    "description": "Explore doctor, nursing, technician, and administrative vacancies at Synergy Super Speciality Hospital Gorakhpur. Apply online to join our medical team.",
+    "keywords": [
+      "Hospital Jobs Gorakhpur",
+      "Doctor Vacancies UP",
+      "Staff Nurse Jobs",
+      "Healthcare Careers",
+      "Synergy Hospital Careers",
+      "Oncology Job Openings"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Careers at Synergy Hospital - Medical & Healthcare Vacancies",
+      "description": "Join eastern UP's premier cancer institute and super speciality hospital. View open clinical and administrative positions and apply online.",
+      "url": "/careers",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Careers at Synergy Super Speciality Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/careers"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Careers at Synergy Hospital - Medical & Healthcare Vacancies",
+      "description": "Explore doctor, nursing, and healthcare opportunities at Synergy Hospital Gorakhpur.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "सिनर्जी अस्पताल में करियर - चिकित्सा एवं स्वास्थ्य सेवा नौकरियां",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में डॉक्टर, नर्सिंग, पैरामेडिकल एवं प्रशासनिक पदों पर खुली नियुक्तियां। ऑनलाइन आवेदन करें।",
+    "keywords": [
+      "अस्पताल नौकरियां गोरखपुर",
+      "डॉक्टर रिक्तियां यूपी",
+      "स्टाफ नर्स नौकरी",
+      "स्वास्थ्य सेवा करियर",
+      "सिनर्जी अस्पताल करियर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "सिनर्जी अस्पताल में करियर - चिकित्सा एवं स्वास्थ्य सेवा नौकरियां",
+      "description": "पूर्वांचल के अग्रणी कैंसर संस्थान और सुपर स्पेशलिटी अस्पताल से जुड़ें। खुली रिक्तियां देखें और ऑनलाइन आवेदन करें।",
+      "url": "/hi/careers",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी अस्पताल में करियर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/careers"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "सिनर्जी अस्पताल में करियर - चिकित्सा एवं स्वास्थ्य सेवा नौकरियां",
+      "description": "सिनर्जी अस्पताल गोरखपुर में डॉक्टर, नर्सिंग और अन्य स्वास्थ्य सेवाओं में करियर के अवसर।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Department of Anesthesiology | Synergy Hospital",
+    "description": "Safe perioperative anesthetic care, sedation, and acute pain management services.",
+    "keywords": [
+      "Anesthesiology",
+      "Surgery Anesthesia",
+      "Pain Relief",
+      "Synergy"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Department of Anesthesiology | Synergy Hospital",
+      "description": "Safe perioperative anesthetic care, sedation, and acute pain management services.",
+      "url": "/services/anesthesia",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/all.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Department of Anesthesiology | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/anesthesia"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Department of Anesthesiology | Synergy Hospital",
+      "description": "Safe perioperative anesthetic care, sedation, and acute pain management services.",
+      "images": [
+        "/images/services/all.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "एनेस्थेसिया विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+    "description": "एनेस्थेसिया विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "keywords": [
+      "एनेस्थेसिया",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ डॉक्टर",
+      "चिकित्सा विभाग",
+      "कैंसर और सुपर स्पेशलिटी"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "एनेस्थेसिया विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "एनेस्थेसिया विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "url": "/hi/services/anesthesia",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/all.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "एनेस्थेसिया विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/anesthesia"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "एनेस्थेसिया विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "एनेस्थेसिया विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "images": [
+        "/images/services/all.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

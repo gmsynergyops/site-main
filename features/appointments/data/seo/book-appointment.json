@@ -1,0 +1,86 @@
+{
+  "en": {
+    "title": "Book an Appointment | Synergy Super Speciality Hospital",
+    "description": "Book a doctor consultation or cancer screening appointment online at Synergy Super Speciality Hospital, Dehradun. 24/7 patient support and experienced specialists.",
+    "keywords": [
+      "Book Doctor Appointment",
+      "Online Hospital Appointment Dehradun",
+      "Synergy Hospital OPD Booking",
+      "Cancer Specialist Consultation",
+      "Dehradun Hospital Appointment"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Hospital Team"
+      }
+    ],
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "alternates": {
+      "canonical": "/book-appointment"
+    },
+    "openGraph": {
+      "title": "Book an Appointment | Synergy Super Speciality Hospital",
+      "description": "Book a doctor consultation or cancer screening appointment online at Synergy Super Speciality Hospital, Dehradun.",
+      "type": "website",
+      "locale": "en_IN",
+      "images": [
+        {
+          "url": "/images/og/synergy-og.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Synergy Hospital Appointment Booking"
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Book an Appointment | Synergy Super Speciality Hospital",
+      "description": "Book a doctor consultation or cancer screening appointment online at Synergy Super Speciality Hospital, Dehradun."
+    }
+  },
+  "hi": {
+    "title": "डॉक्टर से अपॉइंटमेंट बुक करें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में ऑनलाइन डॉक्टर परामर्श एवं कैंसर जांच के लिए अपॉइंटमेंट बुक करें। 24/7 मरीज सहायता एवं अनुभवी विशेषज्ञ।",
+    "keywords": [
+      "डॉक्टर अपॉइंटमेंट बुक करें",
+      "ऑनलाइन अस्पताल अपॉइंटमेंट देहरादून",
+      "सिनर्जी ओपीडी बुकिंग",
+      "कैंसर विशेषज्ञ परामर्श",
+      "सिनर्जी हॉस्पिटल देहरादून"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Hospital Team"
+      }
+    ],
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "alternates": {
+      "canonical": "/hi/book-appointment"
+    },
+    "openGraph": {
+      "title": "डॉक्टर से अपॉइंटमेंट बुक करें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में ऑनलाइन डॉक्टर परामर्श एवं कैंसर जांच के लिए अपॉइंटमेंट बुक करें।",
+      "type": "website",
+      "locale": "hi_IN",
+      "images": [
+        {
+          "url": "/images/og/synergy-og.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी अस्पताल अपॉइंटमेंट बुकिंग"
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डॉक्टर से अपॉइंटमेंट बुक करें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में ऑनलाइन डॉक्टर परामर्श एवं कैंसर जांच के लिए अपॉइंटमेंट बुक करें।"
+    }
+  }
+}

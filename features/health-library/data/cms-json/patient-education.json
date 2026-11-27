@@ -1,0 +1,382 @@
+{
+  "en": {
+    "cancerPrevention": {
+      "id": "prevention",
+      "slug": "prevention",
+      "hero": {
+        "banner": "/health-library/banner/cancer-prevention.png",
+        "title": "Prevent Cancer Before It Starts"
+      },
+      "intro": {
+        "title": "Why Cancer Prevention Matters",
+        "description": "Prevention is the most powerful tool we have against cancer. From lifestyle choices to regular screenings, there are many ways to lower your risk and protect your long-term health."
+      },
+      "tipsSection": {
+        "title": "7 Ways to Reduce Your Risk",
+        "tips": [
+          {
+            "title": "Avoid Tobacco",
+            "description": "Smoking and tobacco use are the leading causes of cancer. Quitting significantly reduces your risk.",
+            "iconKey": "ShieldCheck"
+          },
+          {
+            "title": "Eat a Healthy Diet",
+            "description": "Include fruits, vegetables, whole grains, and lean proteins. Reduce processed foods and red meats.",
+            "iconKey": "Salad"
+          },
+          {
+            "title": "Stay Active & Maintain Weight",
+            "description": "Obesity is linked to many cancers. Aim for regular physical activity and a balanced diet.",
+            "iconKey": "Dumbbell"
+          },
+          {
+            "title": "Limit Alcohol",
+            "description": "If you drink, do so in moderation. Excessive alcohol increases the risk of several cancers.",
+            "iconKey": "CupSoda"
+          },
+          {
+            "title": "Protect from Sun Exposure",
+            "description": "Use sunscreen, wear protective clothing, and avoid tanning beds to reduce skin cancer risk.",
+            "iconKey": "Sun"
+          },
+          {
+            "title": "Get Vaccinated",
+            "description": "Vaccines like HPV and Hepatitis B can prevent infections that may lead to cancer.",
+            "iconKey": "Syringe"
+          },
+          {
+            "title": "Schedule Regular Screenings",
+            "description": "Routine checkups and screenings can detect cancer early when treatment is most effective.",
+            "iconKey": "HeartPulse"
+          }
+        ]
+      }
+    },
+    "diagnosisAndStaging": {
+      "id": "diagnosis",
+      "slug": "diagnosis",
+      "hero": {
+        "banner": "/health-library/banner/cancer-diagnosis.png",
+        "title": "Cancer Diagnosis & Staging"
+      },
+      "intro": {
+        "title": "Understanding the Process",
+        "description": "Accurate diagnosis and cancer staging are crucial to determining the right treatment plan and improving outcomes. Each step ensures clarity and personalized care."
+      },
+      "stagesSection": {
+        "title": "Steps in Diagnosis & Staging",
+        "stages": [
+          {
+            "title": "Initial Consultation & Medical History",
+            "description": "Your physician begins with a detailed discussion about symptoms, lifestyle, and family history to identify possible cancer risks.",
+            "iconKey": "Stethoscope"
+          },
+          {
+            "title": "Physical Examination",
+            "description": "A thorough physical check-up helps detect visible abnormalities or lumps that may require further testing.",
+            "iconKey": "FileSearch"
+          },
+          {
+            "title": "Diagnostic Imaging",
+            "description": "Technologies such as CT, MRI, PET scans, and X-rays help identify tumors and determine their size and location.",
+            "iconKey": "ScanLine"
+          },
+          {
+            "title": "Biopsy & Lab Tests",
+            "description": "Tissue samples are examined under a microscope to confirm the presence and type of cancer.",
+            "iconKey": "FileCheck"
+          },
+          {
+            "title": "Cancer Staging",
+            "description": "Staging defines how much the cancer has grown or spread. It helps guide treatment options and prognosis.",
+            "iconKey": "FileBarChart2"
+          },
+          {
+            "title": "Molecular & Genetic Testing",
+            "description": "Advanced tests identify mutations or markers that can help with personalized treatment plans.",
+            "iconKey": "Brain"
+          }
+        ]
+      }
+    },
+    "nutritionAndWellness": {
+      "id": "nutrition",
+      "slug": "nutrition",
+      "hero": {
+        "banner": "/health-library/banner/cancer-wellness.png",
+        "title": "Nutrition & Wellness in Cancer Care"
+      },
+      "intro": {
+        "title": "The Power of Nutrition & Healthy Living",
+        "description": "Proper nutrition and holistic wellness play a critical role in strengthening your immune system, managing side effects, and supporting recovery throughout your cancer journey."
+      },
+      "tipsSection": {
+        "title": "5 Pillars of Cancer Nutrition & Wellness",
+        "tips": [
+          {
+            "title": "Eat Plant-Based Meals",
+            "description": "Incorporate more vegetables, fruits, legumes, and whole grains to support your immune system and reduce cancer risk.",
+            "iconKey": "Salad"
+          },
+          {
+            "title": "Stay Hydrated",
+            "description": "Drink plenty of water throughout the day to support digestion, detoxification, and cellular health.",
+            "iconKey": "GlassWater"
+          },
+          {
+            "title": "Avoid Processed Foods",
+            "description": "Limit intake of processed meats, sugary drinks, and refined grains to reduce inflammation and maintain healthy weight.",
+            "iconKey": "Apple"
+          },
+          {
+            "title": "Exercise Regularly",
+            "description": "Engage in physical activity like walking, yoga, or strength training for at least 30 minutes most days of the week.",
+            "iconKey": "Dumbbell"
+          },
+          {
+            "title": "Prioritize Sleep",
+            "description": "Aim for 7–9 hours of quality sleep to enhance immune function and reduce stress.",
+            "iconKey": "MoonStar"
+          }
+        ]
+      }
+    },
+    "treatmentOptions": {
+      "id": "treatments",
+      "slug": "treatments",
+      "hero": {
+        "banner": "/health-library/banner/treatment-options.png",
+        "title": "Cancer Treatment Options"
+      },
+      "intro": {
+        "title": "Personalized Cancer Care",
+        "description": "Cancer treatment is tailored to the type, stage, and genetics of the disease, as well as your health and preferences. Learn about each major option available."
+      },
+      "treatmentsSection": {
+        "title": "Main Treatment Methods",
+        "treatments": [
+          {
+            "title": "Surgery",
+            "description": "Physically removes the tumor from the body. Often used when cancer is localized and hasn’t spread.",
+            "iconKey": "Landmark"
+          },
+          {
+            "title": "Radiation Therapy",
+            "description": "Uses high-energy rays to kill cancer cells or shrink tumors. Can be external or internal.",
+            "iconKey": "Radiation"
+          },
+          {
+            "title": "Chemotherapy",
+            "description": "Involves powerful drugs that target and destroy rapidly dividing cancer cells.",
+            "iconKey": "Syringe"
+          },
+          {
+            "title": "Targeted Therapy",
+            "description": "Uses drugs to target specific genes or proteins involved in cancer growth.",
+            "iconKey": "FlaskConical"
+          },
+          {
+            "title": "Immunotherapy",
+            "description": "Helps your immune system recognize and fight cancer more effectively.",
+            "iconKey": "HeartPulse"
+          },
+          {
+            "title": "Hormone Therapy",
+            "description": "Blocks or removes hormones that fuel certain cancers like breast and prostate cancer.",
+            "iconKey": "Pill"
+          }
+        ]
+      }
+    }
+  },
+  "hi": {
+    "cancerPrevention": {
+      "id": "prevention",
+      "slug": "prevention",
+      "hero": {
+        "banner": "/health-library/banner/cancer-prevention.png",
+        "title": "कैंसर होने से पहले ही उसकी रोकथाम करें"
+      },
+      "intro": {
+        "title": "कैंसर की रोकथाम क्यों महत्वपूर्ण है?",
+        "description": "कैंसर के खिलाफ रोकथाम सबसे शक्तिशाली हथियार है। स्वस्थ जीवनशैली से लेकर नियमित जांच तक, ऐसे कई उपाय हैं जिनसे आप कैंसर के जोखिम को काफी कम कर सकते हैं।"
+      },
+      "tipsSection": {
+        "title": "जोखिम कम करने के 7 प्रभावी तरीके",
+        "tips": [
+          {
+            "title": "तंबाकू और धूम्रपान से बचें",
+            "description": "धूम्रपान और तंबाकू का सेवन कैंसर के प्रमुख कारणों में से एक है। इसे छोड़ने से जोखिम तेजी से घटता है।",
+            "iconKey": "ShieldCheck"
+          },
+          {
+            "title": "संतुलित एवं पौष्टिक आहार लें",
+            "description": "ताजे फल, हरी सब्जियां और साबुत अनाज शामिल करें। प्रोसेस्ड फूड और अत्यधिक लाल मांस के सेवन से बचें।",
+            "iconKey": "Salad"
+          },
+          {
+            "title": "सक्रिय रहें और वजन नियंत्रित रखें",
+            "description": "मोटापा कई प्रकार के कैंसर से जुड़ा है। नियमित व्यायाम और संतुलित आहार से स्वस्थ वजन बनाए रखें।",
+            "iconKey": "Dumbbell"
+          },
+          {
+            "title": "शराब का सेवन सीमित करें",
+            "description": "शराब का अधिक सेवन कैंसर के खतरे को बढ़ाता है। इससे पूरी तरह बचना या सीमित करना बेहतर है।",
+            "iconKey": "CupSoda"
+          },
+          {
+            "title": "हानिकारक धूप से त्वचा की रक्षा करें",
+            "description": "सनस्क्रीन का उपयोग करें, पूरी बांह के कपड़े पहनें और स्किन कैंसर से बचाव के लिए तेज धूप से बचें।",
+            "iconKey": "Sun"
+          },
+          {
+            "title": "समय पर टीकाकरण करवाएं",
+            "description": "एचपीवी (HPV) और हेपेटाइटिस-बी जैसे टीके उन संक्रमणों को रोकते हैं जो आगे चलकर कैंसर बन सकते हैं।",
+            "iconKey": "Syringe"
+          },
+          {
+            "title": "नियमित स्वास्थ्य जांच करवाएं",
+            "description": "रूटीन स्क्रीनिंग से कैंसर की शुरुआती अवस्था में ही पहचान हो जाती है, जिससे सफल इलाज संभव होता है।",
+            "iconKey": "HeartPulse"
+          }
+        ]
+      }
+    },
+    "diagnosisAndStaging": {
+      "id": "diagnosis",
+      "slug": "diagnosis",
+      "hero": {
+        "banner": "/health-library/banner/cancer-diagnosis.png",
+        "title": "कैंसर निदान एवं स्टेजिंग"
+      },
+      "intro": {
+        "title": "निदान प्रक्रिया को समझना",
+        "description": "सटीक निदान और स्टेजिंग सही उपचार योजना तय करने और बेहतर परिणामों के लिए अत्यंत आवश्यक हैं। हर चरण स्पष्टता और व्यक्तिगत देखभाल सुनिश्चित करता है।"
+      },
+      "stagesSection": {
+        "title": "निदान एवं स्टेजिंग के मुख्य चरण",
+        "stages": [
+          {
+            "title": "प्रारंभिक परामर्श एवं चिकित्सीय इतिहास",
+            "description": "चिकित्सक संभावित जोखिमों की पहचान के लिए लक्षणों, जीवनशैली और पारिवारिक इतिहास पर विस्तार से चर्चा करते हैं।",
+            "iconKey": "Stethoscope"
+          },
+          {
+            "title": "शारीरिक परीक्षण",
+            "description": "गहन शारीरिक जांच से असामान्यताओं या गांठों का पता चलता है जिनकी आगे जांच आवश्यक हो सकती है।",
+            "iconKey": "FileSearch"
+          },
+          {
+            "title": "डायग्नोस्टिक इमेजिंग (स्कैन)",
+            "description": "सीटी (CT), एमआरआई (MRI), पीईटी (PET) स्कैन और एक्स-रे जैसी तकनीकें ट्यूमर के आकार और स्थान की पहचान करती हैं।",
+            "iconKey": "ScanLine"
+          },
+          {
+            "title": "बायोप्सी एवं लैब परीक्षण",
+            "description": "कैंसर की उपस्थिति और प्रकार की सटीक पुष्टि के लिए माइक्रोस्कोप के नीचे ऊतकों के नमूनों की जांच की जाती है।",
+            "iconKey": "FileCheck"
+          },
+          {
+            "title": "कैंसर स्टेजिंग",
+            "description": "स्टेजिंग यह निर्धारित करती है कि कैंसर कितना बढ़ा या फैला है, जिससे उपचार के विकल्पों का चयन होता है।",
+            "iconKey": "FileBarChart2"
+          },
+          {
+            "title": "मॉलिक्यूलर एवं जेनेटिक टेस्टिंग",
+            "description": "उन्नत आनुवंशिक परीक्षण विशिष्ट म्यूटेशन की पहचान करते हैं जिससे व्यक्तिगत लक्षित उपचार संभव होता है।",
+            "iconKey": "Brain"
+          }
+        ]
+      }
+    },
+    "nutritionAndWellness": {
+      "id": "nutrition",
+      "slug": "nutrition",
+      "hero": {
+        "banner": "/health-library/banner/cancer-wellness.png",
+        "title": "कैंसर देखभाल में पोषण एवं तंदुरुस्ती"
+      },
+      "intro": {
+        "title": "पोषण और स्वस्थ जीवनशैली का महत्व",
+        "description": "उचित पोषण और समग्र स्वास्थ्य देखभाल आपकी रोग प्रतिरोधक क्षमता को मजबूत करने, उपचार के दुष्प्रभावों को कम करने और रिकवरी में महत्वपूर्ण भूमिका निभाते हैं।"
+      },
+      "tipsSection": {
+        "title": "पोषण और तंदुरुस्ती के 5 मुख्य स्तंभ",
+        "tips": [
+          {
+            "title": "पौधों पर आधारित (प्लांट-बेस्ड) आहार लें",
+            "description": "प्रतिरक्षा प्रणाली को मजबूत करने के लिए अधिक सब्जियां, फल, दालें और साबुत अनाज भोजन में शामिल करें।",
+            "iconKey": "Salad"
+          },
+          {
+            "title": "भरपूर पानी पिएं और हाइड्रेटेड रहें",
+            "description": "पाचन, डिटॉक्सीफिकेशन और कोशिकाओं के स्वास्थ्य के लिए दिनभर पर्याप्त मात्रा में पानी पिएं।",
+            "iconKey": "GlassWater"
+          },
+          {
+            "title": "प्रोसेस्ड और जंक फूड से बचें",
+            "description": "सूजन कम करने और स्वस्थ वजन बनाए रखने के लिए प्रोसेस्ड मीट, मीठे पेय और रिफाइंड भोजन सीमित करें।",
+            "iconKey": "Apple"
+          },
+          {
+            "title": "नियमित रूप से हल्का व्यायाम करें",
+            "description": "सप्ताह के अधिकांश दिनों में कम से कम 30 मिनट पैदल चलना, योग या हल्का व्यायाम अवश्य करें।",
+            "iconKey": "Dumbbell"
+          },
+          {
+            "title": "पर्याप्त और गुणवत्तापूर्ण नींद लें",
+            "description": "रोग प्रतिरोधक क्षमता बढ़ाने और मानसिक तनाव कम करने के लिए रोजाना 7-9 घंटे की अच्छी नींद लें।",
+            "iconKey": "MoonStar"
+          }
+        ]
+      }
+    },
+    "treatmentOptions": {
+      "id": "treatments",
+      "slug": "treatments",
+      "hero": {
+        "banner": "/health-library/banner/treatment-options.png",
+        "title": "कैंसर उपचार के विकल्प"
+      },
+      "intro": {
+        "title": "व्यक्तिगत कैंसर देखभाल",
+        "description": "कैंसर का उपचार बीमारी के प्रकार, स्टेज और जेनेटिक्स के साथ-साथ आपकी प्राथमिकताओं के अनुसार तैयार किया जाता है। मुख्य विकल्पों के बारे में जानें।"
+      },
+      "treatmentsSection": {
+        "title": "प्रमुख उपचार पद्धतियाँ",
+        "treatments": [
+          {
+            "title": "सर्जिकल ऑन्कोलॉजी (सर्जरी)",
+            "description": "सर्जरी द्वारा शरीर से ट्यूमर को निकालना। यह तब सबसे प्रभावी होता है जब कैंसर एक स्थान तक सीमित हो।",
+            "iconKey": "Landmark"
+          },
+          {
+            "title": "रेडिएशन थेरेपी",
+            "description": "उच्च ऊर्जा किरणों का उपयोग करके कैंसर कोशिकाओं को नष्ट करना या ट्यूमर को सिकोड़ना। यह आंतरिक या बाहरी हो सकती है।",
+            "iconKey": "Radiation"
+          },
+          {
+            "title": "कीमोथेरेपी",
+            "description": "शक्तिशाली दवाओं के माध्यम से तेजी से विभाजित होने वाली कैंसर कोशिकाओं को लक्षित और नष्ट करना।",
+            "iconKey": "Syringe"
+          },
+          {
+            "title": "टारगेटेड थेरेपी",
+            "description": "कैंसर के विकास में शामिल विशिष्ट जीन या प्रोटीन को लक्षित करने वाली उन्नत दवाएं।",
+            "iconKey": "FlaskConical"
+          },
+          {
+            "title": "इम्यूनोथेरेपी",
+            "description": "शरीर की अपनी प्रतिरक्षा प्रणाली (इम्यून सिस्टम) को कैंसर से लड़ने के लिए सक्रिय और सक्षम बनाना।",
+            "iconKey": "HeartPulse"
+          },
+          {
+            "title": "हार्मोन थेरेपी",
+            "description": "उन हार्मोनों को रोकना या हटाना जो स्तन और प्रोस्टेट जैसे कुछ कैंसर के विकास को बढ़ावा देते हैं।",
+            "iconKey": "Pill"
+          }
+        ]
+      }
+    }
+  }
+}

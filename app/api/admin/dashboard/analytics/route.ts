@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { withAuth } from "@/lib/api-guard";
-import { connectDB } from "@/lib/mongodb";
-import { Appointment } from "@/models/Appointment";
-import { CallbackRequest } from "@/models/CallbackRequest";
-import { getDateRangeQuery } from "@/lib/date-filters";
+import { withAuth } from "@features/users/lib/api-guard";
+import { connectDB } from "@shared/lib/mongodb";
+import { Appointment } from "@features/appointments/models/Appointment";
+import { CallbackRequest } from "@features/callbacks/models/CallbackRequest";
+import { getDateRangeQuery } from "@shared/lib/date-filters";
 
 // GET /api/admin/dashboard/analytics
 export const GET = withAuth(async (req: NextRequest) => {

@@ -8,5 +8,5 @@ const proxy = createMiddleware(routing);
 export default proxy;
 
 export const config = {
-  matcher: "/((?!api|trpc|_next|_vercel|.*\\..*).*)",
+  matcher: "/((?!api|admin|trpc|_next|_vercel|.*\\..*).*)",
 };

@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Admission & Discharge Process | Synergy Hospital",
+    "description": "Hassle-free inpatient admission and streamlined discharge assistance.",
+    "keywords": [
+      "Hospital Admission",
+      "Patient Discharge",
+      "Inpatient Help",
+      "Synergy"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Admission & Discharge Process | Synergy Hospital",
+      "description": "Hassle-free inpatient admission and streamlined discharge assistance.",
+      "url": "/services/admission-and-discharge",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/in-patient.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Admission & Discharge Process | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/admission-and-discharge"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Admission & Discharge Process | Synergy Hospital",
+      "description": "Hassle-free inpatient admission and streamlined discharge assistance.",
+      "images": [
+        "/images/patient-care/in-patient.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता।",
+    "keywords": [
+      "भर्ती प्रक्रिया",
+      "डिस्चार्ज प्रक्रिया",
+      "मरीज सहायता",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता।",
+      "url": "/hi/services/admission-and-discharge",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/in-patient.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/admission-and-discharge"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता।",
+      "images": [
+        "/images/patient-care/in-patient.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

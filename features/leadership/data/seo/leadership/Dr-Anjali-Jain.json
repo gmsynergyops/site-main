@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Dr. Anjali Jain - Administrative Director & Senior Gynaecologic Oncologist",
+    "description": "Dr. Anjali Jain is Administrative Director & ESGO Certified Gynaecologic Oncologist at Synergy Hospital Gorakhpur. Robotic Surgery Fellow (RCS Edinburgh, MGH Boston).",
+    "keywords": [
+      "Dr Anjali Jain",
+      "Gynaecologic Oncologist Gorakhpur",
+      "Women Cancer Specialist",
+      "Robotic Surgery Specialist",
+      "Synergy Hospital Director"
+    ],
+    "authors": [
+      {
+        "name": "Dr. Anjali Jain"
+      }
+    ],
+    "openGraph": {
+      "title": "Dr. Anjali Jain - Administrative Director & Senior Gynaecologic Oncologist",
+      "description": "Dr. Anjali Jain is Administrative Director & ESGO Certified Gynaecologic Oncologist at Synergy Hospital Gorakhpur. Robotic Surgery Fellow (RCS Edinburgh, MGH Boston).",
+      "url": "/leadership/Dr-Anjali-Jain",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/doctors/dr-anjali-jain-1.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Dr. Anjali Jain - Administrative Director & Senior Gynaecologic Oncologist"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/leadership/Dr-Anjali-Jain"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Dr. Anjali Jain - Administrative Director & Senior Gynaecologic Oncologist",
+      "description": "Dr. Anjali Jain is Administrative Director & ESGO Certified Gynaecologic Oncologist at Synergy Hospital Gorakhpur.",
+      "images": [
+        "/doctors/dr-anjali-jain-1.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "डॉ. अंजलि जैन - प्रशासनिक निदेशक एवं वरिष्ठ स्त्री रोग ऑन्कोलॉजिस्ट",
+    "description": "डॉ. अंजलि जैन सिनर्जी अस्पताल गोरखपुर में प्रशासनिक निदेशक और ईएसजीओ प्रमाणित स्त्री रोग ऑन्कोलॉजिस्ट हैं। रोबोटिक सर्जरी फेलो (आरसीएस एडिनबर्ग, एमजीएच बोस्टन)।",
+    "keywords": [
+      "डॉ. अंजलि जैन",
+      "स्त्री रोग ऑन्कोलॉजिस्ट गोरखपुर",
+      "महिला कैंसर विशेषज्ञ",
+      "रोबोटिक सर्जरी विशेषज्ञ",
+      "सिनर्जी अस्पताल निदेशक"
+    ],
+    "authors": [
+      {
+        "name": "डॉ. अंजलि जैन"
+      }
+    ],
+    "openGraph": {
+      "title": "डॉ. अंजलि जैन - प्रशासनिक निदेशक एवं वरिष्ठ स्त्री रोग ऑन्कोलॉजिस्ट",
+      "description": "डॉ. अंजलि जैन सिनर्जी अस्पताल गोरखपुर में प्रशासनिक निदेशक और ईएसजीओ प्रमाणित स्त्री रोग ऑन्कोलॉजिस्ट हैं। रोबोटिक सर्जरी फेलो (आरसीएस एडिनबर्ग, एमजीएच बोस्टन)।",
+      "url": "/hi/leadership/Dr-Anjali-Jain",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/doctors/dr-anjali-jain-1.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "डॉ. अंजलि जैन"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/leadership/Dr-Anjali-Jain"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "डॉ. अंजलि जैन - प्रशासनिक निदेशक एवं वरिष्ठ स्त्री रोग ऑन्कोलॉजिस्ट",
+      "description": "डॉ. अंजलि जैन सिनर्जी अस्पताल गोरखपुर में प्रशासनिक निदेशक और ईएसजीओ प्रमाणित स्त्री रोग ऑन्कोलॉजिस्ट हैं।",
+      "images": [
+        "/doctors/dr-anjali-jain-1.webp"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

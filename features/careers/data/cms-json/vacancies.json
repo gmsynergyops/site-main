@@ -1,0 +1,369 @@
+{
+  "en": [
+    {
+      "id": "vac-001",
+      "slug": "consultant-medical-oncologist",
+      "title": "Consultant / Senior Medical Oncologist",
+      "department": "Medical Oncology",
+      "location": "Gorakhpur (Main Hospital)",
+      "type": "Full-time",
+      "experience": "2+ Years Post DM/DNB",
+      "openings": 2,
+      "salary": "Best in Industry / Negotiable",
+      "overview": "We are seeking a dedicated and compassionate Medical Oncologist to join our multidisciplinary cancer institute. You will collaborate with surgical, radiation oncologists, and tumor boards to deliver state-of-the-art chemotherapy, immunotherapy, and targeted treatments.",
+      "responsibilities": [
+        "Conduct outpatient and inpatient consultations for solid tumors and hematological malignancies",
+        "Formulate personalized chemotherapy, immunotherapy, and targeted therapy protocols",
+        "Participate actively in weekly Multidisciplinary Tumor Board (MDT) discussions",
+        "Manage cancer treatment-related adverse reactions and medical emergencies",
+        "Mentor resident medical officers, clinical fellows, and nursing teams"
+      ],
+      "qualifications": [
+        "DM or DNB in Medical Oncology from an NMC/MCI recognized institution",
+        "Valid registration with State Medical Council / NMC",
+        "Experience with modern infusion protocols and clinical trials is preferred",
+        "Demonstrated empathy and strong communication skills"
+      ],
+      "benefits": [
+        "State-of-the-art day-care chemotherapy and BMT facilities",
+        "Generous CME allowance and research publication support",
+        "Comprehensive family health insurance coverage",
+        "Performance-based clinical incentives"
+      ],
+      "status": "active",
+      "isFeatured": true
+    },
+    {
+      "id": "vac-002",
+      "slug": "staff-nurse-icu-critical-care",
+      "title": "Staff Nurse - ICU & Critical Care",
+      "department": "Critical Care / Nursing",
+      "location": "Gorakhpur (Main Hospital)",
+      "type": "Full-time",
+      "experience": "1 - 4 Years",
+      "openings": 6,
+      "salary": "Competitive + Shift Allowances",
+      "overview": "Synergy Hospital is looking for competent and compassionate ICU Staff Nurses to manage critically ill onco-surgical and medical patients in our 24/7 high-dependency units.",
+      "responsibilities": [
+        "Continuous monitoring of vital signs, hemodynamics, and ventilator parameters",
+        "Administer IV medications, chemotherapeutic drips, and blood transfusions under protocol",
+        "Maintain strict aseptic techniques, infection control, and central line care",
+        "Assist intensivists and surgeons during emergency bedside procedures",
+        "Maintain accurate, real-time nursing documentation and handover reports"
+      ],
+      "qualifications": [
+        "B.Sc. Nursing or GNM from an INC recognized nursing college",
+        "Valid UP State Nursing Council registration",
+        "Prior experience in Medical/Surgical ICU, CCU, or Oncology ward is preferred",
+        "Basic Life Support (BLS) certification (ACLS is an added advantage)"
+      ],
+      "benefits": [
+        "Subsidized hospital accommodation / transport allowance",
+        "Night shift allowances and overtime pay",
+        "In-house advanced life support and critical care training programs",
+        "Health insurance and annual medical checkups"
+      ],
+      "status": "active",
+      "isFeatured": true
+    },
+    {
+      "id": "vac-003",
+      "slug": "radiation-therapy-technologist",
+      "title": "Radiation Therapy Technologist (RTT)",
+      "department": "Radiation Oncology",
+      "location": "Gorakhpur (Radiation Centre)",
+      "type": "Full-time",
+      "experience": "1 - 3 Years",
+      "openings": 2,
+      "salary": "Attractive CTC based on experience",
+      "overview": "Responsible for delivering precise radiotherapy fractions using advanced linear accelerators under the supervision of Radiation Oncologists and Medical Physicists.",
+      "responsibilities": [
+        "Position and immobilize patients accurately according to simulation protocols (IMRT, VMAT, SRS/SBRT)",
+        "Operate linear accelerators and record daily dose delivery in Oncology Information Systems",
+        "Execute daily equipment warm-ups and coordinate quality assurance checks",
+        "Provide reassurance and support to cancer patients during treatment sessions"
+      ],
+      "qualifications": [
+        "B.Sc. in Radiotherapy Technology or AERB-approved Diploma in Radiotherapy",
+        "Valid AERB e-LORA registration",
+        "Hands-on familiarity with modern Linac controls and multi-leaf collimators (MLC)",
+        "Attention to detail and radiation safety protocols"
+      ],
+      "benefits": [
+        "Exposure to cutting-edge stereotactic radiation equipment",
+        "Continuous radiation safety monitoring and dosimeter allowances",
+        "Healthcare benefits for self and dependents"
+      ],
+      "status": "active",
+      "isFeatured": false
+    },
+    {
+      "id": "vac-004",
+      "slug": "ot-technician-surgical-oncology",
+      "title": "Operation Theatre (OT) Technician",
+      "department": "Surgical Oncology",
+      "location": "Gorakhpur (Main Hospital)",
+      "type": "Full-time",
+      "experience": "2 - 5 Years",
+      "openings": 3,
+      "salary": "Competitive salary + OT allowances",
+      "overview": "Join our advanced surgical suites assisting senior onco-surgeons during complex open, laparoscopic, and robotic oncology procedures.",
+      "responsibilities": [
+        "Prepare modular operation theatres, sterile drapes, and surgical instrument trays",
+        "Handle and maintain specialized surgical gear: cautery units, lap towers, harmonic scalpels",
+        "Assist the surgical team with intraoperative requirements while upholding sterility",
+        "Ensure timely dispatch of surgical specimens to pathology with chain-of-custody documentation"
+      ],
+      "qualifications": [
+        "Diploma or B.Sc. in Operation Theatre Technology (OTT)",
+        "Minimum 2 years experience in a multispecialty or cancer hospital OT",
+        "Sound understanding of CSSD sterilization and infection prevention"
+      ],
+      "benefits": [
+        "Opportunity to work with cutting-edge surgical oncology technologies",
+        "Shift incentives, meal facility during emergency calls",
+        "Full medical coverage"
+      ],
+      "status": "active",
+      "isFeatured": false
+    },
+    {
+      "id": "vac-005",
+      "slug": "patient-care-coordinator-pro",
+      "title": "Patient Relationship & Care Coordinator",
+      "department": "Patient Relations & Administration",
+      "location": "Gorakhpur (Main Hospital)",
+      "type": "Full-time",
+      "experience": "1 - 3 Years",
+      "openings": 2,
+      "salary": "Attractive CTC + Incentive Structure",
+      "overview": "Serve as the primary liaison for outstation and local patients navigating cancer care, admissions, counseling, and hospital formalities.",
+      "responsibilities": [
+        "Guide incoming patients through OPD registration, doctor consultations, and diagnostic investigations",
+        "Explain treatment plans, admission workflows, and estimate sheets with high empathy",
+        "Resolve patient queries and coordinate with nursing, TPA, and pharmacy desks",
+        "Gather feedback and facilitate seamless patient discharge and follow-up scheduling"
+      ],
+      "qualifications": [
+        "Graduate in Healthcare Management, Hospital Administration, or Hospitality/PR",
+        "Fluency in Hindi and working knowledge of English; Bhojpuri is an added advantage",
+        "High emotional quotient, patience, and empathetic communication skills",
+        "Proficiency in hospital information systems (HIS) and MS Office"
+      ],
+      "benefits": [
+        "Dynamic, patient-centric work culture",
+        "Performance-driven recognition and awards",
+        "Family medical health coverage"
+      ],
+      "status": "active",
+      "isFeatured": true
+    },
+    {
+      "id": "vac-006",
+      "slug": "billing-and-tpa-executive",
+      "title": "Billing & TPA Executive",
+      "department": "Billing & Insurance Desk",
+      "location": "Gorakhpur (Main Hospital)",
+      "type": "Full-time",
+      "experience": "2 - 4 Years",
+      "openings": 2,
+      "salary": "Competitive as per industry standard",
+      "overview": "Coordinate cashless hospitalization claims, Ayushman Bharat processing, queries with TPA desks, and final billing settlement.",
+      "responsibilities": [
+        "Verify insurance eligibility and upload pre-authorization requests to TPA insurance portals",
+        "Coordinate with treating doctors for queries, query replies, and justification letters",
+        "Process Ayushman Bharat (PM-JAY) cards, TMS portal approvals, and documentation",
+        "Generate final inpatient bills, audit tariff packages, and expedite cashless settlement"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Commerce, Administration, or Hospital Management",
+        "At least 2 years experience in hospital insurance billing and TPA claims",
+        "Proficiency with major TPA web portals and Ayushman Bharat TMS portal"
+      ],
+      "benefits": [
+        "Structured corporate incentives",
+        "Health insurance and medical benefits",
+        "Professional growth in a rapidly expanding cancer hospital network"
+      ],
+      "status": "active",
+      "isFeatured": false
+    }
+  ],
+  "hi": [
+    {
+      "id": "vac-001",
+      "slug": "consultant-medical-oncologist",
+      "title": "कंसल्टेंट / सीनियर मेडिकल ऑन्कोलॉजिस्ट",
+      "department": "मेडिकल ऑन्कोलॉजी",
+      "location": "गोरखपुर (मुख्य अस्पताल)",
+      "type": "Full-time",
+      "experience": "DM/DNB के बाद 2+ वर्ष का अनुभव",
+      "openings": 2,
+      "salary": "उद्योग में सर्वश्रेष्ठ / बातचीत योग्य",
+      "overview": "हम अपने कैंसर संस्थान के लिए एक अनुभवी एवं समर्पित मेडिकल ऑन्कोलॉजिस्ट की तलाश कर रहे हैं। आप सर्जिकल, रेडिएशन ऑन्कोलॉजिस्ट्स और ट्यूमर बोर्ड के साथ मिलकर आधुनिक कीमोथेरेपी, इम्यूनोथेरेपी और लक्षित उपचार प्रदान करेंगे।",
+      "responsibilities": [
+        "कैंसर रोगियों के लिए ओपीडी और इन-पेशेंट परामर्श करना",
+        "व्यक्तिगत कीमोथेरेपी, इम्यूनोथेरेपी और टारगेटेड थेरेपी प्रोटोकॉल तैयार करना",
+        "साप्ताहिक ट्यूमर बोर्ड (MDT) चर्चाओं में सक्रिय रूप से भाग लेना",
+        "उपचार संबंधी जटिलताओं और आपात स्थितियों का प्रबंधन करना"
+      ],
+      "qualifications": [
+        "NMC/MCI मान्यता प्राप्त संस्थान से मेडिकल ऑन्कोलॉजी में DM या DNB",
+        "राज्य चिकित्सा परिषद / NMC के साथ वैध पंजीकरण",
+        "सहानुभूतिपूर्ण और उत्कृष्ट संचार कौशल"
+      ],
+      "benefits": [
+        "आधुनिक डे-केयर कीमोथेरेपी और बोन मैरो ट्रांसप्लांट (BMT) सुविधाएं",
+        "CME भत्ता एवं शोध प्रकाशन सहायता",
+        "परिवार के लिए व्यापक स्वास्थ्य बीमा"
+      ],
+      "status": "active",
+      "isFeatured": true
+    },
+    {
+      "id": "vac-002",
+      "slug": "staff-nurse-icu-critical-care",
+      "title": "स्टाफ नर्स - आईसीयू एवं क्रिटिकल केयर",
+      "department": "क्रिटिकल केयर / नर्सिंग",
+      "location": "गोरखपुर (मुख्य अस्पताल)",
+      "type": "Full-time",
+      "experience": "1 - 4 वर्ष",
+      "openings": 6,
+      "salary": "आकर्षक वेतन + शिफ्ट भत्ता",
+      "overview": "सिनर्जी अस्पताल को हमारे 24/7 आईसीयू और क्रिटिकल केयर वार्ड में गंभीर रूप से बीमार मरीजों की देखभाल के लिए कुशल और दयालु स्टाफ नर्सों की आवश्यकता है।",
+      "responsibilities": [
+        "मरीजों के महत्वपूर्ण संकेतों (वाइटल साइन्स) और वेंटिलेटर की निरंतर निगरानी",
+        "प्रोटोकॉल के अनुसार आईवी दवाएं, कीमोथेरेपी ड्रिप्स और ब्लड ट्रांसफ्यूजन देना",
+        "संक्रमण नियंत्रण और केंद्रीय लाइन (सेंट्रल लाइन) की देखभाल करना",
+        "आपातकालीन प्रक्रियाओं के दौरान डॉक्टरों की सहायता करना"
+      ],
+      "qualifications": [
+        "INC मान्यता प्राप्त कॉलेज से B.Sc. नर्सिंग या GNM",
+        "उत्तर प्रदेश स्टेट नर्सिंग काउंसिल (UPSNC) में वैध पंजीकरण",
+        "आईसीयू या ऑन्कोलॉजी वार्ड में पूर्व कार्यानुभव को प्राथमिकता",
+        "बेसिक लाइफ सपोर्ट (BLS) प्रमाणन"
+      ],
+      "benefits": [
+        "रियायती अस्पताल आवास / परिवहन सुविधा",
+        "नाइट शिफ्ट भत्ते एवं ओवरटाइम भुगतान",
+        "वार्षिक स्वास्थ्य जांच और स्वास्थ्य बीमा"
+      ],
+      "status": "active",
+      "isFeatured": true
+    },
+    {
+      "id": "vac-003",
+      "slug": "radiation-therapy-technologist",
+      "title": "रेडिएशन थेरेपी टेक्नोलॉजिस्ट (RTT)",
+      "department": "रेडिएशन ऑन्कोलॉजी",
+      "location": "गोरखपुर (रेडिएशन केंद्र)",
+      "type": "Full-time",
+      "experience": "1 - 3 वर्ष",
+      "openings": 2,
+      "salary": "अनुभव के आधार पर आकर्षक वेतन",
+      "overview": "रेडिएशन ऑन्कोलॉजिस्ट और मेडिकल फिजिसिस्ट के मार्गदर्शन में आधुनिक लीनियर एक्सेलरेटर (Linac) द्वारा सटीक रेडियोथेरेपी उपचार प्रदान करना।",
+      "responsibilities": [
+        "सिमुलेशन प्रोटोकॉल (IMRT, VMAT, SRS) के अनुसार रोगियों को सही स्थिति में रखना",
+        "लीनियर एक्सेलरेटर का संचालन और विकिरण खुराक का सटीक रिकॉर्ड रखना",
+        "दैनिक उपकरण गुणवत्ता नियंत्रण (QA) जांच में समन्वय करना"
+      ],
+      "qualifications": [
+        "रेडियोथेरेपी टेक्नोलॉजी में B.Sc. या AERB अनुमोदित डिप्लोमा",
+        "वैध AERB e-LORA पंजीकरण",
+        "रेडिएशन सुरक्षा प्रोटोकॉल का पालन"
+      ],
+      "benefits": [
+        "उन्नत स्टीरियोटैक्टिक विकिरण उपकरणों पर काम करने का अवसर",
+        "रेडिएशन सुरक्षा निगरानी और खुराक भत्ता",
+        "स्वास्थ्य बीमा लाभ"
+      ],
+      "status": "active",
+      "isFeatured": false
+    },
+    {
+      "id": "vac-004",
+      "slug": "ot-technician-surgical-oncology",
+      "title": "ऑपरेशन थिएटर (OT) तकनीशियन",
+      "department": "सर्जिकल ऑन्कोलॉजी",
+      "location": "गोरखपुर (मुख्य अस्पताल)",
+      "type": "Full-time",
+      "experience": "2 - 5 वर्ष",
+      "openings": 3,
+      "salary": "प्रतियोगी वेतन + ओटी भत्ता",
+      "overview": "जटिल ओपन, लेप्रोस्कोपिक और रोबोटिक कैंसर सर्जरी के दौरान वरिष्ठ सर्जनों की सहायता के लिए समर्पित ओटी तकनीशियन की आवश्यकता है।",
+      "responsibilities": [
+        "मॉड्यूलर ऑपरेशन थिएटर, स्टेराइल उपकरण और सर्जिकल ट्रे तैयार करना",
+        "विशिष्ट सर्जिकल उपकरणों और लेप्रोस्कोपिक टावरों की देखभाल और संचालन",
+        "CSSD स्टेरलाइजेशन और संक्रमण रोकथाम मानकों का कड़ाई से पालन"
+      ],
+      "qualifications": [
+        "ऑपरेशन थिएटर टेक्नोलॉजी (OTT) में डिप्लोमा या B.Sc.",
+        "मल्टीस्पेशलिटी या कैंसर अस्पताल के ओटी में न्यूनतम 2 वर्ष का अनुभव"
+      ],
+      "benefits": [
+        "उन्नत सर्जिकल ऑन्कोलॉजी तकनीकों के साथ कार्य अनुभव",
+        "आपातकालीन कॉल्स पर विशेष भत्ता और भोजन सुविधा"
+      ],
+      "status": "active",
+      "isFeatured": false
+    },
+    {
+      "id": "vac-005",
+      "slug": "patient-care-coordinator-pro",
+      "title": "पेशेंट रिलेशनशिप एवं केयर कोऑर्डिनेटर",
+      "department": "मरीज संबंध एवं प्रशासन",
+      "location": "गोरखपुर (मुख्य अस्पताल)",
+      "type": "Full-time",
+      "experience": "1 - 3 वर्ष",
+      "openings": 2,
+      "salary": "आकर्षक वेतन + प्रोत्साहन",
+      "overview": "अस्पताल में आने वाले मरीजों और उनके परिवारों को पंजीकरण, डॉक्टर परामर्श, जांच और भर्ती प्रक्रियाओं में सहज मार्गदर्शन प्रदान करना।",
+      "responsibilities": [
+        "ओपीडी पंजीकरण, डॉक्टर परामर्श और जांच में मरीजों की सहायता करना",
+        "सहानुभूति के साथ उपचार योजना और भर्ती प्रक्रियाओं को समझाना",
+        "मरीजों की समस्याओं का त्वरित समाधान और नर्सिंग/टीपीए टीम से समन्वय"
+      ],
+      "qualifications": [
+        "अस्पताल प्रशासन, जनसंपर्क या संबंधित विषय में स्नातक",
+        "हिंदी में धाराप्रवाह और अंग्रेजी का कार्यसाधक ज्ञान; भोजपुरी भाषा अतिरिक्त लाभ",
+        "मजबूत संवाद कौशल और मरीज-उन्मुख दृष्टिकोण"
+      ],
+      "benefits": [
+        "सहानुभूतिपूर्ण और सकारात्मक कार्य संस्कृति",
+        "प्रदर्शन-आधारित प्रोत्साहन और पुरस्कार",
+        "परिवार स्वास्थ्य बीमा"
+      ],
+      "status": "active",
+      "isFeatured": true
+    },
+    {
+      "id": "vac-006",
+      "slug": "billing-and-tpa-executive",
+      "title": "बिलिंग एवं टीपीए (TPA) एग्जीक्यूटिव",
+      "department": "बिलिंग एवं बीमा डेस्क",
+      "location": "गोरखपुर (मुख्य अस्पताल)",
+      "type": "Full-time",
+      "experience": "2 - 4 वर्ष",
+      "openings": 2,
+      "salary": "उद्योग मानकों के अनुसार प्रतियोगी वेतन",
+      "overview": "कैशलेस उपचार दावों, आयुष्मान भारत क्लीयरेंस, बीमा कंपनियों से समन्वय और फाइनल बिलिंग निपटान का संचालन करना।",
+      "responsibilities": [
+        "बीमा पात्रता का सत्यापन और टीपीए पोर्टल पर प्री-ऑथराइजेशन अनुरोध अपलोड करना",
+        "आयुष्मान भारत (PM-JAY) कार्ड, टीएमएस पोर्टल अनुमोदन और दस्तावेजों का प्रबंधन",
+        "मरीजों के इन-पेशेंट बिल तैयार करना और त्वरित कैशलेस निपटान सुनिश्चित करना"
+      ],
+      "qualifications": [
+        "वाणिज्य, प्रबंधन या अस्पताल प्रशासन में स्नातक",
+        "अस्पताल टीपीए बिलिंग और बीमा दावों में न्यूनतम 2 वर्ष का अनुभव",
+        "आयुष्मान भारत TMS पोर्टल और प्रमुख TPA वेब पोर्टल्स का कार्यसाधक ज्ञान"
+      ],
+      "benefits": [
+        "संरचित कॉर्पोरेट प्रोत्साहन",
+        "स्वास्थ्य बीमा और चिकित्सा सुविधाएं",
+        "तेजी से बढ़ते अस्पताल समूह में करियर विकास के अवसर"
+      ],
+      "status": "active",
+      "isFeatured": false
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Cancer Awareness Campaigns & Initiatives | Synergy",
+    "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives.",
+    "keywords": [
+      "Cancer Awareness",
+      "Screening Camps",
+      "Community Health",
+      "Synergy"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Awareness Campaigns & Initiatives | Synergy",
+      "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives.",
+      "url": "/survivors/awareness-campaigns",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-prevention.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Awareness Campaigns & Initiatives | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/awareness-campaigns"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Awareness Campaigns & Initiatives | Synergy",
+      "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives.",
+      "images": [
+        "/health-library/banner/cancer-prevention.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल",
+    "description": "स्तन कैंसर, ओरल कैंसर और गर्भाशय ग्रीवा कैंसर की शुरुआती पहचान के लिए पूर्वांचल में जागरूकता शिविर।",
+    "keywords": [
+      "कैंसर जागरूकता अभियान",
+      "निशुल्क कैंसर कैंप",
+      "जांच शिविर",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल",
+      "description": "स्तन कैंसर, ओरल कैंसर और गर्भाशय ग्रीवा कैंसर की शुरुआती पहचान के लिए पूर्वांचल में जागरूकता शिविर।",
+      "url": "/hi/survivors/awareness-campaigns",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/cancer-prevention.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/awareness-campaigns"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल",
+      "description": "स्तन कैंसर, ओरल कैंसर और गर्भाशय ग्रीवा कैंसर की शुरुआती पहचान के लिए पूर्वांचल में जागरूकता शिविर।",
+      "images": [
+        "/health-library/banner/cancer-prevention.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

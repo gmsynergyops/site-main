@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Hepatology Services | Synergy Hospital",
+    "description": "Liver disease management including hepatitis, cirrhosis, and fatty liver.",
+    "keywords": [
+      "Hepatology",
+      "Liver Specialist",
+      "Hepatitis Treatment",
+      "Liver Health"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Hepatology Services | Synergy Hospital",
+      "description": "Liver disease management including hepatitis, cirrhosis, and fatty liver.",
+      "url": "/services/hepatology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/hepatology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Hepatology Services | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/hepatology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Hepatology Services | Synergy Hospital",
+      "description": "Liver disease management including hepatitis, cirrhosis, and fatty liver.",
+      "images": [
+        "/images/services/hepatology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में हेपेटोलॉजी (लिवर रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "हेपेटोलॉजी (लिवर रोग)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में हेपेटोलॉजी (लिवर रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/hepatology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/hepatology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/hepatology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में हेपेटोलॉजी (लिवर रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/hepatology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

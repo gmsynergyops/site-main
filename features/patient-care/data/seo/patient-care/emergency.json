@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Emergency & Critical Care (24/7) | Synergy Hospital Gorakhpur",
+    "description": "Immediate 24/7 emergency response, advanced trauma care, and rapid resuscitation at Synergy Super Speciality Hospital.",
+    "keywords": [
+      "Emergency Care",
+      "24/7 Trauma Center",
+      "Critical Care Gorakhpur",
+      "Ambulance Emergency",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Emergency & Critical Care (24/7) | Synergy Hospital Gorakhpur",
+      "description": "Immediate 24/7 emergency response, advanced trauma care, and rapid resuscitation at Synergy Super Speciality Hospital.",
+      "url": "/patient-care/emergency",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/patient-care/emergency.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Emergency & Critical Care (24/7) | Synergy Hospital Gorakhpur"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/patient-care/emergency"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Emergency & Critical Care (24/7) | Synergy Hospital Gorakhpur",
+      "description": "Immediate 24/7 emergency response, advanced trauma care, and rapid resuscitation at Synergy Super Speciality Hospital.",
+      "images": [
+        "/images/patient-care/emergency.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "आपातकालीन एवं ट्रॉमा केयर (24/7) - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी अस्पताल गोरखपुर में 24/7 आपातकालीन रिस्पांस, आधुनिक ट्रॉमा सेंटर और त्वरित जीवन रक्षक चिकित्सा सेवाएं।",
+    "keywords": [
+      "आपातकालीन देखभाल",
+      "इमरजेंसी अस्पताल गोरखपुर",
+      "24x7 ट्रॉमा सेंटर",
+      "सिनर्जी अस्पताल"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "आपातकालीन एवं ट्रॉमा केयर (24/7) - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी अस्पताल गोरखपुर में 24/7 आपातकालीन रिस्पांस, आधुनिक ट्रॉमा सेंटर और त्वरित जीवन रक्षक चिकित्सा सेवाएं।",
+      "url": "/hi/patient-care/emergency",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/patient-care/emergency.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "आपातकालीन एवं ट्रॉमा केयर (24/7) - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/patient-care/emergency"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "आपातकालीन एवं ट्रॉमा केयर (24/7) - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी अस्पताल गोरखपुर में 24/7 आपातकालीन रिस्पांस, आधुनिक ट्रॉमा सेंटर और त्वरित जीवन रक्षक चिकित्सा सेवाएं।",
+      "images": [
+        "/images/patient-care/emergency.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

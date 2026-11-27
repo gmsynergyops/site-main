@@ -25,11 +25,11 @@ import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { ImageKitUploader } from "@/components/admin/ImageKitUploader";
-import { VideoPlayerModal } from "@/components/media-center/VideoPlayerModal";
+import { ImageKitUploader } from "@features/media/components/admin/ImageKitUploader";
+import { VideoPlayerModal } from "@features/media-center/components/VideoPlayerModal";
 import { toast } from "sonner";
-import { ConfirmDialog } from "@/components/admin/confirm-dialog";
-import { AdminSearchInput } from "@/components/admin/admin-search-input";
+import { ConfirmDialog } from "@shared/components/admin/confirm-dialog";
+import { AdminSearchInput } from "@shared/components/admin/admin-search-input";
 
 interface TestimonialItem {
   _id?: string;

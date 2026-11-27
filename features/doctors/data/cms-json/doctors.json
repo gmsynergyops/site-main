@@ -1,0 +1,1154 @@
+{
+  "pageHeader": {
+    "en": {
+      "title": "Find Your Doctor",
+      "subtitle": "Connect with our team of expert physicians dedicated to your health and wellbeing.",
+      "searchPlaceholder": "Search doctors by name, department, or qualification...",
+      "filterLabels": {
+        "filters": "Filters",
+        "department": "Department",
+        "allDepartments": "All Departments",
+        "specialty": "Specialty",
+        "allSpecialties": "All Specialties",
+        "dayAvailable": "Day Available",
+        "anyDay": "Any Day",
+        "timeRange": "Time Range",
+        "anyTime": "Any Time",
+        "morning": "Morning (AM)",
+        "afternoon": "Afternoon (PM)",
+        "seniorDoctor": "Senior Doctor",
+        "experience": "experience",
+        "availability": "Availability",
+        "bookAppointment": "Book Appointment",
+        "noDoctorsFound": "No doctors found",
+        "adjustFilters": "Try adjusting your search filters"
+      },
+      "days": {
+        "Mon": "Mon",
+        "Tue": "Tue",
+        "Wed": "Wed",
+        "Thu": "Thu",
+        "Fri": "Fri",
+        "Sat": "Sat"
+      }
+    },
+    "hi": {
+      "title": "अपना डॉक्टर खोजें",
+      "subtitle": "अपने स्वास्थ्य और भलाई के लिए समर्पित विशेषज्ञ चिकित्सकों की हमारी टीम से जुड़ें।",
+      "searchPlaceholder": "नाम, विभाग या योग्यता के अनुसार डॉक्टर खोजें...",
+      "filterLabels": {
+        "filters": "फिल्टर्स",
+        "department": "विभाग",
+        "allDepartments": "सभी विभाग",
+        "specialty": "विशेषज्ञता",
+        "allSpecialties": "सभी विशेषज्ञताएं",
+        "dayAvailable": "उपलब्ध दिन",
+        "anyDay": "कोई भी दिन",
+        "timeRange": "समय सीमा",
+        "anyTime": "कोई भी समय",
+        "morning": "सुबह (AM)",
+        "afternoon": "दोपहर (PM)",
+        "seniorDoctor": "वरिष्ठ चिकित्सक",
+        "experience": "का अनुभव",
+        "availability": "उपलब्धता",
+        "bookAppointment": "अपॉइंटमेंट बुक करें",
+        "noDoctorsFound": "कोई डॉक्टर नहीं मिला",
+        "adjustFilters": "अपने खोज फ़िल्टर बदलने का प्रयास करें"
+      },
+      "days": {
+        "Mon": "सोम",
+        "Tue": "मंगल",
+        "Wed": "बुध",
+        "Thu": "गुरु",
+        "Fri": "शुक्र",
+        "Sat": "शनि"
+      }
+    }
+  },
+  "doctors": [
+    {
+      "id": 1,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-alok-tiwari.webp",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Alok Tiwari",
+        "qualification": "Chief Surgical Oncologist, MBBS (Gold Medalist), MS (Gen Surgery) KGMU Lucknow, DNB, Dip MAS, daVinciXi Certified Robotic Onco Surgeon, Surgical Oncology, ESSO (Breast Oncoplasty), FMAS, FALS (Colorectal)",
+        "department": "Surgical Oncology",
+        "experience": "14+ years"
+      },
+      "hi": {
+        "name": "डॉ. आलोक तिवारी",
+        "qualification": "चीफ सर्जिकल ऑन्कोलॉजिस्ट, एमबीबीएस (स्वर्ण पदक विजेता), एमएस (जनरल सर्जरी) केजीएमयू लखनऊ, डीएनबी, डिप एमएएस, दाविंची एक्सआई प्रमाणित रोबोटिक ऑन्को सर्जन, सर्जिकल ऑन्कोलॉजी, ईएसएसओ (ब्रेस्ट ऑन्कोप्लास्टी), एफएमएएस, एफएएलएस (कोलोरेक्टल)",
+        "department": "सर्जिकल ऑन्कोलॉजी",
+        "experience": "14+ वर्ष"
+      }
+    },
+    {
+      "id": 2,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-saurabh-mishra.webp",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Saurabh Mishra",
+        "qualification": "Medical Oncologist & Haemat Oncologist, Director Synergy Super Speciality Hospital & Cancer Institute, MBBS (KGMU), MD (Internal Medicine), ECMO, DNB",
+        "department": "Medical Oncology",
+        "experience": "14+ years"
+      },
+      "hi": {
+        "name": "डॉ. सौरभ मिश्रा",
+        "qualification": "मेडिकल ऑन्कोलॉजिस्ट एवं हेमेटो ऑन्कोलॉजिस्ट, निदेशक सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान, एमबीबीएस (केजीएमयू), एमडी (इंटरनल मेडिसिन), ईसीएमओ, डीएनबी",
+        "department": "मेडिकल ऑन्कोलॉजी",
+        "experience": "14+ वर्ष"
+      }
+    },
+    {
+      "id": 3,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-anjali-jain-1.jpeg",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Anjali Jain",
+        "qualification": "MBBS, DGO, DNB, FMAS, FARIS, Fellowship in Advanced Robotic and Innovative Surgery Royal College of Surgeons of Edinburgh, Fellowship in Gynae Oncology (ESGO Certified Gynae Oncologist), C.O.: Massachusetts General Hospital, Boston, U.S., C.O.: Gemelli Hospital, Rome, Italy",
+        "department": "Gynecology & Obstetrics",
+        "experience": "14+ years"
+      },
+      "hi": {
+        "name": "डॉ. अंजलि जैन",
+        "qualification": "एमबीबीएस, डीजीओ, डीएनबी, एफएमएएस, एफएआरआईएस, फेलोशिप इन एडवांस्ड रोबोटिक एंड इनोवेटिव सर्जरी रॉयल कॉलेज ऑफ सर्जन्स ऑफ एडिनबर्ग, फेलोशिप इन गाइने ऑन्कोलॉजी (ईएसजीओ प्रमाणित गाइने ऑन्कोलॉजिस्ट), सी.ओ.: मैसाचुसेट्स जनरल अस्पताल, बोस्टन, यूएस, सी.ओ.: जेमेली अस्पताल, रोम, इटली",
+        "department": "स्त्री रोग एवं प्रसूति विज्ञान",
+        "experience": "14+ वर्ष"
+      }
+    },
+    {
+      "id": 4,
+      "image": "https://ik.imagekit.io/synergycancer/hospital-cms/doctors/dr-vishrut-bharti_mH7ioyKfn.png",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Vishrut Bharti",
+        "qualification": "M.B.B.S, M.S (General Surgery), MCH (Urologist) Gold Medalist",
+        "department": "Urology",
+        "experience": "12 years"
+      },
+      "hi": {
+        "name": "डॉ. विश्रुत भारती",
+        "qualification": "एम.बी.बी.एस, एम.एस (जनरल सर्जरी), एमसीएच (यूरोलॉजिस्ट) स्वर्ण पदक विजेता",
+        "department": "यूरोलॉजी",
+        "experience": "12 वर्ष"
+      }
+    },
+    {
+      "id": 5,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-tarik-anwar.png",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Md. Tarique Anwer",
+        "qualification": "BDS, MDS Maxillofacial Surgeon, Ex. Senior Lecturer S.B.B. Dental College, Ghaziabad, Fellowship in Head & Neck Surgical Oncology, AOMSI Faculty (Fellow Mentor), Consultant in Head & Neck Oncology in Synergy Super Speciality Hospital & Cancer Institute",
+        "department": "Head & Neck Surgical Oncology",
+        "experience": "6+ years"
+      },
+      "hi": {
+        "name": "डॉ. मो. तारिक अनवर",
+        "qualification": "बीडीएस, एमडीएस मैक्सिलोफेशियल सर्जन, पूर्व सीनियर लेक्चरर एस.बी.बी. डेंटल कॉलेज, गाजियाबाद, फेलोशिप इन हेड एंड नेक सर्जिकल ऑन्कोलॉजी, एओएमएसआई फैकल्टी (फेलो मेंटर), कंसल्टेंट हेड एंड नेक ऑन्कोलॉजी सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+        "department": "हेड एवं नेक सर्जिकल ऑन्कोलॉजी",
+        "experience": "6+ वर्ष"
+      }
+    },
+    {
+      "id": 6,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-vishal-mishra.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Vishal Mishra",
+        "qualification": "MDS, Ex Registrar in HCG Cancer Centre, Ahmedabad, Ex Fellow Rohilkhand Cancer Institute, Bareilly, Associate Consultant in Head & Neck Oncology in Synergy Super Speciality Hospital & Cancer Institute",
+        "department": "Head & Neck Surgical Oncology",
+        "experience": "2+ years"
+      },
+      "hi": {
+        "name": "डॉ. विशाल मिश्रा",
+        "qualification": "एमडीएस, पूर्व रजिस्ट्रार एचसीजी कैंसर सेंटर, अहमदाबाद, पूर्व फेलो रोहिलखंड कैंसर संस्थान, बरेली, एसोसिएट कंसल्टेंट हेड एंड नेक ऑन्कोलॉजी सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान",
+        "department": "हेड एवं नेक सर्जिकल ऑन्कोलॉजी",
+        "experience": "2+ वर्ष"
+      }
+    },
+    {
+      "id": 7,
+      "image": "https://ik.imagekit.io/synergycancer/hospital-cms/doctors/dr-anil-srivastava_4X0HewOPV.png",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Anil Srivastava",
+        "qualification": "M.B.B.S, MS Ortho",
+        "department": "Orthopedics",
+        "experience": "10 years"
+      },
+      "hi": {
+        "name": "डॉ. अनिल श्रीवास्तव",
+        "qualification": "एम.बी.बी.एस, एमएस ऑर्थो",
+        "department": "ऑर्थोपेडिक्स",
+        "experience": "10 वर्ष"
+      }
+    },
+    {
+      "id": 8,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-anurag-singh.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Anurag Singh",
+        "qualification": "M.B.B.S, MD (Medicine), DM (Neurology)",
+        "department": "Neurology",
+        "experience": "10 years"
+      },
+      "hi": {
+        "name": "डॉ. अनुराग सिंह",
+        "qualification": "एम.बी.बी.एस, एमडी (मेडिसिन), डीएम (न्यूरोलॉजी)",
+        "department": "न्यूरोलॉजी",
+        "experience": "10 वर्ष"
+      }
+    },
+    {
+      "id": 9,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-rohit-kumar-singh.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Rohit Kumar Singh",
+        "qualification": "M.B.B.S, M.S, MCh Urology, daVinci Certified Robotic Uro Surgeon",
+        "department": "Urology",
+        "experience": "12 years"
+      },
+      "hi": {
+        "name": "डॉ. रोहित कुमार सिंह",
+        "qualification": "एम.बी.बी.एस, एम.एस, एमसीएच यूरोलॉजी, दाविंची प्रमाणित रोबोटिक यूरो सर्जन",
+        "department": "यूरोलॉजी",
+        "experience": "12 वर्ष"
+      }
+    },
+    {
+      "id": 10,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-amritansh-pandey-1.jpeg",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Amritansh Pandey",
+        "qualification": "M.B.B.S, MD - Anaesthesia & Critical Care",
+        "department": "Onco-Anaesthesiologist",
+        "experience": "10+ years"
+      },
+      "hi": {
+        "name": "डॉ. अमृतांश पाण्डेय",
+        "qualification": "एम.बी.बी.एस, एमडी - एनेस्थीसिया एवं क्रिटिकल केयर",
+        "department": "ऑन्को-एनेस्थीसियोलॉजिस्ट",
+        "experience": "10+ वर्ष"
+      }
+    },
+    {
+      "id": 11,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-vijay-pandey.png",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Vijay Pandey",
+        "qualification": "MBBS, MD (General Medicine)",
+        "department": "General Medicine",
+        "experience": "30 years"
+      },
+      "hi": {
+        "name": "डॉ. विजय पाण्डेय",
+        "qualification": "एमबीबीएस, एमडी (जनरल मेडिसिन)",
+        "department": "जनरल मेडिसिन",
+        "experience": "30 वर्ष"
+      }
+    },
+    {
+      "id": 12,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-sahana-punneshetty.webp",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Sahana Punneshetty",
+        "qualification": "MBBS, MS (OBG), MCh Gynecology Oncology",
+        "department": "Gynae Oncology",
+        "experience": "15 years"
+      },
+      "hi": {
+        "name": "डॉ. सहाना पुन्नेशेट्टी",
+        "qualification": "एमबीबीएस, एमएस (ओबीजी), एमसीएच गाइनेकोलॉजी ऑन्कोलॉजी",
+        "department": "गाइनी ऑन्कोलॉजी",
+        "experience": "15 वर्ष"
+      }
+    },
+    {
+      "id": 13,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-dp-singh.webp",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. D.P. Singh",
+        "qualification": "M.B.B.S, MS (Surgery), GI Surgery",
+        "department": "General Surgery",
+        "experience": "16 years"
+      },
+      "hi": {
+        "name": "डॉ. डी.पी. सिंह",
+        "qualification": "एम.बी.बी.एस, एमएस (सर्जरी), जीआई सर्जरी",
+        "department": "जनरल सर्जरी",
+        "experience": "16 वर्ष"
+      }
+    },
+    {
+      "id": 14,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-anindya-biswas.webp",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Anindya Biswas",
+        "qualification": "MBBS, DNB (Nephrology), Department of Nephrology",
+        "department": "Nephrology",
+        "experience": "15+ years"
+      },
+      "hi": {
+        "name": "डॉ. अनिंद्य बिस्वास",
+        "qualification": "एमबीबीएस, डीएनबी (नेफ्रोलॉजी), नेफ्रोलॉजी विभाग",
+        "department": "नेफ्रोलॉजी",
+        "experience": "15+ वर्ष"
+      }
+    },
+    {
+      "id": 15,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-vineeta-singh.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Vineeta Singh",
+        "qualification": "MBBS, MD (Pediatrics), Fellowship Pediatric Hematology & Oncology, IMS BHU, TMC BBCI, Guwahati",
+        "department": "Medical Oncology & Hematology-Oncology",
+        "experience": "5+ years"
+      },
+      "hi": {
+        "name": "डॉ. विनीता सिंह",
+        "qualification": "एमबीबीएस, एमडी (बाल रोग), फेलोशिप पीडियाट्रिक हेमेटोलॉजी एवं ऑन्कोलॉजी, आईएमएस बीएचयू, टीएमसी बीबीसीआई, गुवाहाटी",
+        "department": "मेडिकल ऑन्कोलॉजी एवं हेमेटोलॉजी-ऑन्कोलॉजी",
+        "experience": "5+ वर्ष"
+      }
+    },
+    {
+      "id": 16,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-shashank-srivastava.jpg",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Shashank Srivastava",
+        "qualification": "MBBS, MS Ortho (JIPMER), Trauma, Joint Replacement, Arthroscopy and Orthoonco Surgeon",
+        "department": "Orthopedics",
+        "experience": "10+ years"
+      },
+      "hi": {
+        "name": "डॉ. शशांक श्रीवास्तव",
+        "qualification": "एमबीबीएस, एमएस ऑर्थो (जिपमर), ट्रॉमा, जॉइंट रिप्लेसमेंट, आर्थ्रोस्कोपी एवं ऑर्थो-ऑन्को सर्जन",
+        "department": "ऑर्थोपेडिक्स",
+        "experience": "10+ वर्ष"
+      }
+    },
+    {
+      "id": 17,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-arpit-tripathi.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Arpit Tripathi",
+        "qualification": "BDS, MDS, Fellowship in Head & Neck Oncology, Attending Consultant in Head & Neck Oncology",
+        "department": "Head & Neck Surgical Oncology",
+        "experience": "2.5+ years"
+      },
+      "hi": {
+        "name": "डॉ. अर्पित त्रिपाठी",
+        "qualification": "बीडीएस, एमडीएस, फेलोशिप इन हेड एंड नेक ऑन्कोलॉजी, अटेंडिंग कंसल्टेंट हेड एंड नेक ऑन्कोलॉजी",
+        "department": "हेड एवं नेक सर्जिकल ऑन्कोलॉजी",
+        "experience": "2.5+ वर्ष"
+      }
+    },
+    {
+      "id": 18,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-devshree-sathee.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Devshree Sathee",
+        "qualification": "MBBS, DNB Anaesthesiology, Critical Care Department",
+        "department": "Emergency & Critical Care",
+        "experience": "2.5+ years"
+      },
+      "hi": {
+        "name": "डॉ. देवश्री साथी",
+        "qualification": "एमबीबीएस, डीएनबी एनेस्थीसियोलॉजी, क्रिटिकल केयर विभाग",
+        "department": "इमरजेंसी एवं क्रिटिकल केयर",
+        "experience": "2.5+ वर्ष"
+      }
+    },
+    {
+      "id": 19,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-varun-shukla.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Varun Shukla",
+        "qualification": "MBBS, MCh Plastic Surgeon, Department of Plastic Craniofacial & Microvascular & Reconstructive Surgery",
+        "department": "Burn & Plastic Surgery",
+        "experience": "3+ years"
+      },
+      "hi": {
+        "name": "डॉ. वरुण शुक्ला",
+        "qualification": "एमबीबीएस, एमसीएच, प्लास्टिक सर्जन, प्लास्टिक क्रेनियोफेशियल, माइक्रोवास्कुलर एवं रिकंस्ट्रक्टिव सर्जरी विभाग",
+        "department": "बर्न एवं प्लास्टिक सर्जरी",
+        "experience": "3+ वर्ष"
+      }
+    },
+    {
+      "id": 20,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-c-p-awasthi.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. C.P. Awasthi",
+        "qualification": "MBBS, MD KGMU Lucknow, Ex. Sr. KGMU Lucknow, Ex. Sr. AIIMS Raipur, Ex. Ass. Prof. GMC Datia, Ex. Sr. Consultant HPPCH & RI Gorakhpur, Clinical & Radiation Oncologist",
+        "department": "Radiation Oncology",
+        "experience": "10+ years"
+      },
+      "hi": {
+        "name": "डॉ. सी.पी. अवस्थी",
+        "qualification": "एमबीबीएस, एमडी केजीएमयू लखनऊ, पूर्व सीनियर केजीएमयू लखनऊ, पूर्व सीनियर एम्स रायपुर, पूर्व सहायक प्राध्यापक जीएमसी दतिया, पूर्व सीनियर कंसल्टेंट एचपीपीसीएच एवं आरआई गोरखपुर, क्लिनिकल एवं रेडिएशन ऑन्कोलॉजिस्ट",
+        "department": "रेडिएशन ऑन्कोलॉजी",
+        "experience": "10+ वर्ष"
+      }
+    },
+    {
+      "id": 21,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/fallback-male-doctor.png",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Ritesh Nayak",
+        "qualification": "M.B.B.S, MD Radiology, Neuroimaging Specialist",
+        "department": "Diagnostic Imaging & Radiology",
+        "experience": "12+ years"
+      },
+      "hi": {
+        "name": "डॉ. रितेश नायक",
+        "qualification": "एम.बी.बी.एस, एमडी रेडियोलॉजी, न्यूरोइमेजिंग स्पेशलिस्ट",
+        "department": "डायग्नोस्टिक इमेजिंग एवं रेडियोलॉजी",
+        "experience": "12+ वर्ष"
+      }
+    },
+    {
+      "id": 22,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/fallback-male-doctor.png",
+      "isSenior": true,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Saurabh Kumar Mishra",
+        "qualification": "M.B.B.S, MD, DM (Gastroenterology)",
+        "department": "Gastroenterology",
+        "experience": "10+ years"
+      },
+      "hi": {
+        "name": "डॉ. सौरभ कुमार मिश्रा",
+        "qualification": "एम.बी.बी.एस, एमडी, डीएम (गैस्ट्रोएंटरोलॉजी)",
+        "department": "गैस्ट्रोएंटरोलॉजी",
+        "experience": "10+ वर्ष"
+      }
+    },
+    {
+      "id": 23,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-shubham-srivastava.webp",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Shubham Srivastava",
+        "qualification": "MBBS (AIIMS), MD Medicine (KGMU), DM Cardiology (SGPGI)",
+        "department": "Cardiology",
+        "experience": "4+ years"
+      },
+      "hi": {
+        "name": "डॉ. शुभम श्रीवास्तव",
+        "qualification": "एमबीबीएस (एम्स), एमडी मेडिसिन (केजीएमयू), डीएम कार्डियोलॉजी (एसजीपीजीआई)",
+        "department": "कार्डियोलॉजी",
+        "experience": "4+ वर्ष"
+      }
+    },
+    {
+      "id": 24,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/fallback-male-doctor.png",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. A. Mishra",
+        "qualification": "MBBS, MS, MCH, Surgical Oncologist",
+        "department": "Surgical Oncology",
+        "experience": "5+ years"
+      },
+      "hi": {
+        "name": "डॉ. ए. मिश्रा",
+        "qualification": "एमबीबीएस, एमएस, एमसीएच, सर्जिकल ऑन्कोलॉजिस्ट",
+        "department": "सर्जिकल ऑन्कोलॉजी",
+        "experience": "5+ वर्ष"
+      }
+    },
+    {
+      "id": 25,
+      "image": "https://ik.imagekit.io/synergycancer/synergy-hospital/doctors/dr-afreen-ali.png",
+      "isSenior": false,
+      "availability": [
+        {
+          "day": "Mon",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Tue",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Wed",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Thu",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Fri",
+          "time": "10:00 AM - 5:00 PM"
+        },
+        {
+          "day": "Sat",
+          "time": "10:00 AM - 5:00 PM"
+        }
+      ],
+      "specialties": [],
+      "en": {
+        "name": "Dr. Afreen Ali",
+        "qualification": "FNB (Minimal Access Surgery & Oncosurgery), MS (General Surgery), MBBS, FIAGES, FALS (Hernia), MCLS, Training in Abdominal Wall Reconstruction & Anal Sphincter Repair",
+        "department": "Gastroenterology",
+        "experience": "9+ years"
+      },
+      "hi": {
+        "name": "डॉ. अफरीन अली",
+        "qualification": "एफएनबी (मिनिमल एक्सेस सर्जरी और ऑन्कोसर्जरी), एमएस (जनरल सर्जरी), एमबीबीएस, एफआईएजीईएस, एफएएलएस (हर्निया), एमसीएलएस, एब्डोमिनल वॉल रिकंस्ट्रक्शन और एनल स्फिंक्टर रिपेयर में प्रशिक्षण",
+        "department": "गैस्ट्रोएंटरोलॉजी",
+        "experience": "9+ वर्ष"
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Vision & Goals | Synergy Institute for Cancer Education",
+    "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+    "keywords": [
+      "Institute Vision",
+      "Future Cancer Care",
+      "Medical Training Goals"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Vision & Goals | Synergy Institute for Cancer Education",
+      "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+      "url": "/institute/vision",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/institute/vision.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Vision & Goals | Synergy Institute for Cancer Education"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/institute/vision"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Vision & Goals | Synergy Institute for Cancer Education",
+      "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+      "images": [
+        "/images/institute/vision.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान",
+    "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+    "keywords": [
+      "संस्थान का विजन",
+      "कैंसर शिक्षा संस्थान",
+      "ऑन्कोलॉजी प्रशिक्षण",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान",
+      "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+      "url": "/hi/institute/vision",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/institute/vision.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/institute/vision"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान",
+      "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+      "images": [
+        "/images/institute/vision.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

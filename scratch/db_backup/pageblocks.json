@@ -1,0 +1,371 @@
+[
+  {
+    "_id": "6adb45b38a576d4c03eefa4f",
+    "pageSlug": "home",
+    "sectionKey": "ayushman",
+    "title": "Ayushman Bharat & TPA Panel",
+    "order": 2,
+    "contentEn": {
+      "tag": "Government Healthcare Scheme",
+      "title": "Cashless Treatment Under PM-JAY Ayushman Bharat",
+      "description": "Eligible cardholders receive completely cashless oncology, chemotherapy, surgery, and critical care at Synergy Hospital.",
+      "buttonText": "Check Ayushman Coverage",
+      "buttonHref": "/patient-care/tpa",
+      "bannerImage": "/ayushman-bharat-banner.webp"
+    },
+    "contentHi": {
+      "tag": "सरकारी स्वास्थ्य योजना",
+      "title": "पीएम-जय आयुष्मान भारत के तहत कैशलेस इलाज",
+      "description": "पात्र कार्डधारकों को सिनर्जी अस्पताल में पूरी तरह से कैशलेस ऑन्कोलॉजी, कीमोथेरेपी, सर्जरी और क्रिटिकल केयर मिलती है।",
+      "buttonText": "आयुष्मान कवरेज देखें",
+      "buttonHref": "/patient-care/tpa",
+      "bannerImage": "/ayushman-bharat-banner.webp"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:32:03.410Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:32:03.412Z",
+    "updatedAt": "2026-10-23T11:32:03.412Z"
+  },
+  {
+    "_id": "6adb45b38a576d4c03eefa50",
+    "pageSlug": "home",
+    "sectionKey": "faqs",
+    "title": "Patient FAQs Section",
+    "order": 3,
+    "contentEn": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Clear answers to help you navigate consultations, admission, cancer care, and insurance coverage.",
+      "items": [
+        {
+          "q": "How can I book an OPD consultation with a specialist?",
+          "a": "You can book directly through our website using the Book Appointment button, or dial our 24x7 helpline +91 7234006595."
+        },
+        {
+          "q": "Does Synergy Hospital accept Ayushman Bharat Golden Cards?",
+          "a": "Yes, Synergy is an empanelled hospital under Ayushman Bharat (PM-JAY). Eligible cancer and surgery treatments are provided cashless."
+        },
+        {
+          "q": "Are emergency and trauma facilities available round-the-clock?",
+          "a": "Yes, our Emergency Department, ICU, blood storage unit, and diagnostic wings operate 24 hours a day, 365 days a year."
+        }
+      ]
+    },
+    "contentHi": {
+      "title": "अक्सर पूछे जाने वाले प्रश्न (FAQ)",
+      "subtitle": "परामर्श, भर्ती, कैंसर उपचार और बीमा कवरेज को समझने के लिए स्पष्ट उत्तर।",
+      "items": [
+        {
+          "q": "मैं विशेषज्ञ चिकित्सक से ओपीडी परामर्श कैसे बुक कर सकता हूँ?",
+          "a": "आप हमारी वेबसाइट के माध्यम से सीधे अपॉइंटमेंट बुक कर सकते हैं या हमारी 24x7 हेल्पलाइन +91 7234006595 पर कॉल कर सकते हैं।"
+        },
+        {
+          "q": "क्या सिनर्जी अस्पताल आयुष्मान भारत गोल्डन कार्ड स्वीकार करता है?",
+          "a": "हाँ, सिनर्जी अस्पताल आयुष्मान भारत (PM-JAY) के तहत सूचीबद्ध है। पात्र कैंसर एवं सर्जरी उपचार कैशलेस प्रदान किए जाते हैं।"
+        },
+        {
+          "q": "क्या आपातकालीन सेवाएं 24 घंटे उपलब्ध हैं?",
+          "a": "हाँ, हमारा इमरजेंसी विभाग, आईसीयू, ब्लड बैंक और डायग्नोस्टिक सुविधाएं वर्ष के 365 दिन 24 घंटे कार्यरत रहती हैं।"
+        }
+      ]
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:32:03.411Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:32:03.413Z",
+    "updatedAt": "2026-10-23T11:32:03.413Z"
+  },
+  {
+    "_id": "6adb45b38a576d4c03eefa4e",
+    "pageSlug": "home",
+    "sectionKey": "hero",
+    "title": "Hero Banner & Video",
+    "order": 1,
+    "contentEn": {
+      "badge": "Gorakhpur's Leading Cancer Institute",
+      "title": "Comprehensive Cancer Care With Compassion & Clinical Excellence",
+      "subtitle": "Equipped with advanced robotic surgery, precision linear accelerator, and North India's premier oncologists.",
+      "videoUrl": "/videos/homepage-main/m1v.mp4",
+      "mobileVideoUrl": "/videos/homepage-main/m2v.mp4",
+      "ctaText": "Explore Medical Specialties",
+      "ctaHref": "#specialties",
+      "stats": [
+        {
+          "label": "Cancer Surgeries",
+          "value": "15,000+"
+        },
+        {
+          "label": "Clinical Success",
+          "value": "99.2%"
+        },
+        {
+          "label": "Emergency Care",
+          "value": "24x7"
+        }
+      ]
+    },
+    "contentHi": {
+      "badge": "गोरखपुर का अग्रणी कैंसर संस्थान",
+      "title": "संवेदना और चिकित्सा उत्कृष्टता के साथ समग्र कैंसर उपचार",
+      "subtitle": "उन्नत रोबोटिक सर्जरी, सटीक लीनियर एक्सेलरेटर और उत्तर भारत के शीर्ष ऑन्कोलॉजिस्ट्स से सुसज्जित।",
+      "videoUrl": "/videos/homepage-main/m1v.mp4",
+      "mobileVideoUrl": "/videos/homepage-main/m2v.mp4",
+      "ctaText": "चिकित्सा विशेषताएं देखें",
+      "ctaHref": "#specialties",
+      "stats": [
+        {
+          "label": "सफल सर्जरी",
+          "value": "15,000+"
+        },
+        {
+          "label": "सफलता दर",
+          "value": "99.2%"
+        },
+        {
+          "label": "इमरजेंसी सेवा",
+          "value": "24x7"
+        }
+      ]
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:32:03.409Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:32:03.411Z",
+    "updatedAt": "2026-10-23T11:32:03.411Z"
+  },
+  {
+    "_id": "6adb4b988a576d4c03eefa51",
+    "pageSlug": "the-synergy-story",
+    "sectionKey": "hero",
+    "title": "About Us Hero Header",
+    "order": 1,
+    "contentEn": {
+      "title": "The Synergy Story: Redefining Cancer Care in Eastern UP",
+      "subtitle": "Founded with the conviction that no patient should have to travel hundreds of kilometers for world-class cancer treatment.",
+      "bannerImage": "/about-us-hero.webp"
+    },
+    "contentHi": {
+      "title": "सिनर्जी की कहानी: पूर्वी यूपी में कैंसर देखभाल की नई परिभाषा",
+      "subtitle": "इस विश्वास के साथ स्थापित कि किसी भी मरीज को विश्वस्तरीय कैंसर इलाज के लिए सैकड़ों किलोमीटर दूर न जाना पड़े।",
+      "bannerImage": "/about-us-hero.webp"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:12.460Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:12.464Z",
+    "updatedAt": "2026-10-23T11:57:12.464Z"
+  },
+  {
+    "_id": "6adb4b988a576d4c03eefa54",
+    "pageSlug": "the-synergy-story",
+    "sectionKey": "excellence",
+    "title": "Clinical Excellence & Accreditations",
+    "order": 4,
+    "contentEn": {
+      "title": "Uncompromising Medical Excellence",
+      "description": "Our dedicated tumor board, robotic surgery suite, and precision oncology protocols adhere strictly to international NCCN guidelines."
+    },
+    "contentHi": {
+      "title": "समझौताहीन चिकित्सीय उत्कृष्टता",
+      "description": "हमारा समर्पित ट्यूमर बोर्ड, रोबोटिक सर्जरी सुइट और सटीक ऑन्कोलॉजी प्रोटोकॉल अंतरराष्ट्रीय NCCN दिशानिर्देशों का कड़ाई से पालन करते हैं।"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:12.463Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:12.465Z",
+    "updatedAt": "2026-10-23T11:57:12.465Z"
+  },
+  {
+    "_id": "6adb4b988a576d4c03eefa52",
+    "pageSlug": "the-synergy-story",
+    "sectionKey": "mission",
+    "title": "Our Mission",
+    "order": 2,
+    "contentEn": {
+      "title": "Our Mission",
+      "description": "To deliver evidence-based, affordable, and compassionate healthcare through clinical excellence, cutting-edge technology, and patient-first ethics."
+    },
+    "contentHi": {
+      "title": "हमारा मिशन",
+      "description": "चिकित्सीय उत्कृष्टता, अत्याधुनिक तकनीक और मरीज-प्रथम नैतिकता के माध्यम से साक्ष्य-आधारित, किफायती और संवेदनशील स्वास्थ्य सेवा प्रदान करना।"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:12.462Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:12.465Z",
+    "updatedAt": "2026-10-23T11:57:12.465Z"
+  },
+  {
+    "_id": "6adb4b988a576d4c03eefa53",
+    "pageSlug": "the-synergy-story",
+    "sectionKey": "vision",
+    "title": "Our Vision",
+    "order": 3,
+    "contentEn": {
+      "title": "Our Vision",
+      "description": "To be recognized as Northern India's foremost cancer and super-speciality healthcare institution, setting the gold standard for clinical outcomes and patient trust."
+    },
+    "contentHi": {
+      "title": "हमारा विजन",
+      "description": "उत्तरी भारत के अग्रणी कैंसर और सुपर-स्पेशियलिटी संस्थान के रूप में पहचान बनाना, जो नैदानिक परिणामों और मरीज विश्वास के उच्चतम मानक स्थापित करे।"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:12.463Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:12.465Z",
+    "updatedAt": "2026-10-23T11:57:12.465Z"
+  },
+  {
+    "_id": "6adb4b9c8a576d4c03eefa56",
+    "pageSlug": "contact",
+    "sectionKey": "locations",
+    "title": "Hospital Address & OPD Hours",
+    "order": 2,
+    "contentEn": {
+      "title": "Main Hospital Location",
+      "address": "Synergy Super Speciality Hospital, Deoria Road, Near AIIMS, Gorakhpur, Uttar Pradesh - 273008",
+      "opdHours": "Monday - Saturday: 09:00 AM - 07:00 PM (Emergency 24x7)",
+      "mapUrl": "https://maps.google.com/?q=Synergy+Hospital+Gorakhpur"
+    },
+    "contentHi": {
+      "title": "मुख्य अस्पताल का पता",
+      "address": "सिनर्जी सुपर स्पेशियलिटी अस्पताल, देवरिया रोड, एम्स के पास, गोरखपुर, उत्तर प्रदेश - 273008",
+      "opdHours": "सोमवार - शनिवार: सुबह 09:00 - शाम 07:00 (आपातकालीन 24x7)",
+      "mapUrl": "https://maps.google.com/?q=Synergy+Hospital+Gorakhpur"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:16.174Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:16.175Z",
+    "updatedAt": "2026-10-23T11:57:16.175Z"
+  },
+  {
+    "_id": "6adb4b9c8a576d4c03eefa55",
+    "pageSlug": "contact",
+    "sectionKey": "hero",
+    "title": "Contact Hero & Emergency Numbers",
+    "order": 1,
+    "contentEn": {
+      "tag": "24x7 Helplines",
+      "title": "We are Here Whenever You Need Us",
+      "subtitle": "Reach out for consultations, admission assistance, emergency care, or directions to our hospital.",
+      "emergencyPhone": "+91 7234006595",
+      "generalPhone": "+91 7234006596",
+      "email": "info@synergyhospital.com"
+    },
+    "contentHi": {
+      "tag": "24x7 हेल्पलाइन",
+      "title": "जब भी आपको जरूरत हो, हम आपके साथ हैं",
+      "subtitle": "परामर्श, भर्ती सहायता, आपातकालीन देखभाल या अस्पताल के पते के लिए संपर्क करें।",
+      "emergencyPhone": "+91 7234006595",
+      "generalPhone": "+91 7234006596",
+      "email": "info@synergyhospital.com"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:16.173Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:16.175Z",
+    "updatedAt": "2026-10-23T11:57:16.175Z"
+  },
+  {
+    "_id": "6adb4b9f8a576d4c03eefa57",
+    "pageSlug": "careers",
+    "sectionKey": "hero",
+    "title": "Careers Hero Header",
+    "order": 1,
+    "contentEn": {
+      "tag": "Careers at Synergy",
+      "title": "Build a Career That Shows Up in Someone's Recovery",
+      "subtitle": "Join our expanding team of oncologists, surgeons, nursing professionals, and hospital administrators in Gorakhpur.",
+      "bannerImage": "/careers-hero.webp"
+    },
+    "contentHi": {
+      "tag": "सिनर्जी में करियर",
+      "title": "ऐसा करियर बनाएं जो किसी के स्वास्थ्य लाभ में दिखाई दे",
+      "subtitle": "गोरखपुर में ऑन्कोलॉजिस्ट्स, सर्जनों, नर्सिंग पेशेवरों और अस्पताल प्रशासकों की हमारी बढ़ती टीम से जुड़ें।",
+      "bannerImage": "/careers-hero.webp"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:19.578Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:19.579Z",
+    "updatedAt": "2026-10-23T11:57:19.579Z"
+  },
+  {
+    "_id": "6adb4b9f8a576d4c03eefa58",
+    "pageSlug": "careers",
+    "sectionKey": "values",
+    "title": "Why Work With Us",
+    "order": 2,
+    "contentEn": {
+      "title": "Why Clinicians & Professionals Choose Synergy",
+      "description": "We foster an environment of continuous learning, advanced medical research, competitive compensation, and deep clinical autonomy."
+    },
+    "contentHi": {
+      "title": "चिकित्सक और पेशेवर सिनर्जी को क्यों चुनते हैं",
+      "description": "हम निरंतर सीखने, उन्नत चिकित्सा अनुसंधान, प्रतिस्पर्धी वेतन और मजबूत नैदानिक स्वायत्तता का वातावरण प्रदान करते हैं।"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:19.579Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:19.580Z",
+    "updatedAt": "2026-10-23T11:57:19.580Z"
+  },
+  {
+    "_id": "6adb4ba08a576d4c03eefa59",
+    "pageSlug": "peripheral-opd",
+    "sectionKey": "intro",
+    "title": "Peripheral OPD Outreach",
+    "order": 1,
+    "contentEn": {
+      "title": "Synergy Peripheral OPD Network",
+      "subtitle": "Bringing premier super-speciality cancer consultations to Deoria, Basti, Maharajganj, Kushinagar, and surrounding regions.",
+      "helpline": "+91 7234006595"
+    },
+    "contentHi": {
+      "title": "सिनर्जी पेरिफेरल ओपीडी नेटवर्क",
+      "subtitle": "देवरिया, बस्ती, महराजगंज, कुशीनगर और आसपास के क्षेत्रों में प्रमुख कैंसर परामर्श पहुंचाना।",
+      "helpline": "+91 7234006595"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:20.798Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:20.799Z",
+    "updatedAt": "2026-10-23T11:57:20.799Z"
+  },
+  {
+    "_id": "6adb4ba18a576d4c03eefa5a",
+    "pageSlug": "patient-care",
+    "sectionKey": "tpa",
+    "title": "Insurance & TPA Helpdesk",
+    "order": 1,
+    "contentEn": {
+      "title": "Cashless Hospitalization & Insurance Partners",
+      "description": "Our dedicated TPA desk facilitates quick pre-authorizations and seamless claims with all major health insurance providers and government schemes.",
+      "contact": "TPA Desk: +91 7234006597 (Ext. 104)"
+    },
+    "contentHi": {
+      "title": "कैशलेस हॉस्पिटलाइजेशन एवं बीमा सहयोगी",
+      "description": "हमारा समर्पित टीपीए डेस्क सभी प्रमुख स्वास्थ्य बीमा प्रदाताओं और सरकारी योजनाओं के साथ त्वरित पूर्व-स्वीकृति और सुगम दावों की सुविधा प्रदान करता है।",
+      "contact": "टीपीए डेस्क: +91 7234006597 (Ext. 104)"
+    },
+    "status": "published",
+    "updatedBy": "",
+    "publishedAt": "2026-10-23T11:57:21.987Z",
+    "__v": 0,
+    "createdAt": "2026-10-23T11:57:21.987Z",
+    "updatedAt": "2026-10-23T11:57:21.987Z"
+  }
+]

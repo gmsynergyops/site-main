@@ -1,0 +1,108 @@
+{
+  "en": {
+    "title": "Cancer Survivor Testimonials",
+    "description": "Inspiring stories of courage and strength from patients who overcame cancer.",
+    "keywords": [
+      "Cancer Survivor Stories",
+      "Patient Testimonials",
+      "Inspiration"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Survivor Testimonials",
+      "description": "Inspiring stories of courage and strength from patients who overcame cancer.",
+      "url": "/survivors/testimonials",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/treatment-options.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Survivor Testimonials"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/survivors/testimonials"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Survivor Testimonials",
+      "description": "Inspiring stories of courage and strength from patients who overcame cancer.",
+      "images": [
+        "/health-library/banner/treatment-options.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल",
+    "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश।",
+    "keywords": [
+      "मरीज अनुभव",
+      "कैंसर इलाज फीडबैक",
+      "सिनर्जी अस्पताल प्रशंसापत्र"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल",
+      "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश।",
+      "url": "/hi/survivors/testimonials",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/treatment-options.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/survivors/testimonials"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल",
+      "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश।",
+      "images": [
+        "/health-library/banner/treatment-options.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Endocrinology | Synergy Hospital",
+    "description": "Diagnosis and management of hormone-related conditions including diabetes and thyroid.",
+    "keywords": [
+      "Endocrinology",
+      "Diabetes",
+      "Thyroid",
+      "Hormone Disorders"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Endocrinology | Synergy Hospital",
+      "description": "Diagnosis and management of hormone-related conditions including diabetes and thyroid.",
+      "url": "/services/endocrinology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/endocrinology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Endocrinology | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/endocrinology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Endocrinology | Synergy Hospital",
+      "description": "Diagnosis and management of hormone-related conditions including diabetes and thyroid.",
+      "images": [
+        "/images/services/endocrinology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/endocrinology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/endocrinology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/endocrinology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में एंडोक्रिनोलॉजी (हार्मोन एवं थायरॉयड) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/endocrinology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

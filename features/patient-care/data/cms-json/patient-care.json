@@ -1,0 +1,976 @@
+{
+  "en": {
+    "secondOpinion": {
+      "id": "second-opinion",
+      "slug": "second-opinion",
+      "hero": {
+        "title": "Get a Trusted Second Opinion",
+        "subtitle": "Consult our experienced specialists to make confident healthcare decisions",
+        "bookButton": "Book Now"
+      },
+      "howItWorks": {
+        "title": "How It Works",
+        "steps": [
+          {
+            "title": "Upload Reports",
+            "text": "Share your medical records securely"
+          },
+          {
+            "title": "Choose Specialist",
+            "text": "Select from 200+ experienced doctors"
+          },
+          {
+            "title": "Get Consultation",
+            "text": "Video call or written opinion within 48hrs"
+          },
+          {
+            "title": "Follow-up",
+            "text": "Optional follow-up consultations available"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "title": "Why Choose Us",
+        "items": [
+          {
+            "title": "200+ Specialists",
+            "text": "Experienced doctors across specialties"
+          },
+          {
+            "title": "48hr Response",
+            "text": "Quick turnaround time guaranteed"
+          },
+          {
+            "title": "Secure Platform",
+            "text": "HIPAA-compliant data security"
+          },
+          {
+            "title": "15+ Specialties",
+            "text": "Comprehensive medical coverage"
+          }
+        ]
+      },
+      "form": {
+        "title": "Request Second Opinion",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Email",
+        "phonePlaceholder": "Phone Number",
+        "specialtyPlaceholder": "Select Specialty",
+        "descPlaceholder": "Briefly describe your medical condition",
+        "uploadLabel": "Upload Medical Reports (PDF/Images)",
+        "terms": "I agree to the terms of service and privacy policy",
+        "submit": "Submit Request"
+      },
+      "specialties": [
+        "Cardiology",
+        "Oncology",
+        "Neurology",
+        "Orthopedics",
+        "Gastroenterology",
+        "Endocrinology",
+        "Pulmonology"
+      ],
+      "testimonials": {
+        "title": "Patient Experiences",
+        "items": [
+          {
+            "name": "Rahul Sharma",
+            "text": "The second opinion service gave me clarity about my treatment options. The doctor was thorough and compassionate.",
+            "location": "Mumbai"
+          },
+          {
+            "name": "Priya Mehta",
+            "text": "Received a detailed analysis of my reports within 48 hours. Highly professional service.",
+            "location": "Delhi"
+          }
+        ]
+      },
+      "faqs": {
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "Is the service online or in-person?",
+            "answer": "Consultations are conducted online through secure video calls or via detailed written reports."
+          },
+          {
+            "question": "What documents should I upload?",
+            "answer": "Please share all relevant medical reports, scans, prescriptions, and previous treatment details."
+          }
+        ]
+      }
+    },
+    "emergencyCare": {
+      "id": "emergency",
+      "slug": "emergency",
+      "dialog": {
+        "title": "Have an emergency? Don't hesitate",
+        "callEmergency": "Call Emergency: {number}",
+        "callAmbulance": "Call Ambulance: {number}",
+        "footer": "Our team is available 24/7 to assist you in medical emergencies"
+      },
+      "stickyBar": {
+        "forEmergencies": "FOR EMERGENCIES: ",
+        "entrance": "Emergency Entrance: Gate 1, Synergy Super Speciality Hospital Building"
+      },
+      "hero": {
+        "title": "Emergency Care When You Need It Most – ",
+        "highlight": "24x7",
+        "subtitle": "Immediate treatment with zero waiting time for critical patients. No appointments required.",
+        "callNow": "CALL NOW: {number}",
+        "locateEntrance": "LOCATE EMERGENCY ENTRANCE"
+      },
+      "services": {
+        "title": "Emergency Services We Provide",
+        "items": [
+          {
+            "title": "Cardiac Emergencies",
+            "description": "24/7 cardiology team for heart attacks & cardiac events"
+          },
+          {
+            "title": "Accidents & Trauma",
+            "description": "Level 1 trauma center with immediate response"
+          },
+          {
+            "title": "Stroke Management",
+            "description": "Golden hour stroke treatment protocol"
+          },
+          {
+            "title": "Pediatric Emergencies",
+            "description": "Specialized pediatric emergency team"
+          },
+          {
+            "title": "Intensive Care",
+            "description": "Immediate ICU admission when needed"
+          },
+          {
+            "title": "Ambulance Services",
+            "description": "Advanced life support ambulances"
+          }
+        ]
+      },
+      "process": {
+        "title": "Our Emergency Care Process",
+        "steps": [
+          {
+            "title": "Arrival",
+            "description": "Direct entry through emergency gates"
+          },
+          {
+            "title": "Immediate Evaluation",
+            "description": "Triage within 2 minutes of arrival"
+          },
+          {
+            "title": "Rapid Diagnosis",
+            "description": "On-site CT, X-ray, and lab tests"
+          },
+          {
+            "title": "Treatment Begins",
+            "description": "No delay for critical patients"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "title": "Why Choose Our Emergency Care",
+        "points": [
+          "24/7 availability of specialist doctors",
+          "Fully equipped emergency rooms",
+          "Advanced diagnostic tools available immediately",
+          "Critical care ambulances with paramedics",
+          "No paperwork delay for life-threatening cases",
+          "Direct access to ICU and operation theaters"
+        ]
+      },
+      "testimonial": {
+        "quote": "The ER team saved my husband's life when he had a heart attack at midnight. They took him straight to the cath lab without any paperwork delay.",
+        "name": "Mrs. Priya Sharma",
+        "date": "May 15, 2023"
+      },
+      "bottomCta": {
+        "title": "Need Emergency Care Right Now?",
+        "callEmergency": "CALL EMERGENCY: {number}",
+        "getDirections": "GET DIRECTIONS",
+        "footer": "Emergency Department open 24 hours, 7 days a week, 365 days a year"
+      }
+    },
+    "inPatient": {
+      "id": "in-patient",
+      "slug": "in-patient",
+      "hero": {
+        "title": "In-Patient Facilities",
+        "subtitle": "Experience world-class amenities, personalized care, and comfortable recovery environments designed for your healing journey."
+      },
+      "overview": "Our hospital is committed to providing premium inpatient care with a patient-centric approach. We offer private accommodations, specialized ICU units, round-the-clock nursing support, patient counseling services, and family accommodations to ensure complete comfort during your treatment and recovery.",
+      "facilities": {
+        "title": "Our In-Patient Facilities",
+        "items": [
+          {
+            "title": "Private Rooms",
+            "description": "Spacious, well-ventilated rooms with privacy curtains and personal storage"
+          },
+          {
+            "title": "Deluxe Suites",
+            "description": "Premium accommodations with separate living areas and luxury amenities"
+          },
+          {
+            "title": "Intensive Care Units",
+            "description": "State-of-the-art ICUs with 1:1 nursing care and advanced monitoring"
+          },
+          {
+            "title": "Emergency Response",
+            "description": "Rapid response teams available 24/7 for any patient needs"
+          },
+          {
+            "title": "Operation Theaters",
+            "description": "Modular OTs with laminar airflow and advanced surgical equipment"
+          },
+          {
+            "title": "Rehabilitation Center",
+            "description": "Comprehensive therapy services with modern equipment and expert therapists"
+          },
+          {
+            "title": "Diagnostic Labs",
+            "description": "On-site laboratory with rapid test processing for immediate results"
+          },
+          {
+            "title": "Pharmacy",
+            "description": "24/7 pharmacy service with all essential medications available"
+          }
+        ]
+      },
+      "rooms": {
+        "title": "Accommodation Options",
+        "items": [
+          {
+            "name": "General Ward",
+            "description": "Comfortable shared accommodation with essential amenities",
+            "features": [
+              "Shared bathroom",
+              "Centralized AC",
+              "Nursing call button"
+            ]
+          },
+          {
+            "name": "Semi-Private",
+            "description": "Two-bed rooms with privacy partitions",
+            "features": [
+              "Attached bathroom",
+              "Personal locker",
+              "TV",
+              "Wi-Fi"
+            ]
+          },
+          {
+            "name": "Private Room",
+            "description": "Individual rooms for personalized care",
+            "features": [
+              "Attached bathroom",
+              "TV",
+              "Sofa",
+              "Wi-Fi",
+              "Visitor chair"
+            ]
+          },
+          {
+            "name": "Deluxe Room",
+            "description": "Enhanced comfort with additional space",
+            "features": [
+              "Sofa cum bed",
+              "Premium toiletries",
+              "Daily newspaper"
+            ]
+          }
+        ]
+      },
+      "process": {
+        "title": "Admission Process",
+        "steps": [
+          {
+            "title": "Consultation",
+            "description": "Evaluation by specialist doctor"
+          },
+          {
+            "title": "Admission",
+            "description": "Complete admission formalities"
+          },
+          {
+            "title": "Room Allotment",
+            "description": "Assign suitable accommodation"
+          },
+          {
+            "title": "Care Begins",
+            "description": "Treatment and monitoring starts"
+          },
+          {
+            "title": "Discharge",
+            "description": "Final checkup and instructions"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "title": "Why Choose Our In-Patient Care",
+        "column1": [
+          "24/7 nursing and medical support",
+          "Personalized treatment plans",
+          "Hygienic and safe environment",
+          "Infection control protocols",
+          "Daily doctor rounds"
+        ],
+        "column2": [
+          "Modern medical equipment",
+          "Comfortable patient beds",
+          "Attendant facilities",
+          "Nutritious food service",
+          "Wi-Fi and entertainment"
+        ]
+      },
+      "testimonials": {
+        "title": "Patient Experiences",
+        "items": [
+          {
+            "name": "Rajesh Mehta",
+            "quote": "The private room was extremely comfortable during my recovery. The nursing staff was attentive and professional.",
+            "stay": "Post-operative care, May 2023"
+          },
+          {
+            "name": "Priya Sharma",
+            "quote": "The deluxe suite made our week-long stay much easier with space for my husband to stay with me.",
+            "stay": "Maternity care, March 2023"
+          }
+        ]
+      },
+      "helpdesk": {
+        "title": "Admission Helpdesk",
+        "location": "Ground Floor, Main Lobby - Admission Desk",
+        "timing": "Open Monday-Sunday, 8:00 AM to 8:00 PM",
+        "button": "Need Help With Admission?"
+      }
+    },
+    "outPatient": {
+      "id": "out-patient",
+      "slug": "out-patient",
+      "hero": {
+        "title": "Outpatient Clinics",
+        "subtitle": "Expert Care, Personalized Attention"
+      },
+      "intro": "Our outpatient clinics provide specialized medical care in a comfortable, convenient setting. With over 15 specialty clinics staffed by experienced physicians, we offer comprehensive evaluations, diagnostic services, and treatment plans tailored to your needs. Designed for patients who don't require overnight hospitalization, our clinics combine expert medical care with compassionate attention to help you achieve and maintain optimal health.",
+      "clinics": {
+        "title": "Our Specialty Clinics",
+        "items": [
+          {
+            "name": "Cardiology",
+            "description": "Comprehensive heart care including preventive cardiology and advanced diagnostics"
+          },
+          {
+            "name": "Neurology",
+            "description": "Specialized care for brain and nervous system disorders"
+          },
+          {
+            "name": "Orthopedics",
+            "description": "Treatment for musculoskeletal issues, sports injuries and joint care"
+          },
+          {
+            "name": "Pediatrics",
+            "description": "Child-friendly environment with specialized pediatric care"
+          },
+          {
+            "name": "Ophthalmology",
+            "description": "Complete eye care from routine exams to advanced treatments"
+          },
+          {
+            "name": "General Medicine",
+            "description": "Primary care for adults with comprehensive health evaluations"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Book Your Appointment Today",
+        "subtitle": "Schedule your visit with our specialists through our convenient booking system",
+        "button": "Book Now"
+      },
+      "features": {
+        "title": "Why Choose Our Outpatient Care",
+        "items": [
+          {
+            "title": "Minimal Waiting",
+            "description": "Efficient scheduling system reduces your waiting time"
+          },
+          {
+            "title": "Expert Doctors",
+            "description": "Consult with highly qualified specialists"
+          },
+          {
+            "title": "Comprehensive Diagnostics",
+            "description": "On-site lab and imaging services available"
+          }
+        ]
+      },
+      "faqs": {
+        "title": "Frequently Asked Questions"
+      }
+    },
+    "healthChecks": {
+      "id": "health-checks",
+      "slug": "health-checks",
+      "header": {
+        "title": "Health Check Packages",
+        "subtitle": "Comprehensive health screenings tailored to your needs"
+      },
+      "recommended": "RECOMMENDED",
+      "selected": "Selected",
+      "select": "Select",
+      "packages": [
+        {
+          "id": "basic",
+          "title": "Basic Health Check",
+          "description": "Essential tests for routine health monitoring",
+          "price": "₹900",
+          "features": [
+            "Complete Blood Count (CBC)",
+            "Lipid Profile",
+            "Liver Function Test",
+            "Kidney Function Test",
+            "Urine Analysis",
+            "Doctor Consultation"
+          ]
+        },
+        {
+          "id": "advanced",
+          "title": "Advanced Screening",
+          "description": "Comprehensive health assessment for early detection",
+          "price": "₹2000",
+          "features": [
+            "Includes Basic Package",
+            "Thyroid Function Test",
+            "Diabetes Screening",
+            "Cardiac Risk Markers",
+            "Chest X-Ray",
+            "ECG",
+            "Full Doctor Report"
+          ]
+        },
+        {
+          "id": "executive",
+          "title": "Executive Full Body",
+          "description": "Complete diagnostic package for thorough evaluation",
+          "price": "₹4000",
+          "features": [
+            "Includes Advanced Package",
+            "Cancer Markers",
+            "Bone Density Test",
+            "Abdominal Ultrasound",
+            "Stress Test",
+            "Nutritionist Consultation",
+            "Personalized Health Plan"
+          ]
+        },
+        {
+          "id": "senior",
+          "title": "Senior Wellness",
+          "description": "Specialized screening for age-related health concerns",
+          "price": "₹3000",
+          "features": [
+            "Includes Advanced Package",
+            "Arthritis Screening",
+            "Cognitive Assessment",
+            "Bone Mineral Density",
+            "Vision and Hearing Tests",
+            "Geriatric Consultation"
+          ]
+        }
+      ],
+      "cta": {
+        "title": "Ready to prioritize your health?",
+        "subtitle": "Book your health check package today and receive a comprehensive report within 48 hours.",
+        "bookNow": "Book Now",
+        "consultant": "Speak to Our Consultant"
+      }
+    }
+  },
+  "hi": {
+    "secondOpinion": {
+      "id": "second-opinion",
+      "slug": "second-opinion",
+      "hero": {
+        "title": "विशेषज्ञों से प्राप्त करें विश्वसनीय सेकंड ओपिनियन",
+        "subtitle": "अपने स्वास्थ्य उपचार के बारे में आत्मविश्वास से निर्णय लेने के लिए हमारे अनुभवी विशेषज्ञों से परामर्श लें",
+        "bookButton": "अभी बुक करें"
+      },
+      "howItWorks": {
+        "title": "यह कैसे काम करता है",
+        "steps": [
+          {
+            "title": "रिपोर्ट अपलोड करें",
+            "text": "अपने मेडिकल रिकॉर्ड सुरक्षित रूप से साझा करें"
+          },
+          {
+            "title": "विशेषज्ञ चुनें",
+            "text": "200+ अनुभवी डॉक्टरों में से चयन करें"
+          },
+          {
+            "title": "परामर्श प्राप्त करें",
+            "text": "48 घंटे में वीडियो कॉल या लिखित राय प्राप्त करें"
+          },
+          {
+            "title": "फॉलो-अप",
+            "text": "आवश्यकतानुसार फॉलो-अप परामर्श उपलब्ध"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "title": "सिनर्जी क्यों चुनें?",
+        "items": [
+          {
+            "title": "200+ विशेषज्ञ",
+            "text": "विभिन्न विशेषज्ञताओं के उच्च योग्य चिकित्सक"
+          },
+          {
+            "title": "48 घंटे में समाधान",
+            "text": "त्वरित प्रतिक्रिया और समयबद्ध रिपोर्ट"
+          },
+          {
+            "title": "सुरक्षित प्लेटफॉर्म",
+            "text": "कड़े डेटा सुरक्षा एवं गोपनीयता मानक"
+          },
+          {
+            "title": "15+ विशेषताएँ",
+            "text": "व्यापक एवं समग्र चिकित्सा कवरेज"
+          }
+        ]
+      },
+      "form": {
+        "title": "सेकंड ओपिनियन का अनुरोध करें",
+        "namePlaceholder": "पूरा नाम",
+        "emailPlaceholder": "ईमेल पता",
+        "phonePlaceholder": "मोबाइल नंबर",
+        "specialtyPlaceholder": "विशेषज्ञता चुनें",
+        "descPlaceholder": "अपनी चिकित्सीय स्थिति का संक्षिप्त विवरण दें",
+        "uploadLabel": "मेडिकल रिपोर्ट अपलोड करें (PDF/तस्वीरें)",
+        "terms": "मैं सेवा की शर्तों और गोपनीयता नीति से सहमत हूँ",
+        "submit": "अनुरोध सबमिट करें"
+      },
+      "specialties": [
+        "कार्डियोलॉजी (हृदय रोग)",
+        "ऑन्कोलॉजी (कैंसर रोग)",
+        "न्यूरोलॉजी (तंत्रिका रोग)",
+        "ऑर्थोपेडिक्स (हड्डी रोग)",
+        "गैस्ट्रोएंटरोलॉजी (पेट व लिवर)",
+        "एंडोक्रिनोलॉजी",
+        "पल्मोनोलॉजी (श्वसन रोग)"
+      ],
+      "testimonials": {
+        "title": "रोगियों के अनुभव",
+        "items": [
+          {
+            "name": "राहुल शर्मा",
+            "text": "सेकंड ओपिनियन सेवा ने मुझे मेरे इलाज के विकल्पों के बारे में स्पष्टता दी। डॉक्टर बहुत संवेदनशील और अनुभवी थे।",
+            "location": "मुंबई"
+          },
+          {
+            "name": "प्रिया मेहता",
+            "text": "मुझे 48 घंटे के भीतर मेरी रिपोर्ट्स का विस्तृत विश्लेषण मिल गया। बेहद पेशेवर और भरोसेमंद सेवा।",
+            "location": "दिल्ली"
+          }
+        ]
+      },
+      "faqs": {
+        "title": "अक्सर पूछे जाने वाले प्रश्न",
+        "items": [
+          {
+            "question": "क्या यह सेवा ऑनलाइन है या अस्पताल में उपस्थित होना होगा?",
+            "answer": "परामर्श सुरक्षित वीडियो कॉल या विस्तृत लिखित रिपोर्ट के माध्यम से ऑनलाइन संचालित किए जाते हैं।"
+          },
+          {
+            "question": "मुझे कौन-से दस्तावेज अपलोड करने चाहिए?",
+            "answer": "कृपया सभी प्रासंगिक मेडिकल रिपोर्ट, स्कैन (CT/MRI), नुस्खे और पूर्व उपचार विवरण साझा करें।"
+          }
+        ]
+      }
+    },
+    "emergencyCare": {
+      "id": "emergency",
+      "slug": "emergency",
+      "dialog": {
+        "title": "क्या यह आपातकाल है? संकोच न करें",
+        "callEmergency": "आपातकालीन नंबर: {number}",
+        "callAmbulance": "एम्बुलेंस नंबर: {number}",
+        "footer": "हमारी विशेषज्ञ टीम मेडिकल इमरजेंसी में आपकी सहायता के लिए 24/7 उपलब्ध है"
+      },
+      "stickyBar": {
+        "forEmergencies": "आपातकाल के लिए: ",
+        "entrance": "आपातकालीन प्रवेश: गेट 1, सिनर्जी सुपर स्पेशलिटी अस्पताल भवन"
+      },
+      "hero": {
+        "title": "समय पर आपातकालीन देखभाल, जब आपको सबसे अधिक आवश्यकता हो – ",
+        "highlight": "24x7",
+        "subtitle": "गंभीर रोगियों के लिए बिना किसी प्रतीक्षा के तत्काल उपचार। किसी पूर्व अपॉइंटमेंट की आवश्यकता नहीं।",
+        "callNow": "कॉल करें: {number}",
+        "locateEntrance": "आपातकालीन प्रवेश द्वार देखें"
+      },
+      "services": {
+        "title": "हमारी आपातकालीन सेवाएँ",
+        "items": [
+          {
+            "title": "हृदय संबंधी आपातकाल",
+            "description": "हार्ट अटैक और कार्डियक घटनाओं के लिए 24/7 कार्डियोलॉजी टीम"
+          },
+          {
+            "title": "दुर्घटना एवं ट्रॉमा",
+            "description": "तत्काल प्रतिक्रिया के साथ स्तर-1 ट्रॉमा केयर सेंटर"
+          },
+          {
+            "title": "स्ट्रोक प्रबंधन",
+            "description": "गोल्डन ऑवर स्ट्रोक उपचार प्रोटोकॉल"
+          },
+          {
+            "title": "बाल चिकित्सा आपातकाल",
+            "description": "बच्चों के लिए समर्पित पीडियाट्रिक इमरजेंसी टीम"
+          },
+          {
+            "title": "गहन चिकित्सा (ICU)",
+            "description": "जरूरत पड़ने पर आईसीयू में तत्काल भर्ती"
+          },
+          {
+            "title": "एम्बुलेंस सेवाएँ",
+            "description": "उन्नत जीवन रक्षक (ALS) तकनीक युक्त एम्बुलेंस"
+          }
+        ]
+      },
+      "process": {
+        "title": "हमारी आपातकालीन देखभाल प्रक्रिया",
+        "steps": [
+          {
+            "title": "आगमन",
+            "description": "आपातकालीन गेट से सीधे अस्पताल में प्रवेश"
+          },
+          {
+            "title": "तत्काल मूल्यांकन",
+            "description": "आगमन के 2 मिनट के भीतर प्राथमिकता (ट्राइएज) जांच"
+          },
+          {
+            "title": "त्वरित निदान",
+            "description": "परिसर में 24 घंटे सीटी स्कैन, एक्स-रे और लैब जांच"
+          },
+          {
+            "title": "उपचार शुरू",
+            "description": "गंभीर मरीजों के लिए बिना किसी कागजी देरी के त्वरित इलाज"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "title": "हमारी आपातकालीन देखभाल क्यों चुनें?",
+        "points": [
+          "24/7 विशेषज्ञ डॉक्टरों की निरंतर उपलब्धता",
+          "अत्याधुनिक उपकरणों से सुसज्जित आपातकालीन कक्ष",
+          "तत्काल उपलब्ध उन्नत डायग्नोस्टिक उपकरण",
+          "पैरामेडिक्स युक्त क्रिटिकल केयर एम्बुलेंस",
+          "जीवन-घातक मामलों में कागजी कार्रवाई में कोई देरी नहीं",
+          "आईसीयू और ऑपरेशन थियेटर तक त्वरित सीधी पहुंच"
+        ]
+      },
+      "testimonial": {
+        "quote": "मध्यरात्रि में जब मेरे पति को दिल का दौरा पड़ा, तो इमरजेंसी टीम ने उनकी जान बचाई। बिना किसी कागजी देरी के उन्हें सीधे कैथ लैब में ले जाया गया।",
+        "name": "श्रीमती प्रिया शर्मा",
+        "date": "15 मई, 2023"
+      },
+      "bottomCta": {
+        "title": "क्या आपको तुरंत आपातकालीन देखभाल की आवश्यकता है?",
+        "callEmergency": "इमरजेंसी कॉल करें: {number}",
+        "getDirections": "रास्ता देखें",
+        "footer": "आपातकालीन विभाग 24 घंटे, सातों दिन, वर्ष के 365 दिन खुला है"
+      }
+    },
+    "inPatient": {
+      "id": "in-patient",
+      "slug": "in-patient",
+      "hero": {
+        "title": "इन-पेशेंट (भर्ती) सुविधाएँ",
+        "subtitle": "विश्वस्तरीय सुविधाओं, व्यक्तिगत देखभाल और आरामदायक स्वास्थ्य लाभ के माहौल का अनुभव करें।"
+      },
+      "overview": "हमारा अस्पताल रोगी-केंद्रित दृष्टिकोण के साथ प्रीमियम इन-पेशेंट देखभाल प्रदान करने के लिए प्रतिबद्ध है। हम आपके उपचार और रिकवरी के दौरान संपूर्ण आराम सुनिश्चित करने के लिए निजी वार्ड, विशेष आईसीयू इकाइयां, 24 घंटे नर्सिंग सहायता, रोगी परामर्श सेवाएँ और तीमारदारों के लिए आवास प्रदान करते हैं।",
+      "facilities": {
+        "title": "हमारी इन-पेशेंट सुविधाएँ",
+        "items": [
+          {
+            "title": "प्राइवेट कमरे",
+            "description": "गोपनीयता, व्यक्तिगत अलमारी और उचित वेंटिलेशन वाले विशाल कमरे"
+          },
+          {
+            "title": "डीलक्स सुइट्स",
+            "description": "अलग लिविंग एरिया और आधुनिक सुविधाओं के साथ प्रीमियम आवास"
+          },
+          {
+            "title": "गहन चिकित्सा इकाइयाँ (ICU)",
+            "description": "1:1 नर्सिंग देखभाल और उन्नत मॉनिटरिंग के साथ अत्याधुनिक आईसीयू"
+          },
+          {
+            "title": "आपातकालीन प्रतिक्रिया",
+            "description": "रोगी की किसी भी जरूरत के लिए 24/7 त्वरित प्रतिक्रिया दल"
+          },
+          {
+            "title": "ऑपरेशन थियेटर",
+            "description": "लैमिनार एयरफ्लो और उन्नत सर्जिकल उपकरणों से युक्त मॉड्यूलर ओटी"
+          },
+          {
+            "title": "पुनर्वास केंद्र",
+            "description": "आधुनिक उपकरणों और विशेषज्ञ थेरेपिस्टों के साथ व्यापक फिजियोथेरेपी"
+          },
+          {
+            "title": "डायग्नोस्टिक लैब्स",
+            "description": "तत्काल परिणामों के लिए त्वरित परीक्षण प्रसंस्करण वाली ऑन-साइट लैब"
+          },
+          {
+            "title": "24/7 फार्मेसी",
+            "description": "सभी आवश्यक दवाओं की निरंतर उपलब्धता के साथ 24 घंटे फार्मेसी सेवा"
+          }
+        ]
+      },
+      "rooms": {
+        "title": "आवास एवं कमरे के विकल्प",
+        "items": [
+          {
+            "name": "जनरल वार्ड",
+            "description": "आवश्यक सुविधाओं के साथ आरामदायक साझा आवास",
+            "features": [
+              "साझा बाथरूम",
+              "केंद्रीकृत एसी",
+              "नर्सिंग कॉल बटन"
+            ]
+          },
+          {
+            "name": "सेमी-प्राइवेट",
+            "description": "गोपनीयता विभाजन वाले दो-बेड वाले कमरे",
+            "features": [
+              "अटैच्ड बाथरूम",
+              "व्यक्तिगत लॉकर",
+              "टीवी",
+              "वाई-फाई"
+            ]
+          },
+          {
+            "name": "प्राइवेट रूम",
+            "description": "व्यक्तिगत देखभाल और शांति के लिए एकल कमरे",
+            "features": [
+              "अटैच्ड बाथरूम",
+              "टीवी",
+              "सोफा",
+              "वाई-फाई",
+              "तीमारदार कुर्सी"
+            ]
+          },
+          {
+            "name": "डीलक्स रूम",
+            "description": "अधिक स्थान और विलासिता के साथ उन्नत आराम",
+            "features": [
+              "सोफा कम बेड",
+              "प्रीमियम टॉयलेटरीज़",
+              "दैनिक समाचार पत्र"
+            ]
+          }
+        ]
+      },
+      "process": {
+        "title": "भर्ती प्रक्रिया",
+        "steps": [
+          {
+            "title": "परामर्श",
+            "description": "विशेषज्ञ चिकित्सक द्वारा मूल्यांकन"
+          },
+          {
+            "title": "प्रवेश (एडमिशन)",
+            "description": "भर्ती औपचारिकताओं को पूरा करना"
+          },
+          {
+            "title": "कमरा आवंटन",
+            "description": "उपयुक्त श्रेणी का कमरा आवंटित करना"
+          },
+          {
+            "title": "उपचार प्रारंभ",
+            "description": "चिकित्सीय देखभाल और मॉनिटरिंग शुरू"
+          },
+          {
+            "title": "डिस्चार्ज",
+            "description": "अंतिम स्वास्थ्य जांच और डिस्चार्ज सलाह"
+          }
+        ]
+      },
+      "whyChooseUs": {
+        "title": "हमारी इन-पेशेंट देखभाल क्यों चुनें?",
+        "column1": [
+          "24/7 नर्सिंग और चिकित्सीय देखरेख",
+          "व्यक्तिगत उपचार योजनाएँ",
+          "स्वच्छ, सुरक्षित एवं संक्रमण-मुक्त वातावरण",
+          "कड़े संक्रमण नियंत्रण प्रोटोकॉल",
+          "वरिष्ठ डॉक्टरों के दैनिक राउंड्स"
+        ],
+        "column2": [
+          "आधुनिक चिकित्सा उपकरण",
+          "अत्यंत आरामदायक रोगी बेड",
+          "तीमारदारों के लिए उत्कृष्ट सुविधाएँ",
+          "पौष्टिक एवं स्वच्छ भोजन सेवा",
+          "वाई-फाई एवं मनोरंजन सुविधाएं"
+        ]
+      },
+      "testimonials": {
+        "title": "रोगियों के अनुभव",
+        "items": [
+          {
+            "name": "राजेश मेहता",
+            "quote": "मेरी रिकवरी के दौरान प्राइवेट रूम बहुत आरामदायक था। नर्सिंग स्टाफ बेहद सतर्क और पेशेवर था।",
+            "stay": "सर्जरी उपरांत देखभाल, मई 2023"
+          },
+          {
+            "name": "प्रिया शर्मा",
+            "quote": "डीलक्स सुइट ने हमारे एक सप्ताह के प्रवास को बहुत आसान बना दिया, जिसमें मेरे पति के रुकने के लिए पर्याप्त जगह थी।",
+            "stay": "मातृत्व देखभाल, मार्च 2023"
+          }
+        ]
+      },
+      "helpdesk": {
+        "title": "एडमिशन हेल्पडेस्क",
+        "location": "ग्राउंड फ्लोर, मेन लॉबी - एडमिशन डेस्क",
+        "timing": "सोमवार से रविवार, सुबह 8:00 से रात 8:00 बजे तक",
+        "button": "एडमिशन में सहायता चाहिए?"
+      }
+    },
+    "outPatient": {
+      "id": "out-patient",
+      "slug": "out-patient",
+      "hero": {
+        "title": "आउटपेशेंट क्लीनिक (ओपीडी)",
+        "subtitle": "विशेषज्ञ परामर्श, व्यक्तिगत देखभाल"
+      },
+      "intro": "हमारे आउटपेशेंट क्लीनिक एक आरामदायक और सुविधाजनक माहौल में विशेष चिकित्सा देखभाल प्रदान करते हैं। 15 से अधिक विशेषज्ञ क्लीनिकों में अनुभवी डॉक्टरों द्वारा व्यापक स्वास्थ्य परीक्षण, डायग्नोस्टिक सेवाएं और व्यक्तिगत उपचार योजनाएं उपलब्ध कराई जाती हैं। बिना भर्ती हुए बेहतरीन चिकित्सा पाने के लिए हमारी ओपीडी सेवाएँ सर्वोत्तम हैं।",
+      "clinics": {
+        "title": "हमारे विशेषज्ञ क्लीनिक",
+        "items": [
+          {
+            "name": "कार्डियोलॉजी (हृदय रोग)",
+            "description": "निवारक कार्डियोलॉजी और उन्नत डायग्नोस्टिक्स सहित व्यापक हृदय देखभाल"
+          },
+          {
+            "name": "न्यूरोलॉजी (तंत्रिका तंत्र)",
+            "description": "मस्तिष्क और तंत्रिका तंत्र के विकारों के लिए विशेष परामर्श"
+          },
+          {
+            "name": "ऑर्थोपेडिक्स (हड्डी व जोड़)",
+            "description": "मस्कुलोस्केलेटल समस्याएं, खेल चोटें और जोड़ों की देखभाल"
+          },
+          {
+            "name": "पीडियाट्रिक्स (बाल रोग)",
+            "description": "बाल-अनुकूल वातावरण में बच्चों की व्यापक स्वास्थ्य देखभाल"
+          },
+          {
+            "name": "ऑप्थल्मोलॉजी (नेत्र रोग)",
+            "description": "नेत्र परीक्षण से लेकर उन्नत नेत्र उपचार तक संपूर्ण देखभाल"
+          },
+          {
+            "name": "जनरल मेडिसिन",
+            "description": "वयस्कों के लिए प्राथमिक स्वास्थ्य देखभाल और संपूर्ण स्वास्थ्य मूल्यांकन"
+          }
+        ]
+      },
+      "cta": {
+        "title": "आज ही अपना अपॉइंटमेंट बुक करें",
+        "subtitle": "हमारी सुविधाजनक बुकिंग प्रणाली के माध्यम से हमारे विशेषज्ञों से परामर्श का समय तय करें",
+        "button": "अपॉइंटमेंट बुक करें"
+      },
+      "features": {
+        "title": "हमारी ओपीडी देखभाल क्यों चुनें?",
+        "items": [
+          {
+            "title": "न्यूनतम प्रतीक्षा समय",
+            "description": "कुशल डिजिटल शेड्यूलिंग प्रणाली आपकी प्रतीक्षा को न्यूनतम करती है"
+          },
+          {
+            "title": "विशेषज्ञ चिकित्सक",
+            "description": "विभिन्न चिकित्सा क्षेत्रों के उच्च योग्य डॉक्टरों से परामर्श"
+          },
+          {
+            "title": "संपूर्ण डायग्नोस्टिक्स",
+            "description": "अस्पताल परिसर में ही ऑन-साइट लैब और इमेजिंग सुविधाएं"
+          }
+        ]
+      },
+      "faqs": {
+        "title": "अक्सर पूछे जाने वाले प्रश्न"
+      }
+    },
+    "healthChecks": {
+      "id": "health-checks",
+      "slug": "health-checks",
+      "header": {
+        "title": "हेल्थ चेक-अप पैकेज",
+        "subtitle": "आपकी आवश्यकताओं के अनुसार तैयार की गई व्यापक स्वास्थ्य जांच योजनाएं"
+      },
+      "recommended": "अनुशंसित",
+      "selected": "चयनित",
+      "select": "चुनें",
+      "packages": [
+        {
+          "id": "basic",
+          "title": "बेसिक हेल्थ चेक",
+          "description": "नियमित स्वास्थ्य निगरानी के लिए आवश्यक बुनियादी परीक्षण",
+          "price": "₹900",
+          "features": [
+            "कम्प्लीट ब्लड काउंट (CBC)",
+            "लिपिड प्रोफाइल (कोलेस्ट्रॉल)",
+            "लिवर फंक्शन टेस्ट (LFT)",
+            "किडनी फंक्शन टेस्ट (KFT)",
+            "यूरिन रूटीन जांच",
+            "वरिष्ठ चिकित्सक परामर्श"
+          ]
+        },
+        {
+          "id": "advanced",
+          "title": "एडवांस्ड स्क्रीनिंग",
+          "description": "रोगों की प्रारंभिक पहचान के लिए समग्र स्वास्थ्य मूल्यांकन",
+          "price": "₹2000",
+          "features": [
+            "बेसिक पैकेज की सभी जांचें शामिल",
+            "थायरॉइड फंक्शन टेस्ट (T3, T4, TSH)",
+            "मधुमेह (डायबिटीज) जांच",
+            "कार्डियक रिस्क मार्कर्स",
+            "छाती का डिजिटल एक्स-रे",
+            "ईसीजी (ECG)",
+            "विस्तृत डॉक्टर रिपोर्ट एवं परामर्श"
+          ]
+        },
+        {
+          "id": "executive",
+          "title": "एग्जीक्यूटिव फुल बॉडी चेक",
+          "description": "संपूर्ण शारीरिक मूल्यांकन के लिए पूर्ण डायग्नोस्टिक पैकेज",
+          "price": "₹4000",
+          "features": [
+            "एडवांस्ड पैकेज की सभी जांचें शामिल",
+            "कैंसर मार्कर्स स्क्रीनिंग",
+            "हड्डी घनत्व (बोन डेंसिटी) परीक्षण",
+            "पेट का संपूर्ण अल्ट्रासाउंड",
+            "कार्डियक स्ट्रेस टेस्ट",
+            "आहार विशेषज्ञ (डाइटिशियन) परामर्श",
+            "व्यक्तिगत स्वास्थ्य कार्ययोजना"
+          ]
+        },
+        {
+          "id": "senior",
+          "title": "सीनियर सिटीजन वेलनेस",
+          "description": "उम्र संबंधी स्वास्थ्य चिंताओं के लिए विशेष स्क्रीनिंग पैकेज",
+          "price": "₹3000",
+          "features": [
+            "एडवांस्ड पैकेज की सभी जांचें शामिल",
+            "गठिया (आर्थराइटिस) जांच",
+            "संज्ञानात्मक (कॉग्निटिव) मूल्यांकन",
+            "बोन मिनरल डेंसिटी जांच",
+            "दृष्टि एवं श्रवण परीक्षण",
+            "जेरियाट्रिक विशेषज्ञ परामर्श"
+          ]
+        }
+      ],
+      "cta": {
+        "title": "क्या आप अपने स्वास्थ्य को प्राथमिकता देने के लिए तैयार हैं?",
+        "subtitle": "आज ही अपना हेल्थ चेक पैकेज बुक करें और 48 घंटे में विस्तृत रिपोर्ट प्राप्त करें।",
+        "bookNow": "अभी बुक करें",
+        "consultant": "हमारे विशेषज्ञ से बात करें"
+      }
+    }
+  }
+}

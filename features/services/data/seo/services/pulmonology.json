@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Pulmonology | Synergy Hospital",
+    "description": "Respiratory care for asthma, COPD, lung infections, and sleep disorders.",
+    "keywords": [
+      "Pulmonology",
+      "Lung Specialist",
+      "Asthma",
+      "Breathing Problems"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Pulmonology | Synergy Hospital",
+      "description": "Respiratory care for asthma, COPD, lung infections, and sleep disorders.",
+      "url": "/services/pulmonology",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/pulmonology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Pulmonology | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/pulmonology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Pulmonology | Synergy Hospital",
+      "description": "Respiratory care for asthma, COPD, lung infections, and sleep disorders.",
+      "images": [
+        "/images/services/pulmonology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/pulmonology",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/pulmonology.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/pulmonology"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में पल्मोनोलॉजी (श्वसन एवं फेफड़े रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/pulmonology.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

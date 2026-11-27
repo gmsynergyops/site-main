@@ -1,0 +1,352 @@
+{
+  "en": {
+    "hero": {
+      "title": "Comprehensive Cancer Care With Compassion & Clinical Excellence",
+      "subtitle": "Equipped with advanced robotic surgery, precision linear accelerator, and North India's premier oncologists.",
+      "videos": {
+        "desktop": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/homepage-main/m1v.mp4",
+        "mobile": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/homepage-main/m2v.mp4",
+        "poster": "/videos/homepage-main/poster-desktop.webp"
+      },
+      "cta": {
+        "label": "Explore More",
+        "href": "#specialties"
+      }
+    },
+    "floatingBar": {
+      "bookAppointment": {
+        "label": "Book Appointment",
+        "tooltip": "Book Appointment",
+        "href": "/book-appointment"
+      },
+      "hospitals": {
+        "label": "Hospitals",
+        "tooltip": "Hospitals & Network",
+        "href": "/centers/network"
+      },
+      "callUs": {
+        "label": "Call Us",
+        "tooltip": "Contact Now",
+        "phone": "+917234006595"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "tooltip": "Chat on WhatsApp",
+        "number": "7234006595"
+      }
+    },
+    "specialties": {
+      "title": "Discover Our Centres of Clinical Excellence",
+      "description": "At Synergy Superspecialty Hospital and Cancer Institute, we are committed to delivering world-class healthcare with state-of-the-art medical technology and multidisciplinary care.",
+      "viewAllLabel": "View all Specialties",
+      "viewAllHref": "/services/all"
+    },
+    "ayushmanBharat": {
+      "title": "Pradhan Mantri Ayushmaan Bharat Yojana",
+      "description": "The Ayushmaan Bharat Card, launched under the Pradhan Mantri Jan Arogya Yojana (PM-JAY), is a revolutionary step toward providing universal health coverage in India. It offers cashless healthcare services up to ₹5 lakh per family per year for secondary and tertiary hospitalization across public and private empanelled hospitals. Targeting economically vulnerable families, the scheme ensures access to quality healthcare without financial hardship. Beneficiaries can avail treatments for a wide range of diseases, surgeries, and medical procedures. With minimal documentation, quick approvals, and a vast network of hospitals, Ayushmaan Bharat empowers millions to lead healthier, more secure lives with dignity.",
+      "images": {
+        "pmjay": "/insurance-companies/PMJAY.png",
+        "modi": "/MODI.png",
+        "yogi": "/Oggy.jpg",
+        "cardImage": "/Ayushman-Card.jpg"
+      },
+      "benefits": {
+        "title": "Ayushmaan Bharat Card Benefits",
+        "whatIs": {
+          "title": "What is Ayushmaan Bharat?",
+          "description": "A national health protection scheme providing coverage of ₹5 lakh per family annually for secondary and tertiary care hospitalization."
+        },
+        "availing": {
+          "title": "Availing Benefits",
+          "description": "Present your valid Ayushmaan Bharat Card and ID proof at our insurance desk. We handle all authorization processes directly with the scheme administrators."
+        }
+      },
+      "getCovered": {
+        "title": "Get Covered Today",
+        "description": "Visit our Insurance Desk for easy enrollment and cashless treatment assistance."
+      }
+    },
+    "hospitalHighlights": {
+      "title": "Transforming Lives Through Healthcare Excellence",
+      "description": "Synergy Super-specialty Hospital and Cancer Institute, established in 2021, is committed to delivering exceptional healthcare across Eastern UP and Western Bihar.",
+      "items": [
+        {
+          "id": "patientsTreated",
+          "icon": "👩🏻‍⚕️",
+          "number": "1,00,000+",
+          "title": "Patients Treated",
+          "description": "Delivering quality healthcare to over one lakh patients with compassion and expertise."
+        },
+        {
+          "id": "successfulSurgeries",
+          "icon": "🪡",
+          "number": "12,000+",
+          "title": "Successful Surgeries",
+          "description": "Performed a wide range of complex surgeries with precision and care."
+        },
+        {
+          "id": "livesSaved",
+          "icon": "❤️",
+          "number": "Countless",
+          "title": "Lives Saved",
+          "description": "Round-the-clock emergency and critical care ensuring timely intervention and survival."
+        },
+        {
+          "id": "departmentsOfExcellence",
+          "icon": "🏥",
+          "number": "25+",
+          "title": "Departments of Excellence",
+          "description": "Comprehensive super-specialty departments including oncology, cardiology, neurology, and more."
+        },
+        {
+          "id": "cancerCasesTreated",
+          "icon": "🎗️",
+          "number": "8,000+",
+          "title": "Cancer Cases Treated",
+          "description": "Advanced oncology treatments for all types of cancers with a patient-first approach."
+        },
+        {
+          "id": "diagnosesPerformed",
+          "icon": "🩺",
+          "number": "50,000+",
+          "title": "Diagnoses Performed",
+          "description": "State-of-the-art diagnostic infrastructure enabling early and accurate detection."
+        }
+      ]
+    },
+    "galleryMarquee": {
+      "title": "Media Gallery",
+      "subtitle": "Explore our collection of photos and videos showcasing hospital facilities, medical advancements, community events, and patient stories."
+    },
+    "leaders": {
+      "title": "Meet Our Leaders"
+    },
+    "news": {
+      "heading": "What's New At Synergy"
+    },
+    "patientTestimonials": {
+      "title": "See What Our Patients Say"
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Find answers to common questions about our services, treatments, appointments, and hospital facilities.",
+      "items": [
+        {
+          "id": "faq-services",
+          "question": "What services does Synergy Super Speciality Hospital and Cancer Institute provide?",
+          "answer": "We offer a complete range of oncology services including Surgical, Medical, and Radiation Oncology, along with diagnostics, rehabilitation, pain management, and supportive care."
+        },
+        {
+          "id": "faq-operational",
+          "question": "Is Synergy Cancer Hospital open 24/7?",
+          "answer": "Yes, our hospital is operational 24 hours a day, 7 days a week to ensure timely care for patients."
+        },
+        {
+          "id": "faq-cancerTypes",
+          "question": "Do you treat all types of cancers?",
+          "answer": "Yes, we specialize in treating various forms of cancer including breast, lung, prostate, cervical, colorectal, blood cancers, and more."
+        },
+        {
+          "id": "faq-walkIn",
+          "question": "Are walk-in consultations available?",
+          "answer": "While walk-ins are accepted, we recommend booking an appointment in advance to avoid waiting."
+        },
+        {
+          "id": "faq-location",
+          "question": "How do I reach the hospital from the Gorakhpur railway station?",
+          "answer": "We are located a short drive from Gorakhpur Junction. You can use cab services, autos, or contact us for location assistance."
+        },
+        {
+          "id": "faq-doctors",
+          "question": "Are the doctors certified and experienced in oncology?",
+          "answer": "Yes, all our oncologists are highly qualified and have advanced training in surgical, medical, and radiation oncology."
+        },
+        {
+          "id": "faq-payment",
+          "question": "What are the available payment options?",
+          "answer": "We accept cash, credit/debit cards, UPI payments, and most major health insurance plans."
+        },
+        {
+          "id": "faq-insurance",
+          "question": "Is insurance accepted at your hospital?",
+          "answer": "Yes, we work with multiple insurance providers. Please bring your insurance documents for smooth processing."
+        }
+      ]
+    }
+  },
+  "hi": {
+    "hero": {
+      "title": "संवेदना और चिकित्सा उत्कृष्टता के साथ समग्र कैंसर उपचार",
+      "subtitle": "उन्नत रोबोटिक सर्जरी, सटीक लीनियर एक्सेलरेटर और उत्तर भारत के शीर्ष ऑन्कोलॉजिस्ट्स से सुसज्जित।",
+      "videos": {
+        "desktop": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/homepage-main/m1v.mp4",
+        "mobile": "https://ik.imagekit.io/synergycancer/synergy-hospital/videos/homepage-main/m2v.mp4",
+        "poster": "/videos/homepage-main/poster-desktop.webp"
+      },
+      "cta": {
+        "label": "और जानें",
+        "href": "#specialties"
+      }
+    },
+    "floatingBar": {
+      "bookAppointment": {
+        "label": "अपॉइंटमेंट बुक करें",
+        "tooltip": "अपॉइंटमेंट बुक करें",
+        "href": "/contact"
+      },
+      "hospitals": {
+        "label": "अस्पताल",
+        "tooltip": "अस्पताल व केंद्र",
+        "href": "/centers/network"
+      },
+      "callUs": {
+        "label": "कॉल करें",
+        "tooltip": "हेल्पलाइन कॉल करें (+91 7234006595)",
+        "phone": "+91-9555-66-88-99"
+      },
+      "whatsapp": {
+        "label": "व्हाट्सएप",
+        "tooltip": "व्हाट्सएप पर चैट करें",
+        "number": "+91-9555668899"
+      }
+    },
+    "specialties": {
+      "title": "हमारे क्लीनिकल उत्कृष्टता केंद्रों की खोज करें",
+      "description": "सिनर्जी सुपरस्पेशलिटी हॉस्पिटल और कैंसर इंस्टिट्यूट में, हम विश्व-स्तरीय स्वास्थ्य सेवा, अत्याधुनिक चिकित्सा तकनीक और बहु-विषयक देखभाल प्रदान करने के लिए प्रतिबद्ध हैं।",
+      "viewAllLabel": "सभी विशेषताएं देखें",
+      "viewAllHref": "/services/all"
+    },
+    "ayushmanBharat": {
+      "title": "प्रधानमंत्री आयुष्मान भारत योजना",
+      "description": "प्रधानमंत्री जन आरोग्य योजना (पीएम-जेएवाई) के तहत लॉन्च किया गया आयुष्मान भारत कार्ड, भारत में सार्वभौमिक स्वास्थ्य कवरेज प्रदान करने की दिशा में एक क्रांतिकारी कदम है। यह सार्वजनिक और निजी अस्पतालों में द्वितीयक और तृतीयक अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक की नकद रहित स्वास्थ्य सेवाएं प्रदान करता है। आर्थिक रूप से कमजोर परिवारों को लक्षित करते हुए, यह योजना वित्तीय कठिनाई के बिना गुणवत्तापूर्ण स्वास्थ्य सेवा तक पहुंच सुनिश्चित करती है। लाभार्थी विभिन्न प्रकार की बीमारियों, सर्जरी और चिकित्सा प्रक्रियाओं के लिए उपचार प्राप्त कर सकते हैं। न्यूनतम दस्तावेज़ीकरण, त्वरित अनुमोदन और अस्पतालों के विशाल नेटवर्क के साथ, आयुष्मान भारत लाखों लोगों को गरिमा के साथ स्वस्थ और अधिक सुरक्षित जीवन जीने में सशक्त बनाता है।",
+      "images": {
+        "pmjay": "/insurance-companies/PMJAY.png",
+        "modi": "/MODI.png",
+        "yogi": "/Oggy.jpg",
+        "cardImage": "/Ayushman-Card.jpg"
+      },
+      "benefits": {
+        "title": "आयुष्मान भारत कार्ड लाभ",
+        "whatIs": {
+          "title": "आयुष्मान भारत क्या है?",
+          "description": "एक राष्ट्रीय स्वास्थ्य सुरक्षा योजना जो द्वितीयक और तृतीयक देखभाल अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष ₹5 लाख का कवरेज प्रदान करती है।"
+        },
+        "availing": {
+          "title": "लाभ प्राप्त करना",
+          "description": "हमारे बीमा डेस्क पर अपना वैध आयुष्मान भारत कार्ड और पहचान प्रमाण प्रस्तुत करें। हम योजना प्रशासकों के साथ सीधे सभी प्राधिकरण प्रक्रियाओं को संभालते हैं।"
+        }
+      },
+      "getCovered": {
+        "title": "आज ही कवर प्राप्त करें",
+        "description": "आसान नामांकन और नकद रहित उपचार सहायता के लिए हमारे बीमा डेस्क पर जाएं।"
+      }
+    },
+    "hospitalHighlights": {
+      "title": "स्वास्थ्य उत्कृष्टता के माध्यम से जीवन को परिवर्तित करना",
+      "description": "सिनर्जी सुपर-स्पेशलिटी हॉस्पिटल और कैंसर इंस्टिट्यूट, 2021 में स्थापित, पूर्वांचल और पश्चिमी बिहार में असाधारण स्वास्थ्य सेवा प्रदान करने के लिए प्रतिबद्ध है।",
+      "items": [
+        {
+          "id": "patientsTreated",
+          "icon": "👩🏻‍⚕️",
+          "number": "1,00,000+",
+          "title": "रोगियों का उपचार",
+          "description": "एक लाख से अधिक रोगियों को करुणा और विशेषज्ञता के साथ गुणवत्तापूर्ण स्वास्थ्य सेवा प्रदान करना।"
+        },
+        {
+          "id": "successfulSurgeries",
+          "icon": "🪡",
+          "number": "12,000+",
+          "title": "सफल सर्जरी",
+          "description": "सटीकता और देखभाल के साथ जटिल सर्जरी की एक विस्तृत श्रृंखला का प्रदर्शन।"
+        },
+        {
+          "id": "livesSaved",
+          "icon": "❤️",
+          "number": "अनगिनत",
+          "title": "बचाई गई जिंदगियां",
+          "description": "समय पर हस्तक्षेप और उत्तरजीविता सुनिश्चित करने के लिए चौबीसों घंटे आपातकालीन और गंभीर देखभाल।"
+        },
+        {
+          "id": "departmentsOfExcellence",
+          "icon": "🏥",
+          "number": "25+",
+          "title": "उत्कृष्टता के विभाग",
+          "description": "ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी और अन्य सहित व्यापक सुपर-स्पेशलिटी विभाग।"
+        },
+        {
+          "id": "cancerCasesTreated",
+          "icon": "🎗️",
+          "number": "8,000+",
+          "title": "कैंसर के मामलों का उपचार",
+          "description": "रोगी-प्रथम दृष्टिकोण के साथ सभी प्रकार के कैंसर के लिए उन्नत ऑन्कोलॉजी उपचार।"
+        },
+        {
+          "id": "diagnosesPerformed",
+          "icon": "🩺",
+          "number": "50,000+",
+          "title": "निदान किए गए",
+          "description": "प्रारंभिक और सटीक पहचान को सक्षम करने वाला अत्याधुनिक नैदानिक बुनियादी ढांचा।"
+        }
+      ]
+    },
+    "galleryMarquee": {
+      "title": "मीडिया गैलरी",
+      "subtitle": "अस्पताल की सुविधाओं, चिकित्सा प्रगति, समुदाय के कार्यक्रमों, और रोगी की कहानियों का प्रदर्शन करने वाले फ़ोटो और वीडियो का हमारा संग्रह देखें।"
+    },
+    "leaders": {
+      "title": "हमारे लीडर्स से मिलें"
+    },
+    "news": {
+      "heading": "सिनर्जी में क्या नया है"
+    },
+    "patientTestimonials": {
+      "title": "हमारे रोगी क्या कहते हैं"
+    },
+    "faqs": {
+      "title": "सामान्य पूछे जाने वाले प्रश्न",
+      "subtitle": "हमारी सेवाओं, उपचारों, नियुक्तियों और अस्पताल सुविधाओं के बारे में सामान्य प्रश्नों के उत्तर पाएं।",
+      "items": [
+        {
+          "id": "faq-services",
+          "question": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल और कैंसर इंस्टिट्यूट कौन सी सेवाएं प्रदान करता है?",
+          "answer": "हम सर्जिकल, मेडिकल और रेडिएशन ऑन्कोलॉजी के साथ-साथ डायग्नोस्टिक्स, पुनर्वास, दर्द प्रबंधन और सहायक देखभाल सहित ऑन्कोलॉजी सेवाओं की पूरी श्रृंखला प्रदान करते हैं।"
+        },
+        {
+          "id": "faq-operational",
+          "question": "क्या सिनर्जी कैंसर हॉस्पिटल 24/7 खुला रहता है?",
+          "answer": "हां, हमारा अस्पताल रोगियों को समय पर देखभाल सुनिश्चित करने के लिए 24 घंटे, सप्ताह के 7 दिन काम करता है।"
+        },
+        {
+          "id": "faq-cancerTypes",
+          "question": "क्या आप सभी प्रकार के कैंसर का इलाज करते हैं?",
+          "answer": "हां, हम स्तन, फेफड़े, प्रोस्टेट, सर्वाइकal, कोलोरेक्टल, ब्लड कैंसर और अन्य सहित विभिन्न प्रकार के कैंसर के इलाज में विशेषज्ञता रखते हैं।"
+        },
+        {
+          "id": "faq-walkIn",
+          "question": "क्या वॉक-इन परामर्श उपलब्ध हैं?",
+          "answer": "हालांकि वॉक-इन स्वीकार किए जाते हैं, लेकिन प्रतीक्षा से बचने के लिए हम पहले से अपॉइंटमेंट बुक करने की सलाह देते हैं।"
+        },
+        {
+          "id": "faq-location",
+          "question": "गोरखपुर रेलवे स्टेशन से अस्पताल तक कैसे पहुंचें?",
+          "answer": "हम गोरखपुर जंक्शन से थोड़ी दूरी पर स्थित हैं। आप कैब सेवाओं, ऑटो का उपयोग कर सकते हैं या स्थान सहायता के लिए हमसे संपर्क कर सकते हैं।"
+        },
+        {
+          "id": "faq-doctors",
+          "question": "क्या डॉक्टर ऑन्कोलॉजी में प्रमाणित और अनुभवी हैं?",
+          "answer": "हां, हमारे सभी ऑन्कोलॉजिस्ट अत्यधिक योग्य हैं और सर्जिकल, मेडिकल और रेडिएशन ऑन्कोलॉजी में उन्नत प्रशिक्षण प्राप्त हैं।"
+        },
+        {
+          "id": "faq-payment",
+          "question": "उपलब्ध भुगतान विकल्प क्या हैं?",
+          "answer": "हम नकद, क्रेडिट/डेबिट कार्ड, यूपीआई भुगतान और अधिकांश प्रमुख स्वास्थ्य बीमा योजनाओं को स्वीकार करते हैं।"
+        },
+        {
+          "id": "faq-insurance",
+          "question": "क्या आपके अस्पताल में बीमा स्वीकार किया जाता है?",
+          "answer": "हां, हम कई बीमा प्रदाताओं के साथ काम करते हैं। सुचारू प्रसंस्करण के लिए कृपया अपने बीमा दस्तावेज लाएं।"
+        }
+      ]
+    }
+  }
+}

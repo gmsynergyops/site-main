@@ -1,0 +1,840 @@
+{
+  "en": {
+    "header": {
+      "eyebrow": "Specialized Care",
+      "title": "Specialized Services",
+      "subtitle": "Advanced clinical care, modern infrastructure and experienced medical teams focused on better patient outcomes."
+    },
+    "buttons": {
+      "bookAppointment": "Book an Appointment",
+      "emergencyHotline": "Emergency Hotline"
+    },
+    "sections": {
+      "whatWeOffer": "What We Offer",
+      "synergyDifference": "The Synergy Difference",
+      "ourCommitment": "Our Commitment"
+    },
+    "emergencyBanner": {
+      "title": "Emergency Services Available 24/7",
+      "description": "For emergency cases in any of these specialized units, please call our emergency hotline at <phoneLink>{phone}</phoneLink> or proceed directly to our emergency department."
+    },
+    "services": {
+      "ICU": {
+        "id": "icu",
+        "key": "ICU",
+        "label": "Intensive Care Unit",
+        "shortLabel": "ICU",
+        "title": "Advanced Critical Care.",
+        "subtitle": "Compassionate Healing.",
+        "description": "At Synergy Super Speciality Hospital & Cancer Institute, our Intensive Care Unit is designed to provide comprehensive, round-the-clock care for patients with life-threatening illnesses, severe injuries, and post-operative critical conditions.",
+        "secondaryDescription": "Our multidisciplinary critical care team combines clinical expertise with advanced monitoring technology to deliver timely, evidence-based treatment in a safe and compassionate environment.",
+        "iconKey": "HeartPulse",
+        "stats": [
+          {
+            "value": "24×7",
+            "label": "Critical care"
+          },
+          {
+            "value": "Multi",
+            "label": "Parameter monitoring"
+          },
+          {
+            "value": "Adult",
+            "label": "Dedicated ICU"
+          }
+        ],
+        "servicesTitle": "Our ICU Services",
+        "serviceItems": [
+          {
+            "kind": "line",
+            "text": "24×7 Critical Care Management"
+          },
+          {
+            "kind": "line",
+            "text": "Multi-Parameter Bedside Monitoring"
+          },
+          {
+            "kind": "line",
+            "text": "Advanced Mechanical Ventilator Support"
+          },
+          {
+            "kind": "line",
+            "text": "High Flow Nasal Oxygen (HFNO)"
+          },
+          {
+            "kind": "line",
+            "text": "Non-Invasive Ventilation (BiPAP/CPAP)"
+          },
+          {
+            "kind": "line",
+            "text": "Invasive Hemodynamic Monitoring"
+          },
+          {
+            "kind": "line",
+            "text": "Central Venous & Arterial Line Monitoring"
+          },
+          {
+            "kind": "line",
+            "text": "Emergency Resuscitation & Code Blue Response"
+          },
+          {
+            "kind": "line",
+            "text": "Post-Operative Intensive Care"
+          },
+          {
+            "kind": "line",
+            "text": "Sepsis & Septic Shock Management"
+          },
+          {
+            "kind": "line",
+            "text": "Stroke & Neurological Critical Care"
+          },
+          {
+            "kind": "line",
+            "text": "Cardiac Monitoring & Critical Cardiac Care"
+          },
+          {
+            "kind": "line",
+            "text": "Trauma & Accident Critical Care"
+          },
+          {
+            "kind": "line",
+            "text": "Renal Support & Dialysis Coordination"
+          },
+          {
+            "kind": "line",
+            "text": "Nutritional & Rehabilitation Support"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "Conditions We Treat",
+            "iconKey": "Siren",
+            "type": "tag",
+            "items": [
+              "Severe infections and sepsis",
+              "Respiratory failure",
+              "Cardiac emergencies",
+              "Stroke & neurological disorders",
+              "Multi-organ failure",
+              "Poisoning & drug overdose",
+              "Major trauma & road traffic accidents",
+              "Post-operative complications",
+              "Acute kidney injury",
+              "Cancer-related critical illnesses",
+              "Shock & emergency conditions"
+            ]
+          },
+          {
+            "title": "ICU Facilities",
+            "iconKey": "BedDouble",
+            "type": "check",
+            "items": [
+              "Dedicated Adult ICU",
+              "Central Oxygen & Medical Gas Pipeline",
+              "Isolation Beds for Infection Control",
+              "Computerized Documentation",
+              "Infusion & Syringe Pumps",
+              "Defibrillator & Crash Cart",
+              "Portable Ultrasound Support",
+              "ABG (Arterial Blood Gas) Analysis",
+              "Emergency Laboratory & Imaging Support",
+              "24×7 Pharmacy Services",
+              "Strict Infection Prevention Protocols"
+            ]
+          }
+        ],
+        "whyTitle": "Why Choose Synergy ICU?",
+        "why": [
+          "Highly Experienced Critical Care Team",
+          "24×7 Intensivist Supervision",
+          "Evidence-Based Treatment Protocols",
+          "NABH Standard Patient Safety Practices",
+          "Advanced Life Support Equipment",
+          "Multidisciplinary Consultant Support",
+          "Compassionate Nursing Care",
+          "Rapid Emergency Response System",
+          "Patient & Family-Centered Care"
+        ],
+        "images": [
+          "/specializations/icu/1.jpeg",
+          "/specializations/icu/2.jpeg",
+          "/specializations/icu/3.jpeg"
+        ],
+        "commitment": "At Synergy, every second matters. Our ICU is committed to delivering timely interventions, continuous monitoring, and compassionate care to improve survival and support faster recovery for critically ill patients."
+      },
+      "OT": {
+        "id": "ot",
+        "key": "OT",
+        "label": "Operation Theatres",
+        "shortLabel": "OT",
+        "title": "Precision Surgery.",
+        "subtitle": "Advanced Technology. Uncompromising Safety.",
+        "description": "Our Operation Theatre Complex is designed to deliver safe, efficient, and high-quality surgical care across multiple specialties. Equipped with modern surgical technology and built to stringent infection-control standards, our OT complex supports routine, advanced, and emergency surgeries.",
+        "secondaryDescription": "With three dedicated Operation Theatres and a team of highly experienced surgeons, anaesthesiologists, OT technicians, and perioperative nurses, Synergy has successfully performed more than 5,000 surgeries.",
+        "iconKey": "Syringe",
+        "stats": [
+          {
+            "value": "3",
+            "label": "Dedicated operation theatres"
+          },
+          {
+            "value": "1",
+            "label": "Advanced modular OT"
+          },
+          {
+            "value": "5,000+",
+            "label": "Successful surgeries"
+          },
+          {
+            "value": "24×7",
+            "label": "Emergency surgical services"
+          }
+        ],
+        "servicesTitle": "Our OT Infrastructure",
+        "serviceItems": [
+          {
+            "kind": "card",
+            "title": "Modular Operation Theatre",
+            "desc": "State-of-the-art infrastructure built for advanced and complex surgeries to international standards."
+          },
+          {
+            "kind": "card",
+            "title": "Major Operation Theatre",
+            "desc": "Dedicated for major surgical procedures requiring comprehensive anaesthesia support and perioperative care."
+          },
+          {
+            "kind": "card",
+            "title": "Minor Operation Theatre",
+            "desc": "Built for minimally invasive, day-care and minor procedures — faster recovery, shorter hospital stay."
+          }
+        ],
+        "blocks": [
+          {
+            "title": "Advanced OT Features",
+            "iconKey": "Activity",
+            "type": "check",
+            "items": [
+              "Advanced LED Shadowless Operating Lights",
+              "Modern Anaesthesia Workstations",
+              "Multiparameter Patient Monitoring",
+              "High-End Electrosurgical Units",
+              "Advanced Surgical Instrumentation",
+              "Central Medical Gas Pipeline System",
+              "HEPA Filtered Air Handling System",
+              "Positive Pressure Ventilation",
+              "Laminar Air Flow Technology",
+              "Sterile OT Environment",
+              "Dedicated Pre-Operative & Recovery Areas",
+              "Fully Equipped Emergency Crash Cart",
+              "Uninterrupted Power Backup"
+            ]
+          },
+          {
+            "title": "Our Surgical Expertise",
+            "iconKey": "Scissors",
+            "type": "tag",
+            "items": [
+              "Surgical Oncology",
+              "General Surgery",
+              "Laparoscopic Surgery",
+              "Gastrointestinal Surgery",
+              "Head & Neck Surgery",
+              "Breast Surgery",
+              "Gynaecological Surgery",
+              "Urological Procedures",
+              "Orthopaedic Surgery",
+              "Trauma & Emergency Surgery",
+              "Plastic & Reconstructive Surgery",
+              "Minor Day-Care Procedures"
+            ]
+          },
+          {
+            "title": "Patient Safety Protocols",
+            "iconKey": "ShieldCheck",
+            "type": "check",
+            "items": [
+              "WHO Surgical Safety Checklist",
+              "NABH-Compliant OT Protocols",
+              "Strict Sterilization & CSSD Support",
+              "Surgical Site Infection Prevention Measures",
+              "Time-Out & Patient Identification Protocol",
+              "Safe Anaesthesia Practices",
+              "Continuous Intraoperative Monitoring",
+              "Dedicated Infection Control Team"
+            ]
+          },
+          {
+            "title": "Expert Surgical Team",
+            "iconKey": "Users",
+            "type": "check",
+            "items": [
+              "Experienced Consultant Surgeons",
+              "Expert Surgical Oncologists",
+              "Skilled Anaesthesiologists",
+              "Trained OT Nurses",
+              "Certified OT Technicians",
+              "Infection Control Professionals",
+              "Critical Care & Emergency Support Team"
+            ]
+          }
+        ],
+        "whyTitle": "Why Choose Synergy Operation Theatres?",
+        "why": [
+          "5,000+ Successful Surgeries",
+          "Three Dedicated Operation Theatres",
+          "Advanced Modular OT Technology",
+          "Highly Experienced Surgical Team",
+          "24×7 Emergency Surgical Services",
+          "NABH Standard Safety Protocols",
+          "Advanced Anaesthesia & Monitoring Systems",
+          "Strict Infection Prevention Measures",
+          "Comprehensive Multidisciplinary Surgical Care",
+          "Excellent Clinical Outcomes with Compassionate Care"
+        ],
+        "images": [
+          "/specializations/ot/1.png",
+          "/specializations/ot/2.png",
+          "/specializations/ot/3.png"
+        ]
+      },
+      "PHYSIOTHERAPY": {
+        "id": "physiotherapy",
+        "key": "PHYSIOTHERAPY",
+        "label": "Physiotherapy & Rehabilitation",
+        "shortLabel": "Physiotherapy",
+        "title": "Restoring Mobility.",
+        "subtitle": "Relieving Pain. Rebuilding Lives.",
+        "description": "At Synergy Super Speciality Hospital & Cancer Institute, our Physiotherapy & Rehabilitation Department is dedicated to helping patients recover faster, reduce pain, improve mobility, and regain independence.",
+        "secondaryDescription": "Our experienced physiotherapists provide personalized rehabilitation programs using evidence-based techniques and modern therapeutic equipment for patients of all age groups.",
+        "iconKey": "PersonStanding",
+        "stats": [
+          {
+            "value": "1:1",
+            "label": "Personalized therapy"
+          },
+          {
+            "value": "All",
+            "label": "Age groups"
+          },
+          {
+            "value": "Evidence",
+            "label": "Based care"
+          }
+        ],
+        "servicesTitle": "Our Physiotherapy Services",
+        "serviceItems": [
+          {
+            "kind": "line",
+            "text": "Orthopaedic Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Post-Operative Physiotherapy"
+          },
+          {
+            "kind": "line",
+            "text": "Neurological Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Sports Injury Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Pain Management Therapy"
+          },
+          {
+            "kind": "line",
+            "text": "Spine & Back Pain Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Joint Replacement Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Stroke Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Cancer Rehabilitation"
+          },
+          {
+            "kind": "line",
+            "text": "Geriatric Physiotherapy"
+          },
+          {
+            "kind": "line",
+            "text": "Pediatric Physiotherapy"
+          },
+          {
+            "kind": "line",
+            "text": "Balance & Gait Training"
+          },
+          {
+            "kind": "line",
+            "text": "Exercise Therapy"
+          },
+          {
+            "kind": "line",
+            "text": "Electrotherapy"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "Rehabilitation Highlights",
+            "iconKey": "Activity",
+            "type": "check",
+            "items": [
+              "Comprehensive Rehabilitation Services",
+              "Personalized One-to-One Therapy Sessions",
+              "Advanced Electrotherapy Equipment",
+              "Specialized Orthopaedic & Neurological Rehabilitation",
+              "Post-Operative Recovery Programs",
+              "Cancer & Palliative Rehabilitation",
+              "Experienced Physiotherapy Team",
+              "Evidence-Based Treatment Protocols",
+              "Focus on Faster Recovery & Improved Quality of Life"
+            ]
+          }
+        ],
+        "whyTitle": "Why Choose Synergy Physiotherapy?",
+        "why": [
+          "Personalized Treatment Plans",
+          "Experienced Physiotherapists",
+          "Advanced Rehabilitation Techniques",
+          "Pain Relief & Functional Recovery",
+          "Post-Surgical Rehabilitation",
+          "Stroke & Neurological Care",
+          "Cancer Rehabilitation Support",
+          "Patient-Centered, Evidence-Based Care"
+        ],
+        "images": [
+          "/specializations/physio/1.jpeg",
+          "/specializations/physio/2.jpeg",
+          "/specializations/physio/3.jpeg"
+        ]
+      }
+    }
+  },
+  "hi": {
+    "header": {
+      "eyebrow": "विशेषज्ञ देखभाल",
+      "title": "विशेषीकृत सेवाएँ",
+      "subtitle": "उन्नत क्लिनिकल देखभाल, आधुनिक इंफ्रास्ट्रक्चर और बेहतर उपचार परिणामों के लिए समर्पित अनुभवी मेडिकल टीम।"
+    },
+    "buttons": {
+      "bookAppointment": "अपॉइंटमेंट बुक करें",
+      "emergencyHotline": "आपातकालीन हेल्पलाइन"
+    },
+    "sections": {
+      "whatWeOffer": "हमारी प्रमुख सेवाएँ",
+      "synergyDifference": "सिनर्जी की विशेषताएँ",
+      "ourCommitment": "हमारी प्रतिबद्धता"
+    },
+    "emergencyBanner": {
+      "title": "24/7 आपातकालीन सेवाएँ उपलब्ध",
+      "description": "इन विशेष इकाइयों में आपातकालीन मामलों के लिए, कृपया हमारी हेल्पलाइन <phoneLink>{phone}</phoneLink> पर कॉल करें या सीधे हमारे आपातकालीन विभाग में आएं।"
+    },
+    "services": {
+      "ICU": {
+        "id": "icu",
+        "key": "ICU",
+        "label": "गहन चिकित्सा इकाई (आईसीयू)",
+        "shortLabel": "आईसीयू",
+        "title": "उन्नत क्रिटिकल केयर।",
+        "subtitle": "संवेदनशील एवं समर्पित उपचार।",
+        "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल एवं कैंसर संस्थान में, हमारी गहन चिकित्सा इकाई (ICU) जीवन-घातक बीमारियों, गंभीर चोटों और सर्जरी के बाद की नाजुक स्थितियों वाले मरीजों को 24 घंटे व्यापक देखभाल प्रदान करने के लिए बनाई गई है।",
+        "secondaryDescription": "हमारी बहुविषयक क्रिटिकल केयर टीम नैदानिक विशेषज्ञता और अत्याधुनिक मॉनिटरिंग तकनीक के तालमेल से एक सुरक्षित और संवेदनशील माहौल में साक्ष्य-आधारित उपचार प्रदान करती है।",
+        "iconKey": "HeartPulse",
+        "stats": [
+          {
+            "value": "24×7",
+            "label": "क्रिटिकल केयर"
+          },
+          {
+            "value": "मल्टी",
+            "label": "पैरामीटर मॉनिटरिंग"
+          },
+          {
+            "value": "वयस्क",
+            "label": "समर्पित आईसीयू"
+          }
+        ],
+        "servicesTitle": "हमारी आईसीयू सेवाएँ",
+        "serviceItems": [
+          {
+            "kind": "line",
+            "text": "24×7 क्रिटिकल केयर प्रबंधन"
+          },
+          {
+            "kind": "line",
+            "text": "मल्टी-पैरामीटर बेडसाइड मॉनिटरिंग"
+          },
+          {
+            "kind": "line",
+            "text": "उन्नत मैकेनिकल वेंटिलेटर सपोर्ट"
+          },
+          {
+            "kind": "line",
+            "text": "हाई फ्लो नेजल ऑक्सीजन (HFNO)"
+          },
+          {
+            "kind": "line",
+            "text": "नॉन-इनवेसिव वेंटिलेशन (BiPAP/CPAP)"
+          },
+          {
+            "kind": "line",
+            "text": "इनवेसिव हेमोडायनामिक मॉनिटरिंग"
+          },
+          {
+            "kind": "line",
+            "text": "सेंट्रल वीनस एवं आर्टेरियल लाइन मॉनिटरिंग"
+          },
+          {
+            "kind": "line",
+            "text": "इमरजेंसी रिससिटेशन एवं कोड ब्लू रिस्पांस"
+          },
+          {
+            "kind": "line",
+            "text": "सर्जरी उपरांत गहन देखभाल (पोस्ट-ऑपरेटिव आईसीयू)"
+          },
+          {
+            "kind": "line",
+            "text": "सेप्सिस एवं सेप्टिक शॉक प्रबंधन"
+          },
+          {
+            "kind": "line",
+            "text": "स्ट्रोक एवं न्यूरोलॉजिकल क्रिटिकल केयर"
+          },
+          {
+            "kind": "line",
+            "text": "कार्डियक मॉनिटरिंग एवं क्रिटिकल हार्ट केयर"
+          },
+          {
+            "kind": "line",
+            "text": "ट्रॉमा एवं दुर्घटना क्रिटिकल केयर"
+          },
+          {
+            "kind": "line",
+            "text": "रीनल सपोर्ट एवं डायलिसिस समन्वय"
+          },
+          {
+            "kind": "line",
+            "text": "पोषण एवं पुनर्वास (रीहैब) सहायता"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "उपचार की जाने वाली स्थितियाँ",
+            "iconKey": "Siren",
+            "type": "tag",
+            "items": [
+              "गंभीर संक्रमण और सेप्सिस",
+              "श्वसन विफलता (रेस्पिरेटरी फेलियर)",
+              "हृदय संबंधी आपात स्थिति",
+              "स्ट्रोक एवं न्यूरोलॉजिकल विकार",
+              "मल्टी-ऑर्गन फेलियर",
+              "विषाक्तता एवं ड्रग ओवरडोज",
+              "गंभीर चोटें एवं सड़क दुर्घटनाएं",
+              "सर्जरी के बाद की जटिलताएं",
+              "एक्यूट किडनी इंजरी",
+              "कैंसर संबंधी गंभीर जटिलताएं",
+              "शॉक एवं गंभीर आपात स्थितियां"
+            ]
+          },
+          {
+            "title": "आईसीयू सुविधाएँ",
+            "iconKey": "BedDouble",
+            "type": "check",
+            "items": [
+              "समर्पित वयस्क आईसीयू",
+              "सेंट्रल ऑक्सीजन एवं मेडिकल गैस पाइपलाइन",
+              "संक्रमण नियंत्रण के लिए आइसोलेशन बेड",
+              "कम्प्यूटरीकृत मेडिकल डॉक्यूमेंटेशन",
+              "इन्फ्यूजन एवं सिरिंज पंप्स",
+              "डिफाइब्रिलेटर एवं क्रैश कार्ट",
+              "पोर्टेबल अल्ट्रासाउंड सुविधा",
+              "एबीजी (आर्टेरियल ब्लड गैस) विश्लेषण",
+              "आपातकालीन लैब एवं इमेजिंग सपोर्ट",
+              "24×7 फार्मेसी सेवाएँ",
+              "कड़े संक्रमण रोकथाम प्रोटोकॉल"
+            ]
+          }
+        ],
+        "whyTitle": "सिनर्जी आईसीयू क्यों चुनें?",
+        "why": [
+          "अत्यधिक अनुभवी क्रिटिकल केयर टीम",
+          "24×7 इंटेंसिविस्ट डॉक्टरों की निगरानी",
+          "साक्ष्य-आधारित उपचार प्रोटोकॉल",
+          "एनएबीएच मानक रोगी सुरक्षा पद्धतियां",
+          "उन्नत लाइफ सपोर्ट उपकरण",
+          "बहुविषयक विशेषज्ञ डॉक्टरों का सहयोग",
+          "संवेदनशील एवं कुशल नर्सिंग देखभाल",
+          "त्वरित आपातकालीन प्रतिक्रिया प्रणाली",
+          "रोगी एवं परिवार केंद्रित देखभाल"
+        ],
+        "images": [
+          "/specializations/icu/1.jpeg",
+          "/specializations/icu/2.jpeg",
+          "/specializations/icu/3.jpeg"
+        ],
+        "commitment": "सिनर्जी में हर एक सेकंड अनमोल है। हमारा आईसीयू गंभीर रूप से बीमार मरीजों के जीवन की रक्षा करने और तेजी से सुधार के लिए समय पर हस्तक्षेप, निरंतर निगरानी और करुणामयी देखभाल प्रदान करने के लिए प्रतिबद्ध है।"
+      },
+      "OT": {
+        "id": "ot",
+        "key": "OT",
+        "label": "ऑपरेशन थिएटर (ओटी)",
+        "shortLabel": "ओटी",
+        "title": "सटीक और सुरक्षित सर्जरी।",
+        "subtitle": "उन्नत तकनीक। अटूट सुरक्षा मानक।",
+        "description": "हमारा ऑपरेशन थिएटर कॉम्प्लेक्स कई विशेषज्ञताओं में सुरक्षित, कुशल और उच्च गुणवत्ता वाली सर्जिकल देखभाल प्रदान करने के लिए डिज़ाइन किया गया है। आधुनिक सर्जिकल तकनीक से लैस और कड़े संक्रमण-नियंत्रण मानकों पर निर्मित, हमारा ओटी कॉम्प्लेक्स सामान्य, जटिल और आपातकालीन सर्जरी की सुविधा प्रदान करता है।",
+        "secondaryDescription": "तीन समर्पित ऑपरेशन थिएटरों और अत्यधिक अनुभवी सर्जनों, एनेस्थिसियोलॉजिस्ट, ओटी तकनीशियनों और पेरियोपरेटिव नर्सों की टीम के साथ, सिनर्जी ने 5,000 से अधिक सफल सर्जरी की हैं।",
+        "iconKey": "Syringe",
+        "stats": [
+          {
+            "value": "3",
+            "label": "समर्पित ऑपरेशन थिएटर"
+          },
+          {
+            "value": "1",
+            "label": "उन्नत मॉड्यूलर ओटी"
+          },
+          {
+            "value": "5,000+",
+            "label": "सफल सर्जरी"
+          },
+          {
+            "value": "24×7",
+            "label": "आपातकालीन सर्जिकल सेवाएँ"
+          }
+        ],
+        "servicesTitle": "हमारा ओटी इंफ्रास्ट्रक्चर",
+        "serviceItems": [
+          {
+            "kind": "card",
+            "title": "मॉड्यूलर ऑपरेशन थिएटर",
+            "desc": "अंतर्राष्ट्रीय मानकों के अनुसार उन्नत और जटिल सर्जरी के लिए निर्मित अत्याधुनिक इंफ्रास्ट्रक्चर।"
+          },
+          {
+            "kind": "card",
+            "title": "मेजर ऑपरेशन थिएटर",
+            "desc": "व्यापक एनेस्थीसिया और सर्जरी उपरांत गहन देखभाल की आवश्यकता वाली प्रमुख सर्जरी के लिए समर्पित।"
+          },
+          {
+            "kind": "card",
+            "title": "माइनर ऑपरेशन थिएटर",
+            "desc": "कम से कम चीरे वाली (Minimally Invasive) और डे-केयर प्रक्रियाओं के लिए निर्मित — शीघ्र रिकवरी और कम अस्पताल प्रवास।"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "उन्नत ओटी विशेषताएं",
+            "iconKey": "Activity",
+            "type": "check",
+            "items": [
+              "उन्नत एलईडी शैडोलैस ऑपरेटिंग लाइट्स",
+              "आधुनिक एनेस्थीसिया वर्कस्टेशन",
+              "मल्टीपैरामीटर पेशेंट मॉनिटरिंग",
+              "हाई-एंड इलेक्ट्रोसर्जिकल यूनिट्स",
+              "अत्याधुनिक सर्जिकल उपकरण",
+              "सेंट्रल मेडिकल गैस पाइपलाइन सिस्टम",
+              "हेपा (HEPA) फिल्टर्ड एयर हैंडलिंग सिस्टम",
+              "पॉजिटिव प्रेशर वेंटिलेशन",
+              "लैमिनार एयर फ्लो तकनीक",
+              "पूर्णतः जीवाणुरहित (स्टेरिल) ओटी वातावरण",
+              "समर्पित प्री-ऑपरेटिव एवं रिकवरी वार्ड",
+              "पूरी तरह से सुसज्जित आपातकालीन क्रैश कार्ट",
+              "निर्बाध पावर बैकअप"
+            ]
+          },
+          {
+            "title": "हमारी सर्जिकल विशेषज्ञता",
+            "iconKey": "Scissors",
+            "type": "tag",
+            "items": [
+              "सर्जिकल ऑन्कोलॉजी (कैंसर सर्जरी)",
+              "जनरल सर्जरी",
+              "लेप्रोस्कोपिक (दूरबीन) सर्जरी",
+              "गैस्ट्रोइंटेस्टाइनल (पेट व आंत) सर्जरी",
+              "सिर एवं गले (हेड एंड नेक) की सर्जरी",
+              "स्तन (ब्रेस्ट) सर्जरी",
+              "स्त्री रोग संबंधी (गाइनेकोलॉजिकल) सर्जरी",
+              "यूरोलॉजिकल सर्जरी",
+              "ऑर्थोपेडिक (हड्डी व जोड़) सर्जरी",
+              "ट्रॉमा एवं आपातकालीन सर्जरी",
+              "प्लास्टिक एवं रिकंस्ट्रक्टिव सर्जरी",
+              "माइनर डे-केयर प्रक्रियाएं"
+            ]
+          },
+          {
+            "title": "रोगी सुरक्षा प्रोटोकॉल",
+            "iconKey": "ShieldCheck",
+            "type": "check",
+            "items": [
+              "डब्ल्यूएचओ (WHO) सर्जिकल सेफ्टी चेकलिस्ट",
+              "एनएबीएच-अनुरूप ओटी प्रोटोकॉल",
+              "कठोर स्टरलाइजेशन एवं सीएसएसडी सपोर्ट",
+              "सर्जिकल साइट संक्रमण रोकथाम के पुख्ता उपाय",
+              "टाइम-आउट एवं मरीज पहचान प्रोटोकॉल",
+              "सुरक्षित एनेस्थीसिया पद्धतियां",
+              "सर्जरी के दौरान निरंतर मॉनिटरिंग",
+              "समर्पित संक्रमण नियंत्रण टीम"
+            ]
+          },
+          {
+            "title": "विशेषज्ञ सर्जिकल टीम",
+            "iconKey": "Users",
+            "type": "check",
+            "items": [
+              "अनुभवी कंसल्टेंट सर्जन",
+              "विशेषज्ञ सर्जिकल ऑन्कोलॉजिस्ट",
+              "कुशल एनेस्थिसियोलॉजिस्ट",
+              "प्रशिक्षित ओटी नर्स",
+              "प्रमाणित ओटी तकनीशियन",
+              "संक्रमण नियंत्रण विशेषज्ञ",
+              "क्रिटिकल केयर एवं इमरजेंसी सपोर्ट टीम"
+            ]
+          }
+        ],
+        "whyTitle": "सिनर्जी ऑपरेशन थिएटर क्यों चुनें?",
+        "why": [
+          "5,000+ सफल सर्जरी का विश्वास",
+          "तीन समर्पित अत्याधुनिक ऑपरेशन थिएटर",
+          "उन्नत मॉड्यूलर ओटी तकनीक",
+          "अत्यधिक अनुभवी व कुशल सर्जिकल टीम",
+          "24×7 आपातकालीन सर्जरी सुविधा",
+          "एनएबीएच मानक सुरक्षा प्रोटोकॉल",
+          "उन्नत एनेस्थीसिया एवं मॉनिटरिंग सिस्टम",
+          "संक्रमण रोकथाम के कड़े मानक",
+          "व्यापक बहुविषयक सर्जिकल देखभाल",
+          "सहानुभूतिपूर्ण देखभाल के साथ उत्कृष्ट परिणाम"
+        ],
+        "images": [
+          "/specializations/ot/1.png",
+          "/specializations/ot/2.png",
+          "/specializations/ot/3.png"
+        ]
+      },
+      "PHYSIOTHERAPY": {
+        "id": "physiotherapy",
+        "key": "PHYSIOTHERAPY",
+        "label": "फिजियोथेरेपी एवं पुनर्वास",
+        "shortLabel": "फिजियोथेरेपी",
+        "title": "गतिशीलता पुनर्स्थापित करना।",
+        "subtitle": "दर्द से राहत। जीवन का पुनर्निर्माण।",
+        "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल एवं कैंसर संस्थान में, हमारा फिजियोथेरेपी एवं पुनर्वास विभाग मरीजों को तेजी से ठीक होने, दर्द कम करने, गतिशीलता बढ़ाने और पुनः आत्मनिर्भर बनने में मदद करने के लिए समर्पित है।",
+        "secondaryDescription": "हमारे अनुभवी फिजियोथेरेपिस्ट सभी आयु समूहों के रोगियों के लिए साक्ष्य-आधारित तकनीकों और आधुनिक चिकित्सीय उपकरणों का उपयोग करके व्यक्तिगत पुनर्वास कार्यक्रम प्रदान करते हैं।",
+        "iconKey": "PersonStanding",
+        "stats": [
+          {
+            "value": "1:1",
+            "label": "व्यक्तिगत थेरेपी सत्र"
+          },
+          {
+            "value": "सभी",
+            "label": "आयु वर्ग"
+          },
+          {
+            "value": "साक्ष्य",
+            "label": "आधारित देखभाल"
+          }
+        ],
+        "servicesTitle": "हमारी फिजियोथेरेपी सेवाएँ",
+        "serviceItems": [
+          {
+            "kind": "line",
+            "text": "ऑर्थोपेडिक पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "सर्जरी उपरांत फिजियोथेरेपी"
+          },
+          {
+            "kind": "line",
+            "text": "न्यूरोलॉजिकल पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "खेल चोट (स्पोर्ट्स इंजरी) पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "दर्द प्रबंधन थेरेपी"
+          },
+          {
+            "kind": "line",
+            "text": "रीढ़ एवं पीठ दर्द पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "जोड़ प्रत्यारोपण (जॉइंट रिप्लेसमेंट) पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "स्ट्रोक पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "कैंसर पुनर्वास"
+          },
+          {
+            "kind": "line",
+            "text": "वृद्धावस्था (जेरियाट्रिक) फिजियोथेरेपी"
+          },
+          {
+            "kind": "line",
+            "text": "बाल चिकित्सा (पीडियाट्रिक) फिजियोथेरेपी"
+          },
+          {
+            "kind": "line",
+            "text": "संतुलन एवं चाल (Gait) प्रशिक्षण"
+          },
+          {
+            "kind": "line",
+            "text": "व्यायाम थेरेपी (एक्सरसाइज थेरेपी)"
+          },
+          {
+            "kind": "line",
+            "text": "इलेक्ट्रोथेरेपी"
+          }
+        ],
+        "blocks": [
+          {
+            "title": "पुनर्वास की प्रमुख विशेषताएं",
+            "iconKey": "Activity",
+            "type": "check",
+            "items": [
+              "व्यापक पुनर्वास सेवाएँ",
+              "व्यक्तिगत वन-टू-वन थेरेपी सत्र",
+              "उन्नत इलेक्ट्रोथेरेपी उपकरण",
+              "विशेष ऑर्थोपेडिक एवं न्यूरोलॉजिकल पुनर्वास",
+              "सर्जरी के बाद तेजी से सुधार कार्यक्रम",
+              "कैंसर एवं पैलिएटिव पुनर्वास",
+              "अत्यधिक अनुभवी फिजियोथेरेपी टीम",
+              "साक्ष्य-आधारित उपचार प्रोटोकॉल",
+              "तेजी से सुधार और जीवन की गुणवत्ता बढ़ाने पर ध्यान"
+            ]
+          }
+        ],
+        "whyTitle": "सिनर्जी फिजियोथेरेपी क्यों चुनें?",
+        "why": [
+          "व्यक्तिगत उपचार योजनाएँ",
+          "अनुभवी फिजियोथेरेपिस्ट",
+          "उन्नत पुनर्वास तकनीकें",
+          "दर्द से राहत एवं कार्यात्मक सुधार",
+          "सर्जरी उपरांत विशेष पुनर्वास",
+          "स्ट्रोक एवं न्यूरोलॉजिकल देखभाल",
+          "कैंसर पुनर्वास सहायता",
+          "रोगी-केंद्रित एवं साक्ष्य-आधारित देखभाल"
+        ],
+        "images": [
+          "/specializations/physio/1.jpeg",
+          "/specializations/physio/2.jpeg",
+          "/specializations/physio/3.jpeg"
+        ]
+      }
+    }
+  }
+}

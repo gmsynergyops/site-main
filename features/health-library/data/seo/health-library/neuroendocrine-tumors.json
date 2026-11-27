@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Neuroendocrine Tumors (NETs) Diagnosis & Care | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for neuroendocrine tumors.",
+    "keywords": [
+      "Neuroendocrine Tumors",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Neuroendocrine Tumors (NETs) Diagnosis & Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for neuroendocrine tumors.",
+      "url": "/health-library/neuroendocrine-tumors",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/neuroendocrine-tumors.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Neuroendocrine Tumors (NETs) Diagnosis & Care | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/neuroendocrine-tumors"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Neuroendocrine Tumors (NETs) Diagnosis & Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for neuroendocrine tumors.",
+      "images": [
+        "/health-library/banner/neuroendocrine-tumors.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "न्यूरोएंडोक्राइन ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "न्यूरोएंडोक्राइन ट्यूमर, कैंसर का अन्वेषण करें जो न्यूरोएंडोक्राइन सिस्टम की कोशिकाओं में बनता है, जो विभिन्न अंगों को प्रभावित करता है।",
+    "keywords": [
+      "न्यूरोएंडोक्राइन ट्यूमर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "न्यूरोएंडोक्राइन ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "न्यूरोएंडोक्राइन ट्यूमर, कैंसर का अन्वेषण करें जो न्यूरोएंडोक्राइन सिस्टम की कोशिकाओं में बनता है, जो विभिन्न अंगों को प्रभावित करता है।",
+      "url": "/hi/health-library/neuroendocrine-tumors",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/neuroendocrine-tumors.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "न्यूरोएंडोक्राइन ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/neuroendocrine-tumors"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "न्यूरोएंडोक्राइन ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "न्यूरोएंडोक्राइन ट्यूमर, कैंसर का अन्वेषण करें जो न्यूरोएंडोक्राइन सिस्टम की कोशिकाओं में बनता है, जो विभिन्न अंगों को प्रभावित करता है।",
+      "images": [
+        "/health-library/banner/neuroendocrine-tumors.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

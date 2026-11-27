@@ -1,17 +1,20 @@
-import { CONTACT_INFO, SOCIAL_LINKS, ContactLocation as Location, SocialLink } from "@/data/contactData";
+import { CONTACT_INFO, SOCIAL_LINKS, ContactLocation as Location, SocialLink } from "@features/contact/data/contactData";
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { FaWhatsapp } from "react-icons/fa6";
+import { FaWhatsapp, FaFacebookSquare, FaInstagram } from "react-icons/fa";
+import { AiFillYoutube } from "react-icons/ai";
 import { MdLocationOn, MdOutlineAlternateEmail, MdPhone } from "react-icons/md";
+import { IconType } from "react-icons/lib";
+import { getCmsPageData } from "@features/cms/lib/cms-db";
+import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
 
-const HOSPITAL_NAME = CONTACT_INFO.hospitalName;
-const email = CONTACT_INFO.email;
-const phone1 = CONTACT_INFO.phoneNumbers.primary;
-const phone2 = CONTACT_INFO.phoneNumbers.secondary;
-const phone3 = CONTACT_INFO.phoneNumbers.admissionDesk;
-const whatsappUrl = CONTACT_INFO.whatsapp.url;
-const locations: Location[] = CONTACT_INFO.locations;
-const socialLinks: SocialLink[] = SOCIAL_LINKS;
+const SOCIAL_ICON_MAP: Record<string, IconType> = {
+  FaInstagram,
+  AiFillYoutube,
+  FaFacebookSquare,
+  FaWhatsapp,
+  MdOutlineAlternateEmail,
+};
 
 export async function generateMetadata(props: {
   params: Promise<{ locale: string }>;
@@ -52,8 +55,33 @@ export default async function ContactPage(props: {
 }) {
   const { locale } = await props.params;
   const t = await getTranslations({ locale, namespace: "ContactPage" });
+  const rawContactCms = await getCmsPageData("contact", locale);
+  const cms = rawContactCms?.contact || rawContactCms || {};
+  const pc = cms?.pageContent || {};
+
+  const HOSPITAL_NAME: string = cms?.hospitalName || CONTACT_INFO.hospitalName;
+  const email: string = cms?.email || CONTACT_INFO.email;
+  const phone1: string = cms?.phoneNumbers?.primary || CONTACT_INFO.phoneNumbers.primary;
+  const phone2: string = cms?.phoneNumbers?.secondary || CONTACT_INFO.phoneNumbers.secondary;
+  const phone3: string = cms?.phoneNumbers?.admissionDesk || CONTACT_INFO.phoneNumbers.admissionDesk;
+  const whatsappUrl: string = cms?.whatsapp?.url || CONTACT_INFO.whatsapp.url;
+  const locations: Location[] =
+    Array.isArray(cms?.locations) && cms.locations.length > 0
+      ? cms.locations
+      : CONTACT_INFO.locations;
+  const socialLinks: SocialLink[] =
+    Array.isArray(cms?.socialLinks) && cms.socialLinks.length > 0
+      ? cms.socialLinks.map((item: any) => ({
+          name: item.name,
+          url: item.url,
+          icon: SOCIAL_ICON_MAP[item.iconKey] || MdOutlineAlternateEmail,
+          description: item.description,
+          color: item.color || "#2A468C",
+        }))
+      : SOCIAL_LINKS;
 
   return (
+    <CmsDataProvider initialData={{ contact: rawContactCms }}>
     <main
       className="min-h-screen bg-[#F6F8F6]"
       style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
@@ -65,7 +93,7 @@ export default async function ContactPage(props: {
             className="inline-block text-xs tracking-[0.18em] uppercase text-synergy-blue/70 mb-5"
             style={{ fontFamily: "'IBM Plex Mono', monospace" }}
           >
-            {t("hero.tag")}
+            {pc?.hero?.tag || t("hero.tag")}
           </span>
 
           <h1
@@ -75,11 +103,11 @@ export default async function ContactPage(props: {
               fontWeight: 600,
             }}
           >
-            {t("hero.title")}
+            {pc?.hero?.title || t("hero.title")}
           </h1>
 
           <p className="text-synergy-blue/80 text-base sm:text-lg max-w-2xl mb-8">
-            {t("hero.subtitle")}
+            {pc?.hero?.subtitle || t("hero.subtitle")}
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -88,7 +116,7 @@ export default async function ContactPage(props: {
               className="inline-flex items-center gap-2 rounded-full bg-synergy-blue px-5 py-3 text-sm font-medium text-white transition hover:opacity-90"
             >
               <MdPhone size={16} />
-              {t("hero.callHospital")}
+              {pc?.hero?.callHospital || t("hero.callHospital")}
             </a>
 
             <a
@@ -98,7 +126,7 @@ export default async function ContactPage(props: {
               className="inline-flex items-center gap-2 rounded-full border border-[#25d366] px-5 py-3 text-sm font-medium text-[#25d366] transition hover:bg-synergy-pink/10"
             >
               <FaWhatsapp size={16} />
-              {t("hero.whatsapp")}
+              {pc?.hero?.whatsapp || t("hero.whatsapp")}
             </a>
 
             <a
@@ -106,7 +134,7 @@ export default async function ContactPage(props: {
               className="inline-flex items-center gap-2 rounded-full border border-[#E2E1E8] px-5 py-3 text-sm font-medium text-synergy-blue transition hover:border-synergy-blue"
             >
               <MdOutlineAlternateEmail size={16} />
-              {t("hero.emailUs")}
+              {pc?.hero?.emailUs || t("hero.emailUs")}
             </a>
           </div>
         </div>
@@ -123,26 +151,26 @@ export default async function ContactPage(props: {
             fontWeight: 600,
           }}
         >
-          {t("quickContact.title")}
+          {pc?.quickContact?.title || t("quickContact.title")}
         </h2>
 
         <div className="grid sm:grid-cols-3 gap-4">
           {[
             {
               icon: MdPhone,
-              title: t("quickContact.reception"),
+              title: pc?.quickContact?.reception || t("quickContact.reception"),
               values: [phone3],
               hrefs: [`tel:${phone3}`],
             },
             {
               icon: MdPhone,
-              title: t("quickContact.appointments"),
+              title: pc?.quickContact?.appointments || t("quickContact.appointments"),
               values: [phone1, phone2],
               hrefs: [`tel:${phone1}`, `tel:${phone2}`],
             },
             {
               icon: MdOutlineAlternateEmail,
-              title: t("quickContact.email"),
+              title: pc?.quickContact?.email || t("quickContact.email"),
               values: [email],
               hrefs: [`mailto:${email}`],
             },
@@ -223,25 +251,19 @@ export default async function ContactPage(props: {
             fontWeight: 600,
           }}
         >
-          {t("locations.title")}
+          {pc?.locations?.title || t("locations.title")}
         </h2>
 
         <p className="text-synergy-blue/80 max-w-2xl mb-8">
-          {t("locations.subtitle")}
+          {pc?.locations?.subtitle || t("locations.subtitle")}
         </p>
 
         <div className="grid lg:grid-cols-2 gap-6">
           {locations.map((loc, index) => {
             const isOdd = index % 2 !== 0;
-            const locTag = t.has(`locations.items.${loc.id}.tag`)
-              ? t(`locations.items.${loc.id}.tag`)
-              : loc.tag;
-            const locLabel = t.has(`locations.items.${loc.id}.label`)
-              ? t(`locations.items.${loc.id}.label`)
-              : loc.label;
-            const locAddress = t.has(`locations.items.${loc.id}.address`)
-              ? t(`locations.items.${loc.id}.address`)
-              : loc.address;
+            const locTag = loc.tag || (t.has(`locations.items.${loc.id}.tag`) ? t(`locations.items.${loc.id}.tag`) : "");
+            const locLabel = loc.label || (t.has(`locations.items.${loc.id}.label`) ? t(`locations.items.${loc.id}.label`) : "");
+            const locAddress = loc.address || (t.has(`locations.items.${loc.id}.address`) ? t(`locations.items.${loc.id}.address`) : "");
 
             return (
               <div
@@ -354,22 +376,18 @@ export default async function ContactPage(props: {
             fontWeight: 600,
           }}
         >
-          {t("social.title")}
+          {pc?.social?.title || t("social.title")}
         </h2>
 
         <p className="text-synergy-blue/80 max-w-2xl mb-8">
-          {t("social.subtitle")}
+          {pc?.social?.subtitle || t("social.subtitle")}
         </p>
 
         <div className="grid sm:grid-cols-2 gap-4">
           {socialLinks.map(({ name, url, icon: Icon, description, color }, index) => {
             const isOdd = index % 2 !== 0;
-            const socialName = t.has(`social.items.${name}.name`)
-              ? t(`social.items.${name}.name`)
-              : name;
-            const socialDesc = t.has(`social.items.${name}.description`)
-              ? t(`social.items.${name}.description`)
-              : description;
+            const socialName = name || (t.has(`social.items.${name}.name`) ? t(`social.items.${name}.name`) : name);
+            const socialDesc = description || (t.has(`social.items.${name}.description`) ? t(`social.items.${name}.description`) : "");
 
             return (
               <a
@@ -435,11 +453,11 @@ export default async function ContactPage(props: {
                 fontWeight: 600,
               }}
             >
-              {t("cta.title")}
+              {pc?.cta?.title || t("cta.title")}
             </h3>
 
             <p className="text-synergy-blue/80 max-w-xl mx-auto mb-8">
-              {t("cta.subtitle")}
+              {pc?.cta?.subtitle || t("cta.subtitle")}
             </p>
 
             <div className="flex flex-wrap justify-center gap-4">
@@ -502,5 +520,6 @@ export default async function ContactPage(props: {
         </div>
       </footer>
     </main>
+    </CmsDataProvider>
   );
 }

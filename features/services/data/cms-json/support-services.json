@@ -1,0 +1,1006 @@
+{
+  "en": {
+    "services": [
+      {
+        "id": "pharmacy",
+        "slug": "pharmacy",
+        "heroImage": "/department/pharmacy-banner.png",
+        "title": "Pharmacy Services",
+        "description": "Quality medications with expert pharmaceutical care",
+        "services": [
+          {
+            "id": "opd",
+            "title": "Outpatient Pharmacy",
+            "description": "24/7 medication dispensing",
+            "iconKey": "FaPills",
+            "details": "Robotic dispensing system with wide range of medicines and OTC products",
+            "commonUses": []
+          },
+          {
+            "id": "clinical",
+            "title": "Clinical Pharmacy",
+            "description": "Medication therapy management",
+            "iconKey": "FaPills",
+            "details": "Medication review and reconciliation services by clinical pharmacists",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "Carry valid prescription",
+          "Check insurance coverage",
+          "Bring medication list",
+          "Ask about generic alternatives",
+          "Verify dosage instructions"
+        ],
+        "whyChoose": {
+          "title": "Why Our Pharmacy?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "24/7 Availability",
+              "description": "Round-the-clock emergency services"
+            },
+            {
+              "badge": "2",
+              "title": "Accuracy Guaranteed",
+              "description": "Robotic dispensing with triple checks"
+            },
+            {
+              "badge": "3",
+              "title": "Expert Counsel",
+              "description": "Free medication counseling"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Do you deliver medications?",
+            "answer": "Yes, emergency delivery is available within city limits."
+          },
+          {
+            "question": "Can I get generic medicines?",
+            "answer": "Yes, we stock high-quality, certified generic alternatives."
+          }
+        ],
+        "cta": {
+          "title": "Pharmacy Services",
+          "description": "Get your medications safely and conveniently",
+          "buttons": [
+            {
+              "text": "Emergency Meds: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "Request Callback",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "blood-bank",
+        "slug": "blood-bank",
+        "heroImage": "/department/blood-bank-banner.png",
+        "title": "Blood Bank Services",
+        "description": "Saving lives through safe and authentic blood transfusion services",
+        "services": [
+          {
+            "id": "donation",
+            "title": "Blood Donation & Storage",
+            "description": "24/7 sterile voluntary blood collection and cold-chain storage",
+            "iconKey": "FaHandHoldingDroplet",
+            "details": "Complete blood grouping, crossmatching, and 100% infection-free processing",
+            "commonUses": []
+          },
+          {
+            "id": "components",
+            "title": "Component Separation",
+            "description": "PRBC, Platelets, FFP and Cryoprecipitate availability",
+            "iconKey": "FaHandHoldingDroplet",
+            "details": "Advanced apheresis machine for single donor platelet (SDP) extraction",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "Bring valid government photo ID",
+          "Have a healthy meal 2-3 hours prior to donation",
+          "Stay well-hydrated throughout the day",
+          "Avoid alcohol 24 hours prior to donation",
+          "Rest for 10-15 minutes after donation"
+        ],
+        "whyChoose": {
+          "title": "Why Our Blood Bank?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "24/7 Emergency Supply",
+              "description": "Round-the-clock availability for critical surgeries and trauma"
+            },
+            {
+              "badge": "2",
+              "title": "100% Tested Safe",
+              "description": "Advanced NAT and ELISA tested blood units"
+            },
+            {
+              "badge": "3",
+              "title": "Component Therapy",
+              "description": "Targeted transfusion reducing patient reaction risks"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Who is eligible to donate blood?",
+            "answer": "Healthy adults aged 18-65 weighing over 45 kg with normal hemoglobin levels."
+          },
+          {
+            "question": "How long can blood components be stored?",
+            "answer": "Red cells up to 42 days, platelets up to 5 days, and frozen plasma up to 1 year."
+          }
+        ],
+        "cta": {
+          "title": "Blood Bank Services",
+          "description": "Safe blood transfusions and donor support available 24/7",
+          "buttons": [
+            {
+              "text": "Emergency Blood: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "Request Callback",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dietary",
+        "slug": "dietary",
+        "heroImage": "/department/dietary-banner.png",
+        "title": "Dietary Services",
+        "description": "Nutritional care and personalized meal plans for faster patient recovery",
+        "services": [
+          {
+            "id": "assessment",
+            "title": "Nutritional Assessment",
+            "description": "Detailed dietary evaluation by certified clinical dietitians",
+            "iconKey": "FaUtensils",
+            "details": "Tailored calorie, macro, and micronutrient intake based on clinical diagnoses",
+            "commonUses": []
+          },
+          {
+            "id": "therapeutic",
+            "title": "Therapeutic & Oncology Diets",
+            "description": "Custom meal plans for cancer, diabetic, renal, and post-op care",
+            "iconKey": "FaUtensils",
+            "details": "Hygienic central kitchen preparing doctor-prescribed, freshly cooked meals",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "Inform your dietitian of any food allergies or intolerances",
+          "Share your dietary preferences (vegetarian, vegan, jain, etc.)",
+          "Follow fasting instructions strictly prior to scheduled procedures",
+          "Do not consume outside food without doctor approval",
+          "Stick to prescribed hospital meal timing"
+        ],
+        "whyChoose": {
+          "title": "Why Our Dietary Service?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "Doctor-Prescribed Diets",
+              "description": "Every meal strictly aligns with the treating physician’s protocol"
+            },
+            {
+              "badge": "2",
+              "title": "Strict Hygiene Standards",
+              "description": "FSSAI compliant kitchen with rigorous quality control"
+            },
+            {
+              "badge": "3",
+              "title": "Specialized Oncology Nutrition",
+              "description": "Nutritional strategies to manage chemotherapy side-effects"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Are meals included for admitted patients?",
+            "answer": "Yes, full therapeutic meal plans are provided based on room category and clinical prescription."
+          },
+          {
+            "question": "Can family members get dietary counseling?",
+            "answer": "Yes, outpatient nutrition consultations are available for post-discharge dietary management."
+          }
+        ],
+        "cta": {
+          "title": "Dietary Services",
+          "description": "Nutritious, healing meals prepared with utmost hygiene and care",
+          "buttons": [
+            {
+              "text": "Dietary Desk: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "Request Callback",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "security",
+        "slug": "security",
+        "heroImage": "/department/security-banner.png",
+        "title": "Security Services",
+        "description": "Ensuring a secure, compassionate, and quiet healing environment 24/7",
+        "services": [
+          {
+            "id": "surveillance",
+            "title": "24/7 Campus Surveillance",
+            "description": "High-definition video monitoring across all corridors and entrances",
+            "iconKey": "FaShieldHalved",
+            "details": "Central security command center monitoring all public areas for safety",
+            "commonUses": []
+          },
+          {
+            "id": "access",
+            "title": "Visitor & Access Control",
+            "description": "Regulated visitor pass system protecting ICU and critical wards",
+            "iconKey": "FaShieldHalved",
+            "details": "Preventing overcrowding to ensure uninterrupted clinical care and rest",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "Wear your visitor or attendant pass visibly at all times",
+          "Cooperate with security checks at all campus entry points",
+          "Adhere strictly to designated patient visiting hours (4 PM - 6 PM)",
+          "Do not leave personal valuables or luggage unattended",
+          "Report any suspicious activity or unattended bags immediately"
+        ],
+        "whyChoose": {
+          "title": "Why Our Security?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "Trained Personnel",
+              "description": "Professional security staff trained in hospital etiquette and safety"
+            },
+            {
+              "badge": "2",
+              "title": "Emergency Response",
+              "description": "Trained rapid response team for fire, panic, or security issues"
+            },
+            {
+              "badge": "3",
+              "title": "Peaceful Atmosphere",
+              "description": "Strict noise and crowd regulation promoting patient healing"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "What are the general visiting hours?",
+            "answer": "General ward visiting hours are 4:00 PM to 6:00 PM daily. Only one attendant is permitted during non-visiting hours."
+          },
+          {
+            "question": "Where can I report lost or found items?",
+            "answer": "Contact the 24/7 Security Helpdesk located in the Ground Floor Reception Area."
+          }
+        ],
+        "cta": {
+          "title": "Security Services",
+          "description": "Ensuring safe, compassionate, and secure premises around the clock",
+          "buttons": [
+            {
+              "text": "Security Control: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "Request Assistance",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ambulance",
+        "slug": "ambulance",
+        "heroImage": "/department/ambulance-service-banner.png",
+        "title": "Ambulance Services",
+        "description": "24/7 emergency response, ventilator support, and critical care patient transport",
+        "services": [
+          {
+            "id": "als",
+            "title": "Advanced Life Support (ALS)",
+            "description": "Mobile ICU with transport ventilator, monitor, and emergency doctor",
+            "iconKey": "FaTruckMedical",
+            "details": "Designed for cardiac arrest, severe trauma, stroke, and critical inter-hospital transfers",
+            "commonUses": []
+          },
+          {
+            "id": "bls",
+            "title": "Basic Life Support (BLS)",
+            "description": "Emergency oxygen, automated stretcher, and trained EMT paramedics",
+            "iconKey": "FaTruckMedical",
+            "details": "Ideal for non-critical transfers, post-surgery discharges, and routine patient shifts",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "State patient exact location and nearest landmark clearly",
+          "Briefly explain the patient condition (conscious, breathing, chest pain)",
+          "Keep patient medical records and summary ready",
+          "Clear vehicle driveway and gate for ambulance arrival",
+          "Keep your phone line free after placing emergency call"
+        ],
+        "whyChoose": {
+          "title": "Why Our Ambulance Service?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "Rapid City Dispatch",
+              "description": "GPS-enabled fleet ready for departure within 3 minutes of call"
+            },
+            {
+              "badge": "2",
+              "title": "ICU-Level Care on Wheels",
+              "description": "State-of-the-art ventilators and resuscitation equipment onboard"
+            },
+            {
+              "badge": "3",
+              "title": "Regional Coverage",
+              "description": "Covering Gorakhpur, Basti, Deoria, Maharajganj, and surrounding areas"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "How do I request an immediate ambulance?",
+            "answer": "Call our 24x7 emergency dispatch line directly at +91 7234006595 for immediate mobilization."
+          },
+          {
+            "question": "Is a doctor or paramedic present in the ambulance?",
+            "answer": "Yes, trained emergency medical technicians (EMTs) accompany all transfers, and doctors join ALS critical calls."
+          }
+        ],
+        "cta": {
+          "title": "Ambulance Services",
+          "description": "24/7 Emergency response and critical patient transport",
+          "buttons": [
+            {
+              "text": "Emergency Ambulance: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "Request Callback",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "physiotherapy",
+        "slug": "physiotherapy",
+        "heroImage": "/department/physiotherapy-banner.png",
+        "title": "Physiotherapy Services",
+        "description": "Restoring movement and improving quality of life",
+        "services": [
+          {
+            "id": "ortho",
+            "title": "Orthopedic Rehab",
+            "description": "Post-surgical recovery",
+            "iconKey": "FaPersonWalking",
+            "details": "Specialized programs for joint replacements and sports injuries",
+            "commonUses": [
+              "Fracture rehab",
+              "Arthritis management",
+              "Post-op recovery"
+            ]
+          },
+          {
+            "id": "neuro",
+            "title": "Neuro Rehab",
+            "description": "Stroke rehabilitation",
+            "iconKey": "FaPersonWalking",
+            "details": "Advanced techniques for neurological disorders",
+            "commonUses": [
+              "Stroke recovery",
+              "Parkinson's therapy",
+              "Spinal cord injury"
+            ]
+          }
+        ],
+        "preparationTips": [
+          "Wear comfortable clothing",
+          "Bring previous reports",
+          "Arrive 10 mins early",
+          "Hydrate well",
+          "Inform about pain levels"
+        ],
+        "whyChoose": {
+          "title": "Why Choose Our Physio?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "",
+              "description": ""
+            },
+            {
+              "badge": "2",
+              "title": "",
+              "description": ""
+            },
+            {
+              "badge": "3",
+              "title": "",
+              "description": ""
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Do I need a referral?",
+            "answer": "Direct access is available; insurance may require a referral"
+          },
+          {
+            "question": "",
+            "answer": ""
+          }
+        ],
+        "cta": {
+          "title": "Physiotherapy Services",
+          "description": "Access quality healthcare support services safely and conveniently.",
+          "buttons": [
+            {
+              "text": "Helpline: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "Request Callback",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      }
+    ],
+    "overview": {
+      "pharmacy": {
+        "title": "Pharmacy",
+        "description": "24/7 pharmacy services providing all prescribed medications with expert pharmaceutical guidance and medication counseling."
+      },
+      "bloodBank": {
+        "title": "Blood Bank",
+        "description": "Fully equipped blood bank with component separation facility ensuring safe blood transfusion services and donor programs."
+      },
+      "dietary": {
+        "title": "Dietary Services",
+        "description": "Therapeutic meal planning and nutritional support tailored to patient needs by certified dietitians and nutrition specialists."
+      },
+      "security": {
+        "title": "Security Services",
+        "description": "24/7 campus security with surveillance systems, access control, and emergency response teams for patient safety."
+      },
+      "ambulance": {
+        "title": "Ambulance Services",
+        "description": "Advanced life support ambulances with trained EMT staff for emergency transport and inter-facility transfers."
+      }
+    }
+  },
+  "hi": {
+    "services": [
+      {
+        "id": "pharmacy",
+        "slug": "pharmacy",
+        "heroImage": "/department/pharmacy-banner.png",
+        "title": "फार्मेसी सेवाएँ",
+        "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ गुणवत्तापूर्ण दवाएं",
+        "services": [
+          {
+            "id": "opd",
+            "title": "ओपीडी फार्मेसी",
+            "description": "24/7 दवा वितरण सेवा",
+            "iconKey": "FaPills",
+            "details": "दवाओं और ओटीसी उत्पादों की विस्तृत श्रृंखला के साथ स्वचालित वितरण प्रणाली",
+            "commonUses": []
+          },
+          {
+            "id": "clinical",
+            "title": "क्लिनिकल फार्मेसी",
+            "description": "दवा थेरेपी प्रबंधन एवं परामर्श",
+            "iconKey": "FaPills",
+            "details": "क्लिनिकल फार्मासिस्टों द्वारा दवा समीक्षा और अनुकूलन सेवाएँ",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "वैध डॉक्टर का पर्चा साथ लाएं",
+          "बीमा और टीपीए कवरेज की जांच करें",
+          "वर्तमान में चल रही दवाओं की सूची लाएं",
+          "जेनेरिक विकल्पों के बारे में जानकारी लें",
+          "खुराक संबंधी निर्देशों का सत्यापन करें"
+        ],
+        "whyChoose": {
+          "title": "हमारी फार्मेसी क्यों चुनें?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "24/7 उपलब्धता",
+              "description": "चौबीसों घंटे आपातकालीन दवा सेवाएँ"
+            },
+            {
+              "badge": "2",
+              "title": "सटीकता की गारंटी",
+              "description": "ट्रिपल चेक सत्यापन के साथ सटीक वितरण"
+            },
+            {
+              "badge": "3",
+              "title": "विशेषज्ञ परामर्श",
+              "description": "निःशुल्क दवा परामर्श और खुराक मार्गदर्शन"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "क्या आप दवाओं की होम डिलीवरी करते हैं?",
+            "answer": "हाँ, शहर की सीमा के भीतर आपातकालीन डिलीवरी उपलब्ध है।"
+          },
+          {
+            "question": "क्या जेनेरिक दवाएं उपलब्ध हैं?",
+            "answer": "हाँ, हम प्रमाणित और उच्च गुणवत्ता वाली जेनेरिक दवाएं उपलब्ध कराते हैं।"
+          }
+        ],
+        "cta": {
+          "title": "फार्मेसी सेवाएँ",
+          "description": "अपनी दवाएं सुरक्षित और सुविधाजनक तरीके से प्राप्त करें",
+          "buttons": [
+            {
+              "text": "इमरजेंसी दवाएं: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "कॉलबैक का अनुरोध करें",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "blood-bank",
+        "slug": "blood-bank",
+        "heroImage": "/department/blood-bank-banner.png",
+        "title": "ब्लड बैंक सेवाएँ",
+        "description": "सुरक्षित एवं प्रमाणित रक्त आधान सेवाओं के माध्यम से जीवन रक्षा",
+        "services": [
+          {
+            "id": "donation",
+            "title": "रक्तदान एवं सुरक्षित भंडारण",
+            "description": "24/7 स्वैच्छिक रक्तदान और अत्याधुनिक कोल्ड-चेन भंडारण",
+            "iconKey": "FaHandHoldingDroplet",
+            "details": "पूर्ण ब्लड ग्रुपिंग, क्रॉस-मैचिंग और संक्रमण-मुक्त प्रसंस्करण",
+            "commonUses": []
+          },
+          {
+            "id": "components",
+            "title": "रक्त घटक पृथक्करण (Components)",
+            "description": "पीआरबीसी, प्लेटलेट्स, एफएफपी और क्रायोप्रेसिपिटेट उपलब्धता",
+            "iconKey": "FaHandHoldingDroplet",
+            "details": "सिंगल डोनर प्लेटलेट (SDP) के लिए उन्नत एफेरेसिस तकनीक",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "मान्य सरकारी फोटो पहचान पत्र साथ लाएं",
+          "रक्तदान से 2-3 घंटे पहले पौष्टिक भोजन करें",
+          "पर्याप्त मात्रा में पानी और तरल पदार्थ लें",
+          "रक्तदान से 24 घंटे पहले नशीले पदार्थों से बचें",
+          "रक्तदान के बाद 10-15 मिनट का विश्राम करें"
+        ],
+        "whyChoose": {
+          "title": "हमारा ब्लड बैंक क्यों चुनें?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "24/7 आपातकालीन आपूर्ति",
+              "description": "गंभीर सर्जरी और ट्रॉमा के लिए चौबीसों घंटे रक्त की उपलब्धता"
+            },
+            {
+              "badge": "2",
+              "title": "100% सुरक्षित और परीक्षित",
+              "description": "अत्याधुनिक एनएटी और एलिसा परीक्षण द्वारा जांची गई रक्त इकाइयां"
+            },
+            {
+              "badge": "3",
+              "title": "उन्नत कम्पोनेंट थेरेपी",
+              "description": "मरीज की जरूरत अनुसार लक्षित रक्त घटक"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "रक्तदान कौन कर सकता है?",
+            "answer": "18-65 वर्ष की आयु और 45 किग्रा से अधिक वजन वाले स्वस्थ व्यक्ति।"
+          },
+          {
+            "question": "रक्त घटकों को कितने समय तक संग्रहीत किया जा सकता है?",
+            "answer": "आरबीसी 42 दिन, प्लेटलेट्स 5 दिन और प्लाज्मा 1 वर्ष तक सुरक्षित रहता है।"
+          }
+        ],
+        "cta": {
+          "title": "ब्लड बैंक सेवाएँ",
+          "description": "सुरक्षित रक्त आधान और स्वैच्छिक डोनर सहायता चौबीसों घंटे उपलब्ध",
+          "buttons": [
+            {
+              "text": "इमरजेंसी ब्लड: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "कॉलबैक का अनुरोध करें",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dietary",
+        "slug": "dietary",
+        "heroImage": "/department/dietary-banner.png",
+        "title": "डाइट एवं पोषण सेवाएँ",
+        "description": "मरीजों के शीघ्र स्वास्थ्य लाभ हेतु वैज्ञानिक पोषण और व्यक्तिगत आहार योजना",
+        "services": [
+          {
+            "id": "assessment",
+            "title": "पोषण मूल्यांकन एवं परामर्श",
+            "description": "प्रमाणित क्लिनिकल आहार विशेषज्ञों द्वारा विस्तृत पोषण मूल्यांकन",
+            "iconKey": "FaUtensils",
+            "details": "मरीज की बीमारी और आवश्यकता अनुसार अनुकूलित कैलोरी व पोषक तत्व",
+            "commonUses": []
+          },
+          {
+            "id": "therapeutic",
+            "title": "थेरेप्यूटिक एवं ऑन्कोलॉजी डाइट",
+            "description": "कैंसर, डायबिटीज, किडनी और सर्जरी उपरांत मरीजों हेतु विशेष आहार",
+            "iconKey": "FaUtensils",
+            "details": "अस्पताल की केंद्रीय रसोई में ताजा और स्वच्छ भोजन की तैयारी",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "अपनी किसी भी खाद्य एलर्जी के बारे में डाइटिशियन को सूचित करें",
+          "अपनी आहार प्राथमिकताओं (शाकाहारी, जैन आदि) की जानकारी दें",
+          "जांच या सर्जरी से पहले उपवास के निर्देशों का पालन करें",
+          "डॉक्टर की अनुमति के बिना बाहर का खाना न खाएं",
+          "अस्पताल द्वारा निर्धारित भोजन समय का पालन करें"
+        ],
+        "whyChoose": {
+          "title": "हमारी आहार सेवा क्यों चुनें?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "डॉक्टर द्वारा स्वीकृत आहार",
+              "description": "प्रत्येक भोजन डॉक्टर के मेडिकल प्रोटोकॉल के अनुरूप"
+            },
+            {
+              "badge": "2",
+              "title": "सख्त स्वच्छता मानक",
+              "description": "एफएसएसएआई मानकों के अनुरूप स्वच्छ एवं सुरक्षित भोजन"
+            },
+            {
+              "badge": "3",
+              "title": "ऑन्कोलॉजी पोषण विशेषज्ञ",
+              "description": "कीमोथेरेपी के दौरान पोषण बनाए रखने हेतु विशेष डाइट"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "क्या भर्ती मरीजों के लिए भोजन शामिल है?",
+            "answer": "हाँ, डॉक्टर के निर्देशानुसार संपूर्ण उपचारात्मक भोजन प्रदान किया जाता है।"
+          },
+          {
+            "question": "क्या परिजन भी पोषण परामर्श ले सकते हैं?",
+            "answer": "हाँ, डिस्चार्ज के बाद घर पर सही डाइट बनाए रखने हेतु ओपीडी परामर्श उपलब्ध है।"
+          }
+        ],
+        "cta": {
+          "title": "डाइट एवं पोषण सेवाएँ",
+          "description": "अत्यधिक स्वच्छता और देखभाल के साथ तैयार पौष्टिक भोजन",
+          "buttons": [
+            {
+              "text": "डाइट डेस्क: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "कॉलबैक का अनुरोध करें",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "security",
+        "slug": "security",
+        "heroImage": "/department/security-banner.png",
+        "title": "सुरक्षा सेवाएँ",
+        "description": "24/7 सुरक्षित, संवेदनशील और शांत उपचारात्मक वातावरण सुनिश्चित करना",
+        "services": [
+          {
+            "id": "surveillance",
+            "title": "24/7 सीसीटीवी निगरानी",
+            "description": "सभी प्रवेश द्वारों और गलियारों में हाई-डेफिनिशन वीडियो निगरानी",
+            "iconKey": "FaShieldHalved",
+            "details": "मरीजों और परिजनों की सुरक्षा हेतु केंद्रीय नियंत्रण कक्ष",
+            "commonUses": []
+          },
+          {
+            "id": "access",
+            "title": "विजिटर एवं एक्सेस कंट्रोल",
+            "description": "आईसीयू और संवेदनशील वार्डों में नियंत्रित आगंतुक पास प्रणाली",
+            "iconKey": "FaShieldHalved",
+            "details": "शांति और संक्रमण नियंत्रण बनाए रखने के लिए अनुशासित प्रबंधन",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "अपना अटेंडेंट या विजिटर पास हमेशा स्पष्ट रूप से पहनें",
+          "प्रवेश द्वारों पर सुरक्षा जांच में सहयोग करें",
+          "मरीजों से मिलने के निर्धारित समय (शाम 4 से 6 बजे) का पालन करें",
+          "अपना कीमती सामान लावारिस न छोड़ें",
+          "किसी भी संदिग्ध गतिविधि की सूचना तत्काल सुरक्षा कर्मियों को दें"
+        ],
+        "whyChoose": {
+          "title": "हमारी सुरक्षा व्यवस्था क्यों?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "प्रशिक्षित सुरक्षा दस्ता",
+              "description": "अस्पताल सुरक्षा और विनम्र व्यवहार में प्रशिक्षित स्टाफ"
+            },
+            {
+              "badge": "2",
+              "title": "त्वरित आपातकालीन प्रतिक्रिया",
+              "description": "अग्निशमन और आपातकालीन स्थितियों के लिए त्वरित प्रतिक्रिया दल"
+            },
+            {
+              "badge": "3",
+              "title": "शांत एवं सुरक्षित परिसर",
+              "description": "मरीजों के आराम और तेजी से ठीक होने हेतु शांत वातावरण"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "मरीजों से मिलने का समय क्या है?",
+            "answer": "सामान्य वार्डों में मिलने का समय शाम 4:00 से 6:00 बजे तक है। अन्य समय में केवल 1 अटेंडेंट मान्य है।"
+          },
+          {
+            "question": "खोया-पाया सामान कहाँ दर्ज कराएं?",
+            "answer": "ग्राउंड फ्लोर पर मुख्य रिसेप्शन में स्थित 24/7 सुरक्षा डेस्क से संपर्क करें।"
+          }
+        ],
+        "cta": {
+          "title": "सुरक्षा सेवाएँ",
+          "description": "चौबीसों घंटे सुरक्षित और शांत वातावरण सुनिश्चित करना",
+          "buttons": [
+            {
+              "text": "सुरक्षा नियंत्रण: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "सहायता का अनुरोध करें",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ambulance",
+        "slug": "ambulance",
+        "heroImage": "/department/ambulance-service-banner.png",
+        "title": "एम्बुलेंस सेवाएँ",
+        "description": "24/7 आपातकालीन प्रतिक्रिया, वेंटिलेटर सपोर्ट और क्रिटिकल केयर मरीज परिवहन",
+        "services": [
+          {
+            "id": "als",
+            "title": "एडवांस्ड लाइफ सपोर्ट (ALS)",
+            "description": "वेंटिलेटर, कार्डियक मॉनिटर और इमरजेंसी डॉक्टर से लैस मोबाइल आईसीयू",
+            "iconKey": "FaTruckMedical",
+            "details": "हार्ट अटैक, गंभीर आघात और गंभीर मरीजों के सुरक्षित ट्रांसफर हेतु",
+            "commonUses": []
+          },
+          {
+            "id": "bls",
+            "title": "बेसिक लाइफ सपोर्ट (BLS)",
+            "description": "इमरजेंसी ऑक्सीजन, ऑटोमेटेड स्ट्रेचर और प्रशिक्षित ईएमटी पैरामेडिक्स",
+            "iconKey": "FaTruckMedical",
+            "details": "सामान्य ट्रांसफर, डिस्चार्ज और नॉन-क्रिटिकल मरीजों के लिए उपयुक्त",
+            "commonUses": []
+          }
+        ],
+        "preparationTips": [
+          "मरीज का सटीक पता और नजदीकी लैंडमार्क स्पष्ट रूप से बताएं",
+          "मरीज की वर्तमान स्थिति (सांस, चेतना, सीने में दर्द आदि) बताएं",
+          "पिछली मेडिकल रिपोर्ट्स और पर्चे तैयार रखें",
+          "एम्बुलेंस के प्रवेश के लिए रास्ता और गेट खाली रखें",
+          "इमरजेंसी कॉल करने के बाद अपना फोन चालू रखें"
+        ],
+        "whyChoose": {
+          "title": "हमारी एम्बुलेंस सेवा क्यों चुनें?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "त्वरित डिस्पैच समय",
+              "description": "कॉल के 3 मिनट के भीतर रवाना होने वाला जीपीएस फ्लीट"
+            },
+            {
+              "badge": "2",
+              "title": "पहियों पर आईसीयू सुविधा",
+              "description": "रास्ते में भी संपूर्ण क्रिटिकल केयर और रिससिटेशन उपकरण"
+            },
+            {
+              "badge": "3",
+              "title": "विस्तृत क्षेत्रीय कवरेज",
+              "description": "गोरखपुर और आसपास के सभी जिलों में 24/7 आपातकालीन सेवा"
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "तत्काल एम्बुलेंस कैसे बुक करें?",
+            "answer": "तत्काल सहायता के लिए हमारे 24x7 हेल्पलाइन नंबर +91 7234006595 पर सीधे कॉल करें।"
+          },
+          {
+            "question": "क्या एम्बुलेंस में डॉक्टर या पैरामेडिक उपस्थित रहते हैं?",
+            "answer": "हाँ, प्रशिक्षित ईएमटी हर एम्बुलेंस में रहते हैं और गंभीर मामलों में डॉक्टर साथ होते हैं।"
+          }
+        ],
+        "cta": {
+          "title": "एम्बुलेंस सेवाएँ",
+          "description": "24/7 आपातकालीन प्रतिक्रिया और क्रिटिकल केयर मरीज परिवहन",
+          "buttons": [
+            {
+              "text": "इमरजेंसी एम्बुलेंस: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "कॉलबैक का अनुरोध करें",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "physiotherapy",
+        "slug": "physiotherapy",
+        "heroImage": "/department/physiotherapy-banner.png",
+        "title": "फिजियोथेरेपी सेवाएँ",
+        "description": "शारीरिक गतिशीलता को पुनर्स्थापित करना और जीवन की गुणवत्ता में सुधार",
+        "services": [
+          {
+            "id": "ortho",
+            "title": "ऑर्थोपेडिक पुनर्वास",
+            "description": "सर्जरी के बाद तेजी से सुधार",
+            "iconKey": "FaPersonWalking",
+            "details": "जोड़ प्रत्यारोपण और खेल चोटों के लिए विशेष पुनर्वास कार्यक्रम",
+            "commonUses": [
+              "फ्रैक्चर पुनर्वास",
+              "गठिया (आर्थराइटिस) प्रबंधन",
+              "सर्जरी उपरांत रिकवरी"
+            ]
+          },
+          {
+            "id": "neuro",
+            "title": "न्यूरो पुनर्वास",
+            "description": "स्ट्रोक पुनर्वास",
+            "iconKey": "FaPersonWalking",
+            "details": "न्यूरोलॉजिकल विकारों के लिए आधुनिक पुनर्वास तकनीकें",
+            "commonUses": [
+              "स्ट्रोक रिकवरी",
+              "पार्किंसंस थेरेपी",
+              "रीढ़ की हड्डी की चोट पुनर्वास"
+            ]
+          }
+        ],
+        "preparationTips": [
+          "आरामदायक और ढीले कपड़े पहनें",
+          "अपनी पिछली मेडिकल रिपोर्ट्स साथ लाएं",
+          "सत्र से 10 मिनट पहले पहुंचें",
+          "सत्र से पहले पर्याप्त पानी पिएं",
+          "थेरेपिस्ट को अपने दर्द के स्तर और सीमा के बारे में स्पष्ट बताएं"
+        ],
+        "whyChoose": {
+          "title": "हमारी फिजियोथेरेपी सेवा क्यों चुनें?",
+          "items": [
+            {
+              "badge": "1",
+              "title": "",
+              "description": ""
+            },
+            {
+              "badge": "2",
+              "title": "",
+              "description": ""
+            },
+            {
+              "badge": "3",
+              "title": "",
+              "description": ""
+            }
+          ]
+        },
+        "faqs": [
+          {
+            "question": "क्या मुझे डॉक्टर के रेफरल की आवश्यकता है?",
+            "answer": "सीधा परामर्श उपलब्ध है, हालांकि कुछ बीमा पॉलिसियों में रेफरल की आवश्यकता हो सकती है।"
+          },
+          {
+            "question": "",
+            "answer": ""
+          }
+        ],
+        "cta": {
+          "title": "फिजियोथेरेपी सेवाएँ",
+          "description": "सुरक्षित और सुविधाजनक रूप से अपनी सेवाएँ प्राप्त करें।",
+          "buttons": [
+            {
+              "text": "हेल्पलाइन: +91 7234006595",
+              "variant": "default",
+              "href": "tel:+917234006595"
+            },
+            {
+              "text": "कॉलबैक का अनुरोध करें",
+              "variant": "outline",
+              "href": "/contact"
+            }
+          ]
+        }
+      }
+    ],
+    "overview": {
+      "pharmacy": {
+        "title": "फार्मेसी",
+        "description": "विशेषज्ञ फार्मास्युटिकल मार्गदर्शन और दवा परामर्श के साथ सभी निर्धारित दवाएं प्रदान करने वाली 24/7 फार्मेसी सेवाएं।"
+      },
+      "bloodBank": {
+        "title": "ब्लड बैंक",
+        "description": "घटक पृथक्करण सुविधा से सुसज्जित ब्लड बैंक जो सुरक्षित ब्लड ट्रांसफ्यूजन सेवाओं और दाता कार्यक्रमों को सुनिश्चित करता है।"
+      },
+      "dietary": {
+        "title": "आहार सेवाएं",
+        "description": "प्रमाणित आहार विशेषज्ञों और पोषण विशेषज्ञों द्वारा रोगी की जरूरतों के अनुरूप चिकित्सीय भोजन योजना और पोषण सहायता।"
+      },
+      "security": {
+        "title": "सुरक्षा सेवाएं",
+        "description": "रोगी सुरक्षा के लिए निगरानी प्रणाली, पहुंच नियंत्रण और आपातकालीन प्रतिक्रिया टीमों के साथ 24/7 परिसर सुरक्षा।"
+      },
+      "ambulance": {
+        "title": "एम्बुलेंस सेवाएं",
+        "description": "आपातकालीन परिवहन और अंतर-सुविधा स्थानान्तरण के लिए प्रशिक्षित ईएमटी कर्मचारियों के साथ उन्नत जीवन समर्थन एम्बुलेंस।"
+      }
+    }
+  }
+}

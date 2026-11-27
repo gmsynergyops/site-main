@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "ENT (Ear, Nose, Throat) Services | Synergy Hospital",
+    "description": "Comprehensive ENT care including sinus issues, hearing problems, and throat disorders.",
+    "keywords": [
+      "ENT",
+      "Ear Specialist",
+      "Sinus Treatment",
+      "Tonsillitis",
+      "Hearing Loss"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "ENT (Ear, Nose, Throat) Services | Synergy Hospital",
+      "description": "Comprehensive ENT care including sinus issues, hearing problems, and throat disorders.",
+      "url": "/services/ent",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/ent.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "ENT (Ear, Nose, Throat) Services | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/ent"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "ENT (Ear, Nose, Throat) Services | Synergy Hospital",
+      "description": "Comprehensive ENT care including sinus issues, hearing problems, and throat disorders.",
+      "images": [
+        "/images/services/ent.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "ईएनटी (कान, नाक और गला) विभाग - सिनर्जी अस्पताल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में ईएनटी (कान, नाक और गला) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+    "keywords": [
+      "ईएनटी (कान, नाक और गला)",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ परामर्श",
+      "सुपर स्पेशलिटी क्लिनिक"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "ईएनटी (कान, नाक और गला) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में ईएनटी (कान, नाक और गला) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "url": "/hi/services/ent",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/ent.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "ईएनटी (कान, नाक और गला) विभाग - सिनर्जी अस्पताल गोरखपुर"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/ent"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "ईएनटी (कान, नाक और गला) विभाग - सिनर्जी अस्पताल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में ईएनटी (कान, नाक और गला) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
+      "images": [
+        "/images/services/ent.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

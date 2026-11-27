@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Understanding Breast Cancer | Synergy Hospital",
+    "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer.",
+    "keywords": [
+      "Breast Cancer",
+      "Breast Tumor",
+      "Breast Cancer Awareness"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Understanding Breast Cancer | Synergy Hospital",
+      "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer.",
+      "url": "/health-library/breast-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/breast-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Understanding Breast Cancer | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/breast-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Understanding Breast Cancer | Synergy Hospital",
+      "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer.",
+      "images": [
+        "/health-library/banner/breast-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें।",
+    "keywords": [
+      "ब्रेस्ट कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें।",
+      "url": "/hi/health-library/breast-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/breast-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/breast-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें।",
+      "images": [
+        "/health-library/banner/breast-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

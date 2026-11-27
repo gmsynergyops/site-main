@@ -1,0 +1,112 @@
+{
+  "en": {
+    "title": "Find a Centre - Choose the Right Synergy Hospital Location",
+    "description": "Locate the nearest Synergy centre in Gorakhpur. Compare our Main Hospital and Radiation Centre to choose the right facility for your care.",
+    "keywords": [
+      "Find Synergy Center",
+      "Hospital location Gorakhpur",
+      "Cancer hospital near me",
+      "Synergy clinic Gorakhpur",
+      "Best cancer hospital location"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Find a Centre - Synergy Super Speciality Hospital",
+      "description": "Two centres. Different roles. Find the right Synergy Hospital centre in Gorakhpur based on the care, diagnosis, or treatment you need.",
+      "url": "/centers/find-center",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Find a Synergy Centre"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/centers/find-center"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Find a Centre - Synergy Hospital Gorakhpur",
+      "description": "Discover which Synergy centre is best for your treatment and schedule an appointment.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "एक केंद्र खोजें - अपने लिए सही सिनर्जी अस्पताल चुनें",
+    "description": "गोरखपुर में निकटतम सिनर्जी केंद्र का पता लगाएं। अपने उपचार के लिए उपयुक्त सुविधा चुनने के लिए हमारे मुख्य अस्पताल और रेडिएशन केंद्र की तुलना करें।",
+    "keywords": [
+      "सिनर्जी केंद्र खोजें",
+      "अस्पताल स्थान गोरखपुर",
+      "मेरे पास कैंसर अस्पताल",
+      "सिनर्जी क्लिनिक गोरखपुर",
+      "सर्वश्रेष्ठ कैंसर अस्पताल स्थान"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "एक केंद्र खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "दो केंद्र, अलग-अलग भूमिकाएं। अपनी आवश्यक देखभाल या उपचार के आधार पर गोरखपुर में सही सिनर्जी केंद्र खोजें।",
+      "url": "/hi/centers/find-center",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "सिनर्जी केंद्र खोजें"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/centers/find-center"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "एक केंद्र खोजें - सिनर्जी अस्पताल",
+      "description": "जानें कि आपके इलाज के लिए कौन सा सिनर्जी केंद्र सबसे उपयुक्त है और अपॉइंटमेंट तय करें।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

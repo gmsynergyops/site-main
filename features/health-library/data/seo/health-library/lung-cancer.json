@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Lung Cancer Guide | Synergy Hospital",
+    "description": "Know the causes, symptoms, diagnosis, and latest treatment options for lung cancer.",
+    "keywords": [
+      "Lung Cancer",
+      "Smoking and Cancer",
+      "Lung Health"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Lung Cancer Guide | Synergy Hospital",
+      "description": "Know the causes, symptoms, diagnosis, and latest treatment options for lung cancer.",
+      "url": "/health-library/lung-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/lung-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Lung Cancer Guide | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/lung-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Lung Cancer Guide | Synergy Hospital",
+      "description": "Know the causes, symptoms, diagnosis, and latest treatment options for lung cancer.",
+      "images": [
+        "/health-library/banner/lung-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "फेफड़ों के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "फेफड़ों के कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें, जो दुनिया भर में कैंसर से संबंधित मौतों के प्रमुख कारणों में से एक है।",
+    "keywords": [
+      "फेफड़ों के कैंसर को समझना",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "फेफड़ों के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "फेफड़ों के कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें, जो दुनिया भर में कैंसर से संबंधित मौतों के प्रमुख कारणों में से एक है।",
+      "url": "/hi/health-library/lung-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/lung-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "फेफड़ों के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/lung-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "फेफड़ों के कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "फेफड़ों के कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें, जो दुनिया भर में कैंसर से संबंधित मौतों के प्रमुख कारणों में से एक है।",
+      "images": [
+        "/health-library/banner/lung-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

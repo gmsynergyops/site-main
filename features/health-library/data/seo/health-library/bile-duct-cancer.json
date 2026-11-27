@@ -1,0 +1,111 @@
+{
+  "en": {
+    "title": "Bile Duct Cancer (Cholangiocarcinoma) Care | Synergy Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bile duct cancer.",
+    "keywords": [
+      "Bile Duct Cancer",
+      "Cancer Care",
+      "Health Library",
+      "Synergy Hospital"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Bile Duct Cancer (Cholangiocarcinoma) Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bile duct cancer.",
+      "url": "/health-library/bile-duct-cancer",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/health-library/banner/bile-duct-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "Bile Duct Cancer (Cholangiocarcinoma) Care | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/bile-duct-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Bile Duct Cancer (Cholangiocarcinoma) Care | Synergy Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for bile duct cancer.",
+      "images": [
+        "/health-library/banner/bile-duct-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "बाइल डक्ट कैंसर को समझें - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+    "description": "बाइल डक्ट कैंसर (कोलेन्जियोकार्सिनोमा) के लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+    "keywords": [
+      "बाइल डक्ट कैंसर को समझें",
+      "कैंसर उपचार गोरखपुर",
+      "कैंसर के लक्षण",
+      "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "कैंसर विशेषज्ञ"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "बाइल डक्ट कैंसर को समझें - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "बाइल डक्ट कैंसर (कोलेन्जियोकार्सिनोमा) के लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "url": "/hi/health-library/bile-duct-cancer",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/health-library/banner/bile-duct-cancer.png",
+          "width": 1200,
+          "height": 630,
+          "alt": "बाइल डक्ट कैंसर को समझें - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/bile-duct-cancer"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "बाइल डक्ट कैंसर को समझें - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
+      "description": "बाइल डक्ट कैंसर (कोलेन्जियोकार्सिनोमा) के लक्षणों, निदान और उपचार के विकल्पों के बारे में जानें।",
+      "images": [
+        "/health-library/banner/bile-duct-cancer.png"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

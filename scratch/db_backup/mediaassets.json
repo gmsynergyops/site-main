@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "6ad980251a387a5478be30ff",
+    "fileId": "6ad98025ead997d09a453238",
+    "name": "m1v_Fctzo_WUk.mp4",
+    "url": "https://ik.imagekit.io/synergycancer/hospital-cms/hero/m1v_Fctzo_WUk.mp4",
+    "thumbnailUrl": "https://ik.imagekit.io/synergycancer/hospital-cms/hero/m1v_Fctzo_WUk.mp4",
+    "fileType": "video",
+    "mimeType": "video/mp4",
+    "size": 14463226,
+    "width": 848,
+    "height": 478,
+    "altText": {
+      "en": "",
+      "hi": ""
+    },
+    "caption": {
+      "en": "",
+      "hi": ""
+    },
+    "tags": [
+      "video",
+      "cms-direct-upload"
+    ],
+    "uploadedBy": "Content guy",
+    "createdAt": "2026-10-22T03:16:53.305Z",
+    "updatedAt": "2026-10-22T03:16:53.305Z",
+    "__v": 0
+  }
+]

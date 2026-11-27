@@ -1,0 +1,109 @@
+{
+  "en": {
+    "title": "Blood Bank | Synergy Hospital",
+    "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need.",
+    "keywords": [
+      "Blood Bank",
+      "Blood Donation",
+      "Blood Transfusion Services"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Blood Bank | Synergy Hospital",
+      "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need.",
+      "url": "/services/blood-bank",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/blood-bank.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Blood Bank | Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/blood-bank"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Blood Bank | Synergy Hospital",
+      "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need.",
+      "images": [
+        "/images/services/blood-bank.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+    "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना",
+    "keywords": [
+      "ब्लड बैंक सेवाएँ",
+      "24x7 अस्पताल सेवाएं",
+      "सिनर्जी अस्पताल",
+      "सहायक सेवाएं गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना",
+      "url": "/hi/services/blood-bank",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/blood-bank.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/blood-bank"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
+      "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना",
+      "images": [
+        "/images/services/blood-bank.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

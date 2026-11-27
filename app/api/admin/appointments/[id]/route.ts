@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
-import { withAuth } from "@/lib/api-guard";
-import { Appointment } from "@/models/Appointment";
-import { PERMISSIONS } from "@/lib/rbac";
+import { withAuth } from "@features/users/lib/api-guard";
+import { Appointment } from "@features/appointments/models/Appointment";
+import { PERMISSIONS } from "@features/users/lib/rbac";
 
 // PATCH /api/admin/appointments/[id]
 export const PATCH = withAuth(
@@ -44,7 +44,7 @@ export const PATCH = withAuth(
     const updated = await Appointment.findByIdAndUpdate(
       id,
       { $set: updatePayload },
-      { new: true }
+      { returnDocument: "after" }
     );
 
     if (!updated) {

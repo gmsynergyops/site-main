@@ -1,0 +1,113 @@
+{
+  "en": {
+    "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library",
+    "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital.",
+    "keywords": [
+      "Cancer Diagnosis",
+      "Cancer Staging",
+      "Biopsy",
+      "Imaging Tests",
+      "PET CT Scan",
+      "Synergy Hospital Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library",
+      "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital.",
+      "url": "/health-library/diagnosis",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/diagnosis"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library",
+      "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी",
+    "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं।",
+    "keywords": [
+      "कैंसर निदान",
+      "कैंसर स्टेजिंग",
+      "बायोप्सी",
+      "इमेजिंग टेस्ट",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं।",
+      "url": "/hi/health-library/diagnosis",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/diagnosis"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

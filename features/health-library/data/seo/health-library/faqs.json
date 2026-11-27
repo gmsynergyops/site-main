@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Frequently Asked Questions About Cancer | Synergy Health Library",
+    "description": "Get answers from oncology specialists on common queries about cancer symptoms, staging, treatment costs, and second opinions.",
+    "keywords": [
+      "Cancer FAQs",
+      "Cancer Questions",
+      "Oncology Advice",
+      "Cancer Help",
+      "Synergy Hospital Gorakhpur"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Frequently Asked Questions About Cancer | Synergy Health Library",
+      "description": "Get answers from oncology specialists on common queries about cancer symptoms, staging, treatment costs, and second opinions.",
+      "url": "/health-library/faqs",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Frequently Asked Questions About Cancer | Synergy Health Library"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/health-library/faqs"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Frequently Asked Questions About Cancer | Synergy Health Library",
+      "description": "Get answers from oncology specialists on common queries about cancer symptoms, staging, treatment costs, and second opinions.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "कैंसर से जुड़े अक्सर पूछे जाने वाले प्रश्न | सिनर्जी हेल्थ लाइब्रेरी",
+    "description": "कैंसर के लक्षणों, निदान, उपचार, लागत और परामर्श से संबंधित सबसे सामान्य प्रश्नों के विशेषज्ञ डॉक्टरों द्वारा उत्तर।",
+    "keywords": [
+      "कैंसर अक्सर पूछे जाने वाले प्रश्न",
+      "कैंसर सहायता",
+      "सिनर्जी अस्पताल गोरखपुर"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "कैंसर से जुड़े अक्सर पूछे जाने वाले प्रश्न | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "कैंसर के लक्षणों, निदान, उपचार, लागत और परामर्श से संबंधित सबसे सामान्य प्रश्नों के विशेषज्ञ डॉक्टरों द्वारा उत्तर।",
+      "url": "/hi/health-library/faqs",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "कैंसर से जुड़े अक्सर पूछे जाने वाले प्रश्न | सिनर्जी हेल्थ लाइब्रेरी"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/health-library/faqs"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "कैंसर से जुड़े अक्सर पूछे जाने वाले प्रश्न | सिनर्जी हेल्थ लाइब्रेरी",
+      "description": "कैंसर के लक्षणों, निदान, उपचार, लागत और परामर्श से संबंधित सबसे सामान्य प्रश्नों के विशेषज्ञ डॉक्टरों द्वारा उत्तर।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

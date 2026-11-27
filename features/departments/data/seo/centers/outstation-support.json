@@ -1,0 +1,114 @@
+{
+  "en": {
+    "title": "Outstation Patient Support & Care Coordination - Synergy Hospital",
+    "description": "Traveling to Gorakhpur for cancer treatment? Synergy's outstation support assists with appointment scheduling, travel guidance, and continuity of care.",
+    "keywords": [
+      "Outstation Patient Support",
+      "Synergy Hospital Travel Assistance",
+      "Cancer Treatment Traveling to Gorakhpur",
+      "Care Coordination UP Bihar",
+      "Cancer Patient Lodging Support",
+      "Outreach Cancer Screening"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Outstation Patient Support - Synergy Super Speciality Hospital",
+      "description": "Cancer care without travel confusion. Our team helps coordinate your visits, treatment plans, and follow-ups so you can focus entirely on healing.",
+      "url": "/centers/outstation-support",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Outstation Patient Support Synergy Hospital"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/centers/outstation-support"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Outstation Patient Support - Synergy Hospital Gorakhpur",
+      "description": "Dedicated care coordination and assistance for outstation cancer patients traveling to Gorakhpur.",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "आउटस्टेशन मरीज सहायता और देखभाल समन्वय - सिनर्जी अस्पताल",
+    "description": "कैंसर उपचार के लिए गोरखपुर आ रहे हैं? सिनर्जी की आउटस्टेशन सहायता टीम अपॉइंटमेंट शेड्यूलिंग, यात्रा मार्गदर्शन और निरंतर देखभाल में मदद करती है।",
+    "keywords": [
+      "आउटस्टेशन मरीज सहायता",
+      "सिनर्जी अस्पताल यात्रा सहायता",
+      "गोरखपुर में कैंसर उपचार यात्रा",
+      "देखभाल समन्वय यूपी बिहार",
+      "कैंसर मरीज सहायता",
+      "आउटरीच कैंसर स्क्रीनिंग"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "आउटस्टेशन मरीज सहायता - सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "description": "यात्रा की उलझनों के बिना कैंसर देखभाल। हमारी टीम आपकी यात्रा, उपचार योजना और फॉलो-अप का समन्वय करती है ताकि आप पूरी तरह ठीक होने पर ध्यान केंद्रित कर सकें।",
+      "url": "/hi/centers/outstation-support",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/og-image-home.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "आउटस्टेशन मरीज सहायता सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/centers/outstation-support"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "आउटस्टेशन मरीज सहायता - सिनर्जी अस्पताल गोरखपुर",
+      "description": "गोरखपुर आने वाले बाहरी कैंसर रोगियों के लिए समर्पित देखभाल समन्वय और सहायता।",
+      "images": [
+        "/og-image-home.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}

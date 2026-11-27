@@ -1,0 +1,110 @@
+{
+  "en": {
+    "title": "Pain Management & Palliative Care | Synergy",
+    "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions.",
+    "keywords": [
+      "Pain Care",
+      "Palliative Medicine",
+      "Cancer Pain Management"
+    ],
+    "authors": [
+      {
+        "name": "Synergy Super Speciality Hospital"
+      }
+    ],
+    "openGraph": {
+      "title": "Pain Management & Palliative Care | Synergy",
+      "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions.",
+      "url": "/services/pain-and-palliative-care",
+      "siteName": "Synergy Super Speciality Hospital",
+      "images": [
+        {
+          "url": "/images/services/palliative-care.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "Pain Management & Palliative Care | Synergy"
+        }
+      ],
+      "locale": "en_US",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/services/pain-and-palliative-care"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Pain Management & Palliative Care | Synergy",
+      "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions.",
+      "images": [
+        "/images/services/palliative-care.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  },
+  "hi": {
+    "title": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+    "description": "दर्द और पैलिएटिव केयर विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "keywords": [
+      "दर्द और पैलिएटिव केयर",
+      "सिनर्जी अस्पताल गोरखपुर",
+      "विशेषज्ञ डॉक्टर",
+      "चिकित्सा विभाग",
+      "कैंसर और सुपर स्पेशलिटी"
+    ],
+    "authors": [
+      {
+        "name": "सिनर्जी सुपर स्पेशलिटी अस्पताल"
+      }
+    ],
+    "openGraph": {
+      "title": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "दर्द और पैलिएटिव केयर विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "url": "/hi/services/pain-and-palliative-care",
+      "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
+      "images": [
+        {
+          "url": "/images/services/palliative-care.jpg",
+          "width": 1200,
+          "height": 630,
+          "alt": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+        }
+      ],
+      "locale": "hi_IN",
+      "type": "website"
+    },
+    "robots": {
+      "index": true,
+      "follow": true,
+      "googleBot": {
+        "index": true,
+        "follow": true
+      }
+    },
+    "alternates": {
+      "canonical": "/hi/services/pain-and-palliative-care"
+    },
+    "icons": {
+      "icon": "/favicon.ico"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
+      "description": "दर्द और पैलिएटिव केयर विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "images": [
+        "/images/services/palliative-care.jpg"
+      ],
+      "creator": "@synergy_hospital"
+    }
+  }
+}
