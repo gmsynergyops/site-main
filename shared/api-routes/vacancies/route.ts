@@ -75,11 +75,18 @@ export async function GET(req: NextRequest) {
       }
     }
 
-    return NextResponse.json({
-      success: true,
-      count: vacancies.length,
-      vacancies,
-    });
+    return NextResponse.json(
+      {
+        success: true,
+        count: vacancies.length,
+        vacancies,
+      },
+      {
+        headers: {
+          "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
+        },
+      }
+    );
   } catch (error: any) {
     console.error("Public Vacancies API Error:", error);
     return NextResponse.json(

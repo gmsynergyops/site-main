@@ -1,7 +1,11 @@
 // app/sitemap.xml/route.ts
 
 export async function GET() {
-  const baseUrl = 'https://synergy-website-alpha.vercel.app'
+  const baseUrl = (
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    process.env.NEXT_PUBLIC_APP_URL ||
+    'https://www.synergycancer.com'
+  ).replace(/\/$/, '')
 
   const staticRoutes = [
     '/',
@@ -67,6 +71,7 @@ export async function GET() {
   return new Response(sitemap, {
     headers: {
       'Content-Type': 'application/xml',
+      'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=86400',
     },
   })
 }

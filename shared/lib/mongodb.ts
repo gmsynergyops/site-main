@@ -30,9 +30,15 @@ export async function connectDB(): Promise<Mongoose> {
     cached!.promise = mongoose.connect(uri, {
       bufferCommands: false,
       dbName: "synergy_hospital",
+      serverSelectionTimeoutMS: 5000,
     })
   }
 
-  cached!.conn = await cached!.promise
+  try {
+    cached!.conn = await cached!.promise
+  } catch (err) {
+    cached!.promise = null
+    throw err
+  }
   return cached!.conn
 }

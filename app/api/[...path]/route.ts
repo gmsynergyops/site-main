@@ -103,6 +103,10 @@ async function dispatch(method: HttpMethod, req: NextRequest, context: RouteCont
   const { path } = await context.params;
   const joined = path.join("/");
 
+  if (method === "GET" && joined === "health") {
+    return NextResponse.json({ ok: true, status: "healthy" }, { status: 200 });
+  }
+
   const staticModule = STATIC_ROUTES[joined];
   if (staticModule) {
     const handler = staticModule[method];

@@ -17,6 +17,56 @@ import { JSX } from "react";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
 import { applyDepartmentOverrides } from "@features/departments/lib/department-page-data";
+import { getLeadershipProfileData } from "@features/leadership/data/cms-json/useLeadershipProfileData";
+import leadershipProfilesJson from "@features/leadership/data/cms-json/leadership-profiles.json";
+import { connectDB } from "@shared/lib/mongodb";
+import { Leader } from "@features/leadership/models/Leader";
+
+const SECTION_MAP: Record<string, Record<string, JSX.Element>> = {
+  services: ServicesMap,
+  "patient-care": PatientCareMap,
+  "health-library": HealthLibraryMap,
+  survivors: CancerSurvivorsMap,
+  doctors: DoctorsMap,
+  "cancer-care": CancerCareMap,
+  institute: InstituteMap,
+  centers: CentersMap,
+};
+
+async function isValidLeadershipSlug(slug: string): Promise<boolean> {
+  if (getLeadershipProfileData(slug)) return true;
+  try {
+    await connectDB();
+    const escaped = slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/-/g, "[\\s-]+");
+    const match = await Leader.exists({
+      isActive: { $ne: false },
+      isDraft: { $ne: true },
+      slug: { $regex: new RegExp(`^${escaped}$`, "i") },
+    });
+    return Boolean(match);
+  } catch {
+    return false;
+  }
+}
+
+export function generateStaticParams(): Array<{ section: string; slug: string }> {
+  const params: Array<{ section: string; slug: string }> = [];
+
+  for (const [section, slugMap] of Object.entries(SECTION_MAP)) {
+    for (const slug of Object.keys(slugMap)) {
+      params.push({ section, slug });
+    }
+  }
+
+  for (const entry of Object.values(leadershipProfilesJson as Record<string, { en?: { slug?: string } }>)) {
+    const slug = entry?.en?.slug;
+    if (slug) {
+      params.push({ section: "leadership", slug });
+    }
+  }
+
+  return params;
+}
 
 export async function generateMetadata(props: {
   params: Promise<{ locale?: string; section: string; slug: string }>;
@@ -129,18 +179,10 @@ export async function generateMetadata(props: {
     }
   }
 
-  const sectionMap: Record<string, Record<string, JSX.Element>> = {
-    services: ServicesMap,
-    "patient-care": PatientCareMap,
-    "health-library": HealthLibraryMap,
-    survivors: CancerSurvivorsMap,
-    doctors: DoctorsMap,
-    "cancer-care": CancerCareMap,
-    institute: InstituteMap,
-    centers: CentersMap,
-  };
-
-  const exists = section === "leadership" || !!sectionMap[section]?.[slug];
+  const exists =
+    section === "leadership"
+      ? await isValidLeadershipSlug(slug)
+      : Boolean(SECTION_MAP[section]?.[slug]);
 
   if (!exists) {
     return {
@@ -209,23 +251,13 @@ export default async function DynamicPage(props: {
   const { locale = "en", section, slug } = await props.params;
   
   if (section === "leadership") {
-      const UniversalLeadership = dynamic(() => import("@features/leadership/components/UniversalLeadershipPage"));
-      return <UniversalLeadership slug={slug} />;
+    const validLeader = await isValidLeadershipSlug(slug);
+    if (!validLeader) return notFound();
+    const UniversalLeadership = dynamic(() => import("@features/leadership/components/UniversalLeadershipPage"));
+    return <UniversalLeadership slug={slug} />;
   }
 
-  // YAHAN PAR SAARI MAPPING EK HI JAGAH HONI CHAHIYE
-  const sectionMap: Record<string, Record<string, JSX.Element>> = {
-    services: ServicesMap,
-    "patient-care": PatientCareMap,
-    "health-library": HealthLibraryMap,
-    survivors: CancerSurvivorsMap,
-    doctors: DoctorsMap,
-    "cancer-care": CancerCareMap,
-    institute: InstituteMap,
-    centers: CentersMap, // <-- Ab ye bilkul sahi jagah par hai
-  };
-
-  const Component = sectionMap[section]?.[slug];
+  const Component = SECTION_MAP[section]?.[slug];
 
   if (!Component) return notFound();
 

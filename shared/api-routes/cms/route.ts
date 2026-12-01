@@ -16,12 +16,19 @@ export async function GET(req: NextRequest) {
       );
     }
 
-    return NextResponse.json({
-      success: true,
-      pageSlug,
-      locale: locale || "bilingual",
-      data,
-    });
+    return NextResponse.json(
+      {
+        success: true,
+        pageSlug,
+        locale: locale || "bilingual",
+        data,
+      },
+      {
+        headers: {
+          "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
+        },
+      }
+    );
   } catch (err: any) {
     return NextResponse.json(
       { error: "Failed to fetch CMS page data: " + err.message },

@@ -3,7 +3,7 @@ import { connectDB } from "@shared/lib/mongodb";
 import { Doctor } from "@features/doctors/models/Doctor";
 import doctorsNormData from "@features/doctors/data/cms-json/doctors.json";
 
-export const revalidate = 60; // 60-second ISR caching for high performance
+export const revalidate = 300; // 5-minute ISR caching for high performance
 
 interface DoctorDoc {
   _id?: string;
@@ -105,7 +105,7 @@ export async function GET(req: NextRequest) {
       },
       {
         headers: {
-          "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300",
+          "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
         },
       }
     );

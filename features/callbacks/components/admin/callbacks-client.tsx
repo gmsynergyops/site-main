@@ -99,7 +99,7 @@ export default function CallbacksClient() {
       if (typeof document !== "undefined" && document.visibilityState === "visible") {
         fetchCallbacks();
       }
-    }, 15000);
+    }, 60_000);
     return () => clearInterval(interval);
   }, [fetchCallbacks]);
 

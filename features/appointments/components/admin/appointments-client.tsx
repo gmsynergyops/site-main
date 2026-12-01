@@ -114,7 +114,7 @@ export default function AppointmentsClient() {
       if (typeof document !== "undefined" && document.visibilityState === "visible") {
         fetchAppointments();
       }
-    }, 15000);
+    }, 60_000);
     return () => clearInterval(interval);
   }, [fetchAppointments]);
 

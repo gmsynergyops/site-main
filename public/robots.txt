@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /api/
 
-Sitemap: https://synergy-website-alpha.vercel.app/sitemap.xml
+Sitemap: https://www.synergycancer.com/en/sitemap.xml

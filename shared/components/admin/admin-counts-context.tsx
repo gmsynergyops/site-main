@@ -78,7 +78,7 @@ export function AdminCountsProvider({
       if (typeof document !== "undefined" && document.visibilityState === "visible") {
         refreshCounts();
       }
-    }, 15_000);
+    }, 60_000);
 
     const handleVisibilityChange = () => {
       if (document.visibilityState === "visible") {

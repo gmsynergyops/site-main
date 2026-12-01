@@ -7,7 +7,8 @@ import { Kantumruy_Pro } from 'next/font/google';
 import UnderMaintenance from "@shared/components/scenes/UnderMaintenance";
 import { routing } from "@/i18n/routing";
 
-export const revalidate = 60;
+// Rely on on-demand revalidatePath() from admin edits; 24h fallback avoids unnecessary 60s ISR churn.
+export const revalidate = 86400;
 
 export function generateStaticParams() {
     return routing.locales.map((locale) => ({ locale }));

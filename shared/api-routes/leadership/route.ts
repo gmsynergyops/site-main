@@ -4,7 +4,7 @@ import { Leader } from "@features/leadership/models/Leader";
 import leadershipProfilesJson from "@features/leadership/data/cms-json/leadership-profiles.json";
 import leadersJson from "@features/leadership/data/cms-json/leaders.json";
 
-export const revalidate = 60;
+export const revalidate = 300;
 
 function buildFallbackLeaders() {
   const enItems = (leadersJson as any)?.en?.items || [];
@@ -78,7 +78,7 @@ export async function GET() {
       },
       {
         headers: {
-          "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300",
+          "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
         },
       }
     );
