@@ -7,6 +7,8 @@ import seoData from "@features/home/data/seo/home.json";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { getMediaCenterFromDb } from "@features/media-center/lib/media-center-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
+import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 const InsurancePartners = dynamic(
     () => import('@features/patient-care/components/InsurancePartners'),
@@ -27,7 +29,7 @@ export async function generateMetadata(props: {
     const canonicalPath = data.alternates?.canonical === "/" ? "" : data.alternates?.canonical || (locale === "hi" ? "/hi" : "");
     const canonicalUrl = `${siteUrl}${canonicalPath}`;
 
-    return {
+    const baseMeta = {
         ...data,
         alternates: {
             ...data.alternates,
@@ -46,6 +48,8 @@ export async function generateMetadata(props: {
             })),
         },
     } as unknown as Metadata;
+
+    return mergeSeoWithDb("/", locale, baseMeta);
 }
 
 export default async function Home(props: {
@@ -60,6 +64,7 @@ export default async function Home(props: {
 
     return (
         <CmsDataProvider initialData={{ home: homeData, "media-center": mediaData, "tpa-insurance": tpaData }}>
+            <SeoJsonLd path="/" locale={locale} />
             <main>
                 <Homepage />
                 <InsurancePartners />

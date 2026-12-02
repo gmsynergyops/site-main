@@ -48,7 +48,9 @@ const SEO_FILE_MAP: Record<string, string> = {
  */
 export function resolveSeoJsonPath(relFilePath: string): string {
   if (SEO_FILE_MAP[relFilePath]) {
-    return path.join(process.cwd(), SEO_FILE_MAP[relFilePath]);
+    const mapped = SEO_FILE_MAP[relFilePath];
+    const subPath = mapped.startsWith("features/") ? mapped.slice("features/".length) : mapped;
+    return path.join(process.cwd(), "features", subPath);
   }
 
   const norm = relFilePath.replace(/\\/g, "/");
@@ -179,14 +181,21 @@ export async function syncSEORecordToJson(record: {
 
     currentJson[locale] = locObj;
 
-    fs.writeFileSync(fullPath, JSON.stringify(currentJson, null, 2), "utf8");
-
-    // Revalidate public page cache
+    // Best-effort local JSON sync (production serverless filesystems are read-only)
     try {
-      revalidatePath(record.path);
-      revalidatePath(`/hi${record.path}`);
+      fs.writeFileSync(fullPath, JSON.stringify(currentJson, null, 2), "utf8");
     } catch {
-      // Ignored
+      // Read-only filesystem in production; MongoDB remains the source of truth
+    }
+
+    // Revalidate public page cache across locales
+    try {
+      const cleanPath = record.path === "/" ? "" : record.path;
+      revalidatePath(record.path);
+      revalidatePath(`/en${cleanPath || ""}`);
+      revalidatePath(`/hi${cleanPath || ""}`);
+    } catch {
+      // Ignored outside Next.js request context
     }
 
     return { success: true, filePath: relFile };

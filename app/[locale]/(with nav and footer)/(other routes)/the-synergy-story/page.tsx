@@ -7,6 +7,8 @@ import type { Metadata } from "next";
 import seoData from "@features/the-synergy-story/data/seo/the-synergy-story.json";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
+import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 export async function generateMetadata(props: {
   params: Promise<{ locale: string }>;
@@ -22,7 +24,7 @@ export async function generateMetadata(props: {
   const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/the-synergy-story" : "/the-synergy-story");
   const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 
-  return {
+  const baseMeta = {
     ...data,
     alternates: {
       ...data.alternates,
@@ -41,6 +43,8 @@ export async function generateMetadata(props: {
       })),
     },
   } as unknown as Metadata;
+
+  return mergeSeoWithDb("/the-synergy-story", locale, baseMeta);
 }
 
 const TheSynergyStory = async (props: {
@@ -51,6 +55,7 @@ const TheSynergyStory = async (props: {
 
   return (
     <CmsDataProvider initialData={{ "the-synergy-story": storyData }}>
+      <SeoJsonLd path="/the-synergy-story" locale={locale} />
       <main id="Overview" className="-mt-5 bg-mauve-100">
         <div className="max-w-7xl relative left-1/2 -translate-x-1/2 flex flex-col items-center justify-center">
           <OurMission />

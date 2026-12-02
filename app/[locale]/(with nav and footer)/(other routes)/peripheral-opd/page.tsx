@@ -4,6 +4,8 @@ import { Metadata } from 'next'
 import peripheralSeo from '@features/departments/data/seo/peripheral-opd.json'
 import { getCmsPageData } from '@features/cms/lib/cms-db'
 import { CmsDataProvider } from '@features/cms/components/CmsDataProvider'
+import { mergeSeoWithDb } from '@features/seo/lib/get-seo'
+import { SeoJsonLd } from '@features/seo/components/SeoJsonLd'
 
 export async function generateMetadata(props: {
   params: Promise<{ locale?: string }>;
@@ -16,7 +18,7 @@ export async function generateMetadata(props: {
   const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/peripheral-opd" : "/peripheral-opd");
   const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 
-  return {
+  const baseMeta = {
     ...data,
     alternates: {
       ...data.alternates,
@@ -35,6 +37,8 @@ export async function generateMetadata(props: {
       })),
     },
   } as unknown as Metadata;
+
+  return mergeSeoWithDb("/peripheral-opd", locale, baseMeta);
 }
 
 const PeripheralOPD_Page = async (props: {
@@ -45,6 +49,7 @@ const PeripheralOPD_Page = async (props: {
 
   return (
     <CmsDataProvider initialData={{ centers: centersData }}>
+      <SeoJsonLd path="/peripheral-opd" locale={locale} />
       <div>
         <PeripheralOPD />
       </div>

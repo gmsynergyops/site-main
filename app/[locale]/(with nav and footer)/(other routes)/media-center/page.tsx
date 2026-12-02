@@ -5,6 +5,8 @@ import { PressReleasesSection } from "@features/media-center/components/PressRel
 import { SynergyInTheNewsSection } from "@features/media-center/components/SynergyInTheNewsSection";
 import { getMediaCenterFromDb } from "@features/media-center/lib/media-center-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
+import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 export async function generateMetadata(props: {
   params: Promise<{ locale?: string }>;
@@ -17,7 +19,7 @@ export async function generateMetadata(props: {
   const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/media-center" : "/media-center");
   const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 
-  return {
+  const baseMeta = {
     ...data,
     alternates: {
       ...data.alternates,
@@ -36,6 +38,8 @@ export async function generateMetadata(props: {
       })),
     },
   } as unknown as Metadata;
+
+  return mergeSeoWithDb("/media-center", locale, baseMeta);
 }
 
 const MediaCenter = async (props: {
@@ -46,6 +50,7 @@ const MediaCenter = async (props: {
 
   return (
     <CmsDataProvider initialData={{ "media-center": mediaData }}>
+      <SeoJsonLd path="/media-center" locale={locale} />
       <main className="bg-accent lg:pt-20 lg:-mt-10">
         <SynergyInTheNewsSection />
         <PressReleasesSection />

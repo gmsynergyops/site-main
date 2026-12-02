@@ -21,6 +21,18 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
+        hostname: "www.synergycancer.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "synergycancer.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
         hostname: "res.cloudinary.com",
         port: "",
         pathname: "/**",

@@ -6,6 +6,8 @@ import CareersVacanciesSection, { VacancyItem } from '@features/careers/componen
 import defaultVacancies from "@features/careers/data/cms-json/vacancies.json"
 import careersSeo from "@features/careers/data/seo/careers.json"
 import { getCmsPageData } from "@features/cms/lib/cms-db"
+import { mergeSeoWithDb } from "@features/seo/lib/get-seo"
+import { SeoJsonLd } from "@features/seo/components/SeoJsonLd"
 
 export async function generateMetadata(props: {
     params: Promise<{ locale: string }>;
@@ -18,7 +20,7 @@ export async function generateMetadata(props: {
     const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/careers" : "/careers");
     const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 
-    return {
+    const baseMeta = {
         ...data,
         alternates: {
             ...data.alternates,
@@ -33,6 +35,8 @@ export async function generateMetadata(props: {
             url: canonicalUrl,
         },
     } as unknown as Metadata;
+
+    return mergeSeoWithDb("/careers", locale, baseMeta);
 }
 
 const valueIcons = [FaHeartPulse, FaGraduationCap, FaHospitalUser, FaHandsHoldingChild];
@@ -99,6 +103,7 @@ const CareersPage = async (props: {
 
     return (
         <main className="min-h-screen bg-[#F6F8F6]" style={{ fontFamily: "'Inter', system-ui, sans-serif" }}>
+            <SeoJsonLd path="/careers" locale={locale} />
 
             {/* Hero */}
             <section className="border-b border-[#E1E8E3] bg-gradient-to-b from-white to-[#F6F8F6]">

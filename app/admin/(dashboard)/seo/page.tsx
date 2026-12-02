@@ -54,6 +54,10 @@ import {
   Award,
 } from "lucide-react";
 import ImageKitUploader from "@features/media/components/admin/ImageKitUploader";
+import {
+  generateJsonLdFromSeoFields,
+  type JsonLdPresetType,
+} from "@features/seo/lib/generate-jsonld";
 
 const DRAFT_KEY = "admin_seo_page_draft_v1";
 
@@ -79,6 +83,7 @@ export default function SEOManagementPage() {
   const [submitting, setSubmitting] = useState(false);
   const [editingRecord, setEditingRecord] = useState<any>(null);
   const [hasDraft, setHasDraft] = useState(false);
+  const [schemaPreset, setSchemaPreset] = useState<JsonLdPresetType>("auto");
 
   // Form states
   const [formData, setFormData] = useState<any>({
@@ -224,6 +229,25 @@ export default function SEOManagementPage() {
     } catch (err: any) {
       toast.error(`Cannot format invalid JSON: ${err.message}`);
     }
+  };
+
+  const handleAutoGenerateSchema = () => {
+    const generated = generateJsonLdFromSeoFields(
+      {
+        path: formData.path,
+        locale: formData.locale,
+        pageName: formData.pageName,
+        pageGroup: formData.pageGroup,
+        title: formData.title,
+        description: formData.description,
+        keywords: formData.keywords,
+        ogImage: formData.ogImage,
+        canonicalUrl: formData.canonicalUrl,
+      },
+      schemaPreset
+    );
+    setFormData((prev: any) => ({ ...prev, structuredData: generated }));
+    toast.success("Schema.org JSON-LD generated from your SEO fields");
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -723,7 +747,7 @@ export default function SEOManagementPage() {
                         Structured Data (Schema.org JSON-LD)
                       </Label>
                     </div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       {jsonValidation.status === "valid" && (
                         <Badge variant="outline" className="text-[10px] bg-emerald-500/10 text-emerald-600 border-emerald-500/30 font-mono flex items-center gap-1">
                           <CheckCircle2 className="w-3 h-3" /> Valid JSON
@@ -737,6 +761,33 @@ export default function SEOManagementPage() {
                       {jsonValidation.status === "empty" && (
                         <span className="text-[10px] text-muted-foreground">Optional</span>
                       )}
+                      <Select
+                        value={schemaPreset}
+                        onValueChange={(v) => setSchemaPreset(v as JsonLdPresetType)}
+                      >
+                        <SelectTrigger className="h-7 w-[145px] text-[11px] bg-background">
+                          <SelectValue placeholder="Schema Type" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="auto">Auto-Detect Type</SelectItem>
+                          <SelectItem value="Hospital">Hospital</SelectItem>
+                          <SelectItem value="MedicalClinic">Department / Clinic</SelectItem>
+                          <SelectItem value="Physician">Doctor / Physician</SelectItem>
+                          <SelectItem value="MedicalCondition">Cancer / Condition</SelectItem>
+                          <SelectItem value="FAQPage">FAQPage (AEO)</SelectItem>
+                          <SelectItem value="WebPage">WebPage</SelectItem>
+                        </SelectContent>
+                      </Select>
+                      <Button
+                        type="button"
+                        variant="secondary"
+                        size="sm"
+                        onClick={handleAutoGenerateSchema}
+                        className="h-7 text-[11px] px-2.5 font-medium"
+                      >
+                        <Sparkles className="w-3 h-3 mr-1 text-primary" />
+                        Auto-Generate Schema
+                      </Button>
                       <Button
                         type="button"
                         variant="outline"

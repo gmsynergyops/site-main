@@ -7,6 +7,8 @@ import { MdLocationOn, MdOutlineAlternateEmail, MdPhone } from "react-icons/md";
 import { IconType } from "react-icons/lib";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
+import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 const SOCIAL_ICON_MAP: Record<string, IconType> = {
   FaInstagram,
@@ -22,10 +24,10 @@ export async function generateMetadata(props: {
   const { locale } = await props.params;
   const t = await getTranslations({ locale, namespace: "ContactPage.metadata" });
 
-  return {
+  return mergeSeoWithDb("/contact", locale, {
     title: t("title"),
     description: t("description"),
-  };
+  });
 }
 
 /** Signature element: a quiet EKG pulse line used as a section divider — a hospital's own visual vocabulary, not a generic rule. */
@@ -82,6 +84,7 @@ export default async function ContactPage(props: {
 
   return (
     <CmsDataProvider initialData={{ contact: rawContactCms }}>
+    <SeoJsonLd path="/contact" locale={locale} />
     <main
       className="min-h-screen bg-[#F6F8F6]"
       style={{ fontFamily: "'Inter', system-ui, sans-serif" }}

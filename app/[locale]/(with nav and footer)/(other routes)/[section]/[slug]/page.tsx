@@ -21,6 +21,8 @@ import { getLeadershipProfileData } from "@features/leadership/data/cms-json/use
 import leadershipProfilesJson from "@features/leadership/data/cms-json/leadership-profiles.json";
 import { connectDB } from "@shared/lib/mongodb";
 import { Leader } from "@features/leadership/models/Leader";
+import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 const SECTION_MAP: Record<string, Record<string, JSX.Element>> = {
   services: ServicesMap,
@@ -157,7 +159,7 @@ export async function generateMetadata(props: {
       const canonicalPath = data.alternates?.canonical || (locale === "hi" ? `/hi/${section}/${slug}` : `/${section}/${slug}`);
       const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 
-      return {
+      const baseMeta = {
         ...data,
         alternates: {
           ...data.alternates,
@@ -176,6 +178,8 @@ export async function generateMetadata(props: {
           })),
         },
       } as unknown as Metadata;
+
+      return mergeSeoWithDb(`/${section}/${slug}`, locale, baseMeta);
     }
   }
 
@@ -196,7 +200,7 @@ export async function generateMetadata(props: {
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
 
-  return {
+  return mergeSeoWithDb(`/${section}/${slug}`, locale, {
     title: `${formattedTitle} | Synergy Super Speciality Hospital`,
     description: `Learn more about ${formattedTitle} from Synergy Super Speciality Hospital and Cancer Institute.`,
     keywords: [formattedTitle, section, "Synergy Hospital"],
@@ -207,7 +211,7 @@ export async function generateMetadata(props: {
     icons: {
       icon: "/favicon.ico",
     },
-  };
+  });
 }
 
 
@@ -254,7 +258,12 @@ export default async function DynamicPage(props: {
     const validLeader = await isValidLeadershipSlug(slug);
     if (!validLeader) return notFound();
     const UniversalLeadership = dynamic(() => import("@features/leadership/components/UniversalLeadershipPage"));
-    return <UniversalLeadership slug={slug} />;
+    return (
+      <>
+        <SeoJsonLd path={`/${section}/${slug}`} locale={locale} />
+        <UniversalLeadership slug={slug} />
+      </>
+    );
   }
 
   const Component = SECTION_MAP[section]?.[slug];
@@ -271,6 +280,7 @@ export default async function DynamicPage(props: {
 
   return (
     <CmsDataProvider initialData={cmsSlug && pageData ? { [cmsSlug]: pageData } : {}}>
+      <SeoJsonLd path={`/${section}/${slug}`} locale={locale} />
       {Component}
     </CmsDataProvider>
   );
