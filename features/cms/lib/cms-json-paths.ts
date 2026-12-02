@@ -38,6 +38,9 @@ export const CMS_JSON_FILE_MAP: Record<string, string> = {
  */
 export function resolveCmsJsonPath(relPath: string): string {
   const mapped = CMS_JSON_FILE_MAP[relPath];
-  if (mapped) return path.join(process.cwd(), mapped);
+  if (mapped) {
+    const subPath = mapped.startsWith("features/") ? mapped.slice("features/".length) : mapped;
+    return path.join(process.cwd(), "features", subPath);
+  }
   return path.join(process.cwd(), "features", "cms", "data", "cms-json", relPath);
 }
