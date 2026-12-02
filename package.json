@@ -1,7 +1,7 @@
 {
   "name": "synergy-new-v3",
   "version": "0.0.1",
-  "type": "module",
+  "type": "commonjs",
   "private": true,
   "scripts": {
     "dev": "next dev",
