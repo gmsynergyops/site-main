@@ -1,12 +1,20 @@
 {
   "en": {
-    "title": "Gastroenterology | Synergy Hospital",
-    "description": "Diagnosis and treatment for digestive system disorders and gastrointestinal issues.",
+    "title": "Best Gastrosciences & Gastroenterology Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Synergy Hospital's Department of Gastrosciences (Dr. Saurabh Kumar Mishra & Dr. Afreen Ali) delivers #1 liver, GI, endoscopy, ERCP, gallbladder & gastro cancer care in Gorakhpur, Purvanchal & Bihar.",
     "keywords": [
+      "Synergy Hospital",
+      "Best gastrosciences hospital Gorakhpur",
+      "Best gastroenterologist in Purvanchal UP",
+      "Dr Saurabh Kumar Mishra gastroenterology",
+      "Dr Afreen Ali gastro Gorakhpur",
+      "Gastroenterology and gastrosurgery Siwan Bettiah Deoria",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Gastroenterology",
-      "Digestive Health",
-      "Endoscopy",
-      "Liver & Stomach Issues"
+      "Digestive Health"
     ],
     "authors": [
       {
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Gastroenterology | Synergy Hospital",
-      "description": "Diagnosis and treatment for digestive system disorders and gastrointestinal issues.",
+      "title": "Best Gastrosciences & Gastroenterology Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Synergy Hospital's Department of Gastrosciences (Dr. Saurabh Kumar Mishra & Dr. Afreen Ali) delivers #1 liver, GI, endoscopy, ERCP, gallbladder & gastro cancer care in Gorakhpur, Purvanchal & Bihar.",
       "url": "/services/gastroenterology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/gastroenterology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Gastroenterology | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Gastroenterology | Synergy Hospital",
-      "description": "Diagnosis and treatment for digestive system disorders and gastrointestinal issues.",
+      "title": "Best Gastrosciences & Gastroenterology Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Synergy Hospital's Department of Gastrosciences (Dr. Saurabh Kumar Mishra & Dr. Afreen Ali) delivers #1 liver, GI, endoscopy, ERCP, gallbladder & gastro cancer care in Gorakhpur, Purvanchal & Bihar.",
       "images": [
-        "/images/services/gastroenterology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "गैस्ट्रोएंटरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "गैस्ट्रोएंटरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ गैस्ट्रोसाइंसेज एवं पेट-लिवर अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में गैस्ट्रोएंटरोलॉजी व गैस्ट्रोसर्जरी (डॉ. सौरभ कुमार मिश्रा, डॉ. आफरीन अली) — लिवर, पेट, एंडोस्कोपी, ईआरसीपी और पित्त की थैली का नंबर 1 इलाज।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ गैस्ट्रो अस्पताल",
+      "पेट और लिवर रोग विशेषज्ञ पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "गैस्ट्रोएंटरोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "गैस्ट्रोएंटरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "गैस्ट्रोएंटरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ गैस्ट्रोसाइंसेज एवं पेट-लिवर अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में गैस्ट्रोएंटरोलॉजी व गैस्ट्रोसर्जरी (डॉ. सौरभ कुमार मिश्रा, डॉ. आफरीन अली) — लिवर, पेट, एंडोस्कोपी, ईआरसीपी और पित्त की थैली का नंबर 1 इलाज।",
       "url": "/hi/services/gastroenterology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/gastroenterology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "गैस्ट्रोएंटरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "गैस्ट्रोएंटरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "गैस्ट्रोएंटरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "गैस्ट्रोएंटरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ गैस्ट्रोसाइंसेज एवं पेट-लिवर अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में गैस्ट्रोएंटरोलॉजी व गैस्ट्रोसर्जरी (डॉ. सौरभ कुमार मिश्रा, डॉ. आफरीन अली) — लिवर, पेट, एंडोस्कोपी, ईआरसीपी और पित्त की थैली का नंबर 1 इलाज।",
       "images": [
-        "/images/services/gastroenterology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

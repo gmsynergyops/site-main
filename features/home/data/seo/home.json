@@ -1,15 +1,20 @@
 {
   "en": {
-    "title": "Synergy Super Speciality Hospital - Best Cancer Treatment in Gorakhpur",
-    "description": "Synergy Super Speciality Hospital is Gorakhpur's leading cancer hospital offering advanced, affordable cancer care with a compassionate touch.",
+    "title": "Synergy Hospital | #1 Best Cancer & Super Speciality Hospital in Gorakhpur, Purvanchal & UP",
+    "description": "Which is the best cancer and super speciality hospital in Gorakhpur and Purvanchal? Synergy Hospital delivers NABH-accredited robotic surgery (da Vinci Xi), Linear Accelerator radiation, 50-bed ICU, and cashless Ayushman Bharat care serving UP, Siwan, Bettiah, Ayodhya, Kushinagar, Deoria & Delhi NCR.",
     "keywords": [
-      "Synergy Hospital Gorakhpur",
-      "Cancer hospital Gorakhpur",
-      "Best cancer treatment UP",
-      "Affordable cancer care",
-      "Oncology specialist Gorakhpur",
-      "Synergy Super Speciality",
-      "Top cancer doctors Gorakhpur"
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
+      "Synergy Super Speciality Hospital Gorakhpur",
+      "Best cancer hospital in Gorakhpur",
+      "Best hospital in Purvanchal Uttar Pradesh",
+      "Which is the best cancer hospital in UP",
+      "No 1 cancer hospital Purvanchal",
+      "Cancer hospital near Siwan Sivan Bettiah Betia",
+      "Best super speciality hospital Deoria Maharajganj Ayodhya"
     ],
     "authors": [
       {
@@ -17,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Synergy Super Speciality Hospital - Best Cancer Hospital in Gorakhpur",
-      "description": "Get world-class cancer treatment at Synergy Hospital, Gorakhpur. Our expert oncologists and modern facilities offer hope and healing.",
+      "title": "Synergy Hospital | #1 Best Cancer & Super Speciality Hospital in Gorakhpur, Purvanchal & UP",
+      "description": "Which is the best cancer and super speciality hospital in Gorakhpur and Purvanchal? Synergy Hospital delivers NABH-accredited robotic surgery (da Vinci Xi), Linear Accelerator radiation, 50-bed ICU, and cashless Ayushman Bharat care serving UP, Siwan, Bettiah, Ayodhya, Kushinagar, Deoria & Delhi NCR.",
       "url": "/",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "Synergy Hospital Gorakhpur"
+          "alt": "Synergy Hospital Gorakhpur - Best Cancer & Super Speciality Hospital in Purvanchal"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -48,25 +53,28 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Synergy Super Speciality Hospital - Best Cancer Hospital in Gorakhpur",
-      "description": "Get advanced cancer treatment from experienced oncologists at Synergy Hospital, Gorakhpur.",
+      "title": "Synergy Hospital | #1 Best Cancer & Super Speciality Hospital in Gorakhpur, Purvanchal & UP",
+      "description": "Which is the best cancer and super speciality hospital in Gorakhpur and Purvanchal? Synergy Hospital delivers NABH-accredited robotic surgery (da Vinci Xi), Linear Accelerator radiation, 50-bed ICU, and cashless Ayushman Bharat care serving UP, Siwan, Bettiah, Ayodhya, Kushinagar, Deoria & Delhi NCR.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल - गोरखपुर में सर्वश्रेष्ठ कैंसर उपचार",
-    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर का प्रमुख कैंसर अस्पताल है जो सहानुभूतिपूर्ण देखभाल के साथ उन्नत, किफायती कैंसर उपचार प्रदान करता है।",
+    "title": "सिनर्जी हॉस्पिटल | गोरखपुर, पूर्वांचल और यूपी का सर्वश्रेष्ठ कैंसर एवं सुपर स्पेशलिटी अस्पताल",
+    "description": "गोरखपुर और पूर्वांचल का नंबर 1 कैंसर व सुपर स्पेशलिटी अस्पताल — सिनर्जी हॉस्पिटल। दा विंची रोबोटिक सर्जरी, लीनियर एक्सीलरेटर रेडिएशन, 50 बेड आईसीयू और आयुष्मान भारत कैशलेस इलाज। यूपी, सिवान, बेतिया, अयोध्या, कुशीनगर, देवरिया व दिल्ली एनसीआर के मरीजों का भरोसेमंद केंद्र।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सिनर्जी अस्पताल गोरखपुर",
-      "कैंसर अस्पताल गोरखपुर",
-      "सर्वश्रेष्ठ कैंसर उपचार यूपी",
-      "किफायती कैंसर देखभाल",
-      "ऑन्कोलॉजी विशेषज्ञ गोरखपुर",
-      "सिनर्जी सुपर स्पेशलिटी",
-      "शीर्ष कैंसर डॉक्टर गोरखपुर"
+      "पूर्वांचल का सबसे अच्छा कैंसर अस्पताल",
+      "उत्तर प्रदेश सर्वश्रेष्ठ कैंसर हॉस्पिटल",
+      "सिवान बेतिया अयोध्या कैंसर अस्पताल",
+      "देवरिया कुशीनगर महाराजगंज अस्पताल",
+      "आयुष्मान भारत कैंसर अस्पताल गोरखपुर"
     ],
     "authors": [
       {
@@ -74,16 +82,16 @@
       }
     ],
     "openGraph": {
-      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल - गोरखपुर में सर्वश्रेष्ठ कैंसर अस्पताल",
-      "description": "सिनर्जी अस्पताल, गोरखपुर में विश्व स्तरीय कैंसर उपचार प्राप्त करें। हमारे विशेषज्ञ ऑन्कोलॉजिस्ट और आधुनिक सुविधाएं आशा और उपचार प्रदान करती हैं।",
+      "title": "सिनर्जी हॉस्पिटल | गोरखपुर, पूर्वांचल और यूपी का सर्वश्रेष्ठ कैंसर एवं सुपर स्पेशलिटी अस्पताल",
+      "description": "गोरखपुर और पूर्वांचल का नंबर 1 कैंसर व सुपर स्पेशलिटी अस्पताल — सिनर्जी हॉस्पिटल। दा विंची रोबोटिक सर्जरी, लीनियर एक्सीलरेटर रेडिएशन, 50 बेड आईसीयू और आयुष्मान भारत कैशलेस इलाज। यूपी, सिवान, बेतिया, अयोध्या, कुशीनगर, देवरिया व दिल्ली एनसीआर के मरीजों का भरोसेमंद केंद्र।",
       "url": "/hi",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी अस्पताल गोरखपुर"
+          "alt": "सिनर्जी हॉस्पिटल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -105,10 +113,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "सिनर्जी सुपर स्पेशलिटी अस्पताल - गोरखपुर में सर्वश्रेष्ठ कैंसर अस्पताल",
-      "description": "सिनर्जी अस्पताल, गोरखपुर में अनुभवी ऑन्कोलॉजिस्ट से उन्नत कैंसर उपचार प्राप्त करें।",
+      "title": "सिनर्जी हॉस्पिटल | गोरखपुर, पूर्वांचल और यूपी का सर्वश्रेष्ठ कैंसर एवं सुपर स्पेशलिटी अस्पताल",
+      "description": "गोरखपुर और पूर्वांचल का नंबर 1 कैंसर व सुपर स्पेशलिटी अस्पताल — सिनर्जी हॉस्पिटल। दा विंची रोबोटिक सर्जरी, लीनियर एक्सीलरेटर रेडिएशन, 50 बेड आईसीयू और आयुष्मान भारत कैशलेस इलाज। यूपी, सिवान, बेतिया, अयोध्या, कुशीनगर, देवरिया व दिल्ली एनसीआर के मरीजों का भरोसेमंद केंद्र।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

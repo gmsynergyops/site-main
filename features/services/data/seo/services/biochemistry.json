@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Clinical Biochemistry Services | Synergy",
-    "description": "Automated blood chemistry panels, hormone assays, and metabolic diagnostic tests.",
+    "title": "Clinical Biochemistry Services | Synergy Hospital Gorakhpur",
+    "description": "Automated blood chemistry panels, hormone assays, and metabolic diagnostic tests. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Biochemistry",
       "Blood Panel",
       "Metabolic Profile",
@@ -14,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Clinical Biochemistry Services | Synergy",
-      "description": "Automated blood chemistry panels, hormone assays, and metabolic diagnostic tests.",
+      "title": "Clinical Biochemistry Services | Synergy Hospital Gorakhpur",
+      "description": "Automated blood chemistry panels, hormone assays, and metabolic diagnostic tests. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/biochemistry",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/laboratory.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Clinical Biochemistry Services | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,10 +50,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Clinical Biochemistry Services | Synergy",
-      "description": "Automated blood chemistry panels, hormone assays, and metabolic diagnostic tests.",
+      "title": "Clinical Biochemistry Services | Synergy Hospital Gorakhpur",
+      "description": "Automated blood chemistry panels, hormone assays, and metabolic diagnostic tests. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/laboratory.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -57,6 +62,10 @@
     "title": "बायोकेमिस्ट्री विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
     "description": "बायोकेमिस्ट्री विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "बायोकेमिस्ट्री",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -75,10 +84,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/laboratory.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "बायोकेमिस्ट्री विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "बायोकेमिस्ट्री विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,7 +112,7 @@
       "title": "बायोकेमिस्ट्री विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
       "description": "बायोकेमिस्ट्री विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
       "images": [
-        "/images/services/laboratory.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

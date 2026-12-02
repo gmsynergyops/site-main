@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Counseling & Mental Health Support",
-    "description": "Emotional and psychological support services for patients, survivors, and families.",
+    "title": "Counseling & Mental Health Support | Gorakhpur, UP",
+    "description": "Emotional and psychological support services for patients, survivors, and families. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Counseling",
       "Mental Health",
       "Emotional Support"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Counseling & Mental Health Support",
-      "description": "Emotional and psychological support services for patients, survivors, and families.",
+      "title": "Counseling & Mental Health Support | Gorakhpur, UP",
+      "description": "Emotional and psychological support services for patients, survivors, and families. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/counseling",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +27,10 @@
           "url": "/health-library/banner/cancer-wellness.png",
           "width": 1200,
           "height": 630,
-          "alt": "Counseling & Mental Health Support"
+          "alt": "Counseling & Mental Health Support | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Counseling & Mental Health Support",
-      "description": "Emotional and psychological support services for patients, survivors, and families.",
+      "title": "Counseling & Mental Health Support | Gorakhpur, UP",
+      "description": "Emotional and psychological support services for patients, survivors, and families. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/cancer-wellness.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल",
-    "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श।",
+    "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "मानसिक स्वास्थ्य सहायता",
       "कैंसर काउंसलिंग",
       "तनाव प्रबंधन",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल",
-      "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श।",
+      "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/survivors/counseling",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/health-library/banner/cancer-wellness.png",
           "width": 1200,
           "height": 630,
-          "alt": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल"
+          "alt": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "काउंसलिंग एवं मानसिक स्वास्थ्य सहायता - सिनर्जी अस्पताल",
-      "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श।",
+      "description": "कैंसर उपचार के दौरान तनाव, चिंता और डर से निपटने के लिए विशेषज्ञ साइको-ऑन्कोलॉजिस्ट्स द्वारा परामर्श। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/cancer-wellness.png"
       ],

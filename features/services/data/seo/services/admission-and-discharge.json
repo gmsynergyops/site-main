@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Admission & Discharge Process | Synergy Hospital",
-    "description": "Hassle-free inpatient admission and streamlined discharge assistance.",
+    "title": "Admission & Discharge Process | Synergy Hospital | Gorakhpur, UP",
+    "description": "Hassle-free inpatient admission and streamlined discharge assistance. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Hospital Admission",
       "Patient Discharge",
       "Inpatient Help",
@@ -14,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Admission & Discharge Process | Synergy Hospital",
-      "description": "Hassle-free inpatient admission and streamlined discharge assistance.",
+      "title": "Admission & Discharge Process | Synergy Hospital | Gorakhpur, UP",
+      "description": "Hassle-free inpatient admission and streamlined discharge assistance. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/admission-and-discharge",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/in-patient.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Admission & Discharge Process | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Admission & Discharge Process | Synergy Hospital",
-      "description": "Hassle-free inpatient admission and streamlined discharge assistance.",
+      "title": "Admission & Discharge Process | Synergy Hospital | Gorakhpur, UP",
+      "description": "Hassle-free inpatient admission and streamlined discharge assistance. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/patient-care/in-patient.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर",
-    "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता।",
+    "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "भर्ती प्रक्रिया",
       "डिस्चार्ज प्रक्रिया",
       "मरीज सहायता",
@@ -69,15 +78,15 @@
     ],
     "openGraph": {
       "title": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर",
-      "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता।",
+      "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/admission-and-discharge",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/in-patient.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,9 +109,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "भर्ती एवं डिस्चार्ज प्रक्रिया - सिनर्जी अस्पताल गोरखपुर",
-      "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता।",
+      "description": "सिनर्जी अस्पताल में सुगम और पारदर्शी मरीज भर्ती एवं डिस्चार्ज प्रक्रिया, बीमा क्लीयरेंस और सहायता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/patient-care/in-patient.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,15 @@
 {
   "en": {
-    "title": "Hepatology Services | Synergy Hospital",
-    "description": "Liver disease management including hepatitis, cirrhosis, and fatty liver.",
+    "title": "Best Hepatology & Liver Care Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Expert fatty liver, cirrhosis, hepatitis & liver oncology care with Gastrosciences team (Dr. Saurabh Kumar Mishra & Dr. Afreen Ali) at Synergy Hospital Gorakhpur, Purvanchal & Bihar.",
     "keywords": [
+      "Synergy Hospital",
+      "Best gastrosciences liver hospital Gorakhpur",
+      "Hepatology gastroenterology gastrosurgery Purvanchal UP",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Hepatology",
       "Liver Specialist",
       "Hepatitis Treatment",
@@ -14,19 +21,19 @@
       }
     ],
     "openGraph": {
-      "title": "Hepatology Services | Synergy Hospital",
-      "description": "Liver disease management including hepatitis, cirrhosis, and fatty liver.",
+      "title": "Best Hepatology & Liver Care Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Expert fatty liver, cirrhosis, hepatitis & liver oncology care with Gastrosciences team (Dr. Saurabh Kumar Mishra & Dr. Afreen Ali) at Synergy Hospital Gorakhpur, Purvanchal & Bihar.",
       "url": "/services/hepatology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/hepatology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Hepatology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,10 +52,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Hepatology Services | Synergy Hospital",
-      "description": "Liver disease management including hepatitis, cirrhosis, and fatty liver.",
+      "title": "Best Hepatology & Liver Care Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Expert fatty liver, cirrhosis, hepatitis & liver oncology care with Gastrosciences team (Dr. Saurabh Kumar Mishra & Dr. Afreen Ali) at Synergy Hospital Gorakhpur, Purvanchal & Bihar.",
       "images": [
-        "/images/services/hepatology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -57,6 +64,10 @@
     "title": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
     "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में हेपेटोलॉजी (लिवर रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "हेपेटोलॉजी (लिवर रोग)",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ परामर्श",
@@ -74,10 +85,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/hepatology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -102,7 +113,7 @@
       "title": "हेपेटोलॉजी (लिवर रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
       "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में हेपेटोलॉजी (लिवर रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
       "images": [
-        "/images/services/hepatology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

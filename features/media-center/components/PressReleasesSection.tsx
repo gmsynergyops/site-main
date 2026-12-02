@@ -221,7 +221,7 @@ export const PressReleasesSection = () => {
 
                   <ShareButton
                     shareText={`${featuredRelease.title} - Synergy Super Speciality Hospital`}
-                    shareUrl={`https://synergy-website-alpha.vercel.app/press-releases/${featuredRelease.id}`}
+                    shareUrl={`https://www.synergycancer.com/press-releases/${featuredRelease.id}`}
                     className="bg-black/40 hover:bg-black/60 text-white border border-white/20 rounded-xl text-xs sm:text-sm px-3.5 py-2 flex items-center gap-1.5 backdrop-blur-md transition-colors"
                   >
                     <Share2 className="size-3.5" />
@@ -307,7 +307,7 @@ export const PressReleasesSection = () => {
                       <div className="pt-3 border-t border-gray-100 flex items-center justify-between gap-2">
                         <ShareButton
                           shareText={`${release.title} - Synergy Hospital`}
-                          shareUrl={`https://synergy-website-alpha.vercel.app/press-releases/${release.id}`}
+                          shareUrl={`https://www.synergycancer.com/press-releases/${release.id}`}
                           className="text-xs text-gray-600 hover:text-synergy-pink flex items-center gap-1 transition-colors p-1"
                         >
                           <Share2 className="size-3.5" />

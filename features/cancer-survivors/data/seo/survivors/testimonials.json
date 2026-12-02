@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Cancer Survivor Testimonials",
-    "description": "Inspiring stories of courage and strength from patients who overcame cancer.",
+    "title": "Cancer Survivor Testimonials | Gorakhpur, UP",
+    "description": "Inspiring stories of courage and strength from patients who overcame cancer. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Survivor Stories",
       "Patient Testimonials",
       "Inspiration"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Cancer Survivor Testimonials",
-      "description": "Inspiring stories of courage and strength from patients who overcame cancer.",
+      "title": "Cancer Survivor Testimonials | Gorakhpur, UP",
+      "description": "Inspiring stories of courage and strength from patients who overcame cancer. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/testimonials",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +27,10 @@
           "url": "/health-library/banner/treatment-options.png",
           "width": 1200,
           "height": 630,
-          "alt": "Cancer Survivor Testimonials"
+          "alt": "Cancer Survivor Testimonials | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Cancer Survivor Testimonials",
-      "description": "Inspiring stories of courage and strength from patients who overcame cancer.",
+      "title": "Cancer Survivor Testimonials | Gorakhpur, UP",
+      "description": "Inspiring stories of courage and strength from patients who overcame cancer. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/treatment-options.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल",
-    "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश।",
+    "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "मरीज अनुभव",
       "कैंसर इलाज फीडबैक",
       "सिनर्जी अस्पताल प्रशंसापत्र"
@@ -67,7 +76,7 @@
     ],
     "openGraph": {
       "title": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल",
-      "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश।",
+      "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/survivors/testimonials",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -75,7 +84,7 @@
           "url": "/health-library/banner/treatment-options.png",
           "width": 1200,
           "height": 630,
-          "alt": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल"
+          "alt": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -98,7 +107,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "मरीजों के अनुभव एवं प्रशंसापत्र - सिनर्जी अस्पताल",
-      "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश।",
+      "description": "कैंसर का सफल इलाज करा चुके मरीजों और उनके परिवारों के वास्तविक अनुभव और वीडियो संदेश। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/treatment-options.png"
       ],

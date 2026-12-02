@@ -1,13 +1,17 @@
 {
   "en": {
-    "title": "Cancer Second Opinion Program | Synergy Super Speciality Hospital",
-    "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board.",
+    "title": "Cancer Second Opinion Program | Synergy Hospital Gorakhpur",
+    "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Second Opinion",
       "Tumor Board Consultation",
       "Oncology Second Opinion",
-      "Treatment Validation",
-      "Synergy Hospital"
+      "Treatment Validation"
     ],
     "authors": [
       {
@@ -15,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Cancer Second Opinion Program | Synergy Super Speciality Hospital",
-      "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board.",
+      "title": "Cancer Second Opinion Program | Synergy Hospital Gorakhpur",
+      "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/patient-care/second-opinion",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/second-opinion.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Cancer Second Opinion Program | Synergy Super Speciality Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Cancer Second Opinion Program | Synergy Super Speciality Hospital",
-      "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board.",
+      "title": "Cancer Second Opinion Program | Synergy Hospital Gorakhpur",
+      "description": "Get an expert second opinion on cancer diagnosis, pathology, and treatment plans from our leading tumor board. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/patient-care/second-opinion.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-    "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें।",
+    "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर सेकंड ओपिनियन",
       "ट्यूमर बोर्ड परामर्श",
       "ऑन्कोलॉजी विशेषज्ञ",
@@ -70,15 +78,15 @@
     ],
     "openGraph": {
       "title": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें।",
+      "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/patient-care/second-opinion",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/second-opinion.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल"
+          "alt": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,9 +109,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर सेकंड ओपिनियन - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें।",
+      "description": "कैंसर के निदान और उपचार योजना पर सिनर्जी अस्पताल के वरिष्ठ ऑन्कोलॉजिस्ट्स से विश्वसनीय सेकंड ओपिनियन प्राप्त करें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/patient-care/second-opinion.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

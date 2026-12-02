@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Health Library",
-    "description": "Comprehensive dietary support, superfoods, hydration tips, and clinical nutrition guidelines for cancer patients and survivors.",
+    "title": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Hospital Gorakhpur Health Library",
+    "description": "Comprehensive dietary support, superfoods, hydration tips, and clinical nutrition guidelines for cancer patients and survivors. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Nutrition",
       "Diet for Cancer Patients",
       "Wellness Tips",
@@ -15,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Health Library",
-      "description": "Comprehensive dietary support, superfoods, hydration tips, and clinical nutrition guidelines for cancer patients and survivors.",
+      "title": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Hospital Gorakhpur Health Library",
+      "description": "Comprehensive dietary support, superfoods, hydration tips, and clinical nutrition guidelines for cancer patients and survivors. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/health-library/nutrition",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Health Library"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +51,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Health Library",
-      "description": "Comprehensive dietary support, superfoods, hydration tips, and clinical nutrition guidelines for cancer patients and survivors.",
+      "title": "Nutrition & Diet Guidelines for Cancer Patients | Synergy Hospital Gorakhpur Health Library",
+      "description": "Comprehensive dietary support, superfoods, hydration tips, and clinical nutrition guidelines for cancer patients and survivors. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "कैंसर देखभाल में पोषण एवं तंदुरुस्ती | सिनर्जी हेल्थ लाइब्रेरी",
-    "description": "कैंसर रोगियों और उत्तरजीवियों के लिए संतुलित आहार, पोषण संबंधी मार्गदर्शन और स्वस्थ जीवनशैली के महत्वपूर्ण सुझाव।",
+    "description": "कैंसर रोगियों और उत्तरजीवियों के लिए संतुलित आहार, पोषण संबंधी मार्गदर्शन और स्वस्थ जीवनशैली के महत्वपूर्ण सुझाव। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर पोषण",
       "कैंसर आहार",
       "स्वास्थ्य सुझाव",
@@ -70,15 +79,15 @@
     ],
     "openGraph": {
       "title": "कैंसर देखभाल में पोषण एवं तंदुरुस्ती | सिनर्जी हेल्थ लाइब्रेरी",
-      "description": "कैंसर रोगियों और उत्तरजीवियों के लिए संतुलित आहार, पोषण संबंधी मार्गदर्शन और स्वस्थ जीवनशैली के महत्वपूर्ण सुझाव।",
+      "description": "कैंसर रोगियों और उत्तरजीवियों के लिए संतुलित आहार, पोषण संबंधी मार्गदर्शन और स्वस्थ जीवनशैली के महत्वपूर्ण सुझाव। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/health-library/nutrition",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर देखभाल में पोषण एवं तंदुरुस्ती | सिनर्जी हेल्थ लाइब्रेरी"
+          "alt": "कैंसर देखभाल में पोषण एवं तंदुरुस्ती | सिनर्जी हेल्थ लाइब्रेरी | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,9 +110,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर देखभाल में पोषण एवं तंदुरुस्ती | सिनर्जी हेल्थ लाइब्रेरी",
-      "description": "कैंसर रोगियों और उत्तरजीवियों के लिए संतुलित आहार, पोषण संबंधी मार्गदर्शन और स्वस्थ जीवनशैली के महत्वपूर्ण सुझाव।",
+      "description": "कैंसर रोगियों और उत्तरजीवियों के लिए संतुलित आहार, पोषण संबंधी मार्गदर्शन और स्वस्थ जीवनशैली के महत्वपूर्ण सुझाव। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

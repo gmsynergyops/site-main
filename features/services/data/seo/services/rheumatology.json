@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Rheumatology | Synergy Hospital",
-    "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus.",
+    "title": "Rheumatology | Synergy Hospital | Gorakhpur, UP",
+    "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Rheumatology",
       "Arthritis",
       "Joint Pain",
@@ -14,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Rheumatology | Synergy Hospital",
-      "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus.",
+      "title": "Rheumatology | Synergy Hospital | Gorakhpur, UP",
+      "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/rheumatology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/rheumatology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Rheumatology | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,10 +50,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Rheumatology | Synergy Hospital",
-      "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus.",
+      "title": "Rheumatology | Synergy Hospital | Gorakhpur, UP",
+      "description": "Care for autoimmune and inflammatory diseases like arthritis and lupus. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/rheumatology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -57,6 +62,10 @@
     "title": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
     "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में रुमेटोलॉजी (गठिया एवं जोड़ रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "रुमेटोलॉजी (गठिया एवं जोड़ रोग)",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ परामर्श",
@@ -74,10 +83,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/rheumatology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -102,7 +111,7 @@
       "title": "रुमेटोलॉजी (गठिया एवं जोड़ रोग) विभाग - सिनर्जी अस्पताल गोरखपुर",
       "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में रुमेटोलॉजी (गठिया एवं जोड़ रोग) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
       "images": [
-        "/images/services/rheumatology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "24/7 Emergency Ambulance Services | Synergy",
-    "description": "Fast-response ACLS/BLS ambulance service for critical patient transport.",
+    "title": "24/7 Emergency Ambulance Services | Synergy Hospital Gorakhpur",
+    "description": "Fast-response ACLS/BLS ambulance service for critical patient transport. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Ambulance Service",
       "Emergency Transport",
       "Synergy Ambulance"
@@ -13,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "24/7 Emergency Ambulance Services | Synergy",
-      "description": "Fast-response ACLS/BLS ambulance service for critical patient transport.",
+      "title": "24/7 Emergency Ambulance Services | Synergy Hospital Gorakhpur",
+      "description": "Fast-response ACLS/BLS ambulance service for critical patient transport. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/ambulance",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/ambulance-services.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "24/7 Emergency Ambulance Services | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +49,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "24/7 Emergency Ambulance Services | Synergy",
-      "description": "Fast-response ACLS/BLS ambulance service for critical patient transport.",
+      "title": "24/7 Emergency Ambulance Services | Synergy Hospital Gorakhpur",
+      "description": "Fast-response ACLS/BLS ambulance service for critical patient transport. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/ambulance-services.webp"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-    "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा",
+    "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "एम्बुलेंस सेवाएँ",
       "24x7 अस्पताल सेवाएं",
       "सिनर्जी अस्पताल",
@@ -68,15 +77,15 @@
     ],
     "openGraph": {
       "title": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा",
+      "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/ambulance",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/ambulance-services.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+          "alt": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,9 +108,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "एम्बुलेंस सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा",
+      "description": "24/7 चौबीसों घंटे आपातकालीन चिकित्सा परिवहन सेवा सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/ambulance-services.webp"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

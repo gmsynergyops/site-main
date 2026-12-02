@@ -1,13 +1,18 @@
 {
   "en": {
-    "title": "Health Insurance & Cashless Hospitalization | Synergy Hospital",
-    "description": "Hassle-free insurance claim processing, empaneled TPAs, and Ayushmaan Bharat card acceptance at Synergy Hospital.",
+    "title": "Ayushman Bharat & Cashless Insurance | Synergy Hospital Gorakhpur",
+    "description": "Best cashless cancer & super-speciality hospital in Gorakhpur accepting Ayushman Bharat PM-JAY, Mukhyamantri Rahat Kosh, ECHS, CGHS & 30+ TPAs across UP, Bihar & Purvanchal.",
     "keywords": [
-      "Health Insurance",
-      "Cashless Hospitalization",
-      "TPA Insurance Desk",
-      "Ayushman Bharat Hospital",
-      "Synergy Hospital"
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
+      "Ayushman Bharat Cancer Hospital Gorakhpur",
+      "Cashless Cancer Treatment Purvanchal UP",
+      "PMJAY Empaneled Hospital Gorakhpur",
+      "Mukhyamantri Rahat Kosh Cancer Hospital UP",
+      "Cashless Hospitalization Siwan Bettiah Deoria Ayodhya"
     ],
     "authors": [
       {
@@ -15,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Health Insurance & Cashless Hospitalization | Synergy Hospital",
-      "description": "Hassle-free insurance claim processing, empaneled TPAs, and Ayushmaan Bharat card acceptance at Synergy Hospital.",
+      "title": "Ayushman Bharat & Cashless Insurance | Synergy Hospital Gorakhpur",
+      "description": "Best cashless cancer & super-speciality hospital in Gorakhpur accepting Ayushman Bharat PM-JAY, Mukhyamantri Rahat Kosh, ECHS, CGHS & 30+ TPAs across UP, Bihar & Purvanchal.",
       "url": "/patient-care/insurance",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/insurance.jpg",
+          "url": "/Ayushman-Card.png",
           "width": 1200,
           "height": 630,
-          "alt": "Health Insurance & Cashless Hospitalization | Synergy Hospital"
+          "alt": "Ayushman Bharat PM-JAY & Cashless Insurance at Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,23 +51,26 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Health Insurance & Cashless Hospitalization | Synergy Hospital",
-      "description": "Hassle-free insurance claim processing, empaneled TPAs, and Ayushmaan Bharat card acceptance at Synergy Hospital.",
+      "title": "Ayushman Bharat & Cashless Insurance | Synergy Hospital Gorakhpur",
+      "description": "Best cashless cancer & super-speciality hospital in Gorakhpur accepting Ayushman Bharat PM-JAY, Mukhyamantri Rahat Kosh, ECHS, CGHS & 30+ TPAs across UP, Bihar & Purvanchal.",
       "images": [
-        "/images/patient-care/insurance.jpg"
+        "/Ayushman-Card.png"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर",
-    "description": "प्रमुख बीमा कंपनियों और टीपीए के साथ कैशलेस इलाज और आयुष्मान भारत योजना के तहत निःशुल्क चिकित्सा सुविधा।",
+    "title": "आयुष्मान भारत एवं कैशलेस बीमा | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में आयुष्मान भारत कार्ड (PM-JAY), मुख्यमंत्री राहत कोष, CGHS, ECHS और प्रमुख TPA बीमा द्वारा कैशलेस कैंसर व सुपर स्पेशलिटी इलाज।",
     "keywords": [
-      "स्वास्थ्य बीमा",
-      "कैशलेस अस्पताल",
-      "आयुष्मान भारत योजना",
-      "टीपीए क्लेम सहायता",
-      "सिनर्जी अस्पताल"
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
+      "आयुष्मान भारत कैंसर अस्पताल गोरखपुर",
+      "कैशलेस कैंसर इलाज पूर्वांचल यूपी",
+      "मुख्यमंत्री राहत कोष कैंसर अस्पताल",
+      "आयुष्मान कार्ड अस्पताल सिवान बेतिया देवरिया"
     ],
     "authors": [
       {
@@ -70,16 +78,16 @@
       }
     ],
     "openGraph": {
-      "title": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर",
-      "description": "प्रमुख बीमा कंपनियों और टीपीए के साथ कैशलेस इलाज और आयुष्मान भारत योजना के तहत निःशुल्क चिकित्सा सुविधा।",
+      "title": "आयुष्मान भारत एवं कैशलेस बीमा | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में आयुष्मान भारत कार्ड (PM-JAY), मुख्यमंत्री राहत कोष, CGHS, ECHS और प्रमुख TPA बीमा द्वारा कैशलेस कैंसर व सुपर स्पेशलिटी इलाज।",
       "url": "/hi/patient-care/insurance",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/insurance.jpg",
+          "url": "/Ayushman-Card.png",
           "width": 1200,
           "height": 630,
-          "alt": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "आयुष्मान भारत कैशलेस इलाज - सिनर्जी हॉस्पिटल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,10 +109,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "स्वास्थ्य बीमा एवं कैशलेस उपचार - सिनर्जी अस्पताल गोरखपुर",
-      "description": "प्रमुख बीमा कंपनियों और टीपीए के साथ कैशलेस इलाज और आयुष्मान भारत योजना के तहत निःशुल्क चिकित्सा सुविधा।",
+      "title": "आयुष्मान भारत एवं कैशलेस बीमा | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में आयुष्मान भारत कार्ड (PM-JAY), मुख्यमंत्री राहत कोष, CGHS, ECHS और प्रमुख TPA बीमा द्वारा कैशलेस कैंसर व सुपर स्पेशलिटी इलाज।",
       "images": [
-        "/images/patient-care/insurance.jpg"
+        "/Ayushman-Card.png"
       ],
       "creator": "@synergy_hospital"
     }

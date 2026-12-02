@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Oncology Pharmacy | Synergy Hospital",
-    "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance.",
+    "title": "Oncology Pharmacy | Synergy Hospital | Gorakhpur, UP",
+    "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Oncology Pharmacy",
       "Cancer Medicines",
       "Chemotherapy Drugs"
@@ -13,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "Oncology Pharmacy | Synergy Hospital",
-      "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance.",
+      "title": "Oncology Pharmacy | Synergy Hospital | Gorakhpur, UP",
+      "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/pharmacy",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/pharmacy.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Oncology Pharmacy | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +49,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Oncology Pharmacy | Synergy Hospital",
-      "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance.",
+      "title": "Oncology Pharmacy | Synergy Hospital | Gorakhpur, UP",
+      "description": "Dedicated pharmacy offering cancer-specific medications and expert guidance. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/pharmacy.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-    "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं",
+    "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "फार्मेसी सेवाएँ",
       "24x7 अस्पताल सेवाएं",
       "सिनर्जी अस्पताल",
@@ -68,15 +77,15 @@
     ],
     "openGraph": {
       "title": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं",
+      "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/pharmacy",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/pharmacy.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+          "alt": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,9 +108,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "फार्मेसी सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं",
+      "description": "विशेषज्ञ फार्मास्युटिकल देखभाल के साथ उच्च गुणवत्ता वाली दवाएं सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/services/pharmacy.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

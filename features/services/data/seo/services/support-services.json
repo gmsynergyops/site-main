@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Support Services for Comprehensive Care | Synergy Hospital",
-    "description": "Discover our range of support services, designed to enhance your healthcare experience.",
+    "title": "Support Services for Comprehensive Care | Synergy Hospital | Gorakhpur, UP",
+    "description": "Discover our range of support services, designed to enhance your healthcare experience. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Support Services",
       "Healthcare Support",
       "Medical Assistance",
@@ -14,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Support Services for Comprehensive Care | Synergy Hospital",
-      "description": "Discover our range of support services, designed to enhance your healthcare experience.",
+      "title": "Support Services for Comprehensive Care | Synergy Hospital | Gorakhpur, UP",
+      "description": "Discover our range of support services, designed to enhance your healthcare experience. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/support-services",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/support-services.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Support Services for Comprehensive Care | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Support Services for Comprehensive Care | Synergy Hospital",
-      "description": "Discover our range of support services, designed to enhance your healthcare experience.",
+      "title": "Support Services for Comprehensive Care | Synergy Hospital | Gorakhpur, UP",
+      "description": "Discover our range of support services, designed to enhance your healthcare experience. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/support-services.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "सहायक सेवाएँ (Support Services) - सिनर्जी अस्पताल",
-    "description": "ब्लड बैंक, 24/7 फार्मेसी, एम्बुलेंस, फिजियोथेरेपी और आहार सेवाएं।",
+    "description": "ब्लड बैंक, 24/7 फार्मेसी, एम्बुलेंस, फिजियोथेरेपी और आहार सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सहायक सेवाएं",
       "फार्मेसी",
       "ब्लड बैंक",
@@ -70,15 +79,15 @@
     ],
     "openGraph": {
       "title": "सहायक सेवाएँ (Support Services) - सिनर्जी अस्पताल",
-      "description": "ब्लड बैंक, 24/7 फार्मेसी, एम्बुलेंस, फिजियोथेरेपी और आहार सेवाएं।",
+      "description": "ब्लड बैंक, 24/7 फार्मेसी, एम्बुलेंस, फिजियोथेरेपी और आहार सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/support-services",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/support-services.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सहायक सेवाएँ (Support Services) - सिनर्जी अस्पताल"
+          "alt": "सहायक सेवाएँ (Support Services) - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,9 +110,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "सहायक सेवाएँ (Support Services) - सिनर्जी अस्पताल",
-      "description": "ब्लड बैंक, 24/7 फार्मेसी, एम्बुलेंस, फिजियोथेरेपी और आहार सेवाएं।",
+      "description": "ब्लड बैंक, 24/7 फार्मेसी, एम्बुलेंस, फिजियोथेरेपी और आहार सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/services/support-services.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

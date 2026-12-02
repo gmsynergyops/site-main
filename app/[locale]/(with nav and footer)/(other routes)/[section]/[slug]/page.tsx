@@ -155,7 +155,7 @@ export async function generateMetadata(props: {
     const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof seoFile;
     const data = seoFile[currentLocale] || seoFile.en;
     if (data) {
-      const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+      const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
       const canonicalPath = data.alternates?.canonical || (locale === "hi" ? `/hi/${section}/${slug}` : `/${section}/${slug}`);
       const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 

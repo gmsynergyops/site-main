@@ -1,13 +1,20 @@
 {
   "en": {
-    "title": "Peripheral OPD Clinics & Schedule | Synergy Super Speciality Hospital",
-    "description": "Find Synergy Hospital peripheral OPD clinics across Uttarakhand and neighboring regions. Expert specialist consultations closer to your home.",
+    "title": "Peripheral OPD Clinics | Gorakhpur, Siwan, Bettiah, Ayodhya | Synergy Hospital",
+    "description": "Visit Synergy Hospital Peripheral OPD Clinics across Purvanchal, UP & Bihar — Kushinagar, Kushmi, Deoria (Devarya), Maharajganj, Siddharthnagar, Barhalganj, Ayodhya, Siwan (Sivan), and Bettiah (Betia).",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Peripheral OPD Synergy Hospital",
-      "Outreach OPD Clinics Uttarakhand",
-      "Specialist OPD Centers Dehradun",
-      "Cancer Outreach Clinics",
-      "Synergy OPD Schedule"
+      "Synergy OPD Siwan Sivan Bihar",
+      "Synergy Hospital Bettiah Betia",
+      "Cancer OPD Kushinagar Kushmi",
+      "Synergy OPD Deoria Devarya",
+      "Synergy OPD Maharajganj Maharaj Ganj",
+      "Synergy OPD Siddharthnagar Siddhatnagar"
     ],
     "authors": [
       {
@@ -22,34 +29,43 @@
       "canonical": "/peripheral-opd"
     },
     "openGraph": {
-      "title": "Peripheral OPD Clinics & Schedule | Synergy Super Speciality Hospital",
-      "description": "Find Synergy Hospital peripheral OPD clinics across Uttarakhand and neighboring regions.",
+      "title": "Peripheral OPD Clinics | Gorakhpur, Siwan, Bettiah, Ayodhya | Synergy Hospital",
+      "description": "Visit Synergy Hospital Peripheral OPD Clinics across Purvanchal, UP & Bihar — Kushinagar, Kushmi, Deoria (Devarya), Maharajganj, Siddharthnagar, Barhalganj, Ayodhya, Siwan (Sivan), and Bettiah (Betia).",
       "type": "website",
       "locale": "en_IN",
       "images": [
         {
-          "url": "/images/og/synergy-og.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "Synergy Peripheral OPD Clinics"
+          "alt": "Synergy Hospital Peripheral OPD Clinics across Purvanchal and Bihar"
         }
       ]
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Peripheral OPD Clinics & Schedule | Synergy Super Speciality Hospital",
-      "description": "Find Synergy Hospital peripheral OPD clinics across Uttarakhand and neighboring regions."
+      "title": "Peripheral OPD Clinics | Gorakhpur, Siwan, Bettiah, Ayodhya | Synergy Hospital",
+      "description": "Visit Synergy Hospital Peripheral OPD Clinics across Purvanchal, UP & Bihar — Kushinagar, Kushmi, Deoria (Devarya), Maharajganj, Siddharthnagar, Barhalganj, Ayodhya, Siwan (Sivan), and Bettiah (Betia).",
+      "images": [
+        "/fallback-image.webp"
+      ]
     }
   },
   "hi": {
-    "title": "पेरिफेरल ओपीडी क्लिनिक एवं समय सारणी - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-    "description": "उत्तराखंड एवं आसपास के क्षेत्रों में सिनर्जी अस्पताल के पेरिफेरल ओपीडी क्लिनिक और समय सारणी की जानकारी प्राप्त करें। आपके निकट विशेषज्ञ परामर्श।",
+    "title": "पेरिफेरल ओपीडी क्लिनिक | गोरखपुर, सिवान, बेतिया, अयोध्या | सिनर्जी हॉस्पिटल",
+    "description": "पूर्वांचल, यूपी और बिहार में सिनर्जी हॉस्पिटल के पेरिफेरल ओपीडी क्लिनिक — कुशीनगर, कुशमी, देवरिया, महाराजगंज, सिद्धार्थनगर, बड़हलगंज, अयोध्या, सिवान और बेतिया में विशेषज्ञ परामर्श।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "पेरिफेरल ओपीडी सिनर्जी अस्पताल",
-      "ओपीडी क्लिनिक उत्तराखंड",
-      "विशेषज्ञ ओपीडी केंद्र",
-      "कैंसर आउटरीच क्लिनिक",
-      "सिनर्जी ओपीडी समय सारणी"
+      "सिनर्जी ओपीडी सिवान बिहार",
+      "सिनर्जी हॉस्पिटल बेतिया",
+      "कैंसर ओपीडी कुशीनगर कुशमी",
+      "सिनर्जी ओपीडी देवरिया महाराजगंज",
+      "सिनर्जी ओपीडी सिद्धार्थनगर बड़हलगंज",
+      "कैंसर डॉक्टर अयोध्या गोरखपुर"
     ],
     "authors": [
       {
@@ -64,23 +80,26 @@
       "canonical": "/hi/peripheral-opd"
     },
     "openGraph": {
-      "title": "पेरिफेरल ओपीडी क्लिनिक एवं समय सारणी - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "उत्तराखंड एवं आसपास के क्षेत्रों में सिनर्जी अस्पताल के पेरिफेरल ओपीडी क्लिनिक और समय सारणी की जानकारी प्राप्त करें।",
+      "title": "पेरिफेरल ओपीडी क्लिनिक | गोरखपुर, सिवान, बेतिया, अयोध्या | सिनर्जी हॉस्पिटल",
+      "description": "पूर्वांचल, यूपी और बिहार में सिनर्जी हॉस्पिटल के पेरिफेरल ओपीडी क्लिनिक — कुशीनगर, कुशमी, देवरिया, महाराजगंज, सिद्धार्थनगर, बड़हलगंज, अयोध्या, सिवान और बेतिया में विशेषज्ञ परामर्श।",
       "type": "website",
       "locale": "hi_IN",
       "images": [
         {
-          "url": "/images/og/synergy-og.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी पेरिफेरल ओपीडी क्लिनिक"
+          "alt": "सिनर्जी हॉस्पिटल पेरिफेरल ओपीडी क्लिनिक | Synergy Hospital Gorakhpur"
         }
       ]
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "पेरिफेरल ओपीडी क्लिनिक एवं समय सारणी - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "उत्तराखंड एवं आसपास के क्षेत्रों में सिनर्जी अस्पताल के पेरिफेरल ओपीडी क्लिनिक और समय सारणी की जानकारी प्राप्त करें।"
+      "title": "पेरिफेरल ओपीडी क्लिनिक | गोरखपुर, सिवान, बेतिया, अयोध्या | सिनर्जी हॉस्पिटल",
+      "description": "पूर्वांचल, यूपी और बिहार में सिनर्जी हॉस्पिटल के पेरिफेरल ओपीडी क्लिनिक — कुशीनगर, कुशमी, देवरिया, महाराजगंज, सिद्धार्थनगर, बड़हलगंज, अयोध्या, सिवान और बेतिया में विशेषज्ञ परामर्श।",
+      "images": [
+        "/fallback-image.webp"
+      ]
     }
   }
 }

@@ -1,13 +1,17 @@
 {
   "en": {
     "title": "Preventive Health Check-Up Packages | Synergy Hospital",
-    "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases.",
+    "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Health Check-Up Packages",
       "Preventive Health Screening",
       "Full Body Checkup",
-      "Cancer Screening",
-      "Synergy Hospital"
+      "Cancer Screening"
     ],
     "authors": [
       {
@@ -16,18 +20,18 @@
     ],
     "openGraph": {
       "title": "Preventive Health Check-Up Packages | Synergy Hospital",
-      "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases.",
+      "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/patient-care/health-checks",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/health-checks.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Preventive Health Check-Up Packages | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -47,17 +51,21 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "Preventive Health Check-Up Packages | Synergy Hospital",
-      "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases.",
+      "description": "Customized health screening packages for early detection of cancer, cardiac risks, and lifestyle diseases. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/patient-care/health-checks.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर",
-    "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज।",
+    "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "स्वास्थ्य जांच पैकेज",
       "फुल बॉडी चेकअप",
       "निवारक स्वास्थ्य",
@@ -71,15 +79,15 @@
     ],
     "openGraph": {
       "title": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर",
-      "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज।",
+      "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/patient-care/health-checks",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/health-checks.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -102,9 +110,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "निवारक स्वास्थ्य जांच पैकेज - सिनर्जी अस्पताल गोरखपुर",
-      "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज।",
+      "description": "गंभीर बीमारियों की शुरुआती पहचान और रोकथाम के लिए सिनर्जी अस्पताल द्वारा तैयार किए गए विशेष स्वास्थ्य जांच पैकेज। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/patient-care/health-checks.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

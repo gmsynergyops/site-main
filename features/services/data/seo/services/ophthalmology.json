@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Ophthalmology Services | Synergy Hospital",
-    "description": "Advanced eye care including cataract surgery, vision correction, and eye exams.",
+    "title": "Ophthalmology Services | Synergy Hospital | Gorakhpur, UP",
+    "description": "Advanced eye care including cataract surgery, vision correction, and eye exams. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Ophthalmology",
       "Eye Specialist",
       "Cataract",
@@ -15,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Ophthalmology Services | Synergy Hospital",
-      "description": "Advanced eye care including cataract surgery, vision correction, and eye exams.",
+      "title": "Ophthalmology Services | Synergy Hospital | Gorakhpur, UP",
+      "description": "Advanced eye care including cataract surgery, vision correction, and eye exams. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/ophthalmology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/ophthalmology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Ophthalmology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,10 +51,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Ophthalmology Services | Synergy Hospital",
-      "description": "Advanced eye care including cataract surgery, vision correction, and eye exams.",
+      "title": "Ophthalmology Services | Synergy Hospital | Gorakhpur, UP",
+      "description": "Advanced eye care including cataract surgery, vision correction, and eye exams. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/ophthalmology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -58,6 +63,10 @@
     "title": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
     "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में नेत्र रोग (ऑप्थल्मोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "नेत्र रोग (ऑप्थल्मोलॉजी)",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ परामर्श",
@@ -75,10 +84,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/ophthalmology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,7 +112,7 @@
       "title": "नेत्र रोग (ऑप्थल्मोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
       "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में नेत्र रोग (ऑप्थल्मोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
       "images": [
-        "/images/services/ophthalmology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

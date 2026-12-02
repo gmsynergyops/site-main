@@ -1,8 +1,16 @@
 {
   "en": {
-    "title": "Head & Neck Surgery & Oncology | Synergy",
-    "description": "Specialized care for head and neck tumors, thyroid disorders, and oral malignancies.",
+    "title": "Best Head & Neck Cancer Surgery in Gorakhpur & Purvanchal | Synergy Hospital",
+    "description": "Consult Dr. Md. Tarique Anwer, Dr. Vishal Mishra & Dr. Arpit Tripathi at Synergy Hospital Gorakhpur — Purvanchal's #1 centre for oral, thyroid, throat & jaw cancer surgery serving UP, Siwan & Bettiah.",
     "keywords": [
+      "Synergy Hospital",
+      "Best head and neck cancer surgeon Gorakhpur",
+      "Oral throat mouth cancer hospital Purvanchal UP",
+      "Dr Md Tarique Anwer Dr Vishal Mishra Dr Arpit Tripathi",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Head and Neck Surgery",
       "Oral Cancer",
       "Thyroid Surgery",
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Head & Neck Surgery & Oncology | Synergy",
-      "description": "Specialized care for head and neck tumors, thyroid disorders, and oral malignancies.",
+      "title": "Best Head & Neck Cancer Surgery in Gorakhpur & Purvanchal | Synergy Hospital",
+      "description": "Consult Dr. Md. Tarique Anwer, Dr. Vishal Mishra & Dr. Arpit Tripathi at Synergy Hospital Gorakhpur — Purvanchal's #1 centre for oral, thyroid, throat & jaw cancer surgery serving UP, Siwan & Bettiah.",
       "url": "/services/head-and-neck",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/surgical-oncology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Head & Neck Surgery & Oncology | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,10 +53,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Head & Neck Surgery & Oncology | Synergy",
-      "description": "Specialized care for head and neck tumors, thyroid disorders, and oral malignancies.",
+      "title": "Best Head & Neck Cancer Surgery in Gorakhpur & Purvanchal | Synergy Hospital",
+      "description": "Consult Dr. Md. Tarique Anwer, Dr. Vishal Mishra & Dr. Arpit Tripathi at Synergy Hospital Gorakhpur — Purvanchal's #1 centre for oral, thyroid, throat & jaw cancer surgery serving UP, Siwan & Bettiah.",
       "images": [
-        "/images/services/surgical-oncology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -57,6 +65,10 @@
     "title": "हेड और नेक विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
     "description": "हेड और नेक विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "हेड और नेक",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -75,10 +87,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/surgical-oncology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "हेड और नेक विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "हेड और नेक विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,7 +115,7 @@
       "title": "हेड और नेक विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
       "description": "हेड और नेक विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
       "images": [
-        "/images/services/surgical-oncology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

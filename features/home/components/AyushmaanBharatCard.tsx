@@ -28,7 +28,7 @@ const AyushmaanBharatCard = () => {
                             src={pmjaySrc}
                             width={120}
                             height={120}
-                            alt="PMJAY"
+                            alt="Ayushman Bharat PM-JAY cashless cancer treatment accepted at Synergy Hospital Gorakhpur"
                             className="object-cover object-center rounded-full size-24 sm:size-28 md:size-32 bg-white shadow-md ring-4 ring-white"
                             loading="lazy"
                         />
@@ -37,7 +37,7 @@ const AyushmaanBharatCard = () => {
                             src={modiSrc}
                             width={120}
                             height={120}
-                            alt="PM Modi"
+                            alt="Ayushman Bharat Yojana health coverage support at Synergy Hospital Purvanchal"
                             className="object-cover object-center rounded-full size-24 sm:size-28 md:size-32 bg-white shadow-md ring-4 ring-white"
                             loading="lazy"
                         />
@@ -55,7 +55,7 @@ const AyushmaanBharatCard = () => {
                             src={yogiSrc}
                             width={120}
                             height={120}
-                            alt="CM Yogi"
+                            alt="Uttar Pradesh Mukhyamantri Rahat Kosh and Ayushman cashless care at Synergy Hospital Gorakhpur"
                             className="object-cover object-center rounded-full size-24 sm:size-28 md:size-32 bg-white shadow-md ring-4 ring-white"
                             loading="lazy"
                         />
@@ -73,7 +73,7 @@ const AyushmaanBharatCard = () => {
                                 src={cardImgSrc}
                                 width={600}
                                 height={400}
-                                alt="Ayushmaan Bharat Card"
+                                alt="Ayushman Bharat cashless card accepted for cancer surgery, chemotherapy and ICU at Synergy Hospital Gorakhpur"
                                 className="object-cover object-center w-full max-w-125 rounded-xl shadow-md hover:scale-[1.02] transition-transform duration-300"
                                 loading="lazy"
                             />

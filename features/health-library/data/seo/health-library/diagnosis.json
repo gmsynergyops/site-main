@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library",
-    "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital.",
+    "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Hospital Gorakhpur Health Library",
+    "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Diagnosis",
       "Cancer Staging",
       "Biopsy",
@@ -16,19 +21,19 @@
       }
     ],
     "openGraph": {
-      "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library",
-      "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital.",
+      "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Hospital Gorakhpur Health Library",
+      "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/health-library/diagnosis",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -47,18 +52,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Health Library",
-      "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital.",
+      "title": "Cancer Diagnosis, Tests & Staging Guide | Synergy Hospital Gorakhpur Health Library",
+      "description": "Understand cancer diagnosis procedures, biopsy, PET-CT scans, and clinical staging criteria at Synergy Super Speciality Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी",
-    "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं।",
+    "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर निदान",
       "कैंसर स्टेजिंग",
       "बायोप्सी",
@@ -72,15 +81,15 @@
     ],
     "openGraph": {
       "title": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी",
-      "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं।",
+      "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/health-library/diagnosis",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी"
+          "alt": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,9 +112,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर निदान एवं स्टेजिंग | सिनर्जी हेल्थ लाइब्रेरी",
-      "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं।",
+      "description": "समझें कि कैंसर का निदान और स्टेजिंग कैसे होती है और सिनर्जी सुपर स्पेशलिटी अस्पताल में कौन से परीक्षण किए जाते हैं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Terms and Conditions | Synergy Super Speciality Hospital",
+    "title": "Terms and Conditions | Synergy Hospital Gorakhpur",
     "description": "Read the official Terms and Conditions, medical advice disclaimer, appointment policies, and patient guidelines for Synergy Super Speciality Hospital, Gorakhpur.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Synergy Hospital terms and conditions",
       "hospital terms of use Gorakhpur",
       "medical disclaimer Synergy",
@@ -15,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Terms and Conditions | Synergy Super Speciality Hospital",
-      "description": "Official terms, conditions, patient guidelines, and disclaimer for Synergy Super Speciality Hospital & Cancer Institute, Gorakhpur.",
+      "title": "Terms and Conditions | Synergy Hospital Gorakhpur",
+      "description": "Read the official Terms and Conditions, medical advice disclaimer, appointment policies, and patient guidelines for Synergy Super Speciality Hospital, Gorakhpur.",
       "url": "/terms-and-conditions",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Synergy Super Speciality Hospital Terms and Conditions"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,10 +51,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Terms and Conditions | Synergy Super Speciality Hospital",
-      "description": "Official terms, conditions, patient guidelines, and disclaimer for Synergy Super Speciality Hospital & Cancer Institute, Gorakhpur.",
+      "title": "Terms and Conditions | Synergy Hospital Gorakhpur",
+      "description": "Read the official Terms and Conditions, medical advice disclaimer, appointment policies, and patient guidelines for Synergy Super Speciality Hospital, Gorakhpur.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -58,6 +63,10 @@
     "title": "नियम और शर्तें | सिनर्जी सुपर स्पेशलिटी अस्पताल",
     "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान, गोरखपुर की आधिकारिक नियम, शर्तें, चिकित्सीय अस्वीकरण एवं रोगी दिशानिर्देश पढ़ें।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सिनर्जी अस्पताल नियम और शर्तें",
       "अस्पताल उपयोग की शर्तें गोरखपुर",
       "चिकित्सीय अस्वीकरण सिनर्जी",
@@ -76,10 +85,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल नियम और शर्तें"
+          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल नियम और शर्तें | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -104,7 +113,7 @@
       "title": "नियम और शर्तें | सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल और कैंसर संस्थान, गोरखपुर की आधिकारिक नियम, शर्तें, चिकित्सीय अस्वीकरण एवं रोगी दिशानिर्देश पढ़ें।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

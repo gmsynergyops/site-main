@@ -1,13 +1,20 @@
 {
   "en": {
-    "title": "Orthopedic Services | Synergy Hospital",
-    "description": "Treatment for bone, joint, and musculoskeletal conditions and injuries.",
+    "title": "Best Orthopedicians & Joint Replacement Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Consult the best orthopedicians (Dr. Anil Srivastava & Dr. Shashank Srivastava) at Synergy Hospital Gorakhpur for knee/hip replacement, trauma, fracture, spine & bone cancer care in Purvanchal, UP & Bihar.",
     "keywords": [
+      "Synergy Hospital",
+      "Best orthopedicians Gorakhpur",
+      "Best orthopedic hospital in Purvanchal UP",
+      "Dr Anil Srivastava orthopedics",
+      "Dr Shashank Srivastava joint replacement",
+      "Knee replacement Siwan Bettiah Deoria Ayodhya",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Orthopedics",
-      "Joint Pain",
-      "Fracture Treatment",
-      "Arthroscopy",
-      "Bone Surgery"
+      "Joint Pain"
     ],
     "authors": [
       {
@@ -15,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Orthopedic Services | Synergy Hospital",
-      "description": "Treatment for bone, joint, and musculoskeletal conditions and injuries.",
+      "title": "Best Orthopedicians & Joint Replacement Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Consult the best orthopedicians (Dr. Anil Srivastava & Dr. Shashank Srivastava) at Synergy Hospital Gorakhpur for knee/hip replacement, trauma, fracture, spine & bone cancer care in Purvanchal, UP & Bihar.",
       "url": "/services/orthopedics",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/orthopedics.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Orthopedic Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Orthopedic Services | Synergy Hospital",
-      "description": "Treatment for bone, joint, and musculoskeletal conditions and injuries.",
+      "title": "Best Orthopedicians & Joint Replacement Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Consult the best orthopedicians (Dr. Anil Srivastava & Dr. Shashank Srivastava) at Synergy Hospital Gorakhpur for knee/hip replacement, trauma, fracture, spine & bone cancer care in Purvanchal, UP & Bihar.",
       "images": [
-        "/images/services/orthopedics.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "ऑर्थोपेडिक्स विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "ऑर्थोपेडिक्स विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ हड्डी रोग व जोड़ प्रत्यारोपण अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में सर्वश्रेष्ठ ऑर्थोपेडिक डॉक्टर (डॉ. अनिल श्रीवास्तव, डॉ. शशांक श्रीवास्तव) से घुटना, कूल्हा प्रत्यारोपण, फ्रैक्चर और हड्डी रोग का इलाज — पूर्वांचल, यूपी व बिहार।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ हड्डी रोग डॉक्टर",
+      "जोड़ प्रत्यारोपण अस्पताल पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "ऑर्थोपेडिक्स",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -70,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "ऑर्थोपेडिक्स विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "ऑर्थोपेडिक्स विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ हड्डी रोग व जोड़ प्रत्यारोपण अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में सर्वश्रेष्ठ ऑर्थोपेडिक डॉक्टर (डॉ. अनिल श्रीवास्तव, डॉ. शशांक श्रीवास्तव) से घुटना, कूल्हा प्रत्यारोपण, फ्रैक्चर और हड्डी रोग का इलाज — पूर्वांचल, यूपी व बिहार।",
       "url": "/hi/services/orthopedics",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/orthopedics.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "ऑर्थोपेडिक्स विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "ऑर्थोपेडिक्स विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "ऑर्थोपेडिक्स विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "ऑर्थोपेडिक्स विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ हड्डी रोग व जोड़ प्रत्यारोपण अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में सर्वश्रेष्ठ ऑर्थोपेडिक डॉक्टर (डॉ. अनिल श्रीवास्तव, डॉ. शशांक श्रीवास्तव) से घुटना, कूल्हा प्रत्यारोपण, फ्रैक्चर और हड्डी रोग का इलाज — पूर्वांचल, यूपी व बिहार।",
       "images": [
-        "/images/services/orthopedics.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

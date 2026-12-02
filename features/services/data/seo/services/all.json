@@ -1,13 +1,20 @@
 {
   "en": {
-    "title": "Comprehensive Medical Services | Synergy Hospital",
-    "description": "Explore our wide range of medical services, from cancer care to general health and wellness.",
+    "title": "All Cancer & Super Speciality Departments | Synergy Hospital Gorakhpur",
+    "description": "Explore 25+ departments at Synergy Hospital Gorakhpur: Oncology, Neurosciences, Gastrosciences, Minimal Invasive Surgery, Burn & Plastic Surgery, Medicine & Critical Care, Orthopedics & Urology.",
     "keywords": [
+      "Synergy Hospital",
+      "Best super speciality hospital Gorakhpur Purvanchal",
+      "All hospital departments UP Bihar",
+      "Neurosciences Gastrosciences Orthopedics Urology Gorakhpur",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Medical Services",
       "Healthcare",
       "Cancer Treatment",
-      "General Health",
-      "Wellness"
+      "General Health"
     ],
     "authors": [
       {
@@ -15,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Comprehensive Medical Services | Synergy Hospital",
-      "description": "Explore our wide range of medical services, from cancer care to general health and wellness.",
+      "title": "All Cancer & Super Speciality Departments | Synergy Hospital Gorakhpur",
+      "description": "Explore 25+ departments at Synergy Hospital Gorakhpur: Oncology, Neurosciences, Gastrosciences, Minimal Invasive Surgery, Burn & Plastic Surgery, Medicine & Critical Care, Orthopedics & Urology.",
       "url": "/services/all",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/all.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Comprehensive Medical Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Comprehensive Medical Services | Synergy Hospital",
-      "description": "Explore our wide range of medical services, from cancer care to general health and wellness.",
+      "title": "All Cancer & Super Speciality Departments | Synergy Hospital Gorakhpur",
+      "description": "Explore 25+ departments at Synergy Hospital Gorakhpur: Oncology, Neurosciences, Gastrosciences, Minimal Invasive Surgery, Burn & Plastic Surgery, Medicine & Critical Care, Orthopedics & Urology.",
       "images": [
-        "/images/services/all.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर",
-    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल में ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी सहित व्यापक चिकित्सा सेवाएं।",
+    "title": "सभी कैंसर एवं सुपर स्पेशलिटी विभाग | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर के सभी विभाग — ऑन्कोलॉजी, न्यूरोसाइंसेज, गैस्ट्रोसाइंसेज, मिनिमल इनवेसिव सर्जरी, बर्न-प्लास्टिक सर्जरी, मेडिसिन-क्रिटिकल केयर, ऑर्थोपेडिक्स और यूरोलॉजी।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सभी अस्पताल विभाग",
+      "पूर्वांचल सुपर स्पेशलिटी अस्पताल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "चिकित्सा सेवाएं",
       "सुपर स्पेशलिटी अस्पताल",
       "सिनर्जी अस्पताल गोरखपुर",
@@ -69,16 +82,16 @@
       }
     ],
     "openGraph": {
-      "title": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल में ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी सहित व्यापक चिकित्सा सेवाएं।",
+      "title": "सभी कैंसर एवं सुपर स्पेशलिटी विभाग | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर के सभी विभाग — ऑन्कोलॉजी, न्यूरोसाइंसेज, गैस्ट्रोसाइंसेज, मिनिमल इनवेसिव सर्जरी, बर्न-प्लास्टिक सर्जरी, मेडिसिन-क्रिटिकल केयर, ऑर्थोपेडिक्स और यूरोलॉजी।",
       "url": "/hi/services/all",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/all.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +113,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "सभी चिकित्सा सेवाएँ एवं विशेषज्ञता - सिनर्जी अस्पताल गोरखपुर",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल में ऑन्कोलॉजी, कार्डियोलॉजी, न्यूरोलॉजी सहित व्यापक चिकित्सा सेवाएं।",
+      "title": "सभी कैंसर एवं सुपर स्पेशलिटी विभाग | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर के सभी विभाग — ऑन्कोलॉजी, न्यूरोसाइंसेज, गैस्ट्रोसाइंसेज, मिनिमल इनवेसिव सर्जरी, बर्न-प्लास्टिक सर्जरी, मेडिसिन-क्रिटिकल केयर, ऑर्थोपेडिक्स और यूरोलॉजी।",
       "images": [
-        "/images/services/all.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Blood Bank | Synergy Hospital",
-    "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need.",
+    "title": "Blood Bank | Synergy Hospital | Gorakhpur, UP",
+    "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Blood Bank",
       "Blood Donation",
       "Blood Transfusion Services"
@@ -13,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "Blood Bank | Synergy Hospital",
-      "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need.",
+      "title": "Blood Bank | Synergy Hospital | Gorakhpur, UP",
+      "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/blood-bank",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/blood-bank.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Blood Bank | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +49,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Blood Bank | Synergy Hospital",
-      "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need.",
+      "title": "Blood Bank | Synergy Hospital | Gorakhpur, UP",
+      "description": "Reliable blood banking services ensuring safe and timely transfusions for patients in need. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/blood-bank.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-    "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना",
+    "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "ब्लड बैंक सेवाएँ",
       "24x7 अस्पताल सेवाएं",
       "सिनर्जी अस्पताल",
@@ -68,15 +77,15 @@
     ],
     "openGraph": {
       "title": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना",
+      "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/blood-bank",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/blood-bank.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+          "alt": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,9 +108,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "ब्लड बैंक सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना",
+      "description": "सुरक्षित रक्त सेवाओं के माध्यम से जीवन बचाना सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/services/blood-bank.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

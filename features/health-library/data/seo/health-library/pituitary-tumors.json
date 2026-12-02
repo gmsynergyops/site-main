@@ -1,12 +1,16 @@
 {
   "en": {
-    "title": "Pituitary Adenomas & Tumors Care | Synergy Health Library",
-    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pituitary tumors.",
+    "title": "Pituitary Adenomas & Tumors Care | Synergy Hospital Gorakhpur Health Library",
+    "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pituitary tumors. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Pituitary Tumors",
       "Cancer Care",
-      "Health Library",
-      "Synergy Hospital"
+      "Health Library"
     ],
     "authors": [
       {
@@ -14,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Pituitary Adenomas & Tumors Care | Synergy Health Library",
-      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pituitary tumors.",
+      "title": "Pituitary Adenomas & Tumors Care | Synergy Hospital Gorakhpur Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pituitary tumors. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/health-library/pituitary-tumors",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -26,7 +30,7 @@
           "alt": "Pituitary Adenomas & Tumors Care | Synergy Health Library"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Pituitary Adenomas & Tumors Care | Synergy Health Library",
-      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pituitary tumors.",
+      "title": "Pituitary Adenomas & Tumors Care | Synergy Hospital Gorakhpur Health Library",
+      "description": "Comprehensive medical insights, symptoms, diagnosis, and treatment options for pituitary tumors. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/pituitary-tumor.png"
       ],
@@ -55,8 +59,12 @@
   },
   "hi": {
     "title": "पिट्यूटरी ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
-    "description": "पिट्यूटरी ट्यूमर पिट्यूटरी ग्रंथि में असामान्य वृद्धि है, जो शरीर के महत्वपूर्ण कार्यों को नियंत्रित करती है। उनके कारणों, लक्षणों, निदान और उपचार विकल्पों के बारे में जानें।",
+    "description": "पिट्यूटरी ट्यूमर पिट्यूटरी ग्रंथि में असामान्य वृद्धि है, जो शरीर के महत्वपूर्ण कार्यों को नियंत्रित करती है। उनके कारणों, लक्षणों, निदान और उपचार विकल्पों के बारे में जानें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "पिट्यूटरी ट्यूमर को समझना",
       "कैंसर उपचार गोरखपुर",
       "कैंसर के लक्षण",
@@ -70,7 +78,7 @@
     ],
     "openGraph": {
       "title": "पिट्यूटरी ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
-      "description": "पिट्यूटरी ट्यूमर पिट्यूटरी ग्रंथि में असामान्य वृद्धि है, जो शरीर के महत्वपूर्ण कार्यों को नियंत्रित करती है। उनके कारणों, लक्षणों, निदान और उपचार विकल्पों के बारे में जानें।",
+      "description": "पिट्यूटरी ट्यूमर पिट्यूटरी ग्रंथि में असामान्य वृद्धि है, जो शरीर के महत्वपूर्ण कार्यों को नियंत्रित करती है। उनके कारणों, लक्षणों, निदान और उपचार विकल्पों के बारे में जानें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/health-library/pituitary-tumors",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -78,7 +86,7 @@
           "url": "/health-library/banner/pituitary-tumor.png",
           "width": 1200,
           "height": 630,
-          "alt": "पिट्यूटरी ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+          "alt": "पिट्यूटरी ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,7 +109,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "पिट्यूटरी ट्यूमर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
-      "description": "पिट्यूटरी ट्यूमर पिट्यूटरी ग्रंथि में असामान्य वृद्धि है, जो शरीर के महत्वपूर्ण कार्यों को नियंत्रित करती है। उनके कारणों, लक्षणों, निदान और उपचार विकल्पों के बारे में जानें।",
+      "description": "पिट्यूटरी ट्यूमर पिट्यूटरी ग्रंथि में असामान्य वृद्धि है, जो शरीर के महत्वपूर्ण कार्यों को नियंत्रित करती है। उनके कारणों, लक्षणों, निदान और उपचार विकल्पों के बारे में जानें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/pituitary-tumor.png"
       ],

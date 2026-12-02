@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Multidisciplinary Tumour Board | Synergy",
-    "description": "One patient. Multiple experts. One decision. Learn how our tumour board ensures personalized cancer care.",
+    "title": "Multidisciplinary Tumour Board | Synergy Hospital Gorakhpur",
+    "description": "One patient. Multiple experts. One decision. Learn how our tumour board ensures personalized cancer care. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Tumour Board",
       "Multidisciplinary Cancer Care",
       "Oncology Experts"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Multidisciplinary Tumour Board | Synergy",
-      "description": "One patient. Multiple experts. One decision. Learn how our tumour board ensures personalized cancer care.",
+      "title": "Multidisciplinary Tumour Board | Synergy Hospital Gorakhpur",
+      "description": "One patient. Multiple experts. One decision. Learn how our tumour board ensures personalized cancer care. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/cancer-care/multidisciplinary-tumour-board",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -25,7 +30,7 @@
           "alt": "Multidisciplinary Tumour Board | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Multidisciplinary Tumour Board | Synergy",
-      "description": "One patient. Multiple experts. One decision. Learn how our tumour board ensures personalized cancer care.",
+      "title": "Multidisciplinary Tumour Board | Synergy Hospital Gorakhpur",
+      "description": "One patient. Multiple experts. One decision. Learn how our tumour board ensures personalized cancer care. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/cancer-care/multidisciplinary-tumour-board.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड - सिनर्जी कैंसर संस्थान गोरखपुर",
-    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड",
       "कैंसर उपचार गोरखपुर",
       "सिनर्जी सुपर स्पेशलिटी अस्पताल",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड - सिनर्जी कैंसर संस्थान गोरखपुर",
-      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/cancer-care/multidisciplinary-tumour-board",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/cancer-care/multidisciplinary-tumour-board.png",
           "width": 1200,
           "height": 630,
-          "alt": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड - सिनर्जी कैंसर संस्थान गोरखपुर"
+          "alt": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड - सिनर्जी कैंसर संस्थान गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "मल्टीडिसिप्लिनरी ट्यूमर बोर्ड - सिनर्जी कैंसर संस्थान गोरखपुर",
-      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/cancer-care/multidisciplinary-tumour-board.png"
       ],

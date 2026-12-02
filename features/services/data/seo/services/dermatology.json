@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Dermatology Services | Synergy Hospital",
-    "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections.",
+    "title": "Dermatology Services | Synergy Hospital | Gorakhpur, UP",
+    "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Dermatology",
       "Skin Specialist",
       "Acne Treatment",
@@ -15,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Dermatology Services | Synergy Hospital",
-      "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections.",
+      "title": "Dermatology Services | Synergy Hospital | Gorakhpur, UP",
+      "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/dermatology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/dermatology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Dermatology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,10 +51,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Dermatology Services | Synergy Hospital",
-      "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections.",
+      "title": "Dermatology Services | Synergy Hospital | Gorakhpur, UP",
+      "description": "Expert care for skin, hair, and nail conditions including acne, eczema, and infections. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/dermatology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -58,6 +63,10 @@
     "title": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
     "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में त्वचा रोग (डर्मेटोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "त्वचा रोग (डर्मेटोलॉजी)",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ परामर्श",
@@ -75,10 +84,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/dermatology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,7 +112,7 @@
       "title": "त्वचा रोग (डर्मेटोलॉजी) विभाग - सिनर्जी अस्पताल गोरखपुर",
       "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में त्वचा रोग (डर्मेटोलॉजी) के अनुभवी चिकित्सकों द्वारा समर्पित ओपीडी एवं इन-पेशेंट देखभाल।",
       "images": [
-        "/images/services/dermatology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

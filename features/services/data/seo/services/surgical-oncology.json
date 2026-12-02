@@ -1,8 +1,17 @@
 {
   "en": {
-    "title": "Surgical Oncology | Synergy Hospital",
-    "description": "Expert surgical procedures for diagnosing and removing tumors safely.",
+    "title": "Best Surgical Oncology & Robotic Cancer Surgery in Gorakhpur | Synergy Hospital",
+    "description": "Led by Dr. Alok Tiwari, Dr. A. Mishra, Dr. Md. Tarique Anwer, Dr. Vishal Mishra, Dr. Arpit Tripathi & Dr. Sahana Punneshetty — Purvanchal's #1 da Vinci Xi robotic cancer surgery centre in Gorakhpur.",
     "keywords": [
+      "Synergy Hospital",
+      "Best surgical oncology hospital Gorakhpur Purvanchal",
+      "Robotic cancer surgery UP Bihar",
+      "Dr Alok Tiwari Dr A Mishra surgical oncology",
+      "Head neck breast GI cancer surgery Siwan Bettiah Ayodhya",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Surgical Oncology",
       "Cancer Surgery",
       "Tumor Removal"
@@ -13,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Surgical Oncology | Synergy Hospital",
-      "description": "Expert surgical procedures for diagnosing and removing tumors safely.",
+      "title": "Best Surgical Oncology & Robotic Cancer Surgery in Gorakhpur | Synergy Hospital",
+      "description": "Led by Dr. Alok Tiwari, Dr. A. Mishra, Dr. Md. Tarique Anwer, Dr. Vishal Mishra, Dr. Arpit Tripathi & Dr. Sahana Punneshetty — Purvanchal's #1 da Vinci Xi robotic cancer surgery centre in Gorakhpur.",
       "url": "/services/surgical-oncology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/surgical-oncology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Surgical Oncology | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Surgical Oncology | Synergy Hospital",
-      "description": "Expert surgical procedures for diagnosing and removing tumors safely.",
+      "title": "Best Surgical Oncology & Robotic Cancer Surgery in Gorakhpur | Synergy Hospital",
+      "description": "Led by Dr. Alok Tiwari, Dr. A. Mishra, Dr. Md. Tarique Anwer, Dr. Vishal Mishra, Dr. Arpit Tripathi & Dr. Sahana Punneshetty — Purvanchal's #1 da Vinci Xi robotic cancer surgery centre in Gorakhpur.",
       "images": [
-        "/images/services/surgical-oncology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "सर्जिकल ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "सर्जिकल ऑन्कोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ सर्जिकल ऑन्कोलॉजी व रोबोटिक कैंसर सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "डॉ. आलोक तिवारी व विशेषज्ञ ऑन्को-सर्जनों की टीम द्वारा सिनर्जी हॉस्पिटल गोरखपुर में पूर्वांचल, यूपी व बिहार की नंबर 1 दा विंची रोबोटिक कैंसर सर्जरी।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "सर्वश्रेष्ठ कैंसर सर्जरी अस्पताल गोरखपुर",
+      "रोबोटिक कैंसर सर्जरी पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सर्जिकल ऑन्कोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -68,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "सर्जिकल ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "सर्जिकल ऑन्कोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ सर्जिकल ऑन्कोलॉजी व रोबोटिक कैंसर सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "डॉ. आलोक तिवारी व विशेषज्ञ ऑन्को-सर्जनों की टीम द्वारा सिनर्जी हॉस्पिटल गोरखपुर में पूर्वांचल, यूपी व बिहार की नंबर 1 दा विंची रोबोटिक कैंसर सर्जरी।",
       "url": "/hi/services/surgical-oncology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/surgical-oncology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सर्जिकल ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "सर्जिकल ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "सर्जिकल ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "सर्जिकल ऑन्कोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ सर्जिकल ऑन्कोलॉजी व रोबोटिक कैंसर सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "डॉ. आलोक तिवारी व विशेषज्ञ ऑन्को-सर्जनों की टीम द्वारा सिनर्जी हॉस्पिटल गोरखपुर में पूर्वांचल, यूपी व बिहार की नंबर 1 दा विंची रोबोटिक कैंसर सर्जरी।",
       "images": [
-        "/images/services/surgical-oncology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

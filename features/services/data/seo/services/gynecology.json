@@ -1,8 +1,16 @@
 {
   "en": {
-    "title": "Gynecology Services | Synergy Hospital",
-    "description": "Women's health services including pregnancy care, menstrual issues, and gynecologic surgery.",
+    "title": "Best Gynecology & Gynec Oncology Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Consult Dr. Anjali Jain & Dr. Sahana Punneshetty at Synergy Hospital Gorakhpur for laparoscopic/robotic gynecology, ovarian, cervical & uterine cancer care across Purvanchal, UP & Bihar.",
     "keywords": [
+      "Synergy Hospital",
+      "Best gynecology gynec oncology Gorakhpur",
+      "Dr Anjali Jain Dr Sahana Punneshetty",
+      "Cervical ovarian uterine cancer hospital Purvanchal UP",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Gynecology",
       "Women's Health",
       "Pregnancy Care",
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Gynecology Services | Synergy Hospital",
-      "description": "Women's health services including pregnancy care, menstrual issues, and gynecologic surgery.",
+      "title": "Best Gynecology & Gynec Oncology Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Consult Dr. Anjali Jain & Dr. Sahana Punneshetty at Synergy Hospital Gorakhpur for laparoscopic/robotic gynecology, ovarian, cervical & uterine cancer care across Purvanchal, UP & Bihar.",
       "url": "/services/gynecology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/gynecology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Gynecology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Gynecology Services | Synergy Hospital",
-      "description": "Women's health services including pregnancy care, menstrual issues, and gynecologic surgery.",
+      "title": "Best Gynecology & Gynec Oncology Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Consult Dr. Anjali Jain & Dr. Sahana Punneshetty at Synergy Hospital Gorakhpur for laparoscopic/robotic gynecology, ovarian, cervical & uterine cancer care across Purvanchal, UP & Bihar.",
       "images": [
-        "/images/services/gynecology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "स्त्री रोग एवं प्रसूति विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "स्त्री रोग एवं प्रसूति विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ स्त्री रोग एवं गाइनेक ऑन्कोलॉजी | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. अंजलि जैन व डॉ. सहाना पुन्नेशेट्टी द्वारा महिला स्वास्थ्य व गर्भाशय/ओवेरियन/सर्विकल कैंसर का सर्वोत्तम इलाज।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "सर्वश्रेष्ठ महिला कैंसर विशेषज्ञ गोरखपुर",
+      "स्त्री रोग अस्पताल पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "स्त्री रोग एवं प्रसूति",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "स्त्री रोग एवं प्रसूति विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "स्त्री रोग एवं प्रसूति विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ स्त्री रोग एवं गाइनेक ऑन्कोलॉजी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. अंजलि जैन व डॉ. सहाना पुन्नेशेट्टी द्वारा महिला स्वास्थ्य व गर्भाशय/ओवेरियन/सर्विकल कैंसर का सर्वोत्तम इलाज।",
       "url": "/hi/services/gynecology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/gynecology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "स्त्री रोग एवं प्रसूति विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "स्त्री रोग एवं प्रसूति विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "स्त्री रोग एवं प्रसूति विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "स्त्री रोग एवं प्रसूति विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ स्त्री रोग एवं गाइनेक ऑन्कोलॉजी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. अंजलि जैन व डॉ. सहाना पुन्नेशेट्टी द्वारा महिला स्वास्थ्य व गर्भाशय/ओवेरियन/सर्विकल कैंसर का सर्वोत्तम इलाज।",
       "images": [
-        "/images/services/gynecology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

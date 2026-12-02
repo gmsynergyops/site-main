@@ -1,8 +1,15 @@
 {
   "en": {
-    "title": "Diagnostic Imaging | Synergy Hospital",
-    "description": "Accurate and advanced imaging for early cancer detection and treatment planning.",
+    "title": "Diagnostic Imaging, CT, MRI & Ultrasound in Gorakhpur | Synergy Hospital",
+    "description": "Led by Dr. Ritesh Nayak — high-precision cancer staging, CT, MRI, biopsy & ultrasound imaging at Synergy Hospital Gorakhpur serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
     "keywords": [
+      "Synergy Hospital",
+      "Dr Ritesh Nayak radiologist Gorakhpur",
+      "Diagnostic imaging cancer scan Purvanchal UP",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Diagnostic Imaging",
       "CT Scan",
       "Digital X-Ray",
@@ -14,19 +21,19 @@
       }
     ],
     "openGraph": {
-      "title": "Diagnostic Imaging | Synergy Hospital",
-      "description": "Accurate and advanced imaging for early cancer detection and treatment planning.",
+      "title": "Diagnostic Imaging, CT, MRI & Ultrasound in Gorakhpur | Synergy Hospital",
+      "description": "Led by Dr. Ritesh Nayak — high-precision cancer staging, CT, MRI, biopsy & ultrasound imaging at Synergy Hospital Gorakhpur serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "url": "/services/diagnostic-imaging",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/diagnostic-imaging.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Diagnostic Imaging | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,10 +52,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Diagnostic Imaging | Synergy Hospital",
-      "description": "Accurate and advanced imaging for early cancer detection and treatment planning.",
+      "title": "Diagnostic Imaging, CT, MRI & Ultrasound in Gorakhpur | Synergy Hospital",
+      "description": "Led by Dr. Ritesh Nayak — high-precision cancer staging, CT, MRI, biopsy & ultrasound imaging at Synergy Hospital Gorakhpur serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "images": [
-        "/images/services/diagnostic-imaging.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -57,6 +64,10 @@
     "title": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
     "description": "डायग्नोस्टिक इमेजिंग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "डायग्नोस्टिक इमेजिंग",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -75,10 +86,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/diagnostic-imaging.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,7 +114,7 @@
       "title": "डायग्नोस्टिक इमेजिंग विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
       "description": "डायग्नोस्टिक इमेजिंग विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
       "images": [
-        "/images/services/diagnostic-imaging.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

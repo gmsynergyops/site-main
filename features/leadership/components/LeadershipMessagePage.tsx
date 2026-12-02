@@ -115,11 +115,11 @@ export default function LeadershipMessagePage(
         "name": name,
         "jobTitle": designation,
         "description": message[0] || `${name} - ${designation} at ${organization}`,
-        "image": image.startsWith("http") ? image : `https://synergy-website-alpha.vercel.app${image}`,
+        "image": image.startsWith("http") ? image : `https://www.synergycancer.com${image}`,
         "worksFor": {
             "@type": "MedicalOrganization",
             "name": organization,
-            "url": "https://synergy-website-alpha.vercel.app"
+            "url": "https://www.synergycancer.com"
         },
         "medicalSpecialty": designation.includes("Surgical")
             ? "SurgicalOncology"
@@ -132,7 +132,7 @@ export default function LeadershipMessagePage(
         <main className="overflow-hidden bg-[#f7f8fa]">
             <script
                 type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
             />
 
             {/* =========================================================

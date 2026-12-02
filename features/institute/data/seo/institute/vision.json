@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Vision & Goals | Synergy Institute for Cancer Education",
-    "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+    "title": "Vision & Goals | Synergy Hospital Gorakhpur Institute for Cancer Education",
+    "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Institute Vision",
       "Future Cancer Care",
       "Medical Training Goals"
@@ -13,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "Vision & Goals | Synergy Institute for Cancer Education",
-      "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+      "title": "Vision & Goals | Synergy Hospital Gorakhpur Institute for Cancer Education",
+      "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/institute/vision",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/institute/vision.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Vision & Goals | Synergy Institute for Cancer Education"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +49,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Vision & Goals | Synergy Institute for Cancer Education",
-      "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice.",
+      "title": "Vision & Goals | Synergy Hospital Gorakhpur Institute for Cancer Education",
+      "description": "Helping build a strong foundation for future cancer care by focusing on knowledge, skills, and ethical practice. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/institute/vision.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान",
-    "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+    "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "संस्थान का विजन",
       "कैंसर शिक्षा संस्थान",
       "ऑन्कोलॉजी प्रशिक्षण",
@@ -68,15 +77,15 @@
     ],
     "openGraph": {
       "title": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान",
-      "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+      "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/institute/vision",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/institute/vision.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान"
+          "alt": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,9 +108,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "दृष्टिकोण एवं लक्ष्य - सिनर्जी कैंसर शिक्षा संस्थान",
-      "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना।",
+      "description": "ज्ञान, कौशल और नैतिक अभ्यास पर ध्यान केंद्रित करके भविष्य की कैंसर देखभाल के लिए एक मजबूत नींव बनाने में मदद करना। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/institute/vision.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

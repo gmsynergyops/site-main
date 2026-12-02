@@ -51,7 +51,7 @@ export const GalleryMarquee = () => {
                             <ImageWithFallback
                                 fallbackSrc='/fallback-image.webp'
                                 src={item.image}
-                                alt={item.title}
+                                alt={item.title ? `${item.title} - Synergy Hospital Gorakhpur` : "Synergy Hospital Gorakhpur Super Speciality Care"}
                                 fill
                                 sizes="280px"
                                 loading="lazy"

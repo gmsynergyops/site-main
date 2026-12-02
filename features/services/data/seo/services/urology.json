@@ -1,12 +1,20 @@
 {
   "en": {
-    "title": "Urology Services | Synergy Hospital",
-    "description": "Comprehensive treatment for urinary tract and male reproductive health issues.",
+    "title": "Best Urologist & Urology-Uro Oncology Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Consult Purvanchal's best urologists (Dr. Vishrut Bharti & Dr. Rohit Kumar Singh) at Synergy Hospital Gorakhpur for kidney stone laser surgery, prostate care, kidney & bladder cancer (Uro-Oncology).",
     "keywords": [
+      "Synergy Hospital",
+      "Best urologist in Gorakhpur Purvanchal",
+      "Best urology and uro-oncology hospital UP",
+      "Dr Vishrut Bharti urologist Gorakhpur",
+      "Dr Rohit Kumar Singh urology",
+      "Kidney stone prostate uro oncology Siwan Bettiah Ayodhya",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Urology",
-      "Urinary Problems",
-      "Kidney Stones",
-      "Prostate Health"
+      "Urinary Problems"
     ],
     "authors": [
       {
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Urology Services | Synergy Hospital",
-      "description": "Comprehensive treatment for urinary tract and male reproductive health issues.",
+      "title": "Best Urologist & Urology-Uro Oncology Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Consult Purvanchal's best urologists (Dr. Vishrut Bharti & Dr. Rohit Kumar Singh) at Synergy Hospital Gorakhpur for kidney stone laser surgery, prostate care, kidney & bladder cancer (Uro-Oncology).",
       "url": "/services/urology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/urology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Urology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Urology Services | Synergy Hospital",
-      "description": "Comprehensive treatment for urinary tract and male reproductive health issues.",
+      "title": "Best Urologist & Urology-Uro Oncology Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Consult Purvanchal's best urologists (Dr. Vishrut Bharti & Dr. Rohit Kumar Singh) at Synergy Hospital Gorakhpur for kidney stone laser surgery, prostate care, kidney & bladder cancer (Uro-Oncology).",
       "images": [
-        "/images/services/urology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "यूरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ यूरोलॉजिस्ट व यूरो-ऑन्कोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. विश्रुत भारती और डॉ. रोहित कुमार सिंह से किडनी स्टोन लेजर सर्जरी, प्रोस्टेट और किडनी/ब्लैडर कैंसर (यूरो-ऑन्कोलॉजी) का सर्वोत्तम इलाज।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ यूरोलॉजिस्ट",
+      "किडनी स्टोन प्रोस्टेट कैंसर अस्पताल यूपी",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "यूरोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "यूरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ यूरोलॉजिस्ट व यूरो-ऑन्कोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. विश्रुत भारती और डॉ. रोहित कुमार सिंह से किडनी स्टोन लेजर सर्जरी, प्रोस्टेट और किडनी/ब्लैडर कैंसर (यूरो-ऑन्कोलॉजी) का सर्वोत्तम इलाज।",
       "url": "/hi/services/urology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/urology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "यूरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ यूरोलॉजिस्ट व यूरो-ऑन्कोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. विश्रुत भारती और डॉ. रोहित कुमार सिंह से किडनी स्टोन लेजर सर्जरी, प्रोस्टेट और किडनी/ब्लैडर कैंसर (यूरो-ऑन्कोलॉजी) का सर्वोत्तम इलाज।",
       "images": [
-        "/images/services/urology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

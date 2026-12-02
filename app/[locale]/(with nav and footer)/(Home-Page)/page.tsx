@@ -23,7 +23,7 @@ export async function generateMetadata(props: {
     const data = seoData[currentLocale] || seoData.en;
 
     // Fetch site URL from env (.env NEXT_PUBLIC_SITE_URL) with production fallback
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
     
     // Resolve dynamic canonical URL based on locale and siteUrl
     const canonicalPath = data.alternates?.canonical === "/" ? "" : data.alternates?.canonical || (locale === "hi" ? "/hi" : "");

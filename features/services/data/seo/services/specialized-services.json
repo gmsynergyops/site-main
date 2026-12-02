@@ -1,11 +1,19 @@
 {
   "en": {
-    "title": "Specialized Medical Services | Synergy Super Speciality",
-    "description": "Explore our specialized medical treatments and super-speciality departments at Synergy Hospital.",
+    "title": "Robotic, Minimal Invasive & Burn-Plastic Surgery | Synergy Hospital Gorakhpur",
+    "description": "Purvanchal's #1 centre for da Vinci Xi robotic & minimal invasive surgery plus Burn & Plastic Surgery (Dr. Alok Tiwari, Dr. Varun Shukla) at Synergy Hospital Gorakhpur serving UP, Bihar & Delhi NCR.",
     "keywords": [
+      "Synergy Hospital",
+      "Minimal Invasive Surgery Hospital Gorakhpur",
+      "Burn and Plastic Surgery Purvanchal UP",
+      "Dr Varun Shukla plastic surgeon",
+      "da Vinci robotic minimal invasive surgery Gorakhpur",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Specialized Services",
-      "Super Speciality Care",
-      "Synergy Hospital"
+      "Super Speciality Care"
     ],
     "authors": [
       {
@@ -13,19 +21,19 @@
       }
     ],
     "openGraph": {
-      "title": "Specialized Medical Services | Synergy Super Speciality",
-      "description": "Explore our specialized medical treatments and super-speciality departments at Synergy Hospital.",
+      "title": "Robotic, Minimal Invasive & Burn-Plastic Surgery | Synergy Hospital Gorakhpur",
+      "description": "Purvanchal's #1 centre for da Vinci Xi robotic & minimal invasive surgery plus Burn & Plastic Surgery (Dr. Alok Tiwari, Dr. Varun Shukla) at Synergy Hospital Gorakhpur serving UP, Bihar & Delhi NCR.",
       "url": "/services/specialized-services",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/all.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Specialized Medical Services | Synergy Super Speciality"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +52,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Specialized Medical Services | Synergy Super Speciality",
-      "description": "Explore our specialized medical treatments and super-speciality departments at Synergy Hospital.",
+      "title": "Robotic, Minimal Invasive & Burn-Plastic Surgery | Synergy Hospital Gorakhpur",
+      "description": "Purvanchal's #1 centre for da Vinci Xi robotic & minimal invasive surgery plus Burn & Plastic Surgery (Dr. Alok Tiwari, Dr. Varun Shukla) at Synergy Hospital Gorakhpur serving UP, Bihar & Delhi NCR.",
       "images": [
-        "/images/services/all.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल",
-    "description": "क्रिटिकल केयर, आधुनिक आईसीयू, मॉड्यूलर ऑपरेशन थिएटर और एडवांस्ड ऑनको-केयर।",
+    "title": "रोबोटिक, मिनिमल इनवेसिव एवं बर्न-प्लास्टिक सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में दा विंची रोबोटिक सर्जरी, मिनिमल इनवेसिव सर्जरी और बर्न व प्लास्टिक सर्जरी (डॉ. वरुण शुक्ला) की विश्व स्तरीय सुविधा।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "रोबोटिक मिनिमल इनवेसिव सर्जरी गोरखपुर",
+      "बर्न व प्लास्टिक सर्जरी यूपी",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "विशिष्ट सेवाएं",
       "आईसीयू",
       "ऑपरेशन थिएटर",
@@ -68,16 +82,16 @@
       }
     ],
     "openGraph": {
-      "title": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल",
-      "description": "क्रिटिकल केयर, आधुनिक आईसीयू, मॉड्यूलर ऑपरेशन थिएटर और एडवांस्ड ऑनको-केयर।",
+      "title": "रोबोटिक, मिनिमल इनवेसिव एवं बर्न-प्लास्टिक सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में दा विंची रोबोटिक सर्जरी, मिनिमल इनवेसिव सर्जरी और बर्न व प्लास्टिक सर्जरी (डॉ. वरुण शुक्ला) की विश्व स्तरीय सुविधा।",
       "url": "/hi/services/specialized-services",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/all.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल"
+          "alt": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,10 +113,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "विशिष्ट चिकित्सा सेवाएँ (Specialized Services) - सिनर्जी अस्पताल",
-      "description": "क्रिटिकल केयर, आधुनिक आईसीयू, मॉड्यूलर ऑपरेशन थिएटर और एडवांस्ड ऑनको-केयर।",
+      "title": "रोबोटिक, मिनिमल इनवेसिव एवं बर्न-प्लास्टिक सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में दा विंची रोबोटिक सर्जरी, मिनिमल इनवेसिव सर्जरी और बर्न व प्लास्टिक सर्जरी (डॉ. वरुण शुक्ला) की विश्व स्तरीय सुविधा।",
       "images": [
-        "/images/services/all.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

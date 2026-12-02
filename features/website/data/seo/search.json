@@ -1,13 +1,18 @@
 {
   "en": {
-    "title": "Search Doctors, Departments & Services | Synergy Super Speciality Hospital",
-    "description": "Search for top doctors, clinical departments, cancer treatments, and specialized medical services at Synergy Super Speciality Hospital, Dehradun.",
+    "title": "Search Doctors, Departments & Cancer Care | Synergy Hospital Gorakhpur",
+    "description": "Search the best doctors, oncologists, neuroscientists, gastroenterologists, orthopedicians, urologists, and robotic cancer treatments at Synergy Hospital, Gorakhpur, Purvanchal.",
     "keywords": [
-      "Search Doctors Synergy",
-      "Find Department Hospital Dehradun",
-      "Hospital Search",
-      "Specialist Finder Synergy Hospital",
-      "Medical Services Search"
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
+      "Search Doctors Synergy Hospital Gorakhpur",
+      "Find Department Synergy Hospital",
+      "Best Doctors in Purvanchal UP",
+      "Oncologist Neurosurgeon Gastroenterologist Gorakhpur",
+      "Orthopedicians Urologists Gorakhpur"
     ],
     "authors": [
       {
@@ -22,34 +27,40 @@
       "canonical": "/search"
     },
     "openGraph": {
-      "title": "Search Doctors, Departments & Services | Synergy Super Speciality Hospital",
-      "description": "Search for top doctors, clinical departments, cancer treatments, and specialized medical services at Synergy Super Speciality Hospital, Dehradun.",
+      "title": "Search Doctors, Departments & Cancer Care | Synergy Hospital Gorakhpur",
+      "description": "Search the best doctors, oncologists, neuroscientists, gastroenterologists, orthopedicians, urologists, and robotic cancer treatments at Synergy Hospital, Gorakhpur, Purvanchal.",
       "type": "website",
       "locale": "en_IN",
       "images": [
         {
-          "url": "/images/og/synergy-og.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "Synergy Hospital Search"
+          "alt": "Search Doctors & Services at Synergy Hospital Gorakhpur"
         }
       ]
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Search Doctors, Departments & Services | Synergy Super Speciality Hospital",
-      "description": "Search for top doctors, clinical departments, cancer treatments, and specialized medical services at Synergy Super Speciality Hospital, Dehradun."
+      "title": "Search Doctors, Departments & Cancer Care | Synergy Hospital Gorakhpur",
+      "description": "Search the best doctors, oncologists, neuroscientists, gastroenterologists, orthopedicians, urologists, and robotic cancer treatments at Synergy Hospital, Gorakhpur, Purvanchal.",
+      "images": [
+        "/fallback-image.webp"
+      ]
     }
   },
   "hi": {
-    "title": "डॉक्टर, विभाग एवं चिकित्सा सेवाएं खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में अनुभवी डॉक्टरों, विभागों, कैंसर उपचारों एवं चिकित्सा सेवाओं को खोजें।",
+    "title": "डॉक्टर, विभाग एवं कैंसर सेवाएं खोजें | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल, गोरखपुर में सर्वश्रेष्ठ डॉक्टरों, ऑन्कोलॉजिस्ट, न्यूरो, गैस्ट्रो, ऑर्थो और यूरोलॉजी विभागों तथा कैंसर उपचारों को खोजें।",
     "keywords": [
-      "डॉक्टर खोजें सिनर्जी",
-      "अस्पताल विभाग खोजें",
-      "सिनर्जी सर्च",
-      "विशेषज्ञ डॉक्टर खोजें",
-      "चिकित्सा सेवाएं देहरादून"
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
+      "डॉक्टर खोजें सिनर्जी गोरखपुर",
+      "अस्पताल विभाग खोजें गोरखपुर",
+      "पूर्वांचल सर्वश्रेष्ठ डॉक्टर",
+      "कैंसर न्यूरो गैस्ट्रो डॉक्टर गोरखपुर"
     ],
     "authors": [
       {
@@ -64,23 +75,26 @@
       "canonical": "/hi/search"
     },
     "openGraph": {
-      "title": "डॉक्टर, विभाग एवं चिकित्सा सेवाएं खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में अनुभवी डॉक्टरों, विभागों, कैंसर उपचारों एवं चिकित्सा सेवाओं को खोजें।",
+      "title": "डॉक्टर, विभाग एवं कैंसर सेवाएं खोजें | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल, गोरखपुर में सर्वश्रेष्ठ डॉक्टरों, ऑन्कोलॉजिस्ट, न्यूरो, गैस्ट्रो, ऑर्थो और यूरोलॉजी विभागों तथा कैंसर उपचारों को खोजें।",
       "type": "website",
       "locale": "hi_IN",
       "images": [
         {
-          "url": "/images/og/synergy-og.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी अस्पताल सर्च"
+          "alt": "सिनर्जी हॉस्पिटल गोरखपुर सर्च | Synergy Hospital Gorakhpur"
         }
       ]
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "डॉक्टर, विभाग एवं चिकित्सा सेवाएं खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में अनुभवी डॉक्टरों, विभागों, कैंसर उपचारों एवं चिकित्सा सेवाओं को खोजें।"
+      "title": "डॉक्टर, विभाग एवं कैंसर सेवाएं खोजें | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल, गोरखपुर में सर्वश्रेष्ठ डॉक्टरों, ऑन्कोलॉजिस्ट, न्यूरो, गैस्ट्रो, ऑर्थो और यूरोलॉजी विभागों तथा कैंसर उपचारों को खोजें।",
+      "images": [
+        "/fallback-image.webp"
+      ]
     }
   }
 }

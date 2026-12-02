@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Synergy Institute for Cancer Education",
-    "description": "Building Knowledge, Creating Future Cancer Care Experts through awareness, professional training, and academic growth.",
+    "title": "Synergy Institute for Cancer Education | Gorakhpur, UP",
+    "description": "Building Knowledge, Creating Future Cancer Care Experts through awareness, professional training, and academic growth. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Education",
       "Oncology Training",
       "Synergy Institute",
@@ -14,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Synergy Institute for Cancer Education",
-      "description": "Building Knowledge, Creating Future Cancer Care Experts through awareness, professional training, and academic growth.",
+      "title": "Synergy Institute for Cancer Education | Gorakhpur, UP",
+      "description": "Building Knowledge, Creating Future Cancer Care Experts through awareness, professional training, and academic growth. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/institute/overview",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/institute/education.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Synergy Institute for Cancer Education"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Synergy Institute for Cancer Education",
-      "description": "Building Knowledge, Creating Future Cancer Care Experts through awareness, professional training, and academic growth.",
+      "title": "Synergy Institute for Cancer Education | Gorakhpur, UP",
+      "description": "Building Knowledge, Creating Future Cancer Care Experts through awareness, professional training, and academic growth. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/institute/education.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "सिनर्जी कैंसर शिक्षा संस्थान - अवलोकन एवं उद्देश्य | सिनर्जी अस्पताल",
-    "description": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं।",
+    "description": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सिनर्जी इंस्टीट्यूट फॉर कैंसर एजुकेशन",
       "कैंसर शिक्षा संस्थान",
       "ऑन्कोलॉजी प्रशिक्षण",
@@ -69,15 +78,15 @@
     ],
     "openGraph": {
       "title": "सिनर्जी कैंसर शिक्षा संस्थान - अवलोकन एवं उद्देश्य | सिनर्जी अस्पताल",
-      "description": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं।",
+      "description": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/institute/overview",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/institute/education.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी कैंसर शिक्षा संस्थान - अवलोकन एवं उद्देश्य | सिनर्जी अस्पताल"
+          "alt": "सिनर्जी कैंसर शिक्षा संस्थान - अवलोकन एवं उद्देश्य | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,9 +109,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "सिनर्जी कैंसर शिक्षा संस्थान - अवलोकन एवं उद्देश्य | सिनर्जी अस्पताल",
-      "description": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं।",
+      "description": "कैंसर की देखभाल सिर्फ इलाज से नहीं सुधरती। यह तब सुधरती है जब डॉक्टर, स्वास्थ्य देखभाल पेशेवर और समुदाय सूचित, प्रशिक्षित और जागरूक होते हैं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/institute/education.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Pain Management & Palliative Care | Synergy",
-    "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions.",
+    "title": "Pain Management & Palliative Care | Synergy Hospital Gorakhpur",
+    "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Pain Care",
       "Palliative Medicine",
       "Cancer Pain Management"
@@ -13,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "Pain Management & Palliative Care | Synergy",
-      "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions.",
+      "title": "Pain Management & Palliative Care | Synergy Hospital Gorakhpur",
+      "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/pain-and-palliative-care",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/palliative-care.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Pain Management & Palliative Care | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,10 +49,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Pain Management & Palliative Care | Synergy",
-      "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions.",
+      "title": "Pain Management & Palliative Care | Synergy Hospital Gorakhpur",
+      "description": "Holistic pain relief and quality of life enhancement for chronic and oncological conditions. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/palliative-care.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -56,6 +61,10 @@
     "title": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
     "description": "दर्द और पैलिएटिव केयर विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "दर्द और पैलिएटिव केयर",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -74,10 +83,10 @@
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/palliative-care.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -102,7 +111,7 @@
       "title": "दर्द और पैलिएटिव केयर विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
       "description": "दर्द और पैलिएटिव केयर विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
       "images": [
-        "/images/services/palliative-care.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Privacy Policy | Synergy Super Speciality Hospital",
-    "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information in accordance with Indian healthcare regulations.",
+    "title": "Privacy Policy | Synergy Hospital Gorakhpur",
+    "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information in accordance with Indian healthcare regulations. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Synergy Hospital privacy policy",
       "hospital data protection Gorakhpur",
       "patient privacy policy",
@@ -16,19 +21,19 @@
       }
     ],
     "openGraph": {
-      "title": "Privacy Policy | Synergy Super Speciality Hospital",
-      "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information.",
+      "title": "Privacy Policy | Synergy Hospital Gorakhpur",
+      "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information in accordance with Indian healthcare regulations. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/privacy-policy",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Synergy Super Speciality Hospital Privacy Policy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -47,18 +52,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Privacy Policy | Synergy Super Speciality Hospital",
-      "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information.",
+      "title": "Privacy Policy | Synergy Hospital Gorakhpur",
+      "description": "Learn about how Synergy Hospital collects, protects, and uses your personal and medical information in accordance with Indian healthcare regulations. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "गोपनीयता नीति | सिनर्जी सुपर स्पेशलिटी अस्पताल",
-    "description": "जानें कि सिनर्जी अस्पताल भारतीय स्वास्थ्य सेवा नियमों के अनुसार आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है।",
+    "description": "जानें कि सिनर्जी अस्पताल भारतीय स्वास्थ्य सेवा नियमों के अनुसार आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सिनर्जी अस्पताल गोपनीयता नीति",
       "अस्पताल डेटा सुरक्षा गोरखपुर",
       "रोगी गोपनीयता नीति",
@@ -73,15 +82,15 @@
     ],
     "openGraph": {
       "title": "गोपनीयता नीति | सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "जानें कि सिनर्जी अस्पताल आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है।",
+      "description": "जानें कि सिनर्जी अस्पताल भारतीय स्वास्थ्य सेवा नियमों के अनुसार आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/privacy-policy",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोपनीयता नीति"
+          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोपनीयता नीति | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -104,9 +113,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "गोपनीयता नीति | सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "जानें कि सिनर्जी अस्पताल आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है।",
+      "description": "जानें कि सिनर्जी अस्पताल भारतीय स्वास्थ्य सेवा नियमों के अनुसार आपकी व्यक्तिगत और चिकित्सीय जानकारी को कैसे एकत्र, सुरक्षित और उपयोग करता है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

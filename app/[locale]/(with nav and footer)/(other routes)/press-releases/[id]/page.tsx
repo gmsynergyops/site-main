@@ -201,7 +201,7 @@ export default async function PressReleaseDetailPage({
               <div className="flex items-center gap-2">
                 <ShareButton
                   shareText={`${release.title} - Synergy Super Speciality Hospital`}
-                  shareUrl={`https://synergy-website-alpha.vercel.app/press-releases/${release.id}`}
+                  shareUrl={`https://www.synergycancer.com/press-releases/${release.id}`}
                   className="text-xs px-3.5 py-1.5 rounded-xl border border-gray-200 text-gray-700 hover:bg-gray-50 flex items-center gap-1.5 font-medium transition-colors"
                 >
                   <Share2 className="size-3.5" />

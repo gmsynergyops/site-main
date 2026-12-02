@@ -12,7 +12,7 @@ export async function generateMetadata(props: {
   const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof appointmentSeo;
   const data = appointmentSeo[currentLocale] || appointmentSeo.en;
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
   const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/book-appointment" : "/book-appointment");
   const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 

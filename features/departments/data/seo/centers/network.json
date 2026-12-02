@@ -1,14 +1,18 @@
 {
   "en": {
-    "title": "Our Centers & Network - Synergy Hospital Gorakhpur",
-    "description": "Explore Synergy's network of cancer care centres in Gorakhpur, including our Main Hospital and specialized Radiation & Day Care facility.",
+    "title": "Our Centres & Regional Network | Gorakhpur, Purvanchal & Bihar | Synergy Hospital",
+    "description": "Synergy Hospital's network spans two flagship Gorakhpur centres plus outreach clinics serving Kushinagar, Kushmi, Deoria, Maharajganj, Ayodhya, Siddharthnagar, Barhalganj, Siwan, Bettiah & Delhi NCR referrals.",
     "keywords": [
-      "Synergy Hospital Centers",
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
+      "Synergy Hospital Network Purvanchal",
       "Cancer Centers Gorakhpur",
       "Synergy Main Hospital Chhatrasangh",
       "Synergy Cancer Care Khajanchi",
-      "Radiation Center Gorakhpur",
-      "Synergy Network"
+      "Purvanchal UP Bihar Cancer Care Network"
     ],
     "authors": [
       {
@@ -16,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Our Centers & Network - Synergy Super Speciality Hospital",
-      "description": "Cancer care close to you. Synergy operates two advanced centres in Gorakhpur providing comprehensive outpatient, inpatient, and radiation oncology services.",
+      "title": "Our Centres & Regional Network | Gorakhpur, Purvanchal & Bihar | Synergy Hospital",
+      "description": "Synergy Hospital's network spans two flagship Gorakhpur centres plus outreach clinics serving Kushinagar, Kushmi, Deoria, Maharajganj, Ayodhya, Siddharthnagar, Barhalganj, Siwan, Bettiah & Delhi NCR referrals.",
       "url": "/centers/network",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "Synergy Hospital Centers Network"
+          "alt": "Synergy Hospital Centres & Purvanchal Network"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -47,24 +51,25 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Our Centers & Network - Synergy Hospital Gorakhpur",
-      "description": "Find our cancer care centres in Gorakhpur. Specialized oncology, surgery, and day-care facilities.",
+      "title": "Our Centres & Regional Network | Gorakhpur, Purvanchal & Bihar | Synergy Hospital",
+      "description": "Synergy Hospital's network spans two flagship Gorakhpur centres plus outreach clinics serving Kushinagar, Kushmi, Deoria, Maharajganj, Ayodhya, Siddharthnagar, Barhalganj, Siwan, Bettiah & Delhi NCR referrals.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "हमारे केंद्र और नेटवर्क - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-    "description": "गोरखपुर में सिनर्जी के कैंसर देखभाल केंद्रों का अन्वेषण करें, जिसमें हमारा मुख्य अस्पताल और विशेष रेडिएशन एवं डे-केयर सुविधा शामिल हैं।",
+    "title": "हमारे केंद्र और क्षेत्रीय नेटवर्क | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "गोरखपुर में सिनर्जी के दो प्रमुख केंद्र और कुशीनगर, देवरिया, महाराजगंज, अयोध्या, सिद्धार्थनगर, बड़हलगंज, सिवान व बेतिया में क्षेत्रीय कैंसर देखभाल नेटवर्क।",
     "keywords": [
-      "सिनर्जी अस्पताल केंद्र",
-      "कैंसर केंद्र गोरखपुर",
-      "सिनर्जी मुख्य अस्पताल छात्रसंघ",
-      "सिनर्जी कैंसर केयर खजांची",
-      "रेडिएशन सेंटर गोरखपुर",
-      "सिनर्जी नेटवर्क"
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
+      "सिनर्जी अस्पताल केंद्र गोरखपुर",
+      "पूर्वांचल और बिहार कैंसर नेटवर्क",
+      "छात्रसंघ और खजांची चौराहा केंद्र"
     ],
     "authors": [
       {
@@ -72,16 +77,16 @@
       }
     ],
     "openGraph": {
-      "title": "हमारे केंद्र और नेटवर्क - सिनर्जी अस्पताल",
-      "description": "कैंसर केयर, आपके करीब। सिनर्जी गोरखपुर में दो उन्नत केंद्रों का संचालन करता है जो बाह्य रोगी, भर्ती रोगी और रेडिएशन सेवाएं प्रदान करते हैं।",
+      "title": "हमारे केंद्र और क्षेत्रीय नेटवर्क | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "गोरखपुर में सिनर्जी के दो प्रमुख केंद्र और कुशीनगर, देवरिया, महाराजगंज, अयोध्या, सिद्धार्थनगर, बड़हलगंज, सिवान व बेतिया में क्षेत्रीय कैंसर देखभाल नेटवर्क।",
       "url": "/hi/centers/network",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी अस्पताल केंद्र नेटवर्क"
+          "alt": "सिनर्जी हॉस्पिटल नेटवर्क | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,10 +108,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "हमारे केंद्र और नेटवर्क - सिनर्जी अस्पताल",
-      "description": "गोरखपुर में हमारे कैंसर देखभाल केंद्र खोजें। विशेषज्ञ ऑन्कोलॉजी, सर्जरी और डे-केयर सुविधाएं।",
+      "title": "हमारे केंद्र और क्षेत्रीय नेटवर्क | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "गोरखपुर में सिनर्जी के दो प्रमुख केंद्र और कुशीनगर, देवरिया, महाराजगंज, अयोध्या, सिद्धार्थनगर, बड़हलगंज, सिवान व बेतिया में क्षेत्रीय कैंसर देखभाल नेटवर्क।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

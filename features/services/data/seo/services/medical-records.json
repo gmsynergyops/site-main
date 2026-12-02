@@ -1,12 +1,16 @@
 {
   "en": {
-    "title": "Medical Records & Health Information | Synergy",
-    "description": "Secure medical records management and health information desk for patient history and reports.",
+    "title": "Medical Records & Health Information | Synergy Hospital Gorakhpur",
+    "description": "Secure medical records management and health information desk for patient history and reports. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Medical Records",
       "Patient Reports",
-      "Health Records",
-      "Synergy Hospital"
+      "Health Records"
     ],
     "authors": [
       {
@@ -14,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "Medical Records & Health Information | Synergy",
-      "description": "Secure medical records management and health information desk for patient history and reports.",
+      "title": "Medical Records & Health Information | Synergy Hospital Gorakhpur",
+      "description": "Secure medical records management and health information desk for patient history and reports. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/medical-records",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/laboratory.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Medical Records & Health Information | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +49,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Medical Records & Health Information | Synergy",
-      "description": "Secure medical records management and health information desk for patient history and reports.",
+      "title": "Medical Records & Health Information | Synergy Hospital Gorakhpur",
+      "description": "Secure medical records management and health information desk for patient history and reports. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/laboratory.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल",
-    "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता।",
+    "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "चिकित्सा रिकॉर्ड",
       "MRD",
       "डिस्चार्ज समरी",
@@ -69,15 +77,15 @@
     ],
     "openGraph": {
       "title": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल",
-      "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता।",
+      "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/medical-records",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/laboratory.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल"
+          "alt": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,9 +108,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "चिकित्सा रिकॉर्ड (MRD) विभाग - सिनर्जी अस्पताल",
-      "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता।",
+      "description": "गोपनीय और डिजिटल चिकित्सा रिकॉर्ड तक सुरक्षित पहुंच, डिस्चार्ज समरी और रिपोर्ट सहायता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/services/laboratory.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

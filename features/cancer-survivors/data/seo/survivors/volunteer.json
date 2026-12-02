@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Become a Volunteer for Cancer Support",
-    "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery.",
+    "title": "Become a Volunteer for Cancer Support | Gorakhpur, UP",
+    "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Volunteer",
       "Support Programs",
       "Join Us"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Become a Volunteer for Cancer Support",
-      "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery.",
+      "title": "Become a Volunteer for Cancer Support | Gorakhpur, UP",
+      "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/volunteer",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +27,10 @@
           "url": "/health-library/banner/cancer-wellness.png",
           "width": 1200,
           "height": 630,
-          "alt": "Become a Volunteer for Cancer Support"
+          "alt": "Become a Volunteer for Cancer Support | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Become a Volunteer for Cancer Support",
-      "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery.",
+      "title": "Become a Volunteer for Cancer Support | Gorakhpur, UP",
+      "description": "Join our volunteer program and make a meaningful impact in cancer care and recovery. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/cancer-wellness.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल",
-    "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें।",
+    "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "स्वयंसेवक कार्यक्रम",
       "अस्पताल स्वयंसेवक",
       "समाज सेवा",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल",
-      "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें।",
+      "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/survivors/volunteer",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/health-library/banner/cancer-wellness.png",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल"
+          "alt": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर सहायता स्वयंसेवक बनें - सिनर्जी अस्पताल",
-      "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें।",
+      "description": "कैंसर योद्धाओं के जीवन में आशा का संचार करने और जागरूकता फैलाने के लिए हमारी स्वयंसेवी टीम से जुड़ें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/cancer-wellness.png"
       ],

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Cancer Awareness Campaigns & Initiatives | Synergy",
-    "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives.",
+    "title": "Cancer Awareness Campaigns & Initiatives | Synergy Hospital Gorakhpur",
+    "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Awareness",
       "Screening Camps",
       "Community Health",
@@ -14,8 +19,8 @@
       }
     ],
     "openGraph": {
-      "title": "Cancer Awareness Campaigns & Initiatives | Synergy",
-      "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives.",
+      "title": "Cancer Awareness Campaigns & Initiatives | Synergy Hospital Gorakhpur",
+      "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/awareness-campaigns",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -26,7 +31,7 @@
           "alt": "Cancer Awareness Campaigns & Initiatives | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,8 +50,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Cancer Awareness Campaigns & Initiatives | Synergy",
-      "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives.",
+      "title": "Cancer Awareness Campaigns & Initiatives | Synergy Hospital Gorakhpur",
+      "description": "Join our cancer awareness drives, community screening camps, and early detection initiatives. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/cancer-prevention.png"
       ],
@@ -57,6 +62,10 @@
     "title": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल",
     "description": "स्तन कैंसर, ओरल कैंसर और गर्भाशय ग्रीवा कैंसर की शुरुआती पहचान के लिए पूर्वांचल में जागरूकता शिविर।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर जागरूकता अभियान",
       "निशुल्क कैंसर कैंप",
       "जांच शिविर",
@@ -77,7 +86,7 @@
           "url": "/health-library/banner/cancer-prevention.png",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल"
+          "alt": "कैंसर जागरूकता एवं निशुल्क जांच अभियान - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",

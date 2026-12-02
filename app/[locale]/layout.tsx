@@ -21,12 +21,12 @@ const kantumruy = Kantumruy_Pro({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://synergyhospital.co.in"),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://www.synergycancer.com"),
     title: {
-        default: "Synergy Super Speciality Hospital",
-        template: "%s | Synergy Super Speciality Hospital",
+        default: "Synergy Super Speciality Hospital & Cancer Institute | Gorakhpur",
+        template: "%s | Synergy Hospital Gorakhpur",
     },
-    description: "Gorakhpur's leading super speciality & cancer hospital offering advanced, affordable care.",
+    description: "Best cancer hospital and super-speciality medical centre in Gorakhpur serving Purvanchal, UP, Siwan, Bettiah, Ayodhya, and Delhi NCR.",
 };
 
 // RootLayout now accepts 'children' and 'params'

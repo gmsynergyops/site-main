@@ -1,13 +1,18 @@
 {
   "en": {
-    "title": "Book an Appointment | Synergy Super Speciality Hospital",
-    "description": "Book a doctor consultation or cancer screening appointment online at Synergy Super Speciality Hospital, Dehradun. 24/7 patient support and experienced specialists.",
+    "title": "Book Appointment | Best Hospital in Gorakhpur & Purvanchal | Synergy Hospital",
+    "description": "Book online doctor consultation, cancer screening, neurosurgery, cardiology, ortho, or urology OPD at Synergy Hospital Gorakhpur. Serving UP, Siwan, Bettiah, Ayodhya & Delhi NCR. Call +91-7234006595.",
     "keywords": [
-      "Book Doctor Appointment",
-      "Online Hospital Appointment Dehradun",
-      "Synergy Hospital OPD Booking",
-      "Cancer Specialist Consultation",
-      "Dehradun Hospital Appointment"
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
+      "Book Appointment Synergy Hospital Gorakhpur",
+      "Best Cancer Hospital Appointment Purvanchal",
+      "Online Doctor Booking Gorakhpur UP",
+      "Synergy OPD Booking Siwan Bettiah Ayodhya",
+      "Cancer Second Opinion Gorakhpur Delhi NCR"
     ],
     "authors": [
       {
@@ -22,34 +27,41 @@
       "canonical": "/book-appointment"
     },
     "openGraph": {
-      "title": "Book an Appointment | Synergy Super Speciality Hospital",
-      "description": "Book a doctor consultation or cancer screening appointment online at Synergy Super Speciality Hospital, Dehradun.",
+      "title": "Book Appointment | Best Hospital in Gorakhpur & Purvanchal | Synergy Hospital",
+      "description": "Book online doctor consultation, cancer screening, neurosurgery, cardiology, ortho, or urology OPD at Synergy Hospital Gorakhpur. Serving UP, Siwan, Bettiah, Ayodhya & Delhi NCR. Call +91-7234006595.",
       "type": "website",
       "locale": "en_IN",
       "images": [
         {
-          "url": "/images/og/synergy-og.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "Synergy Hospital Appointment Booking"
+          "alt": "Book Appointment at Synergy Hospital Gorakhpur"
         }
       ]
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Book an Appointment | Synergy Super Speciality Hospital",
-      "description": "Book a doctor consultation or cancer screening appointment online at Synergy Super Speciality Hospital, Dehradun."
+      "title": "Book Appointment | Best Hospital in Gorakhpur & Purvanchal | Synergy Hospital",
+      "description": "Book online doctor consultation, cancer screening, neurosurgery, cardiology, ortho, or urology OPD at Synergy Hospital Gorakhpur. Serving UP, Siwan, Bettiah, Ayodhya & Delhi NCR. Call +91-7234006595.",
+      "images": [
+        "/fallback-image.webp"
+      ]
     }
   },
   "hi": {
-    "title": "डॉक्टर से अपॉइंटमेंट बुक करें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में ऑनलाइन डॉक्टर परामर्श एवं कैंसर जांच के लिए अपॉइंटमेंट बुक करें। 24/7 मरीज सहायता एवं अनुभवी विशेषज्ञ।",
+    "title": "अपॉइंटमेंट बुक करें | सिनर्जी हॉस्पिटल गोरखपुर एवं पूर्वांचल",
+    "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल, गोरखपुर में ऑनलाइन डॉक्टर परामर्श, कैंसर जांच, न्यूरो, कार्डियो, ऑर्थो या यूरोलॉजी अपॉइंटमेंट बुक करें। यूपी, सिवान, बेतिया और अयोध्या के मरीजों के लिए 24x7 सहायता: +91-7234006595।",
     "keywords": [
-      "डॉक्टर अपॉइंटमेंट बुक करें",
-      "ऑनलाइन अस्पताल अपॉइंटमेंट देहरादून",
-      "सिनर्जी ओपीडी बुकिंग",
-      "कैंसर विशेषज्ञ परामर्श",
-      "सिनर्जी हॉस्पिटल देहरादून"
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
+      "डॉक्टर अपॉइंटमेंट बुक करें गोरखपुर",
+      "ऑनलाइन अस्पताल अपॉइंटमेंट पूर्वांचल",
+      "सिनर्जी ओपीडी बुकिंग गोरखपुर",
+      "कैंसर विशेषज्ञ परामर्श सिवान बेतिया अयोध्या",
+      "गोरखपुर सर्वश्रेष्ठ अस्पताल बुकिंग"
     ],
     "authors": [
       {
@@ -64,23 +76,26 @@
       "canonical": "/hi/book-appointment"
     },
     "openGraph": {
-      "title": "डॉक्टर से अपॉइंटमेंट बुक करें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में ऑनलाइन डॉक्टर परामर्श एवं कैंसर जांच के लिए अपॉइंटमेंट बुक करें।",
+      "title": "अपॉइंटमेंट बुक करें | सिनर्जी हॉस्पिटल गोरखपुर एवं पूर्वांचल",
+      "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल, गोरखपुर में ऑनलाइन डॉक्टर परामर्श, कैंसर जांच, न्यूरो, कार्डियो, ऑर्थो या यूरोलॉजी अपॉइंटमेंट बुक करें। यूपी, सिवान, बेतिया और अयोध्या के मरीजों के लिए 24x7 सहायता: +91-7234006595।",
       "type": "website",
       "locale": "hi_IN",
       "images": [
         {
-          "url": "/images/og/synergy-og.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी अस्पताल अपॉइंटमेंट बुकिंग"
+          "alt": "सिनर्जी हॉस्पिटल अपॉइंटमेंट बुकिंग गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ]
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "डॉक्टर से अपॉइंटमेंट बुक करें - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, देहरादून में ऑनलाइन डॉक्टर परामर्श एवं कैंसर जांच के लिए अपॉइंटमेंट बुक करें।"
+      "title": "अपॉइंटमेंट बुक करें | सिनर्जी हॉस्पिटल गोरखपुर एवं पूर्वांचल",
+      "description": "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल, गोरखपुर में ऑनलाइन डॉक्टर परामर्श, कैंसर जांच, न्यूरो, कार्डियो, ऑर्थो या यूरोलॉजी अपॉइंटमेंट बुक करें। यूपी, सिवान, बेतिया और अयोध्या के मरीजों के लिए 24x7 सहायता: +91-7234006595।",
+      "images": [
+        "/fallback-image.webp"
+      ]
     }
   }
 }

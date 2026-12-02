@@ -118,134 +118,117 @@
 
 ## 3. "Best Doctors" Keywords — Specialty & Individual Doctor Names
 
-### High-Intent Doctor Discovery Keywords
-* best cancer doctor in Gorakhpur
-* best cancer doctor in Purvanchal
-* best cancer doctor in Eastern UP
-* best cancer doctor in Uttar Pradesh
-* best oncologist in Gorakhpur
-* best oncologist in Purvanchal
-* best oncologist in Uttar Pradesh
-* top cancer specialist in Gorakhpur
-* best surgical oncologist in Gorakhpur
-* best surgical oncologist in Purvanchal
-* best medical oncologist in Gorakhpur
-* best medical oncologist in Purvanchal
-* best radiation oncologist in Gorakhpur
-* best radiation oncologist in Purvanchal
-* best robotic cancer surgeon in UP
-* best robotic surgeon in Purvanchal
-* best lady cancer doctor in Gorakhpur
-* best female oncologist in Purvanchal
-* best gynae oncologist in Gorakhpur
-* best head and neck cancer surgeon in Gorakhpur
-* best pediatric oncologist in Gorakhpur
-* best hematologist in Gorakhpur
-* best blood cancer doctor in Purvanchal
-* best cancer specialist near me Gorakhpur
+### High-Intent Doctor Discovery Keywords (Common Everyday Search Language)
+* **Oncologists & Cancer Specialists:** best cancer doctor in Gorakhpur | best cancer specialist in Purvanchal | best cancer doctor in Uttar Pradesh | best oncologist in Gorakhpur / Purvanchal | best surgical oncologist in Gorakhpur / Purvanchal | best medical oncologist in Gorakhpur / Purvanchal | best radiation oncologist in Gorakhpur / Purvanchal | best robotic cancer surgeon in UP / Purvanchal | best lady cancer doctor in Gorakhpur | best female oncologist in Purvanchal | best gynae oncologist in Gorakhpur | best head and neck / mouth cancer surgeon in Gorakhpur | best child / pediatric cancer doctor in Gorakhpur | best blood cancer doctor / hematologist in Purvanchal
+* **Neurosciences (Neurology & Neurosurgery):** best neurologist in Gorakhpur | best neurosurgeon in Gorakhpur | best brain and nerve doctor in Purvanchal | best neuroscience doctor in Gorakhpur / UP | best stroke, paralysis and brain tumor doctor in Purvanchal
+* **Gastrosciences (Gastroenterology & Gastrosurgery):** best gastroenterologist in Gorakhpur | best gastrosurgeon in Gorakhpur | best stomach, liver and digestive doctor in Purvanchal | best gastro doctor in Gorakhpur / Purvanchal | best gallbladder and hernia surgeon in Gorakhpur
+* **Minimal Invasive / Robotic Surgery:** best laparoscopic surgeon in Gorakhpur | best minimal invasive surgeon in Purvanchal | best robotic surgeon in Gorakhpur / UP | best keyhole surgeon in Gorakhpur
+* **Orthopedics:** best orthopedicians in Gorakhpur | best orthopedicians in Purvanchal | best orthopedic doctor in Gorakhpur | best bone and joint doctor in Purvanchal | best knee replacement surgeon in Gorakhpur | best fracture and trauma surgeon in Gorakhpur | best bone cancer (ortho-onco) doctor in UP
+* **Urology & Uro-Oncology:** best urologist in Gorakhpur | best urologist in Purvanchal | best uro-oncologist in Gorakhpur / UP | best kidney stone and prostate doctor in Gorakhpur | best robotic urology surgeon in Purvanchal
+* **Burn & Plastic Surgery:** best plastic surgeon in Gorakhpur | best burn and plastic surgery doctor in Purvanchal | best reconstructive surgeon in Gorakhpur / UP
+* **Medicine & Critical Care:** best general physician in Gorakhpur | best MD medicine doctor in Gorakhpur | best critical care / ICU specialist in Gorakhpur / Purvanchal
+* **Cardiology & Nephrology:** best cardiologist / heart doctor in Gorakhpur / Purvanchal | best nephrologist / kidney doctor in Gorakhpur / Purvanchal
+* **Radiology & Diagnostics:** best radiologist / neuroimaging specialist in Gorakhpur
 
 ### Doctor-Name Branded + Specialty Keywords (All 25 Synergy Doctors)
 
 #### Leadership & Flagship Oncologists
-1. **Dr. Alok Tiwari** (Managing Director & Chief Surgical Oncologist)
-   * Dr Alok Tiwari Gorakhpur
-   * Dr Alok Tiwari cancer surgeon Gorakhpur
-   * Dr Alok Tiwari Synergy Hospital
-   * Dr Alok Tiwari surgical oncologist appointment
-   * Dr Alok Tiwari robotic cancer surgeon UP
+1. **Dr. Alok Tiwari** (Managing Director & Chief Surgical Oncologist | daVinci Xi Robotic Onco Surgeon)
+   * Dr Alok Tiwari Gorakhpur | Dr Alok Tiwari Synergy Hospital | Dr Alok Tiwari cancer surgeon Gorakhpur
+   * Dr Alok Tiwari appointment number | Dr Alok Tiwari reviews
+   * Dr Alok Tiwari robotic cancer surgeon Gorakhpur / Purvanchal / UP
    * best surgical oncologist in Gorakhpur Dr Alok Tiwari
-   * best breast cancer surgeon in Purvanchal Dr Alok Tiwari
+   * best breast cancer and colorectal cancer surgeon in Purvanchal Dr Alok Tiwari
+   * best minimal invasive cancer surgeon in Eastern UP Dr Alok Tiwari
 2. **Dr. Saurabh Mishra** (Medical Director & CEO | Senior Medical & Hemato-Oncologist)
-   * Dr Saurabh Mishra Gorakhpur
-   * Dr Saurabh Mishra medical oncologist Gorakhpur
-   * Dr Saurabh Mishra Synergy Hospital
-   * Dr Saurabh Mishra hemato oncologist UP
-   * Dr Saurabh Mishra chemotherapy specialist Gorakhpur
-   * best medical oncologist in Purvanchal Dr Saurabh Mishra
-3. **Dr. Anjali Jain** (Administrative Director | Senior Gynaecologic Oncologist)
-   * Dr Anjali Jain Gorakhpur
-   * Dr Anjali Jain gynae oncologist Gorakhpur
-   * Dr Anjali Jain Synergy Hospital
-   * Dr Anjali Jain robotic gynae surgeon UP
-   * best female cancer doctor in Gorakhpur Dr Anjali Jain
-   * best ovarian and cervical cancer specialist in Purvanchal
+   * Dr Saurabh Mishra Gorakhpur | Dr Saurabh Mishra Synergy Hospital | Dr Saurabh Mishra medical oncologist Gorakhpur
+   * Dr Saurabh Mishra hemato oncologist & blood cancer specialist Purvanchal / UP
+   * Dr Saurabh Mishra chemotherapy and immunotherapy specialist Gorakhpur
+   * best medical oncologist in Gorakhpur / Purvanchal Dr Saurabh Mishra
+3. **Dr. Anjali Jain** (Administrative Director | Senior Gynaecologic Oncologist & Robotic Gynae Surgeon)
+   * Dr Anjali Jain Gorakhpur | Dr Anjali Jain Synergy Hospital | Dr Anjali Jain gynae oncologist Gorakhpur
+   * Dr Anjali Jain robotic gynae surgeon Purvanchal / UP
+   * best lady cancer doctor / female oncologist in Gorakhpur Dr Anjali Jain
+   * best ovarian, cervical and uterine cancer specialist in Purvanchal Dr Anjali Jain
 
 #### Oncology, Radiation & Head-Neck Specialists
 4. **Dr. C.P. Awasthi** (Clinical & Radiation Oncologist)
-   * Dr CP Awasthi Gorakhpur
-   * Dr CP Awasthi radiation oncologist Synergy Hospital
-   * best radiation oncologist in Gorakhpur
+   * Dr CP Awasthi Gorakhpur | Dr CP Awasthi radiation oncologist Synergy Hospital
+   * best radiation oncologist / radiotherapy doctor in Gorakhpur / Purvanchal
 5. **Dr. Vineeta Singh** (Medical Oncology & Pediatric Hematology-Oncology)
-   * Dr Vineeta Singh Gorakhpur
-   * Dr Vineeta Singh pediatric oncologist Synergy Hospital
-   * best child cancer specialist in Purvanchal / Gorakhpur
-   * best pediatric hematologist in Eastern UP
-6. **Dr. Sahana Punneshetty** (Gynae Oncology)
-   * Dr Sahana Punneshetty Gorakhpur
-   * Dr Sahana Punneshetty gynae oncologist Synergy Hospital
-7. **Dr. A. Mishra** (Surgical Oncology)
-   * Dr A Mishra surgical oncologist Gorakhpur
-   * Dr A Mishra Synergy Hospital
-8. **Dr. Md. Tarique Anwer** (Head & Neck Surgical Oncology / Maxillofacial)
-   * Dr Md Tarique Anwer Gorakhpur
-   * Dr Tariq Anwar oral cancer surgeon Gorakhpur
-   * best mouth cancer surgeon in Purvanchal
+   * Dr Vineeta Singh Gorakhpur | Dr Vineeta Singh pediatric oncologist Synergy Hospital
+   * best child cancer specialist / pediatric hematologist in Gorakhpur / Purvanchal / Eastern UP
+   * best blood cancer doctor for children in Gorakhpur Dr Vineeta Singh
+6. **Dr. Sahana Punneshetty** (Gynae Oncology — MCh)
+   * Dr Sahana Punneshetty Gorakhpur | Dr Sahana Punneshetty gynae oncologist Synergy Hospital
+   * best gynae cancer surgeon in Gorakhpur Dr Sahana Punneshetty
+7. **Dr. A. Mishra** (Surgical Oncology — MCh)
+   * Dr A Mishra Gorakhpur | Dr A Mishra surgical oncologist Synergy Hospital
+   * best cancer surgery doctor in Gorakhpur Dr A Mishra
+8. **Dr. Md. Tarique Anwer** (Head & Neck Surgical Oncology / Maxillofacial Surgeon)
+   * Dr Md Tarique Anwer Gorakhpur | Dr Tariq Anwar oral cancer surgeon Gorakhpur
+   * best mouth, tongue and jaw cancer surgeon in Gorakhpur / Purvanchal
+   * best maxillofacial onco surgeon in UP Dr Tarique Anwer
 9. **Dr. Vishal Mishra** (Head & Neck Surgical Oncology)
-   * Dr Vishal Mishra Gorakhpur
-   * Dr Vishal Mishra head and neck cancer Synergy Hospital
+   * Dr Vishal Mishra Gorakhpur | Dr Vishal Mishra head and neck cancer Synergy Hospital
+   * best throat and oral cancer doctor in Gorakhpur Dr Vishal Mishra
 10. **Dr. Arpit Tripathi** (Head & Neck Surgical Oncology)
-    * Dr Arpit Tripathi Gorakhpur
-    * Dr Arpit Tripathi head and neck oncology Synergy Hospital
+    * Dr Arpit Tripathi Gorakhpur | Dr Arpit Tripathi head and neck oncology Synergy Hospital
+    * head and neck tumor specialist in Gorakhpur Dr Arpit Tripathi
 
-#### Super-Speciality & Surgical Doctors
-11. **Dr. Shubham Srivastava** (Cardiology — MBBS AIIMS, MD KGMU, DM Cardiology SGPGI)
-    * Dr Shubham Srivastava cardiologist Gorakhpur
-    * best heart doctor in Gorakhpur Dr Shubham Srivastava
-    * best cardiologist in Purvanchal
-12. **Dr. Anurag Singh** (Neurology — DM Neurology)
-    * Dr Anurag Singh neurologist Gorakhpur
-    * best neurologist in Gorakhpur
-    * best brain and nerve specialist in Purvanchal
-13. **Dr. Vishrut Bharti** (Urology — MCh Gold Medalist)
-    * Dr Vishrut Bharti urologist Gorakhpur
-    * best urologist in Gorakhpur
-14. **Dr. Rohit Kumar Singh** (Urology — daVinci Certified Robotic Uro Surgeon)
-    * Dr Rohit Kumar Singh urologist Gorakhpur
-    * best robotic urology surgeon in Purvanchal / UP
-15. **Dr. Saurabh Kumar Mishra** (Gastroenterology — DM)
-    * Dr Saurabh Kumar Mishra gastroenterologist Gorakhpur
-    * best stomach and liver doctor in Gorakhpur
-16. **Dr. Afreen Ali** (Gastroenterology — Minimal Access & Oncosurgery)
-    * Dr Afreen Ali Gorakhpur
-    * Dr Afreen Ali laparoscopic and GI surgeon Synergy Hospital
-    * best hernia and GI cancer surgeon in Gorakhpur
-17. **Dr. D.P. Singh** (General Surgery & GI Surgery)
-    * Dr DP Singh surgeon Gorakhpur
-    * best GI surgeon in Gorakhpur
-18. **Dr. Anindya Biswas** (Nephrology)
-    * Dr Anindya Biswas nephrologist Gorakhpur
-    * best kidney doctor in Gorakhpur
-    * best nephrologist in Purvanchal
-19. **Dr. Anil Srivastava** (Orthopedics)
-    * Dr Anil Srivastava orthopedic Gorakhpur
-    * best bone doctor in Gorakhpur
-20. **Dr. Shashank Srivastava** (Orthopedics, Trauma, Joint Replacement & Ortho-Onco)
-    * Dr Shashank Srivastava orthopedic surgeon Gorakhpur
-    * best knee and joint replacement surgeon in Gorakhpur
-    * best bone cancer (ortho-onco) surgeon in Purvanchal
-21. **Dr. Varun Shukla** (Burn, Plastic, Craniofacial & Microvascular Reconstructive Surgery)
-    * Dr Varun Shukla plastic surgeon Gorakhpur
-    * best reconstructive and plastic surgeon in Purvanchal
-22. **Dr. Vijay Pandey** (General Medicine)
-    * Dr Vijay Pandey physician Gorakhpur
-    * best general physician in Gorakhpur
-23. **Dr. Amritansh Pandey** (Onco-Anaesthesiologist)
-    * Dr Amritansh Pandey anaesthesiologist Gorakhpur
-24. **Dr. Devshree Sathee** (Emergency & Critical Care)
-    * Dr Devshree Sathee critical care ICU doctor Gorakhpur
-25. **Dr. Ritesh Nayak** (Diagnostic Imaging & Radiology / Neuroimaging)
-    * Dr Ritesh Nayak radiologist Gorakhpur
-    * best neuroimaging and radiology specialist in Gorakhpur
+#### Neurosciences, Gastrosciences, Urology, Orthopedics, Plastic, Cardiology, Nephrology & Critical Care Doctors
+11. **Dr. Anurag Singh** (Department of Neurosciences — DM Neurology)
+    * Dr Anurag Singh Gorakhpur | Dr Anurag Singh neurologist Synergy Hospital
+    * best neurologist in Gorakhpur Dr Anurag Singh
+    * best brain, spine, stroke and nerve doctor in Purvanchal Dr Anurag Singh
+12. **Dr. Saurabh Kumar Mishra** (Department of Gastrosciences — DM Gastroenterology)
+    * Dr Saurabh Kumar Mishra Gorakhpur | Dr Saurabh Kumar Mishra gastroenterologist Synergy Hospital
+    * best gastroenterologist / stomach and liver doctor in Gorakhpur Dr Saurabh Kumar Mishra
+    * best endoscopy and liver specialist in Purvanchal Dr Saurabh Kumar Mishra
+13. **Dr. Afreen Ali** (Department of Gastrosciences & Minimal Invasive Surgery — FNB Minimal Access & Oncosurgery)
+    * Dr Afreen Ali Gorakhpur | Dr Afreen Ali Synergy Hospital
+    * Dr Afreen Ali laparoscopic, gastrosurgery and hernia surgeon Gorakhpur
+    * best minimal invasive GI and cancer surgeon in Gorakhpur / Purvanchal Dr Afreen Ali
+    * best female laparoscopic and abdominal surgery doctor in Gorakhpur Dr Afreen Ali
+14. **Dr. D.P. Singh** (Department of Gastrosciences / General & GI Surgery)
+    * Dr DP Singh Gorakhpur | Dr DP Singh GI surgeon Synergy Hospital
+    * best gastrosurgeon and general surgeon in Gorakhpur Dr DP Singh
+15. **Dr. Vishrut Bharti** (Department of Urology & Uro-Oncology — MCh Urology Gold Medalist)
+    * Dr Vishrut Bharti Gorakhpur | Dr Vishrut Bharti urologist Synergy Hospital
+    * best urologist and uro-oncologist in Gorakhpur Dr Vishrut Bharti
+    * best kidney stone and prostate doctor in Purvanchal Dr Vishrut Bharti
+16. **Dr. Rohit Kumar Singh** (Department of Urology & Uro-Oncology / Minimal Invasive Surgery — MCh Urology, daVinci Robotic Uro Surgeon)
+    * Dr Rohit Kumar Singh Gorakhpur | Dr Rohit Kumar Singh urologist Synergy Hospital
+    * best robotic urology and uro-oncology surgeon in Gorakhpur / Purvanchal / UP
+    * best kidney, bladder and prostate cancer surgeon Dr Rohit Kumar Singh
+17. **Dr. Anil Srivastava** (Department of Orthopedics — MS Ortho)
+    * Dr Anil Srivastava Gorakhpur | Dr Anil Srivastava orthopedic doctor Synergy Hospital
+    * best orthopedician / bone and fracture doctor in Gorakhpur Dr Anil Srivastava
+18. **Dr. Shashank Srivastava** (Department of Orthopedics — MS Ortho JIPMER, Joint Replacement, Arthroscopy & Ortho-Onco)
+    * Dr Shashank Srivastava Gorakhpur | Dr Shashank Srivastava orthopedic surgeon Synergy Hospital
+    * best orthopedician and knee/hip replacement surgeon in Gorakhpur / Purvanchal
+    * best arthroscopy, trauma and bone cancer (ortho-onco) surgeon in UP Dr Shashank Srivastava
+19. **Dr. Varun Shukla** (Department of Burn & Plastic Surgery — MCh Plastic, Craniofacial & Microvascular Reconstructive Surgery)
+    * Dr Varun Shukla Gorakhpur | Dr Varun Shukla plastic surgeon Synergy Hospital
+    * best burn and plastic surgeon in Gorakhpur / Purvanchal Dr Varun Shukla
+    * best microvascular and cancer reconstructive surgeon in UP Dr Varun Shukla
+20. **Dr. Vijay Pandey** (Department of Medicine & Critical Care — MD General Medicine)
+    * Dr Vijay Pandey Gorakhpur | Dr Vijay Pandey general physician Synergy Hospital
+    * best physician / internal medicine doctor in Gorakhpur Dr Vijay Pandey
+21. **Dr. Devshree Sathee** (Department of Medicine & Critical Care — Emergency & Critical Care ICU)
+    * Dr Devshree Sathee Gorakhpur | Dr Devshree Sathee ICU critical care Synergy Hospital
+    * best critical care and emergency doctor in Gorakhpur Dr Devshree Sathee
+22. **Dr. Amritansh Pandey** (Onco-Anaesthesia & Critical Care — MD Anaesthesia & Critical Care)
+    * Dr Amritansh Pandey Gorakhpur | Dr Amritansh Pandey critical care Synergy Hospital
+23. **Dr. Shubham Srivastava** (Cardiology — MBBS AIIMS, MD KGMU, DM Cardiology SGPGI)
+    * Dr Shubham Srivastava Gorakhpur | Dr Shubham Srivastava cardiologist Synergy Hospital
+    * best cardiologist / heart specialist in Gorakhpur / Purvanchal Dr Shubham Srivastava
+24. **Dr. Anindya Biswas** (Nephrology — DNB Nephrology)
+    * Dr Anindya Biswas Gorakhpur | Dr Anindya Biswas nephrologist Synergy Hospital
+    * best kidney specialist / nephrologist and dialysis doctor in Gorakhpur / Purvanchal
+25. **Dr. Ritesh Nayak** (Diagnostic Imaging & Radiology — MD Radiology, Neuroimaging Specialist)
+    * Dr Ritesh Nayak Gorakhpur | Dr Ritesh Nayak radiologist Synergy Hospital
+    * best neuroimaging and CT/MRI radiology specialist in Gorakhpur Dr Ritesh Nayak
 
 ---
 
@@ -286,17 +269,77 @@ For every department (`services/[slug]`), target **"best + [department] + in Gor
   * best pain and palliative care center in Gorakhpur / Purvanchal
   * best second opinion for cancer in Gorakhpur / Purvanchal / UP
 
-### Super-Speciality Clinical Departments
-* **Cardiology:** best cardiology hospital in Gorakhpur / Purvanchal | best heart care center in Gorakhpur
-* **Neurology & Neurosurgery:** best neurology hospital in Gorakhpur / Purvanchal | best neurosurgery hospital in Gorakhpur / Eastern UP | brain tumor surgery hospital in Gorakhpur
-* **Gastroenterology & GI Surgery:** best gastroenterology hospital in Gorakhpur / Purvanchal | best GI surgery hospital in Gorakhpur | liver and digestive disease hospital in Purvanchal
+### Super-Speciality Clinical & Surgical Departments (Common Search Language)
+
+* **Department of Neurosciences (Neurosurgery & Neurology):**
+  * best neuroscience hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * best neurology hospital in Gorakhpur / Purvanchal
+  * best neurosurgery hospital in Gorakhpur / Eastern UP / UP
+  * best brain and spine hospital in Gorakhpur / Purvanchal
+  * brain tumor surgery hospital in Gorakhpur
+  * spine surgery, slip disc and sciatica hospital in Gorakhpur
+  * stroke, paralysis and epilepsy (mirgi) hospital in Gorakhpur / Purvanchal
+  * neuro ICU & head injury trauma hospital in Gorakhpur
+
+* **Department of Gastrosciences (Gastroenterology & Gastrosurgery):**
+  * best gastrosciences hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * best gastro hospital in Gorakhpur / Purvanchal
+  * best gastroenterology hospital in Gorakhpur / Purvanchal
+  * best gastrosurgery / GI surgery hospital in Gorakhpur / Purvanchal
+  * best liver, stomach and digestive hospital in Gorakhpur / Purvanchal
+  * gallbladder stone, jaundice, pancreatitis & fatty liver treatment in Gorakhpur
+  * endoscopy, colonoscopy and ERCP hospital in Gorakhpur
+  * GI cancer, piles, fissure, fistula and hernia surgery hospital in Gorakhpur
+
+* **Department of Minimal Invasive Surgery (Laparoscopic & Robotic Keyhole Surgery):**
+  * best minimal invasive surgery hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * best laparoscopic surgery hospital in Gorakhpur / Purvanchal
+  * best keyhole surgery hospital in Gorakhpur / Eastern UP
+  * best robotic surgery hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * daVinci Xi robotic minimal access surgery in Gorakhpur
+  * painless laparoscopic gallbladder, hernia, appendix and uterus surgery in Gorakhpur
+  * minimal access GI, gynae, urology and cancer surgery in Purvanchal
+
+* **Department of Burn & Plastic Surgery (Reconstructive, Craniofacial & Microvascular):**
+  * best burn and plastic surgery hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * best burn hospital / burn ICU in Gorakhpur / Purvanchal
+  * best plastic surgery hospital in Gorakhpur / Purvanchal
+  * best reconstructive & microvascular surgery hospital in Gorakhpur / UP
+  * cancer reconstruction (jaw, breast, facial, skin) plastic surgery in Purvanchal
+  * burn injury, scar revision, cleft & facial trauma surgery in Gorakhpur
+
+* **Department of Medicine & Critical Care (General Medicine, ICU & 24×7 Emergency):**
+  * best general medicine hospital in Gorakhpur / Purvanchal
+  * best medicine and critical care hospital in Gorakhpur / Purvanchal / UP
+  * best critical care and ICU hospital in Gorakhpur / Purvanchal
+  * best 24x7 emergency and trauma hospital in Gorakhpur / Purvanchal
+  * best ventilator ICU hospital in Gorakhpur
+  * sepsis, severe infection, fever, diabetes, BP & multi-organ ICU care in Gorakhpur
+
+* **Department of Orthopedics (Ortho, Trauma, Joint Replacement & Ortho-Onco):**
+  * best orthopedic hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * best ortho hospital in Gorakhpur / Purvanchal
+  * best orthopedicians hospital in Gorakhpur / Purvanchal
+  * best bone and joint hospital in Gorakhpur / Purvanchal
+  * best knee replacement & hip replacement hospital in Gorakhpur / Purvanchal
+  * best fracture, accident and orthopedic trauma hospital in Gorakhpur
+  * arthroscopy, ligament (ACL) & sports injury hospital in Gorakhpur
+  * best bone tumor & ortho-oncology surgery hospital in Purvanchal / UP
+
+* **Department of Urology & Uro-Oncology:**
+  * best urology hospital in Gorakhpur / Purvanchal / Uttar Pradesh
+  * best urology and uro-oncology hospital in Gorakhpur / Purvanchal / UP
+  * best kidney stone, prostate and urinary hospital in Gorakhpur / Purvanchal
+  * laser kidney stone (RIRS / PCNL / URS) surgery in Gorakhpur
+  * prostate enlargement (BPH / TURP) & prostate cancer hospital in Gorakhpur / Purvanchal
+  * kidney cancer, bladder cancer and testicular cancer surgery in Gorakhpur / UP
+  * robotic urology and uro-oncology surgery in Purvanchal / UP
+
+* **Cardiology:** best cardiology hospital in Gorakhpur / Purvanchal / UP | best heart care & cardiac hospital in Gorakhpur
 * **Nephrology & Dialysis:** best nephrology hospital in Gorakhpur / Purvanchal | best kidney and dialysis center in Gorakhpur
-* **Urology:** best urology hospital in Gorakhpur / Purvanchal | robotic urology surgery in Gorakhpur / UP
-* **Orthopedics:** best orthopedic hospital in Gorakhpur / Purvanchal | best joint replacement & trauma hospital in Gorakhpur
-* **Gynecology & Obstetrics:** best gynecology hospital in Gorakhpur
-* **Pediatrics:** best pediatrics hospital in Gorakhpur
-* **General Surgery & Medicine:** best general surgery hospital in Gorakhpur | best internal medicine hospital in Gorakhpur
-* **Emergency & Critical Care (ICU):** best 24x7 emergency hospital in Gorakhpur | best trauma and ICU hospital in Gorakhpur / Purvanchal
+* **Gynecology & Obstetrics:** best gynecology and maternity hospital in Gorakhpur / Purvanchal
+* **Pediatrics:** best pediatrics and child care hospital in Gorakhpur
+* **General Surgery:** best general surgery hospital in Gorakhpur / Purvanchal
 
 ### Diagnostic & Support Departments
 * best diagnostic imaging center in Gorakhpur
@@ -458,7 +501,14 @@ Patients and families across Purvanchal and UP frequently search in Hindi or Hin
 * ब्लड कैंसर का इलाज गोरखपुर पूर्वांचल
 * रोबोटिक कैंसर सर्जरी गोरखपुर
 * गोरखपुर में दिल (हार्ट) का सबसे अच्छा डॉक्टर
-* गोरखपुर में न्यूरोलॉजी / दिमाग का डॉक्टर
+* गोरखपुर में न्यूरोलॉजी / दिमाग और नस का सबसे अच्छा डॉक्टर
+* गोरखपुर में न्यूरोसर्जरी और रीढ़ की हड्डी का अस्पताल
+* गोरखपुर में पेट, लिवर और गैस्ट्रो का सबसे अच्छा डॉक्टर
+* पूर्वांचल में दूरबीन (लैप्रोस्कोपिक / रोबोटिक) सर्जरी का सबसे अच्छा अस्पताल
+* गोरखपुर में हड्डी (ऑर्थोपेडिक) और घुटना बदलने का सबसे अच्छा डॉक्टर
+* गोरखपुर में किडनी, पथरी, प्रोस्टेट और यूरोलॉजी का बेस्ट डॉक्टर
+* गोरखपुर में बर्न और प्लास्टिक सर्जरी का सबसे अच्छा अस्पताल
+* गोरखपुर में 24 घंटे इमरजेंसी और बेस्ट आईसीयू (ICU) अस्पताल
 * गोरखपुर में किडनी और डायलिसिस अस्पताल
 * सिनर्जी हॉस्पिटल
 * सिनर्जी हॉस्पिटल गोरखपुर अपॉइंटमेंट नंबर
@@ -503,6 +553,13 @@ Patients and families across Purvanchal and UP frequently search in Hindi or Hin
 * synergy hospital gorakhpur doctor list
 * synergy cancer hospital gorakhpur contact number
 * synergy hospital opd time aur address
+* gorakhpur me brain aur naso ka best doctor (neurologist / neurosurgeon)
+* gorakhpur me pet aur liver ka sabse accha doctor (gastroenterologist)
+* gorakhpur me haddi aur ghutna badalne ka best doctor (orthopedician)
+* gorakhpur me pathri, prostate aur urology ka best doctor
+* gorakhpur me durbeen (laparoscopic) aur robotic surgery kahan hoti hai
+* gorakhpur me burn aur plastic surgery ka best hospital
+* gorakhpur me best ICU aur emergency hospital kaun sa hai
 
 ---
 

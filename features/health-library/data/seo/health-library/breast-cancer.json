@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Understanding Breast Cancer | Synergy Hospital",
-    "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer.",
+    "title": "Understanding Breast Cancer | Synergy Hospital | Gorakhpur, UP",
+    "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Breast Cancer",
       "Breast Tumor",
       "Breast Cancer Awareness"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Understanding Breast Cancer | Synergy Hospital",
-      "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer.",
+      "title": "Understanding Breast Cancer | Synergy Hospital | Gorakhpur, UP",
+      "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/health-library/breast-cancer",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -25,7 +30,7 @@
           "alt": "Understanding Breast Cancer | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Understanding Breast Cancer | Synergy Hospital",
-      "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer.",
+      "title": "Understanding Breast Cancer | Synergy Hospital | Gorakhpur, UP",
+      "description": "Learn about the symptoms, risk factors, diagnosis, and treatment options for breast cancer. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/breast-cancer.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
-    "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें।",
+    "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "ब्रेस्ट कैंसर को समझना",
       "कैंसर उपचार गोरखपुर",
       "कैंसर के लक्षण",
@@ -69,7 +78,7 @@
     ],
     "openGraph": {
       "title": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
-      "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें।",
+      "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/health-library/breast-cancer",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -77,7 +86,7 @@
           "url": "/health-library/banner/breast-cancer.png",
           "width": 1200,
           "height": 630,
-          "alt": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल"
+          "alt": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,7 +109,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "ब्रेस्ट कैंसर को समझना - लक्षण, निदान एवं उपचार | सिनर्जी अस्पताल",
-      "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें।",
+      "description": "दुनिया भर में महिलाओं में सबसे आम कैंसर ब्रेस्ट कैंसर के कारणों, लक्षणों, निदान और उपचार विकल्पों की खोज करें। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/breast-cancer.png"
       ],

@@ -1,13 +1,17 @@
 {
   "en": {
-    "title": "Comprehensive Diagnostic Services | Synergy",
-    "description": "State-of-the-art pathology, radiology, imaging, and laboratory diagnostic services.",
+    "title": "Comprehensive Diagnostic Services | Synergy Hospital Gorakhpur",
+    "description": "State-of-the-art pathology, radiology, imaging, and laboratory diagnostic services. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Diagnostics",
       "Radiology",
       "Pathology",
-      "Medical Testing",
-      "Synergy Hospital"
+      "Medical Testing"
     ],
     "authors": [
       {
@@ -15,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Comprehensive Diagnostic Services | Synergy",
-      "description": "State-of-the-art pathology, radiology, imaging, and laboratory diagnostic services.",
+      "title": "Comprehensive Diagnostic Services | Synergy Hospital Gorakhpur",
+      "description": "State-of-the-art pathology, radiology, imaging, and laboratory diagnostic services. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/diagnostic-services",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/laboratory.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Comprehensive Diagnostic Services | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Comprehensive Diagnostic Services | Synergy",
-      "description": "State-of-the-art pathology, radiology, imaging, and laboratory diagnostic services.",
+      "title": "Comprehensive Diagnostic Services | Synergy Hospital Gorakhpur",
+      "description": "State-of-the-art pathology, radiology, imaging, and laboratory diagnostic services. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/services/laboratory.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "डायग्नोस्टिक एवं इमेजिंग सेवाएँ - सिनर्जी अस्पताल गोरखपुर",
-    "description": "सटीक और त्वरित निदान के लिए आधुनिक पीईटी-सीटी, एमआरआई, सीटी स्कैन और उच्च स्तरीय पैथोलॉजी लैब।",
+    "description": "सटीक और त्वरित निदान के लिए आधुनिक पीईटी-सीटी, एमआरआई, सीटी स्कैन और उच्च स्तरीय पैथोलॉजी लैब। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "डायग्नोस्टिक सेवाएं",
       "पीईटी सीटी",
       "एमआरआई",
@@ -71,15 +79,15 @@
     ],
     "openGraph": {
       "title": "डायग्नोस्टिक एवं इमेजिंग सेवाएँ - सिनर्जी अस्पताल गोरखपुर",
-      "description": "सटीक और त्वरित निदान के लिए आधुनिक पीईटी-सीटी, एमआरआई, सीटी स्कैन और उच्च स्तरीय पैथोलॉजी लैब।",
+      "description": "सटीक और त्वरित निदान के लिए आधुनिक पीईटी-सीटी, एमआरआई, सीटी स्कैन और उच्च स्तरीय पैथोलॉजी लैब। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/diagnostic-services",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/laboratory.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "डायग्नोस्टिक एवं इमेजिंग सेवाएँ - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "डायग्नोस्टिक एवं इमेजिंग सेवाएँ - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -102,9 +110,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "डायग्नोस्टिक एवं इमेजिंग सेवाएँ - सिनर्जी अस्पताल गोरखपुर",
-      "description": "सटीक और त्वरित निदान के लिए आधुनिक पीईटी-सीटी, एमआरआई, सीटी स्कैन और उच्च स्तरीय पैथोलॉजी लैब।",
+      "description": "सटीक और त्वरित निदान के लिए आधुनिक पीईटी-सीटी, एमआरआई, सीटी स्कैन और उच्च स्तरीय पैथोलॉजी लैब। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/services/laboratory.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Campus Safety & Security | Synergy Hospital",
-    "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital.",
+    "title": "Campus Safety & Security | Synergy Hospital | Gorakhpur, UP",
+    "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Hospital Security",
       "Patient Safety",
       "Synergy Security"
@@ -13,19 +18,19 @@
       }
     ],
     "openGraph": {
-      "title": "Campus Safety & Security | Synergy Hospital",
-      "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital.",
+      "title": "Campus Safety & Security | Synergy Hospital | Gorakhpur, UP",
+      "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/services/security",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/security-services.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Campus Safety & Security | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +49,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Campus Safety & Security | Synergy Hospital",
-      "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital.",
+      "title": "Campus Safety & Security | Synergy Hospital | Gorakhpur, UP",
+      "description": "24/7 campus monitoring and patient safety protocols at Synergy Super Speciality Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/security-services.webp"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-    "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना",
+    "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सुरक्षा सेवाएँ",
       "24x7 अस्पताल सेवाएं",
       "सिनर्जी अस्पताल",
@@ -68,15 +77,15 @@
     ],
     "openGraph": {
       "title": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना",
+      "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/services/security",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/security-services.webp",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल"
+          "alt": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,9 +108,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "सुरक्षा सेवाएँ - 24/7 सहायता सेवाएँ | सिनर्जी अस्पताल",
-      "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना",
+      "description": "मरीजों, तीमारदारों और कर्मचारियों के लिए सुरक्षित वातावरण सुनिश्चित करना सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/security-services.webp"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

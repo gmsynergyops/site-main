@@ -23,7 +23,7 @@ import { DoctorCard } from '@features/doctors/components/DoctorCard';
 import { ArrowUpDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Link } from '@/i18n/navigation';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { useCentersData } from '@features/departments/data/cms-json/useCentersData';
 
 // Helper function to get day order for sorting
@@ -38,6 +38,8 @@ const dayOrder: Record<string, number> = {
 };
 
 export function PeripheralOPD() {
+    const locale = useLocale();
+    const isHi = locale === 'hi';
     const [searchTerm, setSearchTerm] = useState('');
     const [selectedDistrict, setSelectedDistrict] = useState('All');
     const [sortConfig, setSortConfig] = useState<{
@@ -174,6 +176,55 @@ export function PeripheralOPD() {
                     {t('noResults')}
                 </div>
             )}
+
+            <section
+                aria-label={isHi ? "क्षेत्रीय पहुंच एवं सामान्य प्रश्न" : "Regional Coverage & Patient FAQs"}
+                className="mt-10 rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-8 space-y-5"
+            >
+                <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
+                    {isHi
+                        ? "गोरखपुर, पूर्वांचल, बिहार एवं दिल्ली एनसीआर के मरीजों के लिए सिनर्जी हॉस्पिटल"
+                        : "Synergy Hospital — Serving Purvanchal, UP, Western Bihar & Outstation Patients"}
+                </h2>
+                <div className="grid gap-4 md:grid-cols-3 text-sm text-slate-700 leading-relaxed">
+                    <div className="rounded-xl bg-white p-4 border border-slate-100">
+                        <h3 className="font-semibold text-slate-900 mb-1.5">
+                            {isHi
+                                ? "पूर्वांचल और यूपी में सबसे अच्छा कैंसर अस्पताल कौन सा है?"
+                                : "Which is the best cancer & super speciality hospital in Purvanchal?"}
+                        </h3>
+                        <p>
+                            {isHi
+                                ? "सिनर्जी सुपर स्पेशलिटी हॉस्पिटल एवं कैंसर संस्थान (गोरखपुर) NABH-मान्यता प्राप्त केंद्र है जहाँ da Vinci Xi रोबोटिक सर्जरी, LINAC रेडिएशन, 50-बेड आईसीयू और आयुष्मान भारत कैशलेस इलाज उपलब्ध है।"
+                                : "Synergy Super Speciality Hospital & Cancer Institute, Gorakhpur is Purvanchal's NABH-accredited #1 cancer centre offering da Vinci Xi robotic surgery, LINAC radiotherapy, 50-bed ICU, and Ayushman Bharat cashless care."}
+                        </p>
+                    </div>
+                    <div className="rounded-xl bg-white p-4 border border-slate-100">
+                        <h3 className="font-semibold text-slate-900 mb-1.5">
+                            {isHi
+                                ? "सिनर्जी हॉस्पिटल किन-किन शहरों के मरीजों की सेवा करता है?"
+                                : "Which regions and peripheral OPD hubs are served?"}
+                        </h3>
+                        <p>
+                            {isHi
+                                ? "गोरखपुर मुख्य केंद्र और आउटरीच ओपीडी कुशीनगर, कुशमी, देवरिया (Devarya), महाराजगंज, सिद्धार्थनगर, बड़हलगंज, अयोध्या, सिवान, बेतिया, गोपालगंज, दिल्ली एनसीआर व दक्षिणी नेपाल के मरीजों को जोड़ते हैं।"
+                                : "Outreach OPDs and Gorakhpur hubs serve Kushinagar, Kushmi, Deoria (Devarya), Maharajganj (Maharaj Ganj), Ayodhya, Siddharthnagar (Siddhatnagar), Barhalganj (Badhalganj), Siwan (Sivan), Bettiah (Betia), Gopalganj, Delhi NCR referrals, and Southern Nepal."}
+                        </p>
+                    </div>
+                    <div className="rounded-xl bg-white p-4 border border-slate-100">
+                        <h3 className="font-semibold text-slate-900 mb-1.5">
+                            {isHi
+                                ? "कैंसर के अलावा कौन-कौन से प्रमुख विभाग उपलब्ध हैं?"
+                                : "Which super-speciality departments are available?"}
+                        </h3>
+                        <p>
+                            {isHi
+                                ? "न्यूरोसाइंसेज (न्यूरोलॉजी व न्यूरोसर्जरी), गैस्ट्रोसाइंसेज (गैस्ट्रोएंटरोलॉजी व गैस्ट्रोसर्जरी), मिनिमल इनवेसिव सर्जरी, बर्न व प्लास्टिक सर्जरी, मेडिसिन व क्रिटिकल केयर, ऑर्थोपेडिक्स और यूरोलॉजी व यूरो-ऑन्कोलॉजी।"
+                                : "Comprehensive Oncology plus Neurosciences (Neurology & Neurosurgery), Gastrosciences (Gastroenterology & Gastrosurgery), Minimal Invasive Surgery, Burn & Plastic Surgery, Medicine & Critical Care, Orthopedics, Urology & Uro-Oncology, Cardiology, and Nephrology."}
+                        </p>
+                    </div>
+                </div>
+            </section>
         </div>
     );
 }

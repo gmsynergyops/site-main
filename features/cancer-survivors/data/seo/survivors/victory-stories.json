@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Victory Stories of Hope and Healing",
-    "description": "Real-life journeys of patients who fought cancer and emerged victorious.",
+    "title": "Victory Stories of Hope and Healing | Gorakhpur, UP",
+    "description": "Real-life journeys of patients who fought cancer and emerged victorious. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Victory",
       "Healing Journeys",
       "Success Stories"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Victory Stories of Hope and Healing",
-      "description": "Real-life journeys of patients who fought cancer and emerged victorious.",
+      "title": "Victory Stories of Hope and Healing | Gorakhpur, UP",
+      "description": "Real-life journeys of patients who fought cancer and emerged victorious. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/victory-stories",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +27,10 @@
           "url": "/health-library/banner/treatment-options.png",
           "width": 1200,
           "height": 630,
-          "alt": "Victory Stories of Hope and Healing"
+          "alt": "Victory Stories of Hope and Healing | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Victory Stories of Hope and Healing",
-      "description": "Real-life journeys of patients who fought cancer and emerged victorious.",
+      "title": "Victory Stories of Hope and Healing | Gorakhpur, UP",
+      "description": "Real-life journeys of patients who fought cancer and emerged victorious. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/treatment-options.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल",
-    "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां।",
+    "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर विजय कहानियां",
       "सर्वाइवर कहानियां",
       "उम्मीद और हौसला",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल",
-      "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां।",
+      "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/survivors/victory-stories",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/health-library/banner/treatment-options.png",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल"
+          "alt": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर विजेताओं की सफलता की कहानियां - सिनर्जी अस्पताल",
-      "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां।",
+      "description": "कैंसर को हराकर एक नया जीवन शुरू करने वाले जांबाजों की प्रेरणादायक सच्ची कहानियां। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/treatment-options.png"
       ],

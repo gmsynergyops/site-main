@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Rehabilitation Programs for Cancer Survivors",
-    "description": "Comprehensive rehab services to help survivors regain strength and quality of life.",
+    "title": "Rehabilitation Programs for Cancer Survivors | Gorakhpur, UP",
+    "description": "Comprehensive rehab services to help survivors regain strength and quality of life. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Rehab",
       "Survivor Care",
       "Post-Treatment Recovery"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Rehabilitation Programs for Cancer Survivors",
-      "description": "Comprehensive rehab services to help survivors regain strength and quality of life.",
+      "title": "Rehabilitation Programs for Cancer Survivors | Gorakhpur, UP",
+      "description": "Comprehensive rehab services to help survivors regain strength and quality of life. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/rehab",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +27,10 @@
           "url": "/health-library/banner/cancer-wellness.png",
           "width": 1200,
           "height": 630,
-          "alt": "Rehabilitation Programs for Cancer Survivors"
+          "alt": "Rehabilitation Programs for Cancer Survivors | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Rehabilitation Programs for Cancer Survivors",
-      "description": "Comprehensive rehab services to help survivors regain strength and quality of life.",
+      "title": "Rehabilitation Programs for Cancer Survivors | Gorakhpur, UP",
+      "description": "Comprehensive rehab services to help survivors regain strength and quality of life. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/cancer-wellness.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल",
-    "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता।",
+    "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर पुनर्वास",
       "फिजियोथेरेपी",
       "लिम्फेडेमा देखभाल",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल",
-      "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता।",
+      "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/survivors/rehab",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/health-library/banner/cancer-wellness.png",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल"
+          "alt": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर पुनर्वास एवं फिजियोथेरेपी कार्यक्रम - सिनर्जी अस्पताल",
-      "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता।",
+      "description": "सर्जरी और कीमोथेरेपी के बाद शारीरिक मजबूती, लिम्फेडेमा प्रबंधन और दैनिक गतिविधियों में आत्मनिर्भरता। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/cancer-wellness.png"
       ],

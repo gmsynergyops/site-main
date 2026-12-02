@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital",
-    "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care.",
+    "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital | Gorakhpur, UP",
+    "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "In-Patient Facilities",
       "Hospital Rooms",
       "Patient Admission Care",
@@ -14,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital",
-      "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care.",
+      "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital | Gorakhpur, UP",
+      "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/patient-care/in-patient",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/in-patient.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital",
-      "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care.",
+      "title": "In-Patient Facilities, Rooms & Amenities | Synergy Hospital | Gorakhpur, UP",
+      "description": "Comfortable in-patient recovery environment with deluxe private rooms, ICU monitoring, and compassionate nursing care. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/patient-care/in-patient.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल",
-    "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल।",
+    "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "इन-पेशेंट सुविधाएं",
       "अस्पताल में भर्ती",
       "प्राइवेट रूम",
@@ -69,15 +78,15 @@
     ],
     "openGraph": {
       "title": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल",
-      "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल।",
+      "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/patient-care/in-patient",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/in-patient.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल"
+          "alt": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,9 +109,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "इन-पेशेंट (भर्ती) सुविधाएं एवं कक्ष - सिनर्जी अस्पताल",
-      "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल।",
+      "description": "मरीजों की आरामदायक रिकवरी के लिए सुसज्जित वार्ड, प्राइवेट रूम्स और 24 घंटे समर्पित नर्सिंग देखभाल। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/patient-care/in-patient.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

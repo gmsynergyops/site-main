@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { withAuth } from "@features/users/lib/api-guard";
 import { JobVacancy } from "@features/careers/models/JobVacancy";
 import { PERMISSIONS } from "@features/users/lib/rbac";
@@ -115,6 +116,10 @@ export const POST = withAuth(
         isFeatured: Boolean(isFeatured),
         flyerImage: body.flyerImage || "",
       });
+
+      revalidatePath("/careers");
+      revalidatePath("/en/careers");
+      revalidatePath("/hi/careers");
 
       return NextResponse.json(
         { success: true, vacancy: newVacancy },

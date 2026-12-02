@@ -1,13 +1,17 @@
 {
   "en": {
-    "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital",
-    "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups.",
+    "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital | Gorakhpur, UP",
+    "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "OPD Services",
       "Doctor Consultation",
       "Out-Patient Clinic",
-      "Specialist OPD Gorakhpur",
-      "Synergy Hospital"
+      "Specialist OPD Gorakhpur"
     ],
     "authors": [
       {
@@ -15,19 +19,19 @@
       }
     ],
     "openGraph": {
-      "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital",
-      "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups.",
+      "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital | Gorakhpur, UP",
+      "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/patient-care/out-patient",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/out-patient.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Out-Patient Department (OPD) Consultations | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +50,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital",
-      "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups.",
+      "title": "Out-Patient Department (OPD) Consultations | Synergy Hospital | Gorakhpur, UP",
+      "description": "Comprehensive OPD services, specialist consultations, diagnostic follow-ups, and preventive check-ups. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/images/patient-care/out-patient.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर",
-    "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं।",
+    "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "ओपीडी सेवाएं",
       "डॉक्टर परामर्श",
       "आउटपेशेंट क्लिनिक",
@@ -70,15 +78,15 @@
     ],
     "openGraph": {
       "title": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर",
-      "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं।",
+      "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/patient-care/out-patient",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/out-patient.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर"
+          "alt": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,9 +109,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "आउटपेशेंट क्लीनिक (ओपीडी) - सिनर्जी अस्पताल गोरखपुर",
-      "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं।",
+      "description": "विभिन्न विभागों के वरिष्ठ विशेषज्ञ डॉक्टरों से परामर्श, नियमित जांच और फॉलो-अप के लिए सुगम ओपीडी सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/images/patient-care/out-patient.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

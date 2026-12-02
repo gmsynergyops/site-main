@@ -1,13 +1,20 @@
 {
   "en": {
-    "title": "24x7 Emergency & Critical Care Services | Synergy",
-    "description": "Round-the-clock emergency medical response and intensive critical care facilities.",
+    "title": "Best 24x7 Medicine, Emergency & 50-Bed ICU Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Department of Medicine & Critical Care at Synergy Hospital Gorakhpur (Dr. Devshree Sathee, Dr. Vijay Pandey, Dr. Amritansh Pandey) — 24x7 trauma ICU, ventilator, sepsis & emergency care for Purvanchal & Bihar.",
     "keywords": [
+      "Synergy Hospital",
+      "Best medicine and critical care hospital Gorakhpur",
+      "Best 24x7 ICU trauma center Purvanchal UP",
+      "Dr Devshree Sathee critical care",
+      "Dr Vijay Pandey internal medicine",
+      "Emergency ICU Gorakhpur Deoria Kushinagar Siwan",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Emergency Care",
-      "ICU",
-      "Critical Care",
-      "Trauma Unit",
-      "Synergy Hospital"
+      "ICU"
     ],
     "authors": [
       {
@@ -15,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "24x7 Emergency & Critical Care Services | Synergy",
-      "description": "Round-the-clock emergency medical response and intensive critical care facilities.",
+      "title": "Best 24x7 Medicine, Emergency & 50-Bed ICU Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Department of Medicine & Critical Care at Synergy Hospital Gorakhpur (Dr. Devshree Sathee, Dr. Vijay Pandey, Dr. Amritansh Pandey) — 24x7 trauma ICU, ventilator, sepsis & emergency care for Purvanchal & Bihar.",
       "url": "/services/emergency-and-critical-care",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/patient-care/emergency.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "24x7 Emergency & Critical Care Services | Synergy"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "24x7 Emergency & Critical Care Services | Synergy",
-      "description": "Round-the-clock emergency medical response and intensive critical care facilities.",
+      "title": "Best 24x7 Medicine, Emergency & 50-Bed ICU Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Department of Medicine & Critical Care at Synergy Hospital Gorakhpur (Dr. Devshree Sathee, Dr. Vijay Pandey, Dr. Amritansh Pandey) — 24x7 trauma ICU, ventilator, sepsis & emergency care for Purvanchal & Bihar.",
       "images": [
-        "/images/patient-care/emergency.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "आपातकालीन और गंभीर देखभाल विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "आपातकालीन और गंभीर देखभाल विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ 24x7 इमरजेंसी, मेडिसिन एवं 50-बेड आईसीयू | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर का मेडिसिन एवं क्रिटिकल केयर विभाग (डॉ. देवश्री सथी, डॉ. विजय पांडेय) — पूर्वांचल व बिहार के लिए 24x7 ट्रॉमा, वेंटिलेटर और इमरजेंसी आईसीयू।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर 24x7 इमरजेंसी आईसीयू",
+      "सर्वश्रेष्ठ क्रिटिकल केयर अस्पताल पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "आपातकालीन और गंभीर देखभाल",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -70,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "आपातकालीन और गंभीर देखभाल विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "आपातकालीन और गंभीर देखभाल विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ 24x7 इमरजेंसी, मेडिसिन एवं 50-बेड आईसीयू | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर का मेडिसिन एवं क्रिटिकल केयर विभाग (डॉ. देवश्री सथी, डॉ. विजय पांडेय) — पूर्वांचल व बिहार के लिए 24x7 ट्रॉमा, वेंटिलेटर और इमरजेंसी आईसीयू।",
       "url": "/hi/services/emergency-and-critical-care",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/patient-care/emergency.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "आपातकालीन और गंभीर देखभाल विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "आपातकालीन और गंभीर देखभाल विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "आपातकालीन और गंभीर देखभाल विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "आपातकालीन और गंभीर देखभाल विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ 24x7 इमरजेंसी, मेडिसिन एवं 50-बेड आईसीयू | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर का मेडिसिन एवं क्रिटिकल केयर विभाग (डॉ. देवश्री सथी, डॉ. विजय पांडेय) — पूर्वांचल व बिहार के लिए 24x7 ट्रॉमा, वेंटिलेटर और इमरजेंसी आईसीयू।",
       "images": [
-        "/images/patient-care/emergency.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

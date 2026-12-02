@@ -1,12 +1,20 @@
 {
   "en": {
-    "title": "Neurosurgery | Synergy Hospital",
-    "description": "Expert surgical interventions for brain and spinal cord disorders.",
+    "title": "Best Neuroscience & Neurosurgery Hospital in Gorakhpur | Brain & Spine | Synergy Hospital",
+    "description": "Advanced brain tumour, spine surgery, head trauma ICU & neuro-oncology at Synergy Hospital Gorakhpur — Purvanchal's leading neuroscience hospital serving UP, Bihar, Kushinagar, Deoria & Ayodhya.",
     "keywords": [
+      "Synergy Hospital",
+      "Best neurosurgery hospital Gorakhpur",
+      "Best neuroscience hospital Purvanchal UP",
+      "Brain tumor spine surgery Gorakhpur",
+      "Neurosurgery and neurology Siwan Bettiah Ayodhya",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Neurosurgery",
       "Brain Surgery",
-      "Spine Surgery",
-      "Neuro Intervention"
+      "Spine Surgery"
     ],
     "authors": [
       {
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Neurosurgery | Synergy Hospital",
-      "description": "Expert surgical interventions for brain and spinal cord disorders.",
+      "title": "Best Neuroscience & Neurosurgery Hospital in Gorakhpur | Brain & Spine | Synergy Hospital",
+      "description": "Advanced brain tumour, spine surgery, head trauma ICU & neuro-oncology at Synergy Hospital Gorakhpur — Purvanchal's leading neuroscience hospital serving UP, Bihar, Kushinagar, Deoria & Ayodhya.",
       "url": "/services/neurosurgery",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/neurosurgery.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Neurosurgery | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Neurosurgery | Synergy Hospital",
-      "description": "Expert surgical interventions for brain and spinal cord disorders.",
+      "title": "Best Neuroscience & Neurosurgery Hospital in Gorakhpur | Brain & Spine | Synergy Hospital",
+      "description": "Advanced brain tumour, spine surgery, head trauma ICU & neuro-oncology at Synergy Hospital Gorakhpur — Purvanchal's leading neuroscience hospital serving UP, Bihar, Kushinagar, Deoria & Ayodhya.",
       "images": [
-        "/images/services/neurosurgery.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "न्यूरोसर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ न्यूरोसर्जरी एवं ब्रेन-स्पाइन अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में ब्रेन ट्यूमर, स्पाइन सर्जरी, हेड इंजरी व न्यूरो-इमरजेंसी का सर्वोत्तम इलाज — पूर्वांचल, यूपी और बिहार का भरोसेमंद न्यूरोसाइंस केंद्र।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ न्यूरोसर्जन",
+      "ब्रेन और रीढ़ की हड्डी का अस्पताल यूपी",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "न्यूरोसर्जरी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "न्यूरोसर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ न्यूरोसर्जरी एवं ब्रेन-स्पाइन अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में ब्रेन ट्यूमर, स्पाइन सर्जरी, हेड इंजरी व न्यूरो-इमरजेंसी का सर्वोत्तम इलाज — पूर्वांचल, यूपी और बिहार का भरोसेमंद न्यूरोसाइंस केंद्र।",
       "url": "/hi/services/neurosurgery",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/neurosurgery.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "न्यूरोसर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "न्यूरोसर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ न्यूरोसर्जरी एवं ब्रेन-स्पाइन अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में ब्रेन ट्यूमर, स्पाइन सर्जरी, हेड इंजरी व न्यूरो-इमरजेंसी का सर्वोत्तम इलाज — पूर्वांचल, यूपी और बिहार का भरोसेमंद न्यूरोसाइंस केंद्र।",
       "images": [
-        "/images/services/neurosurgery.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

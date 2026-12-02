@@ -198,7 +198,7 @@ const SliderCard = ({ props, t }: { props: DepartmentData; t: (key: string) => s
                             )}
                             fill
                             sizes="(max-width: 768px) 90vw, 320px"
-                            alt={props.name}
+                            alt={`${props.name} department at Synergy Hospital Gorakhpur Purvanchal`}
                             priority={props.index === 0}
                             loading={props.index === 0 ? undefined : "lazy"}
                         />

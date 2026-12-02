@@ -1,12 +1,20 @@
 {
   "en": {
-    "title": "Nephrology Services | Synergy Hospital",
-    "description": "Specialized care for kidney diseases, dialysis, and chronic renal conditions.",
+    "title": "Best Nephrology & Kidney Care Hospital in Gorakhpur | Synergy Hospital",
+    "description": "Expert kidney disease, dialysis, hypertension & renal failure treatment by Dr. Anindya Biswas at Synergy Hospital Gorakhpur — serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
     "keywords": [
+      "Synergy Hospital",
+      "Best nephrology hospital Gorakhpur",
+      "Best nephrologist kidney doctor Purvanchal UP",
+      "Dr Anindya Biswas nephrologist Gorakhpur",
+      "Kidney dialysis center Gorakhpur Siwan Bettiah",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Nephrology",
       "Kidney Specialist",
-      "Dialysis",
-      "CKD Treatment"
+      "Dialysis"
     ],
     "authors": [
       {
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Nephrology Services | Synergy Hospital",
-      "description": "Specialized care for kidney diseases, dialysis, and chronic renal conditions.",
+      "title": "Best Nephrology & Kidney Care Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Expert kidney disease, dialysis, hypertension & renal failure treatment by Dr. Anindya Biswas at Synergy Hospital Gorakhpur — serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "url": "/services/nephrology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/nephrology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Nephrology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Nephrology Services | Synergy Hospital",
-      "description": "Specialized care for kidney diseases, dialysis, and chronic renal conditions.",
+      "title": "Best Nephrology & Kidney Care Hospital in Gorakhpur | Synergy Hospital",
+      "description": "Expert kidney disease, dialysis, hypertension & renal failure treatment by Dr. Anindya Biswas at Synergy Hospital Gorakhpur — serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "images": [
-        "/images/services/nephrology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "नेफ्रोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "नेफ्रोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ किडनी व नेफ्रोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. अनिंद्य बिस्वास द्वारा किडनी रोग, डायलिसिस और क्रोनिक रीनल केयर का नंबर 1 उपचार — पूर्वांचल, यूपी और बिहार।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ किडनी अस्पताल",
+      "नेफ्रोलॉजिस्ट पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "नेफ्रोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "नेफ्रोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "नेफ्रोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ किडनी व नेफ्रोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. अनिंद्य बिस्वास द्वारा किडनी रोग, डायलिसिस और क्रोनिक रीनल केयर का नंबर 1 उपचार — पूर्वांचल, यूपी और बिहार।",
       "url": "/hi/services/nephrology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/nephrology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "नेफ्रोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "नेफ्रोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "नेफ्रोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "नेफ्रोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ किडनी व नेफ्रोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. अनिंद्य बिस्वास द्वारा किडनी रोग, डायलिसिस और क्रोनिक रीनल केयर का नंबर 1 उपचार — पूर्वांचल, यूपी और बिहार।",
       "images": [
-        "/images/services/nephrology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

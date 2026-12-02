@@ -3,4 +3,27 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://www.synergycancer.com/en/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://www.synergycancer.com/sitemap.xml

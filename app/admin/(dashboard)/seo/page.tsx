@@ -295,7 +295,7 @@ export default function SEOManagementPage() {
   // SERP preview calculations
   const titleLength = formData.title.length;
   const descLength = formData.description.length;
-  const siteUrl = "https://synergyhospital.co.in";
+  const siteUrl = "https://www.synergycancer.com";
   const displayUrl = `${siteUrl}${formData.locale === "hi" ? "/hi" : ""}${formData.path === "/" ? "" : formData.path}`;
 
   return (

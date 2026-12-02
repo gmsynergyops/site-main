@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Cancer Prevention Tips & Healthy Living | Synergy Health Library",
-    "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital.",
+    "title": "Cancer Prevention Tips & Healthy Living | Synergy Hospital Gorakhpur Health Library",
+    "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cancer Prevention",
       "Healthy Lifestyle",
       "Preventive Care",
@@ -15,19 +20,19 @@
       }
     ],
     "openGraph": {
-      "title": "Cancer Prevention Tips & Healthy Living | Synergy Health Library",
-      "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital.",
+      "title": "Cancer Prevention Tips & Healthy Living | Synergy Hospital Gorakhpur Health Library",
+      "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/health-library/prevention",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Cancer Prevention Tips & Healthy Living | Synergy Health Library"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +51,22 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Cancer Prevention Tips & Healthy Living | Synergy Health Library",
-      "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital.",
+      "title": "Cancer Prevention Tips & Healthy Living | Synergy Hospital Gorakhpur Health Library",
+      "description": "Practical tips, risk factors reduction, and lifestyle guidelines to lower cancer risk. Expert guidance from Synergy Hospital. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
     "title": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी",
-    "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन।",
+    "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कैंसर रोकथाम",
       "स्वस्थ जीवनशैली",
       "निवारक देखभाल",
@@ -71,15 +80,15 @@
     ],
     "openGraph": {
       "title": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी",
-      "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन।",
+      "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/health-library/prevention",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी"
+          "alt": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -102,9 +111,9 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "कैंसर होने से पहले ही उसकी रोकथाम करें | सिनर्जी हेल्थ लाइब्रेरी",
-      "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन।",
+      "description": "कैंसर के जोखिम को कम करने के लिए व्यावहारिक सुझाव और जीवनशैली में बदलाव। सिनर्जी अस्पताल द्वारा विशेषज्ञ मार्गदर्शन। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

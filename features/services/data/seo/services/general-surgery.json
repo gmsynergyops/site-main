@@ -1,12 +1,20 @@
 {
   "en": {
-    "title": "General Surgery | Synergy Hospital",
-    "description": "Expert surgical procedures for a wide range of general and abdominal conditions.",
+    "title": "Minimal Invasive, Gastrosurgery, Burn & Plastic Surgery | Synergy Hospital Gorakhpur",
+    "description": "Best minimal invasive laparoscopic surgery, gastrosurgery, burn & reconstructive plastic surgery at Synergy Hospital Gorakhpur with Dr. D.P. Singh & Dr. Varun Shukla serving UP, Bihar & Purvanchal.",
     "keywords": [
+      "Synergy Hospital",
+      "Best minimal invasive surgery Gorakhpur",
+      "Department of Burn and Plastic Surgery Gorakhpur",
+      "Dr D P Singh general surgery",
+      "Dr Varun Shukla burn plastic surgery",
+      "Best gastrosurgery laparoscopic hospital Purvanchal UP",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "General Surgery",
-      "Appendix Surgery",
-      "Gallbladder Removal",
-      "Hernia Repair"
+      "Appendix Surgery"
     ],
     "authors": [
       {
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "General Surgery | Synergy Hospital",
-      "description": "Expert surgical procedures for a wide range of general and abdominal conditions.",
+      "title": "Minimal Invasive, Gastrosurgery, Burn & Plastic Surgery | Synergy Hospital Gorakhpur",
+      "description": "Best minimal invasive laparoscopic surgery, gastrosurgery, burn & reconstructive plastic surgery at Synergy Hospital Gorakhpur with Dr. D.P. Singh & Dr. Varun Shukla serving UP, Bihar & Purvanchal.",
       "url": "/services/general-surgery",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/general-surgery.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "General Surgery | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "General Surgery | Synergy Hospital",
-      "description": "Expert surgical procedures for a wide range of general and abdominal conditions.",
+      "title": "Minimal Invasive, Gastrosurgery, Burn & Plastic Surgery | Synergy Hospital Gorakhpur",
+      "description": "Best minimal invasive laparoscopic surgery, gastrosurgery, burn & reconstructive plastic surgery at Synergy Hospital Gorakhpur with Dr. D.P. Singh & Dr. Varun Shukla serving UP, Bihar & Purvanchal.",
       "images": [
-        "/images/services/general-surgery.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "जनरल सर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "जनरल सर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "मिनिमल इनवेसिव, गैस्ट्रोसर्जरी एवं बर्न-प्लास्टिक सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. डी.पी. सिंह व डॉ. वरुण शुक्ला द्वारा दूरबीन सर्जरी (लैप्रोस्कोपिक), गैस्ट्रोसर्जरी और बर्न-प्लास्टिक सर्जरी — पूर्वांचल व यूपी का सर्वश्रेष्ठ केंद्र।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर दूरबीन सर्जरी अस्पताल",
+      "बर्न और प्लास्टिक सर्जरी पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "जनरल सर्जरी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "जनरल सर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "जनरल सर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "मिनिमल इनवेसिव, गैस्ट्रोसर्जरी एवं बर्न-प्लास्टिक सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. डी.पी. सिंह व डॉ. वरुण शुक्ला द्वारा दूरबीन सर्जरी (लैप्रोस्कोपिक), गैस्ट्रोसर्जरी और बर्न-प्लास्टिक सर्जरी — पूर्वांचल व यूपी का सर्वश्रेष्ठ केंद्र।",
       "url": "/hi/services/general-surgery",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/general-surgery.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "जनरल सर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "जनरल सर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "जनरल सर्जरी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "जनरल सर्जरी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "मिनिमल इनवेसिव, गैस्ट्रोसर्जरी एवं बर्न-प्लास्टिक सर्जरी | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. डी.पी. सिंह व डॉ. वरुण शुक्ला द्वारा दूरबीन सर्जरी (लैप्रोस्कोपिक), गैस्ट्रोसर्जरी और बर्न-प्लास्टिक सर्जरी — पूर्वांचल व यूपी का सर्वश्रेष्ठ केंद्र।",
       "images": [
-        "/images/services/general-surgery.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

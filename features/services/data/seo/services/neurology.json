@@ -1,12 +1,20 @@
 {
   "en": {
-    "title": "Neurology Services | Synergy Hospital",
-    "description": "Comprehensive care for neurological conditions including stroke, epilepsy, and migraines.",
+    "title": "Best Neuroscience & Neurology Hospital in Gorakhpur, Purvanchal | Synergy Hospital",
+    "description": "Synergy Hospital's Department of Neurosciences offers stroke ICU, epilepsy, migraine & nerve disorder care with Dr. Anurag Singh in Gorakhpur — serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
     "keywords": [
+      "Synergy Hospital",
+      "Best neuroscience hospital Gorakhpur",
+      "Best neurologist in Purvanchal UP",
+      "Neurosurgery and neurology Gorakhpur",
+      "Dr Anurag Singh neurologist Gorakhpur",
+      "Stroke paralysis hospital Deoria Siwan Bettiah",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Neurology",
-      "Brain Health",
-      "Stroke Treatment",
-      "Neurological Disorders"
+      "Brain Health"
     ],
     "authors": [
       {
@@ -14,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Neurology Services | Synergy Hospital",
-      "description": "Comprehensive care for neurological conditions including stroke, epilepsy, and migraines.",
+      "title": "Best Neuroscience & Neurology Hospital in Gorakhpur, Purvanchal | Synergy Hospital",
+      "description": "Synergy Hospital's Department of Neurosciences offers stroke ICU, epilepsy, migraine & nerve disorder care with Dr. Anurag Singh in Gorakhpur — serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "url": "/services/neurology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/neurology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Neurology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -45,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Neurology Services | Synergy Hospital",
-      "description": "Comprehensive care for neurological conditions including stroke, epilepsy, and migraines.",
+      "title": "Best Neuroscience & Neurology Hospital in Gorakhpur, Purvanchal | Synergy Hospital",
+      "description": "Synergy Hospital's Department of Neurosciences offers stroke ICU, epilepsy, migraine & nerve disorder care with Dr. Anurag Singh in Gorakhpur — serving Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "images": [
-        "/images/services/neurology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "न्यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "न्यूरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ न्यूरोसाइंस व न्यूरोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर का न्यूरोसाइंसेज विभाग (डॉ. अनुराग सिंह) — लकवा, स्ट्रोक, मिर्गी, माइग्रेन और नसों के रोगों का पूर्वांचल व यूपी में नंबर 1 इलाज।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ न्यूरो अस्पताल",
+      "न्यूरोलॉजिस्ट पूर्वांचल सिवान बेतिया",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "न्यूरोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -69,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "न्यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "न्यूरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ न्यूरोसाइंस व न्यूरोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर का न्यूरोसाइंसेज विभाग (डॉ. अनुराग सिंह) — लकवा, स्ट्रोक, मिर्गी, माइग्रेन और नसों के रोगों का पूर्वांचल व यूपी में नंबर 1 इलाज।",
       "url": "/hi/services/neurology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/neurology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "न्यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "न्यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -100,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "न्यूरोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "न्यूरोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ न्यूरोसाइंस व न्यूरोलॉजी अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर का न्यूरोसाइंसेज विभाग (डॉ. अनुराग सिंह) — लकवा, स्ट्रोक, मिर्गी, माइग्रेन और नसों के रोगों का पूर्वांचल व यूपी में नंबर 1 इलाज।",
       "images": [
-        "/images/services/neurology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

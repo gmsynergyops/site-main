@@ -1,13 +1,20 @@
 {
   "en": {
-    "title": "Cardiology Services | Synergy Hospital",
-    "description": "Advanced cardiac care for diagnosis, treatment, and prevention of heart-related diseases.",
+    "title": "Best Cardiology & Heart Care Hospital in Gorakhpur & Purvanchal | Synergy Hospital",
+    "description": "Consult Dr. Shubham Srivastava at Synergy Hospital Gorakhpur for 2D Echo, ECG, angiography, heart failure & cardiac critical care across Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
     "keywords": [
+      "Synergy Hospital",
+      "Best cardiology hospital Gorakhpur",
+      "Best cardiologist Purvanchal UP",
+      "Dr Shubham Srivastava cardiologist Gorakhpur",
+      "Heart specialist Siwan Bettiah Deoria Kushinagar",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Cardiology",
       "Heart Specialist",
-      "Cardiac Care",
-      "ECG",
-      "Angioplasty"
+      "Cardiac Care"
     ],
     "authors": [
       {
@@ -15,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Cardiology Services | Synergy Hospital",
-      "description": "Advanced cardiac care for diagnosis, treatment, and prevention of heart-related diseases.",
+      "title": "Best Cardiology & Heart Care Hospital in Gorakhpur & Purvanchal | Synergy Hospital",
+      "description": "Consult Dr. Shubham Srivastava at Synergy Hospital Gorakhpur for 2D Echo, ECG, angiography, heart failure & cardiac critical care across Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "url": "/services/cardiology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/cardiology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Cardiology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -46,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Cardiology Services | Synergy Hospital",
-      "description": "Advanced cardiac care for diagnosis, treatment, and prevention of heart-related diseases.",
+      "title": "Best Cardiology & Heart Care Hospital in Gorakhpur & Purvanchal | Synergy Hospital",
+      "description": "Consult Dr. Shubham Srivastava at Synergy Hospital Gorakhpur for 2D Echo, ECG, angiography, heart failure & cardiac critical care across Purvanchal, UP, Siwan, Bettiah & Ayodhya.",
       "images": [
-        "/images/services/cardiology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "कार्डियोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "कार्डियोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ हृदय रोग (कार्डियोलॉजी) अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. शुभम श्रीवास्तव द्वारा हृदय रोग, ईसीजी, इको व कार्डियक केयर का सर्वोत्तम इलाज — पूर्वांचल, यूपी और बिहार के मरीजों के लिए।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर सर्वश्रेष्ठ हृदय रोग अस्पताल",
+      "कार्डियोलॉजिस्ट पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "कार्डियोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -70,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "कार्डियोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "कार्डियोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ हृदय रोग (कार्डियोलॉजी) अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. शुभम श्रीवास्तव द्वारा हृदय रोग, ईसीजी, इको व कार्डियक केयर का सर्वोत्तम इलाज — पूर्वांचल, यूपी और बिहार के मरीजों के लिए।",
       "url": "/hi/services/cardiology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/cardiology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "कार्डियोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "कार्डियोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -101,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "कार्डियोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "कार्डियोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ हृदय रोग (कार्डियोलॉजी) अस्पताल गोरखपुर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर में डॉ. शुभम श्रीवास्तव द्वारा हृदय रोग, ईसीजी, इको व कार्डियक केयर का सर्वोत्तम इलाज — पूर्वांचल, यूपी और बिहार के मरीजों के लिए।",
       "images": [
-        "/images/services/cardiology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

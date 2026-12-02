@@ -1,14 +1,20 @@
 {
   "en": {
-    "title": "Find Your Doctor - Expert Oncologists & Specialists | Synergy Hospital",
-    "description": "Meet our team of experienced doctors, oncologists, and surgical specialists at Synergy Super Speciality Hospital Gorakhpur. Book your appointment online.",
+    "title": "Best Doctors in Gorakhpur & Purvanchal | Oncologists & Specialists | Synergy Hospital",
+    "description": "Consult the best oncologists, neurosurgeons, neurologists, gastroenterologists, gastrosurgeons, orthopedicians, urologists & cardiologists at Synergy Hospital Gorakhpur — Dr. Alok Tiwari, Dr. Saurabh Mishra, Dr. Anjali Jain & 25+ doctors serving UP, Bihar & Delhi NCR.",
     "keywords": [
-      "Synergy Hospital Doctors",
-      "Oncologists in Gorakhpur",
-      "Cancer Specialists Gorakhpur",
-      "Best Surgeons Gorakhpur",
-      "Doctor Consultation Synergy Hospital",
-      "Gorakhpur Specialist Doctors"
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
+      "Best doctors in Gorakhpur Purvanchal",
+      "Dr Alok Tiwari Synergy Hospital",
+      "Dr Saurabh Mishra Oncologist Gorakhpur",
+      "Dr Anjali Jain Gynecologic Oncologist",
+      "Best orthopedicians Gorakhpur",
+      "Best neurosurgeon neurologist Gorakhpur",
+      "Best gastroenterologist urologist Gorakhpur"
     ],
     "authors": [
       {
@@ -16,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Find Your Doctor - Expert Physicians & Oncologists | Synergy Hospital",
-      "description": "Connect with top cancer specialists, surgical oncologists, and physicians dedicated to your health at Synergy Super Speciality Hospital Gorakhpur.",
+      "title": "Best Doctors in Gorakhpur & Purvanchal | Oncologists & Specialists | Synergy Hospital",
+      "description": "Consult the best oncologists, neurosurgeons, neurologists, gastroenterologists, gastrosurgeons, orthopedicians, urologists & cardiologists at Synergy Hospital Gorakhpur — Dr. Alok Tiwari, Dr. Saurabh Mishra, Dr. Anjali Jain & 25+ doctors serving UP, Bihar & Delhi NCR.",
       "url": "/doctors/all",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "Synergy Hospital Doctors Team"
+          "alt": "Synergy Hospital Doctors Team Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -47,24 +53,28 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Find Your Doctor - Synergy Super Speciality Hospital Gorakhpur",
-      "description": "Consult leading cancer specialists and doctors at Synergy Hospital Gorakhpur. View doctor profiles and schedules.",
+      "title": "Best Doctors in Gorakhpur & Purvanchal | Oncologists & Specialists | Synergy Hospital",
+      "description": "Consult the best oncologists, neurosurgeons, neurologists, gastroenterologists, gastrosurgeons, orthopedicians, urologists & cardiologists at Synergy Hospital Gorakhpur — Dr. Alok Tiwari, Dr. Saurabh Mishra, Dr. Anjali Jain & 25+ doctors serving UP, Bihar & Delhi NCR.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "अपना डॉक्टर खोजें - विशेषज्ञ ऑन्कोलॉजिस्ट और चिकित्सक | सिनर्जी अस्पताल",
-    "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में हमारे अनुभवी डॉक्टरों, ऑन्कोलॉजिस्ट और सर्जिकल विशेषज्ञों से मिलें। अपनी अपॉइंटमेंट ऑनलाइन बुक करें।",
+    "title": "गोरखपुर व पूर्वांचल के सर्वश्रेष्ठ डॉक्टर | सिनर्जी हॉस्पिटल",
+    "description": "सिनर्जी हॉस्पिटल गोरखपुर के सर्वश्रेष्ठ कैंसर विशेषज्ञ, न्यूरोसर्जन, गैस्ट्रो सर्जन, ऑर्थोपेडिक, यूरोलॉजिस्ट और कार्डियोलॉजिस्ट से मिलें — डॉ. आलोक तिवारी, डॉ. सौरभ मिश्रा, डॉ. अंजलि जैन व 25+ विशेषज्ञ डॉक्टर।",
     "keywords": [
-      "सिनर्जी अस्पताल डॉक्टर",
-      "गोरखपुर में ऑन्कोलॉजिस्ट",
-      "कैंसर विशेषज्ञ गोरखपुर",
-      "सर्वश्रेष्ठ सर्जन गोरखपुर",
-      "डॉक्टर परामर्श सिनर्जी अस्पताल",
-      "गोरखपुर विशेषज्ञ चिकित्सक"
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
+      "गोरखपुर के सर्वश्रेष्ठ डॉक्टर",
+      "पूर्वांचल सर्वश्रेष्ठ कैंसर डॉक्टर",
+      "डॉ आलोक तिवारी गोरखपुर",
+      "डॉ सौरभ मिश्रा ऑन्कोलॉजिस्ट",
+      "डॉ अंजलि जैन महिला कैंसर विशेषज्ञ",
+      "न्यूरो गैस्ट्रो ऑर्थो यूरोलॉजी डॉक्टर गोरखपुर"
     ],
     "authors": [
       {
@@ -72,16 +82,16 @@
       }
     ],
     "openGraph": {
-      "title": "अपना डॉक्टर खोजें - विशेषज्ञ चिकित्सक और ऑन्कोलॉजिस्ट | सिनर्जी अस्पताल",
-      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर में अपने स्वास्थ्य के लिए समर्पित शीर्ष कैंसर विशेषज्ञों, सर्जिकल ऑन्कोलॉजिस्ट और चिकित्सकों से जुड़ें।",
+      "title": "गोरखपुर व पूर्वांचल के सर्वश्रेष्ठ डॉक्टर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर के सर्वश्रेष्ठ कैंसर विशेषज्ञ, न्यूरोसर्जन, गैस्ट्रो सर्जन, ऑर्थोपेडिक, यूरोलॉजिस्ट और कार्डियोलॉजिस्ट से मिलें — डॉ. आलोक तिवारी, डॉ. सौरभ मिश्रा, डॉ. अंजलि जैन व 25+ विशेषज्ञ डॉक्टर।",
       "url": "/hi/doctors/all",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी अस्पताल डॉक्टर्स टीम"
+          "alt": "सिनर्जी हॉस्पिटल डॉक्टर टीम गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -103,10 +113,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "अपना डॉक्टर खोजें - सिनर्जी सुपर स्पेशलिटी अस्पताल गोरखपुर",
-      "description": "सिनर्जी अस्पताल गोरखपुर में प्रमुख कैंसर विशेषज्ञों और डॉक्टरों से परामर्श लें। डॉक्टर प्रोफाइल और शेड्यूल देखें।",
+      "title": "गोरखपुर व पूर्वांचल के सर्वश्रेष्ठ डॉक्टर | सिनर्जी हॉस्पिटल",
+      "description": "सिनर्जी हॉस्पिटल गोरखपुर के सर्वश्रेष्ठ कैंसर विशेषज्ञ, न्यूरोसर्जन, गैस्ट्रो सर्जन, ऑर्थोपेडिक, यूरोलॉजिस्ट और कार्डियोलॉजिस्ट से मिलें — डॉ. आलोक तिवारी, डॉ. सौरभ मिश्रा, डॉ. अंजलि जैन व 25+ विशेषज्ञ डॉक्टर।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

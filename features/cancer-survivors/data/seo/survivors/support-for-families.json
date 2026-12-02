@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Support for Families and Caregivers",
-    "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients.",
+    "title": "Support for Families and Caregivers | Gorakhpur, UP",
+    "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Caregiver Support",
       "Cancer Family Help",
       "Synergy Support"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Support for Families and Caregivers",
-      "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients.",
+      "title": "Support for Families and Caregivers | Gorakhpur, UP",
+      "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/survivors/support-for-families",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +27,10 @@
           "url": "/health-library/banner/cancer-prevention.png",
           "width": 1200,
           "height": 630,
-          "alt": "Support for Families and Caregivers"
+          "alt": "Support for Families and Caregivers | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Support for Families and Caregivers",
-      "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients.",
+      "title": "Support for Families and Caregivers | Gorakhpur, UP",
+      "description": "We provide emotional reassurance, treatment guidance, and care instructions for families of cancer patients. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/health-library/banner/cancer-prevention.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल",
-    "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं।",
+    "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "देखभालकर्ता सहायता",
       "मरीज परिवार परामर्श",
       "कैंसर सहायता",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल",
-      "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं।",
+      "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/survivors/support-for-families",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/health-library/banner/cancer-prevention.png",
           "width": 1200,
           "height": 630,
-          "alt": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल"
+          "alt": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "परिवार और देखभालकर्ताओं के लिए सहायता - सिनर्जी अस्पताल",
-      "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं।",
+      "description": "कैंसर मरीज के परिवारों को भावनात्मक संबल, देखभाल संबंधी मार्गदर्शन और आवश्यक सहायता सेवाएं। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/health-library/banner/cancer-prevention.png"
       ],

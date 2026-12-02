@@ -3,6 +3,11 @@
     "title": "Media Center - News, Press Releases & Gallery | Synergy Hospital",
     "description": "Stay updated with the latest news, press releases, clinical breakthroughs, and media coverage from Synergy Super Speciality Hospital, Gorakhpur.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Synergy Hospital media",
       "Synergy news",
       "hospital press release Gorakhpur",
@@ -17,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Media Center - Synergy Super Speciality Hospital",
-      "description": "Catch all the latest healthcare updates, television broadcasts, press releases, and media gallery from Synergy Hospital Gorakhpur.",
+      "title": "Media Center - News, Press Releases & Gallery | Synergy Hospital",
+      "description": "Stay updated with the latest news, press releases, clinical breakthroughs, and media coverage from Synergy Super Speciality Hospital, Gorakhpur.",
       "url": "/media-center",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Synergy Super Speciality Hospital Media Center"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -48,10 +53,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Media Center - Synergy Super Speciality Hospital",
-      "description": "Explore the latest hospital media coverage, health stories, and official announcements from Synergy Hospital, Gorakhpur.",
+      "title": "Media Center - News, Press Releases & Gallery | Synergy Hospital",
+      "description": "Stay updated with the latest news, press releases, clinical breakthroughs, and media coverage from Synergy Super Speciality Hospital, Gorakhpur.",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
@@ -60,6 +65,10 @@
     "title": "मीडिया सेंटर - समाचार, प्रेस विज्ञप्तियां एवं गैलरी | सिनर्जी अस्पताल",
     "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, गोरखपुर से नवीनतम समाचारों, आधिकारिक प्रेस विज्ञप्तियों, चिकित्सीय सफलताओं और मीडिया कवरेज से अपडेट रहें।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "सिनर्जी अस्पताल मीडिया",
       "सिनर्जी समाचार",
       "अस्पताल प्रेस विज्ञप्ति गोरखपुर",
@@ -74,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "मीडिया सेंटर - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "सिनर्जी अस्पताल गोरखपुर के सभी नवीनतम स्वास्थ्य अपडेट, टीवी प्रसारण, प्रेस विज्ञप्तियां और मीडिया गैलरी देखें।",
+      "title": "मीडिया सेंटर - समाचार, प्रेस विज्ञप्तियां एवं गैलरी | सिनर्जी अस्पताल",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, गोरखपुर से नवीनतम समाचारों, आधिकारिक प्रेस विज्ञप्तियों, चिकित्सीय सफलताओं और मीडिया कवरेज से अपडेट रहें।",
       "url": "/hi/media-center",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/og-image-home.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल मीडिया सेंटर"
+          "alt": "सिनर्जी सुपर स्पेशलिटी अस्पताल मीडिया सेंटर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -105,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "मीडिया सेंटर - सिनर्जी सुपर स्पेशलिटी अस्पताल",
-      "description": "सिनर्जी अस्पताल गोरखपुर से नवीनतम मीडिया कवरेज, स्वास्थ्य रिपोर्ट और आधिकारिक घोषणाएं देखें।",
+      "title": "मीडिया सेंटर - समाचार, प्रेस विज्ञप्तियां एवं गैलरी | सिनर्जी अस्पताल",
+      "description": "सिनर्जी सुपर स्पेशलिटी अस्पताल, गोरखपुर से नवीनतम समाचारों, आधिकारिक प्रेस विज्ञप्तियों, चिकित्सीय सफलताओं और मीडिया कवरेज से अपडेट रहें।",
       "images": [
-        "/og-image-home.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

@@ -1,8 +1,17 @@
 {
   "en": {
-    "title": "Radiation Oncology Services | Synergy Hospital",
-    "description": "Cutting-edge radiation therapies for precise targeting of cancer cells.",
+    "title": "Best Radiation Oncology (IMRT, IGRT, VMAT, LINAC) | Synergy Hospital Gorakhpur",
+    "description": "Precision Linear Accelerator radiotherapy (IMRT, IGRT, VMAT, Brachytherapy) led by Dr. C.P. Awasthi at Synergy Hospital Khajanchi Chauraha, Gorakhpur serving UP, Siwan, Bettiah & Ayodhya.",
     "keywords": [
+      "Synergy Hospital",
+      "Best radiation oncology center Gorakhpur",
+      "Linear Accelerator LINAC radiotherapy Purvanchal UP",
+      "Dr C P Awasthi radiation oncologist",
+      "IMRT IGRT VMAT Gorakhpur Siwan Bettiah",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Radiation Oncology",
       "Radiation Therapy",
       "Cancer Radiation Treatment"
@@ -13,19 +22,19 @@
       }
     ],
     "openGraph": {
-      "title": "Radiation Oncology Services | Synergy Hospital",
-      "description": "Cutting-edge radiation therapies for precise targeting of cancer cells.",
+      "title": "Best Radiation Oncology (IMRT, IGRT, VMAT, LINAC) | Synergy Hospital Gorakhpur",
+      "description": "Precision Linear Accelerator radiotherapy (IMRT, IGRT, VMAT, Brachytherapy) led by Dr. C.P. Awasthi at Synergy Hospital Khajanchi Chauraha, Gorakhpur serving UP, Siwan, Bettiah & Ayodhya.",
       "url": "/services/radiation-oncology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
         {
-          "url": "/images/services/radiation-oncology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
           "alt": "Radiation Oncology Services | Synergy Hospital"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,18 +53,24 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Radiation Oncology Services | Synergy Hospital",
-      "description": "Cutting-edge radiation therapies for precise targeting of cancer cells.",
+      "title": "Best Radiation Oncology (IMRT, IGRT, VMAT, LINAC) | Synergy Hospital Gorakhpur",
+      "description": "Precision Linear Accelerator radiotherapy (IMRT, IGRT, VMAT, Brachytherapy) led by Dr. C.P. Awasthi at Synergy Hospital Khajanchi Chauraha, Gorakhpur serving UP, Siwan, Bettiah & Ayodhya.",
       "images": [
-        "/images/services/radiation-oncology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }
   },
   "hi": {
-    "title": "रेडिएशन ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-    "description": "रेडिएशन ऑन्कोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+    "title": "सर्वश्रेष्ठ रेडिएशन ऑन्कोलॉजी (IMRT, IGRT, LINAC) | सिनर्जी हॉस्पिटल गोरखपुर",
+    "description": "खजांची चौराहा, गोरखपुर स्थित सिनर्जी केंद्र में डॉ. सी.पी. अवस्थी के नेतृत्व में आधुनिक लीनियर एक्सीलरेटर रेडिएशन थेरेपी — पूर्वांचल व बिहार का नंबर 1 केंद्र।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "रेडिएशन कैंसर थेरेपी गोरखपुर",
+      "लीनियर एक्सीलरेटर पूर्वांचल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "रेडिएशन ऑन्कोलॉजी",
       "सिनर्जी अस्पताल गोरखपुर",
       "विशेषज्ञ डॉक्टर",
@@ -68,16 +83,16 @@
       }
     ],
     "openGraph": {
-      "title": "रेडिएशन ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "रेडिएशन ऑन्कोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ रेडिएशन ऑन्कोलॉजी (IMRT, IGRT, LINAC) | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "खजांची चौराहा, गोरखपुर स्थित सिनर्जी केंद्र में डॉ. सी.पी. अवस्थी के नेतृत्व में आधुनिक लीनियर एक्सीलरेटर रेडिएशन थेरेपी — पूर्वांचल व बिहार का नंबर 1 केंद्र।",
       "url": "/hi/services/radiation-oncology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
         {
-          "url": "/images/services/radiation-oncology.jpg",
+          "url": "/fallback-image.webp",
           "width": 1200,
           "height": 630,
-          "alt": "रेडिएशन ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल"
+          "alt": "रेडिएशन ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,10 +114,10 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "रेडिएशन ऑन्कोलॉजी विभाग - उन्नत चिकित्सा देखभाल | सिनर्जी अस्पताल",
-      "description": "रेडिएशन ऑन्कोलॉजी विभाग में सिनर्जी अस्पताल, गोरखपुर द्वारा अनुभवी विशेषज्ञों द्वारा उच्च स्तरीय परामर्श और आधुनिक उपचार प्रदान किया जाता है।",
+      "title": "सर्वश्रेष्ठ रेडिएशन ऑन्कोलॉजी (IMRT, IGRT, LINAC) | सिनर्जी हॉस्पिटल गोरखपुर",
+      "description": "खजांची चौराहा, गोरखपुर स्थित सिनर्जी केंद्र में डॉ. सी.पी. अवस्थी के नेतृत्व में आधुनिक लीनियर एक्सीलरेटर रेडिएशन थेरेपी — पूर्वांचल व बिहार का नंबर 1 केंद्र।",
       "images": [
-        "/images/services/radiation-oncology.jpg"
+        "/fallback-image.webp"
       ],
       "creator": "@synergy_hospital"
     }

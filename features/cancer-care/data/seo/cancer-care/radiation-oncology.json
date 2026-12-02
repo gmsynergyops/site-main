@@ -1,8 +1,15 @@
 {
   "en": {
-    "title": "Radiation Oncology | Advanced Cancer Treatment",
-    "description": "High-precision radiation therapy designed to destroy cancer cells while protecting healthy tissue.",
+    "title": "Best Radiation Oncology & LINAC Radiotherapy | Synergy Hospital Gorakhpur",
+    "description": "High-precision IMRT, IGRT, VMAT, SBRT & brachytherapy led by Dr. C.P. Awasthi at Synergy Hospital Gorakhpur — #1 radiotherapy facility for Purvanchal, UP & Western Bihar.",
     "keywords": [
+      "Synergy Hospital",
+      "Best radiotherapy hospital Gorakhpur Purvanchal UP",
+      "Dr C P Awasthi LINAC radiation",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Radiation Oncology",
       "Radiotherapy",
       "Precision Cancer Treatment"
@@ -13,8 +20,8 @@
       }
     ],
     "openGraph": {
-      "title": "Radiation Oncology | Advanced Cancer Treatment",
-      "description": "High-precision radiation therapy designed to destroy cancer cells while protecting healthy tissue.",
+      "title": "Best Radiation Oncology & LINAC Radiotherapy | Synergy Hospital Gorakhpur",
+      "description": "High-precision IMRT, IGRT, VMAT, SBRT & brachytherapy led by Dr. C.P. Awasthi at Synergy Hospital Gorakhpur — #1 radiotherapy facility for Purvanchal, UP & Western Bihar.",
       "url": "/cancer-care/radiation-oncology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -22,10 +29,10 @@
           "url": "/cancer-care/radiation-oncology.png",
           "width": 1200,
           "height": 630,
-          "alt": "Radiation Oncology | Advanced Cancer Treatment"
+          "alt": "Radiation Oncology | Advanced Cancer Treatment | Synergy Hospital Gorakhpur"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +51,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Radiation Oncology | Advanced Cancer Treatment",
-      "description": "High-precision radiation therapy designed to destroy cancer cells while protecting healthy tissue.",
+      "title": "Best Radiation Oncology & LINAC Radiotherapy | Synergy Hospital Gorakhpur",
+      "description": "High-precision IMRT, IGRT, VMAT, SBRT & brachytherapy led by Dr. C.P. Awasthi at Synergy Hospital Gorakhpur — #1 radiotherapy facility for Purvanchal, UP & Western Bihar.",
       "images": [
         "/cancer-care/radiation-oncology.png"
       ],
@@ -54,8 +61,12 @@
   },
   "hi": {
     "title": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
-    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "रेडिएशन ऑन्कोलॉजी",
       "कैंसर उपचार गोरखपुर",
       "सिनर्जी सुपर स्पेशलिटी अस्पताल",
@@ -68,7 +79,7 @@
     ],
     "openGraph": {
       "title": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
-      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/cancer-care/radiation-oncology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +87,7 @@
           "url": "/cancer-care/radiation-oncology.png",
           "width": 1200,
           "height": 630,
-          "alt": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर"
+          "alt": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +110,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "रेडिएशन ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
-      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/cancer-care/radiation-oncology.png"
       ],

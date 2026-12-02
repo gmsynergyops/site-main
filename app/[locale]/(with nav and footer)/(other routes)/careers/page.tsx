@@ -16,7 +16,7 @@ export async function generateMetadata(props: {
     const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof careersSeo;
     const data = careersSeo[currentLocale] || careersSeo.en;
 
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://synergy-website-alpha.vercel.app").replace(/\/$/, "");
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
     const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/careers" : "/careers");
     const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
 

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { withAuth } from "@features/users/lib/api-guard";
 import { JobVacancy } from "@features/careers/models/JobVacancy";
 import { PERMISSIONS } from "@features/users/lib/rbac";
@@ -36,6 +37,10 @@ export const PATCH = withAuth(
         return NextResponse.json({ error: "Vacancy not found." }, { status: 404 });
       }
 
+      revalidatePath("/careers");
+      revalidatePath("/en/careers");
+      revalidatePath("/hi/careers");
+
       return NextResponse.json({ success: true, vacancy: updated });
     } catch (error: any) {
       console.error("Error updating vacancy:", error);
@@ -61,6 +66,10 @@ export const DELETE = withAuth(
       if (!deleted) {
         return NextResponse.json({ error: "Vacancy not found." }, { status: 404 });
       }
+
+      revalidatePath("/careers");
+      revalidatePath("/en/careers");
+      revalidatePath("/hi/careers");
 
       return NextResponse.json({ success: true, message: "Vacancy deleted successfully." });
     } catch (error: any) {

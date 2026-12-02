@@ -1,8 +1,13 @@
 {
   "en": {
-    "title": "Preventive Oncology & Screening | Synergy Cancer Care",
-    "description": "Early detection saves lives. Learn about our cancer screening programs, risk assessment, and education initiatives.",
+    "title": "Preventive Oncology & Screening | Synergy Hospital Gorakhpur Cancer Care",
+    "description": "Early detection saves lives. Learn about our cancer screening programs, risk assessment, and education initiatives. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
     "keywords": [
+      "Synergy Hospital",
+      "Gorakhpur",
+      "Purvanchal",
+      "Uttar Pradesh",
+      "Siwan Bettiah Ayodhya",
       "Preventive Oncology",
       "Cancer Screening",
       "Early Detection Cancer"
@@ -13,8 +18,8 @@
       }
     ],
     "openGraph": {
-      "title": "Preventive Oncology & Screening | Synergy Cancer Care",
-      "description": "Early detection saves lives. Learn about our cancer screening programs, risk assessment, and education initiatives.",
+      "title": "Preventive Oncology & Screening | Synergy Hospital Gorakhpur Cancer Care",
+      "description": "Early detection saves lives. Learn about our cancer screening programs, risk assessment, and education initiatives. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "url": "/cancer-care/preventive-oncology",
       "siteName": "Synergy Super Speciality Hospital",
       "images": [
@@ -25,7 +30,7 @@
           "alt": "Preventive Oncology & Screening | Synergy Cancer Care"
         }
       ],
-      "locale": "en_US",
+      "locale": "en_IN",
       "type": "website"
     },
     "robots": {
@@ -44,8 +49,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Preventive Oncology & Screening | Synergy Cancer Care",
-      "description": "Early detection saves lives. Learn about our cancer screening programs, risk assessment, and education initiatives.",
+      "title": "Preventive Oncology & Screening | Synergy Hospital Gorakhpur Cancer Care",
+      "description": "Early detection saves lives. Learn about our cancer screening programs, risk assessment, and education initiatives. Available at Synergy Hospital Gorakhpur — Purvanchal & Uttar Pradesh's #1 cancer & super-speciality hospital serving Siwan, Bettiah, Ayodhya & UP.",
       "images": [
         "/cancer-care/preventive-oncology.png"
       ],
@@ -54,8 +59,12 @@
   },
   "hi": {
     "title": "प्रिवेंटिव ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
-    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+    "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
     "keywords": [
+      "सिनर्जी हॉस्पिटल",
+      "गोरखपुर",
+      "पूर्वांचल",
+      "उत्तर प्रदेश",
       "प्रिवेंटिव ऑन्कोलॉजी",
       "कैंसर उपचार गोरखपुर",
       "सिनर्जी सुपर स्पेशलिटी अस्पताल",
@@ -68,7 +77,7 @@
     ],
     "openGraph": {
       "title": "प्रिवेंटिव ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
-      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "url": "/hi/cancer-care/preventive-oncology",
       "siteName": "सिनर्जी सुपर स्पेशलिटी अस्पताल",
       "images": [
@@ -76,7 +85,7 @@
           "url": "/cancer-care/preventive-oncology.png",
           "width": 1200,
           "height": 630,
-          "alt": "प्रिवेंटिव ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर"
+          "alt": "प्रिवेंटिव ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर | Synergy Hospital Gorakhpur"
         }
       ],
       "locale": "hi_IN",
@@ -99,7 +108,7 @@
     "twitter": {
       "card": "summary_large_image",
       "title": "प्रिवेंटिव ऑन्कोलॉजी - सिनर्जी कैंसर संस्थान गोरखपुर",
-      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है।",
+      "description": "सिनर्जी में, कैंसर की देखभाल सिर्फ इलाज के बारे में नहीं है। यह मरीज को समझने, सही दृष्टिकोण की योजना बनाने और निदान से लेकर ठीक होने तक पूरा समर्थन प्रदान करने के बारे में है। सिनर्जी हॉस्पिटल गोरखपुर (पूर्वांचल, यूपी व बिहार) में उपलब्ध।",
       "images": [
         "/cancer-care/preventive-oncology.png"
       ],
