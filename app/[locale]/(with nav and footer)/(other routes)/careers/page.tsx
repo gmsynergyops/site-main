@@ -6,7 +6,7 @@ import CareersVacanciesSection, { VacancyItem } from '@features/careers/componen
 import defaultVacancies from "@features/careers/data/cms-json/vacancies.json"
 import careersSeo from "@features/careers/data/seo/careers.json"
 import { getCmsPageData } from "@features/cms/lib/cms-db"
-import { mergeSeoWithDb } from "@features/seo/lib/get-seo"
+import { buildLocalizedSeoMetadata, mergeSeoWithDb } from "@features/seo/lib/get-seo"
 import { SeoJsonLd } from "@features/seo/components/SeoJsonLd"
 
 export async function generateMetadata(props: {
@@ -15,26 +15,7 @@ export async function generateMetadata(props: {
     const { locale = "en" } = await props.params;
     const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof careersSeo;
     const data = careersSeo[currentLocale] || careersSeo.en;
-
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
-    const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/careers" : "/careers");
-    const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
-
-    const baseMeta = {
-        ...data,
-        alternates: {
-            ...data.alternates,
-            canonical: canonicalUrl,
-            languages: {
-                en: `${siteUrl}/careers`,
-                hi: `${siteUrl}/hi/careers`,
-            },
-        },
-        openGraph: {
-            ...data.openGraph,
-            url: canonicalUrl,
-        },
-    } as unknown as Metadata;
+    const baseMeta = buildLocalizedSeoMetadata("/careers", locale, data);
 
     return mergeSeoWithDb("/careers", locale, baseMeta);
 }

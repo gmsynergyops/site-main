@@ -6,6 +6,7 @@ import "../globals.css";
 import { Kantumruy_Pro } from 'next/font/google';
 import UnderMaintenance from "@shared/components/scenes/UnderMaintenance";
 import { routing } from "@/i18n/routing";
+import { getSiteUrl } from "@features/seo/lib/get-seo";
 
 // Rely on on-demand revalidatePath() from admin edits; 24h fallback avoids unnecessary 60s ISR churn.
 export const revalidate = 86400;
@@ -21,7 +22,7 @@ const kantumruy = Kantumruy_Pro({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://www.synergycancer.com"),
+    metadataBase: new URL(getSiteUrl()),
     title: {
         default: "Synergy Super Speciality Hospital & Cancer Institute | Gorakhpur",
         template: "%s | Synergy Hospital Gorakhpur",

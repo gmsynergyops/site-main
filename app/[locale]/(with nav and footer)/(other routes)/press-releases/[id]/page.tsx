@@ -19,6 +19,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import ShareButton from "@shared/components/ShareButton";
+import { buildLocalizedSeoMetadata } from "@features/seo/lib/get-seo";
 
 export async function generateMetadata({
   params,
@@ -40,7 +41,7 @@ export async function generateMetadata({
     };
   }
 
-  return {
+  return buildLocalizedSeoMetadata(`/press-releases/${awaitedParams.id}`, locale, {
     title: `${release.title} | Synergy Super Speciality Hospital`,
     description: release.summary,
     openGraph: {
@@ -48,7 +49,7 @@ export async function generateMetadata({
       description: release.summary,
       images: [{ url: release.image }],
     },
-  };
+  });
 }
 
 export async function generateStaticParams(): Promise<{ id: string }[]> {

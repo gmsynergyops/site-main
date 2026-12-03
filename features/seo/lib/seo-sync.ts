@@ -141,7 +141,8 @@ export async function syncSEORecordToJson(record: {
     locObj.openGraph = locObj.openGraph || {};
     locObj.openGraph.title = (record.ogTitle || record.title).trim();
     locObj.openGraph.description = (record.ogDescription || record.description).trim();
-    locObj.openGraph.url = record.canonicalUrl || (locale === "hi" ? `/hi${record.path}` : record.path);
+    const localizedPath = `/${locale === "hi" ? "hi" : "en"}${record.path === "/" ? "" : record.path}`;
+    locObj.openGraph.url = record.canonicalUrl || localizedPath;
 
     if (record.ogImage) {
       locObj.openGraph.images = [
@@ -164,7 +165,7 @@ export async function syncSEORecordToJson(record: {
 
     // Canonical & Alternates
     locObj.alternates = locObj.alternates || {};
-    locObj.alternates.canonical = record.canonicalUrl || (locale === "hi" ? `/hi${record.path}` : record.path);
+    locObj.alternates.canonical = record.canonicalUrl || localizedPath;
 
     // Robots Directives
     const index = typeof record.robotsIndex === "boolean" ? record.robotsIndex : true;

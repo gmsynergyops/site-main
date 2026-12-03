@@ -21,7 +21,7 @@ import { getLeadershipProfileData } from "@features/leadership/data/cms-json/use
 import leadershipProfilesJson from "@features/leadership/data/cms-json/leadership-profiles.json";
 import { connectDB } from "@shared/lib/mongodb";
 import { Leader } from "@features/leadership/models/Leader";
-import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { buildLocalizedSeoMetadata, mergeSeoWithDb } from "@features/seo/lib/get-seo";
 import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 const SECTION_MAP: Record<string, Record<string, JSX.Element>> = {
@@ -155,29 +155,7 @@ export async function generateMetadata(props: {
     const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof seoFile;
     const data = seoFile[currentLocale] || seoFile.en;
     if (data) {
-      const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
-      const canonicalPath = data.alternates?.canonical || (locale === "hi" ? `/hi/${section}/${slug}` : `/${section}/${slug}`);
-      const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
-
-      const baseMeta = {
-        ...data,
-        alternates: {
-          ...data.alternates,
-          canonical: canonicalUrl,
-          languages: {
-            en: `${siteUrl}/${section}/${slug}`,
-            hi: `${siteUrl}/hi/${section}/${slug}`,
-          },
-        },
-        openGraph: {
-          ...data.openGraph,
-          url: canonicalUrl,
-          images: data.openGraph?.images?.map((img: any) => ({
-            ...img,
-            url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
-          })),
-        },
-      } as unknown as Metadata;
+      const baseMeta = buildLocalizedSeoMetadata(`/${section}/${slug}`, locale, data);
 
       return mergeSeoWithDb(`/${section}/${slug}`, locale, baseMeta);
     }
@@ -200,18 +178,22 @@ export async function generateMetadata(props: {
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
 
-  return mergeSeoWithDb(`/${section}/${slug}`, locale, {
-    title: `${formattedTitle} | Synergy Super Speciality Hospital`,
-    description: `Learn more about ${formattedTitle} from Synergy Super Speciality Hospital and Cancer Institute.`,
-    keywords: [formattedTitle, section, "Synergy Hospital"],
-    robots: {
-      index: true,
-      follow: true,
-    },
-    icons: {
-      icon: "/favicon.ico",
-    },
-  });
+  return mergeSeoWithDb(
+    `/${section}/${slug}`,
+    locale,
+    buildLocalizedSeoMetadata(`/${section}/${slug}`, locale, {
+      title: `${formattedTitle} | Synergy Super Speciality Hospital`,
+      description: `Learn more about ${formattedTitle} from Synergy Super Speciality Hospital and Cancer Institute.`,
+      keywords: [formattedTitle, section, "Synergy Hospital"],
+      robots: {
+        index: true,
+        follow: true,
+      },
+      icons: {
+        icon: "/favicon.ico",
+      },
+    })
+  );
 }
 
 

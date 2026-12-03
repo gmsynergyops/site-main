@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import termsAndConditionsSeo from "@features/website/data/seo/terms-and-conditions.json";
 import { getSiteConfig } from "@features/site-config/data/cms-json/useSiteConfigData";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
+import { buildLocalizedSeoMetadata } from "@features/seo/lib/get-seo";
 
 export async function generateMetadata(props: {
   params: Promise<{ locale?: string }>;
@@ -11,29 +12,7 @@ export async function generateMetadata(props: {
   const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof termsAndConditionsSeo;
   const data = termsAndConditionsSeo[currentLocale] || termsAndConditionsSeo.en;
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
-  const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/terms-and-conditions" : "/terms-and-conditions");
-  const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
-
-  return {
-    ...data,
-    alternates: {
-      ...data.alternates,
-      canonical: canonicalUrl,
-      languages: {
-        en: `${siteUrl}/terms-and-conditions`,
-        hi: `${siteUrl}/hi/terms-and-conditions`,
-      },
-    },
-    openGraph: {
-      ...data.openGraph,
-      url: canonicalUrl,
-      images: data.openGraph?.images?.map((img: any) => ({
-        ...img,
-        url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
-      })),
-    },
-  } as unknown as Metadata;
+  return buildLocalizedSeoMetadata("/terms-and-conditions", locale, data);
 }
 
 export default async function TermsAndConditionsPage(props: {

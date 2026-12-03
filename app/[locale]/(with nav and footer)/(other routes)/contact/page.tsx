@@ -7,7 +7,7 @@ import { MdLocationOn, MdOutlineAlternateEmail, MdPhone } from "react-icons/md";
 import { IconType } from "react-icons/lib";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
-import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { buildLocalizedSeoMetadata, mergeSeoWithDb } from "@features/seo/lib/get-seo";
 import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 const SOCIAL_ICON_MAP: Record<string, IconType> = {
@@ -24,10 +24,14 @@ export async function generateMetadata(props: {
   const { locale } = await props.params;
   const t = await getTranslations({ locale, namespace: "ContactPage.metadata" });
 
-  return mergeSeoWithDb("/contact", locale, {
-    title: t("title"),
-    description: t("description"),
-  });
+  return mergeSeoWithDb(
+    "/contact",
+    locale,
+    buildLocalizedSeoMetadata("/contact", locale, {
+      title: t("title"),
+      description: t("description"),
+    })
+  );
 }
 
 /** Signature element: a quiet EKG pulse line used as a section divider — a hospital's own visual vocabulary, not a generic rule. */

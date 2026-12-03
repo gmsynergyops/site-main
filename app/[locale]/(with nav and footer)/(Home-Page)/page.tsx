@@ -7,7 +7,7 @@ import seoData from "@features/home/data/seo/home.json";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { getMediaCenterFromDb } from "@features/media-center/lib/media-center-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
-import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { buildLocalizedSeoMetadata, mergeSeoWithDb } from "@features/seo/lib/get-seo";
 import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 const InsurancePartners = dynamic(
@@ -21,33 +21,7 @@ export async function generateMetadata(props: {
     const { locale } = await props.params;
     const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof seoData;
     const data = seoData[currentLocale] || seoData.en;
-
-    // Fetch site URL from env (.env NEXT_PUBLIC_SITE_URL) with production fallback
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
-    
-    // Resolve dynamic canonical URL based on locale and siteUrl
-    const canonicalPath = data.alternates?.canonical === "/" ? "" : data.alternates?.canonical || (locale === "hi" ? "/hi" : "");
-    const canonicalUrl = `${siteUrl}${canonicalPath}`;
-
-    const baseMeta = {
-        ...data,
-        alternates: {
-            ...data.alternates,
-            canonical: canonicalUrl,
-            languages: {
-                en: `${siteUrl}`,
-                hi: `${siteUrl}/hi`,
-            },
-        },
-        openGraph: {
-            ...data.openGraph,
-            url: canonicalUrl,
-            images: data.openGraph?.images?.map((img: any) => ({
-                ...img,
-                url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
-            })),
-        },
-    } as unknown as Metadata;
+    const baseMeta = buildLocalizedSeoMetadata("/", locale, data);
 
     return mergeSeoWithDb("/", locale, baseMeta);
 }

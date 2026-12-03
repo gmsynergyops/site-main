@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import seoData from "@features/the-synergy-story/data/seo/the-synergy-story.json";
 import { getCmsPageData } from "@features/cms/lib/cms-db";
 import { CmsDataProvider } from "@features/cms/components/CmsDataProvider";
-import { mergeSeoWithDb } from "@features/seo/lib/get-seo";
+import { buildLocalizedSeoMetadata, mergeSeoWithDb } from "@features/seo/lib/get-seo";
 import { SeoJsonLd } from "@features/seo/components/SeoJsonLd";
 
 export async function generateMetadata(props: {
@@ -16,33 +16,7 @@ export async function generateMetadata(props: {
   const { locale } = await props.params;
   const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof seoData;
   const data = seoData[currentLocale] || seoData.en;
-
-  // Fetch site URL from env (.env NEXT_PUBLIC_SITE_URL) with production fallback
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
-
-  // Resolve dynamic canonical URL based on locale and siteUrl
-  const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/the-synergy-story" : "/the-synergy-story");
-  const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
-
-  const baseMeta = {
-    ...data,
-    alternates: {
-      ...data.alternates,
-      canonical: canonicalUrl,
-      languages: {
-        en: `${siteUrl}/the-synergy-story`,
-        hi: `${siteUrl}/hi/the-synergy-story`,
-      },
-    },
-    openGraph: {
-      ...data.openGraph,
-      url: canonicalUrl,
-      images: data.openGraph?.images?.map((img: any) => ({
-        ...img,
-        url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
-      })),
-    },
-  } as unknown as Metadata;
+  const baseMeta = buildLocalizedSeoMetadata("/the-synergy-story", locale, data);
 
   return mergeSeoWithDb("/the-synergy-story", locale, baseMeta);
 }

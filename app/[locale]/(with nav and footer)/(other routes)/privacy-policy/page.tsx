@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import privacyPolicySeo from '@features/website/data/seo/privacy-policy.json';
 import { getSiteConfig } from '@features/site-config/data/cms-json/useSiteConfigData';
 import { getCmsPageData } from '@features/cms/lib/cms-db';
+import { buildLocalizedSeoMetadata } from '@features/seo/lib/get-seo';
 
 export async function generateMetadata(props: {
   params: Promise<{ locale?: string }>;
@@ -11,29 +12,7 @@ export async function generateMetadata(props: {
   const currentLocale = (locale === "hi" ? "hi" : "en") as keyof typeof privacyPolicySeo;
   const data = privacyPolicySeo[currentLocale] || privacyPolicySeo.en;
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.synergycancer.com").replace(/\/$/, "");
-  const canonicalPath = data.alternates?.canonical || (locale === "hi" ? "/hi/privacy-policy" : "/privacy-policy");
-  const canonicalUrl = `${siteUrl}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`;
-
-  return {
-    ...data,
-    alternates: {
-      ...data.alternates,
-      canonical: canonicalUrl,
-      languages: {
-        en: `${siteUrl}/privacy-policy`,
-        hi: `${siteUrl}/hi/privacy-policy`,
-      },
-    },
-    openGraph: {
-      ...data.openGraph,
-      url: canonicalUrl,
-      images: data.openGraph?.images?.map((img: any) => ({
-        ...img,
-        url: img.url.startsWith("http") ? img.url : `${siteUrl}${img.url}`,
-      })),
-    },
-  } as unknown as Metadata;
+  return buildLocalizedSeoMetadata("/privacy-policy", locale, data);
 }
 
 export default async function PrivacyPolicy(props: {
