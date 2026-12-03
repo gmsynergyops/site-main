@@ -1,7 +1,6 @@
 "use client"
 import { motion, Variants } from "framer-motion";
 import { Link } from "@/i18n/navigation";
-import { useInView } from "react-intersection-observer";
 import { ImageWithFallback } from "@shared/components/ImageWithFallback";
 import { useSupportServices } from "@features/website/data";
 import { useTranslations } from "next-intl";
@@ -10,27 +9,15 @@ const SupportServicesPage = () => {
     const supportServices = useSupportServices();
     const t = useTranslations("supportServicesPage");
 
-    // Animation variants
+    // Animation variants (keep opacity: 1 so SSR and crawlers render content immediately)
     const containerVariants = {
-        hidden: { opacity: 0 },
-        visible: {
-            opacity: 1,
-            transition: {
-                staggerChildren: 0.2,
-            },
-        },
+        hidden: { opacity: 1 },
+        visible: { opacity: 1 },
     };
 
     const cardVariants: Variants = {
-        hidden: { y: 50, opacity: 0 },
-        visible: {
-            y: 0,
-            opacity: 1,
-            transition: {
-                duration: 0.6,
-                ease: "easeOut"
-            },
-        },
+        hidden: { y: 0, opacity: 1 },
+        visible: { y: 0, opacity: 1 },
         hover: {
             y: -10,
             boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)"
@@ -46,41 +33,21 @@ const SupportServicesPage = () => {
         }
     };
 
-    const [ref, inView] = useInView({
-        triggerOnce: true,
-        threshold: 0.1,
-    });
-
     return (
         <div className="min-h-screen bg-linear-to-br from-blue-50 to-gray-50 py-12 px-4 sm:px-6 lg:px-8">
             {/* Header Section */}
-            <motion.div
-                initial={{ opacity: 0, y: -20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-                className="text-center mb-16"
-            >
+            <div className="text-center mb-16">
                 <h1 className="text-4xl font-extrabold text-primary font-display sm:text-5xl sm:tracking-tight lg:text-6xl">
                     {t('title')}
                 </h1>
                 <p className="mt-3 max-w-2xl mx-auto text-xl text-gray-600 sm:mt-4">
                     {t('subtitle')}
                 </p>
-                <motion.div
-                    initial={{ scaleX: 0 }}
-                    animate={{ scaleX: 1 }}
-                    transition={{ delay: 0.3, duration: 0.8 }}
-                    className="mt-8 h-1 bg-linear-to-r from-blue-400 to-teal-400 w-24 mx-auto"
-                />
-            </motion.div>
+                <div className="mt-8 h-1 bg-linear-to-r from-blue-400 to-teal-400 w-24 mx-auto" />
+            </div>
 
             {/* About Synergy Section */}
-            <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.3, duration: 0.8 }}
-                className="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden mb-16 p-8 relative"
-            >
+            <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden mb-16 p-8 relative">
                 <div className="absolute inset-0 bg-linear-to-br from-blue-100 to-teal-100 opacity-20 rounded-xl" />
                 <div className="relative z-10">
                     <h2 className="text-2xl font-bold text-primary font-display mb-4">{t('aboutTitle')}</h2>
@@ -91,13 +58,12 @@ const SupportServicesPage = () => {
                         {t('aboutParagraph2')}
                     </p>
                 </div>
-            </motion.div>
+            </div>
 
             {/* Support Services Grid */}
             <motion.div
-                ref={ref}
-                initial="hidden"
-                animate={inView ? "visible" : "hidden"}
+                initial={false}
+                animate="visible"
                 variants={containerVariants}
                 className="max-w-7xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3"
             >

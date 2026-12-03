@@ -1,11 +1,10 @@
 "use client"
-import React, { useState, useEffect, useRef, useMemo, Suspense } from 'react'
-import { useInView, motion, AnimatePresence } from 'framer-motion'
+import React, { useState, useEffect, useRef, useMemo } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
 import { FaSearch, FaUserMd, FaFilter, FaCalendarAlt, FaClock, FaHospital, FaArrowRight } from 'react-icons/fa'
 import { useDoctorsData, LocalizedDoctor } from '@features/doctors/data/cms-json/useDoctorsData'
 import { ImageWithFallback } from '@shared/components/ImageWithFallback'
 import { useRouter } from '@/i18n/navigation'
-import { useSearchParams } from 'next/navigation'
 import { useLocale } from 'next-intl'
 
 interface ApiDoctor {
@@ -25,11 +24,9 @@ interface ApiDoctor {
     specialties?: string[];
 }
 
-function DoctorsPageContent() {
+export const DoctorsPage = () => {
     const ref = useRef(null)
-    const isInView = useInView(ref, { once: true, margin: "-100px" })
     const router = useRouter()
-    const searchParams = useSearchParams()
     const locale = useLocale()
     const { pageHeader, doctors: staticDoctors } = useDoctorsData()
     const [dynamicDoctors, setDynamicDoctors] = useState<LocalizedDoctor[] | null>(null)
@@ -119,42 +116,39 @@ function DoctorsPageContent() {
             .replace(/imaging/g, "radiology")
     }
 
-    // Helper to calculate state derived from URL search parameters
-    const initialFilters = useMemo(() => {
-        const deptParam = searchParams.get("department")
-        const searchParam = searchParams.get("search")
-        const targetQuery = deptParam || searchParam
-
-        if (!targetQuery) return { dept: "", search: "", show: false }
-
-        const normQuery = normalizeTerm(targetQuery)
-        const matchingDept = departments.find(dept => {
-            const normDept = normalizeTerm(dept)
-            return normDept === normQuery || normDept.includes(normQuery) || normQuery.includes(normDept)
-        })
-
-        if (matchingDept) {
-            return { dept: matchingDept, search: "", show: true }
-        }
-        return { dept: "", search: targetQuery, show: false }
-    }, [searchParams, departments])
-
     // State for filters
-    const [searchTerm, setSearchTerm] = useState(initialFilters.search)
-    const [selectedDepartment, setSelectedDepartment] = useState(initialFilters.dept)
+    const [searchTerm, setSearchTerm] = useState("")
+    const [selectedDepartment, setSelectedDepartment] = useState("")
     const [selectedSpecialty, setSelectedSpecialty] = useState("")
     const [selectedDay, setSelectedDay] = useState("")
     const [timeRange, setTimeRange] = useState("")
-    const [showFilters, setShowFilters] = useState(initialFilters.show)
+    const [showFilters, setShowFilters] = useState(false)
 
-    // Sync state if searchParams change during client-side navigation
-    const [prevSearchParams, setPrevSearchParams] = useState(searchParams)
-    if (searchParams !== prevSearchParams) {
-        setPrevSearchParams(searchParams)
-        setSelectedDepartment(initialFilters.dept)
-        setSearchTerm(initialFilters.search)
-        if (initialFilters.show) setShowFilters(true)
-    }
+    // Sync URL query params on mount without Suspense bailout in static SSR
+    useEffect(() => {
+        const frame = requestAnimationFrame(() => {
+            const params = new URLSearchParams(window.location.search)
+            const deptParam = params.get("department")
+            const searchParam = params.get("search")
+            const targetQuery = deptParam || searchParam
+            if (!targetQuery) return
+
+            const normQuery = normalizeTerm(targetQuery)
+            const matchingDept = departments.find(dept => {
+                const normDept = normalizeTerm(dept)
+                return normDept === normQuery || normDept.includes(normQuery) || normQuery.includes(normDept)
+            })
+
+            if (matchingDept) {
+                setSelectedDepartment(matchingDept)
+                setShowFilters(true)
+            } else {
+                setSearchTerm(targetQuery)
+            }
+        })
+        return () => cancelAnimationFrame(frame)
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [])
 
     // Filter doctors across name, department, qualification, and clinical specialties with normalization
     const filteredDoctors = doctors.filter(doctor => {
@@ -195,19 +189,16 @@ function DoctorsPageContent() {
         return matchesSearch && matchesDepartment && matchesSpecialty && matchesDay && matchesTime
     })
 
-    // Animation variants
+    // Animation variants (keep opacity: 1 so SSR and crawlers render content immediately)
     const container = {
-        hidden: { opacity: 0 },
+        hidden: { opacity: 1 },
         show: {
             opacity: 1,
-            transition: {
-                staggerChildren: 0.1
-            }
         }
     }
 
     const item = {
-        hidden: { opacity: 0, y: 20 },
+        hidden: { opacity: 1, y: 0 },
         show: { opacity: 1, y: 0 }
     }
 
@@ -217,11 +208,7 @@ function DoctorsPageContent() {
             className="min-h-screen w-full px-4 sm:px-6 lg:px-16 xl:px-24 py-12 md:py-20 bg-gray-50"
         >
             <div className='lg:p-10 md:p-8 p-6 rounded-3xl bg-white border-3 border-neutral-200 shadow-expanded'>
-                <motion.div
-                    initial={{ opacity: 0, y: 50 }}
-                    animate={isInView ? { opacity: 1, y: 0 } : {}}
-                    transition={{ duration: 0.8 }}
-                >
+                <div>
                     <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-heading mb-2">
                         {pageHeader.title}
                     </h1>
@@ -438,16 +425,8 @@ function DoctorsPageContent() {
                             <p className="text-gray-500">{filterLabels.adjustFilters}</p>
                         </motion.div>
                     )}
-                </motion.div>
+                </div>
             </div>
         </section>
-    )
-}
-
-export const DoctorsPage = () => {
-    return (
-        <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Loading Doctors...</div>}>
-            <DoctorsPageContent />
-        </Suspense>
     )
 }

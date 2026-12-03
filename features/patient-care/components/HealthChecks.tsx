@@ -1,10 +1,8 @@
 'use client';
 
 import { ImageWithFallback } from '@shared/components/ImageWithFallback';
-import { motion } from 'framer-motion';
 import { useState } from 'react';
 import { FaFlask, FaHeartbeat, FaProcedures, FaUserMd, FaXRay } from 'react-icons/fa';
-import { useInView } from 'react-intersection-observer';
 import { useHealthChecksData } from '@features/patient-care/data/cms-json/usePatientCareData';
 
 interface Package {
@@ -21,9 +19,6 @@ const HealthChecks = () => {
   const data = useHealthChecksData();
   const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
 
-  const { ref: headerRef, inView: headerInView } = useInView({ triggerOnce: true, threshold: 0.1 });
-  const { ref: packagesRef, inView: packagesInView } = useInView({ triggerOnce: true, threshold: 0.1 });
-
   const rawPackages = data.packages;
 
   const packageImages: Record<string, string> = {
@@ -39,19 +34,6 @@ const HealthChecks = () => {
     recommended: pkg.id === 'advanced'
   }));
 
-  const fadeInVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0 }
-  };
-
-  const staggerVariants = {
-    visible: {
-      transition: {
-        staggerChildren: 0.1
-      }
-    }
-  };
-
   const getIcon = (packageId: string) => {
     switch (packageId) {
       case 'basic': return <FaHeartbeat className="text-blue-500" />;
@@ -66,36 +48,21 @@ const HealthChecks = () => {
     <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
-        <motion.div
-          ref={headerRef}
-          initial="hidden"
-          animate={headerInView ? "visible" : "hidden"}
-          variants={fadeInVariants}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <h1 className="text-4xl font-extrabold text-gray-900 sm:text-5xl lg:text-6xl">
             {data.header.title}
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-xl text-gray-600">
             {data.header.subtitle}
           </p>
-        </motion.div>
+        </div>
 
         {/* Packages Grid */}
-        <motion.div
-          ref={packagesRef}
-          initial="hidden"
-          animate={packagesInView ? "visible" : "hidden"}
-          variants={staggerVariants}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12"
-        >
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           {packages.map((pkg) => (
-            <motion.div
+            <div
               key={pkg.id}
-              variants={fadeInVariants}
-              whileHover={{ y: -5 }}
-              className={`relative bg-white rounded-xl shadow-md overflow-hidden transition-all
+              className={`relative bg-white rounded-xl shadow-md overflow-hidden transition-all hover:-translate-y-1
                 ${pkg.recommended ? 'ring-2 ring-blue-500' : ''}
                 ${selectedPackage === pkg.id ? 'ring-2 ring-green-500' : ''}`}
             >
@@ -150,17 +117,12 @@ const HealthChecks = () => {
                   ))}
                 </ul>
               </div>
-            </motion.div>
+            </div>
           ))}
-        </motion.div>
+        </div>
 
         {/* CTA Section */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.5 }}
-          className="bg-blue-600 rounded-xl p-8 text-center text-white"
-        >
+        <div className="bg-blue-600 rounded-xl p-8 text-center text-white">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">{data.cta.title}</h2>
           <p className="mb-6 max-w-2xl mx-auto">{data.cta.subtitle}</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -171,7 +133,7 @@ const HealthChecks = () => {
               {data.cta.consultant}
             </button>
           </div>
-        </motion.div>
+        </div>
       </div>
     </div>
   );

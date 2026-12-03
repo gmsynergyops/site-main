@@ -7,9 +7,9 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 
-// Animation variants
+// Animation variants (keep opacity: 1 in hidden so SSR and crawlers never see blank content)
 export const containerVariants = {
-    hidden: { opacity: 0 },
+    hidden: { opacity: 1 },
     visible: {
       opacity: 1,
       transition: {
@@ -20,7 +20,7 @@ export const containerVariants = {
   };
 
   export const itemVariants: Variants = {
-    hidden: { y: 20, opacity: 0 },
+    hidden: { y: 0, opacity: 1 },
     visible: {
       y: 0,
       opacity: 1,
@@ -32,7 +32,7 @@ export const containerVariants = {
   };
 
   export const imageVariants: Variants = {
-    hidden: { scale: 0.95, opacity: 0 },
+    hidden: { scale: 1, opacity: 1 },
     visible: {
       scale: 1,
       opacity: 1,

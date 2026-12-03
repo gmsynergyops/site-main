@@ -9,7 +9,6 @@ import {
     ShieldCheck,
     Sparkles,
 } from "lucide-react";
-import { useInView } from "react-intersection-observer";
 import { useTranslations } from "next-intl";
 
 export type LeadershipData = {
@@ -50,16 +49,12 @@ const heroFadeUp = {
 
 const fadeUp = {
     hidden: {
-        opacity: 0,
-        y: 20,
+        opacity: 1,
+        y: 0,
     },
     visible: {
         opacity: 1,
         y: 0,
-        transition: {
-            duration: 0.5,
-            ease: [0.22, 1, 0.36, 1],
-        },
     },
 } satisfies Variants;
 
@@ -90,24 +85,6 @@ export default function LeadershipMessagePage(
     } = props;
 
     const t = useTranslations("LeadershipMessagePage");
-
-    const [messageRef, messageInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.08,
-        rootMargin: "-50px 0px",
-    });
-
-    const [visionRef, visionInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.15,
-        rootMargin: "-50px 0px",
-    });
-
-    const [commitmentRef, commitmentInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.08,
-        rootMargin: "-50px 0px",
-    });
 
     const jsonLd = {
         "@context": "https://schema.org",
@@ -289,20 +266,13 @@ export default function LeadershipMessagePage(
             {/* =========================================================
                 MESSAGE
             ========================================================= */}
-            <section
-                ref={messageRef}
-                className="w-full px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
-            >
+            <section className="w-full px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
                 <div className="mx-auto max-w-5xl">
 
                     {/* Section intro */}
                     <motion.div
-                        initial="hidden"
-                        animate={
-                            messageInView
-                                ? "visible"
-                                : "hidden"
-                        }
+                        initial={false}
+                        animate="visible"
                         variants={stagger}
                         className="mb-12"
                     >
@@ -328,12 +298,8 @@ export default function LeadershipMessagePage(
 
                     {/* Message paragraphs */}
                     <motion.div
-                        initial="hidden"
-                        animate={
-                            messageInView
-                                ? "visible"
-                                : "hidden"
-                        }
+                        initial={false}
+                        animate="visible"
                         variants={stagger}
                         className="space-y-7"
                     >
@@ -359,31 +325,10 @@ export default function LeadershipMessagePage(
             {/* =========================================================
                 VISION / DREAM
             ========================================================= */}
-            <section
-                ref={visionRef}
-                className="relative px-4 py-8 sm:px-6 lg:px-8 lg:py-12"
-            >
+            <section className="relative px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
                 <div className="mx-auto max-w-7xl">
 
-                    <motion.div
-                        initial={{
-                            opacity: 0,
-                            y: 30,
-                        }}
-                        animate={
-                            visionInView
-                                ? {
-                                    opacity: 1,
-                                    y: 0,
-                                }
-                                : {}
-                        }
-                        transition={{
-                            duration: 0.7,
-                            ease: [0.22, 1, 0.36, 1],
-                        }}
-                        className="relative overflow-hidden rounded-[28px] bg-[#173b78] px-7 py-10 text-white shadow-xl sm:px-10 sm:py-14 lg:px-16 lg:py-16"
-                    >
+                    <div className="relative overflow-hidden rounded-[28px] bg-[#173b78] px-7 py-10 text-white shadow-xl sm:px-10 sm:py-14 lg:px-16 lg:py-16">
 
                         {/* Background decoration */}
                         <div className="pointer-events-none absolute -right-32 -top-32 h-80 w-80 rounded-full bg-white/[0.04]" />
@@ -406,7 +351,7 @@ export default function LeadershipMessagePage(
 
                         </div>
 
-                    </motion.div>
+                    </div>
 
                 </div>
             </section>
@@ -415,30 +360,10 @@ export default function LeadershipMessagePage(
             {/* =========================================================
                 COMMITMENT
             ========================================================= */}
-            <section
-                ref={commitmentRef}
-                className="px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
-            >
+            <section className="px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
                 <div className="mx-auto max-w-7xl">
 
-                    <motion.div
-                        initial={{
-                            opacity: 0,
-                            y: 30,
-                        }}
-                        animate={
-                            commitmentInView
-                                ? {
-                                    opacity: 1,
-                                    y: 0,
-                                }
-                                : {}
-                        }
-                        transition={{
-                            duration: 0.6,
-                        }}
-                        className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20"
-                    >
+                    <div className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
 
                         {/* Heading */}
                         <div>
@@ -460,12 +385,8 @@ export default function LeadershipMessagePage(
 
                         {/* Commitment paragraphs */}
                         <motion.div
-                            initial="hidden"
-                            animate={
-                                commitmentInView
-                                    ? "visible"
-                                    : "hidden"
-                            }
+                            initial={false}
+                            animate="visible"
                             variants={stagger}
                             className="space-y-6"
                         >
@@ -484,7 +405,7 @@ export default function LeadershipMessagePage(
                             ))}
                         </motion.div>
 
-                    </motion.div>
+                    </div>
 
                 </div>
             </section>
@@ -496,24 +417,7 @@ export default function LeadershipMessagePage(
             <section className="border-t border-slate-200 bg-white px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
                 <div className="mx-auto max-w-7xl">
 
-                    <motion.div
-                        initial={{
-                            opacity: 0,
-                            y: 20,
-                        }}
-                        whileInView={{
-                            opacity: 1,
-                            y: 0,
-                        }}
-                        viewport={{
-                            once: true,
-                            amount: 0.2,
-                        }}
-                        transition={{
-                            duration: 0.6,
-                        }}
-                        className="flex flex-col items-center text-center sm:items-end sm:text-right"
-                    >
+                    <div className="flex flex-col items-center text-center sm:items-end sm:text-right">
 
                         <p className="text-sm italic text-slate-500">
                             {closing}
@@ -531,7 +435,7 @@ export default function LeadershipMessagePage(
                             {organization}
                         </p>
 
-                    </motion.div>
+                    </div>
 
                 </div>
             </section>

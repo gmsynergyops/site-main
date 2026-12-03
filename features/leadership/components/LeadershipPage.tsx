@@ -3,7 +3,6 @@ import { containerVariants, imageVariants, itemVariants } from "@shared/lib/util
 import { LeaderPageProps } from "@shared/types";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { useInView } from "react-intersection-observer";
 
 const LeadershipPage = (props: LeaderPageProps) => {
     const {
@@ -25,46 +24,13 @@ const LeadershipPage = (props: LeaderPageProps) => {
         journeyHeading,
     } = props;
 
-    const [firstSectionRef, firstSectionInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.1,
-        rootMargin: "-50px 0px"
-    });
-
-    const [secondSectionRef, secondSectionInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.1,
-        rootMargin: "-50px 0px"
-    });
-
-    const [thirdSectionRef, thirdSectionInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.1,
-        rootMargin: "-50px 0px"
-    });
-
-    const [fourthSectionRef, fourthSectionInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.1,
-        rootMargin: "-50px 0px"
-    });
-
-    const [journeySectionRef, journeySectionInView] = useInView({
-        triggerOnce: true,
-        threshold: 0.1,
-        rootMargin: "-50px 0px"
-    });
-
     return (
         <main className="bg-fuchsia-50/50 pt-12 md:pt-16 items-center justify-center flex flex-col">
             {/* First Section */}
-            <section
-                ref={firstSectionRef}
-                className="w-full px-4 sm:px-6 lg:px-8 py-8 max-w-7xl"
-            >
+            <section className="w-full px-4 sm:px-6 lg:px-8 py-8 max-w-7xl">
                 <motion.div
-                    initial="hidden"
-                    animate={firstSectionInView ? "visible" : "hidden"}
+                    initial={false}
+                    animate="visible"
                     variants={containerVariants}
                     className="p-6 sm:p-8 rounded-xl bg-white border border-neutral-100 shadow-sm hover:shadow-md transition-shadow"
                 >
@@ -123,13 +89,10 @@ const LeadershipPage = (props: LeaderPageProps) => {
             {/* Second Section */}
 
 
-            <section
-                ref={secondSectionRef}
-                className="w-full px-4 sm:px-6 lg:px-8 py-6 max-w-7xl"
-            >
+            <section className="w-full px-4 sm:px-6 lg:px-8 py-6 max-w-7xl">
                 <motion.div
-                    initial="hidden"
-                    animate={secondSectionInView ? "visible" : "hidden"}
+                    initial={false}
+                    animate="visible"
                     variants={containerVariants}
                     className="p-6 sm:p-8 rounded-xl bg-white border border-neutral-100 shadow-sm hover:shadow-md transition-shadow"
                 >
@@ -150,14 +113,9 @@ const LeadershipPage = (props: LeaderPageProps) => {
                             variants={containerVariants}
                             className="w-full lg:w-3/5 space-y-4 "
                             >
-                            <motion.h2
-                                initial={{ opacity: 0, y: 20 }}
-                                animate={secondSectionInView ? { opacity: 1, y: 0 } : {}}
-                                transition={{ duration: 0.4 }}
-                                className="text-2xl sm:text-3xl font-bold text-synergy-pink text-left  "
-                            >
+                            <h2 className="text-2xl sm:text-3xl font-bold text-synergy-pink text-left">
                                 {customSecondHeading}
-                            </motion.h2>
+                            </h2>
                             {secondSectionDescription.map((para, idx) => (
                                 <motion.p
                                     key={idx}
@@ -173,13 +131,10 @@ const LeadershipPage = (props: LeaderPageProps) => {
             </section>
 
             {/* Third Section */}
-            <section
-                ref={thirdSectionRef}
-                className="w-full px-4 sm:px-6 lg:px-8 py-6 max-w-7xl"
-            >
+            <section className="w-full px-4 sm:px-6 lg:px-8 py-6 max-w-7xl">
                 <motion.div
-                    initial="hidden"
-                    animate={thirdSectionInView ? "visible" : "hidden"}
+                    initial={false}
+                    animate="visible"
                     variants={containerVariants}
                     className="p-6 sm:p-8 rounded-xl bg-white border border-neutral-100 shadow-sm hover:shadow-md transition-shadow"
                 >
@@ -216,13 +171,10 @@ const LeadershipPage = (props: LeaderPageProps) => {
 
             {/* Fourth Section */}
             {fourthSectionDescription?.length > 0 && (
-                <section
-                    ref={fourthSectionRef}
-                    className="w-full px-4 sm:px-6 lg:px-8 py-6 max-w-7xl"
-                >
+                <section className="w-full px-4 sm:px-6 lg:px-8 py-6 max-w-7xl">
                     <motion.div
-                        initial="hidden"
-                        animate={fourthSectionInView ? "visible" : "hidden"}
+                        initial={false}
+                        animate="visible"
                         variants={containerVariants}
                         className="p-6 sm:p-8 rounded-xl bg-white border border-neutral-100 shadow-sm hover:shadow-md transition-shadow w-full mx-auto"
                     >
@@ -242,21 +194,13 @@ const LeadershipPage = (props: LeaderPageProps) => {
             )}
 
             {/* Journey Section */}
-            <section
-                ref={journeySectionRef}
-                className="w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-6"
-            >
-                <motion.h2
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={journeySectionInView ? { opacity: 1, y: 0 } : {}}
-                    transition={{ duration: 0.4 }}
-                    className="text-2xl sm:text-3xl font-bold text-gray-900 text-center mb-6"
-                >
+            <section className="w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
+                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 text-center mb-6">
                     {journeyHeading}
-                </motion.h2>
+                </h2>
                 <motion.div
-                    initial="hidden"
-                    animate={journeySectionInView ? "visible" : "hidden"}
+                    initial={false}
+                    animate="visible"
                     variants={containerVariants}
                     className="p-6 sm:p-8 rounded-xl bg-white border border-neutral-100 shadow-sm hover:shadow-md transition-shadow max-w-7xl mx-auto"
                 >

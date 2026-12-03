@@ -1,7 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
-import { useInView, motion } from "framer-motion";
+import React from "react";
 import { useSynergyStoryData } from "@features/the-synergy-story/data/cms-json/useSynergyStoryData";
 import { Clock, Calendar, Quote } from "lucide-react";
 
@@ -39,16 +38,6 @@ const CARD_COLOR_STYLES: Record<string, { border: string; iconBg: string; glow: 
 };
 
 export const RestSections = () => {
-  const awardsRef = useRef(null);
-  const achievementsRef = useRef(null);
-  const dayAtSynergyRef = useRef(null);
-  const dailyVisionRef = useRef(null);
-
-  const isAwardsInView = useInView(awardsRef, { once: true, margin: "-50px" });
-  const isAchievementsInView = useInView(achievementsRef, { once: true, margin: "-50px" });
-  const isDayAtSynergyInView = useInView(dayAtSynergyRef, { once: true, margin: "-50px" });
-  const isDailyVisionInView = useInView(dailyVisionRef, { once: true, margin: "-50px" });
-
   const { restSections } = useSynergyStoryData();
   const qualityAccolades = restSections.accolades.items;
   const synergyTimeline = restSections.timeline.items;
@@ -60,21 +49,12 @@ export const RestSections = () => {
     <div className="space-y-8 md:space-y-12">
       {/* Quality & Accolades Section */}
       <section
-        ref={awardsRef}
         id="Awards-and-Accolades"
         className="w-full px-4 py-12 sm:px-6 lg:px-8 lg:py-16"
       >
         <div className="mx-auto max-w-7xl">
           {/* Heading */}
-          <motion.div
-            initial={{ x: -40, opacity: 0 }}
-            animate={isAwardsInView ? { x: 0, opacity: 1 } : {}}
-            transition={{
-              duration: 0.6,
-              ease: "easeOut",
-            }}
-            className="mb-10"
-          >
+          <div className="mb-10">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#29498f]">
               {restSections.accolades.badge}
             </p>
@@ -86,29 +66,13 @@ export const RestSections = () => {
             <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-600 sm:text-base">
               {restSections.accolades.description}
             </p>
-          </motion.div>
+          </div>
 
           {/* Accolades */}
           <div className="grid gap-5 md:grid-cols-2">
-            {qualityAccolades.map((accolade, index) => (
-              <motion.div
+            {qualityAccolades.map((accolade) => (
+              <div
                 key={accolade.title}
-                initial={{
-                  y: 30,
-                  opacity: 0,
-                }}
-                animate={
-                  isAwardsInView
-                    ? {
-                        y: 0,
-                        opacity: 1,
-                      }
-                    : {}
-                }
-                transition={{
-                  delay: index * 0.12,
-                  duration: 0.5,
-                }}
                 className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-8"
               >
                 {/* Accent */}
@@ -133,7 +97,7 @@ export const RestSections = () => {
                     </p>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
@@ -141,30 +105,12 @@ export const RestSections = () => {
 
       {/* Achievements and Milestones Section */}
       <section
-        ref={achievementsRef}
         id="Achievements-and-Milestones"
         className="w-full px-4 py-16 sm:px-6 lg:px-8 lg:py-24"
       >
         <div className="mx-auto max-w-7xl">
           {/* Heading */}
-          <motion.div
-            initial={{
-              y: 30,
-              opacity: 0,
-            }}
-            animate={
-              isAchievementsInView
-                ? {
-                    y: 0,
-                    opacity: 1,
-                  }
-                : {}
-            }
-            transition={{
-              duration: 0.6,
-            }}
-            className="mx-auto max-w-3xl text-center"
-          >
+          <div className="mx-auto max-w-3xl text-center">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#29498f]">
               {restSections.timeline.badge}
             </p>
@@ -176,7 +122,7 @@ export const RestSections = () => {
             <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base">
               {restSections.timeline.description}
             </p>
-          </motion.div>
+          </div>
 
           {/* Timeline */}
           <div className="relative mt-16">
@@ -188,24 +134,8 @@ export const RestSections = () => {
                 const isLeft = index % 2 === 0;
 
                 return (
-                  <motion.div
+                  <div
                     key={`${item.date}-${item.title}`}
-                    initial={{
-                      opacity: 0,
-                      y: 35,
-                    }}
-                    animate={
-                      isAchievementsInView
-                        ? {
-                            opacity: 1,
-                            y: 0,
-                          }
-                        : {}
-                    }
-                    transition={{
-                      duration: 0.55,
-                      delay: index * 0.08,
-                    }}
                     className="relative md:grid md:grid-cols-2 md:gap-16"
                   >
                     {/* Mobile / Desktop dot */}
@@ -277,32 +207,14 @@ export const RestSections = () => {
                         )}
                       </div>
                     </div>
-                  </motion.div>
+                  </div>
                 );
               })}
             </div>
           </div>
 
           {/* Centre of Excellence */}
-          <motion.div
-            initial={{
-              opacity: 0,
-              y: 30,
-            }}
-            animate={
-              isAchievementsInView
-                ? {
-                    opacity: 1,
-                    y: 0,
-                  }
-                : {}
-            }
-            transition={{
-              delay: 0.7,
-              duration: 0.6,
-            }}
-            className="mt-20 overflow-hidden rounded-3xl bg-[#173b78] text-white"
-          >
+          <div className="mt-20 overflow-hidden rounded-3xl bg-[#173b78] text-white">
             <div className="grid lg:grid-cols-[0.8fr_1.2fr]">
               {/* Intro */}
               <div className="relative overflow-hidden p-7 sm:p-10 lg:p-12">
@@ -341,28 +253,10 @@ export const RestSections = () => {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
           {/* Future Vision */}
-          <motion.div
-            initial={{
-              opacity: 0,
-              y: 30,
-            }}
-            animate={
-              isAchievementsInView
-                ? {
-                    opacity: 1,
-                    y: 0,
-                  }
-                : {}
-            }
-            transition={{
-              delay: 0.85,
-              duration: 0.6,
-            }}
-            className="mt-8 rounded-2xl border border-[#dce5f4] bg-[#f7f9fc] p-7 sm:p-10"
-          >
+          <div className="mt-8 rounded-2xl border border-[#dce5f4] bg-[#f7f9fc] p-7 sm:p-10">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#29498f]">
               {restSections.futureVision.badge}
             </p>
@@ -370,13 +264,12 @@ export const RestSections = () => {
             <p className="mt-4 max-w-5xl text-sm leading-7 text-gray-600 sm:text-base">
               {futureVision}
             </p>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* A Day at Synergy Section */}
       <section
-        ref={dayAtSynergyRef}
         id="A-Day-at-Synergy"
         className="w-full px-4 sm:px-6 lg:px-8 py-10 md:py-16"
       >
@@ -390,14 +283,9 @@ export const RestSections = () => {
               </span>
             </div>
 
-            <motion.h2
-              initial={{ x: -40, opacity: 0 }}
-              animate={isDayAtSynergyInView ? { x: 0, opacity: 1 } : {}}
-              transition={{ duration: 0.5, ease: "easeOut" }}
-              className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900"
-            >
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
               {restSections.dayAtSynergy.title}
-            </motion.h2>
+            </h2>
 
             {restSections.dayAtSynergy.description && (
               <p className="mt-3 text-base sm:text-lg text-gray-600 leading-relaxed max-w-3xl">
@@ -411,11 +299,8 @@ export const RestSections = () => {
             {cards.map((item, index) => {
               const style = CARD_COLOR_STYLES[item.color] || CARD_COLOR_STYLES.blue;
               return (
-                <motion.div
+                <div
                   key={index}
-                  initial={{ scale: 0.95, opacity: 0 }}
-                  animate={isDayAtSynergyInView ? { scale: 1, opacity: 1 } : {}}
-                  transition={{ delay: 0.1 * (index + 1), duration: 0.4 }}
                   className={`group relative overflow-hidden rounded-2xl bg-white p-6 border border-slate-200/80 ${style.border} ${style.glow} shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300`}
                 >
                   <div
@@ -427,13 +312,13 @@ export const RestSections = () => {
                     {item.title}
                   </h3>
                   <p className="text-sm text-gray-600 leading-relaxed">{item.description}</p>
-                </motion.div>
+                </div>
               );
             })}
           </div>
 
           {/* Daily Schedule Timeline */}
-          <div ref={dailyVisionRef} className="pt-6 space-y-6">
+          <div className="pt-6 space-y-6">
             <div className="flex items-center gap-2.5">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-[#173b78]">
                 <Calendar className="w-4 h-4" />
@@ -449,11 +334,8 @@ export const RestSections = () => {
 
               <div className="space-y-4">
                 {dailySchedule.map((item, index) => (
-                  <motion.div
+                  <div
                     key={index}
-                    initial={{ y: 20, opacity: 0 }}
-                    animate={isDailyVisionInView ? { y: 0, opacity: 1 } : {}}
-                    transition={{ delay: index * 0.08, duration: 0.4 }}
                     className="relative flex items-start gap-4 sm:gap-6"
                   >
                     {/* Node Marker */}
@@ -474,24 +356,19 @@ export const RestSections = () => {
                         {item.description}
                       </p>
                     </div>
-                  </motion.div>
+                  </div>
                 ))}
               </div>
             </div>
 
             {/* Summary Ethos Statement */}
             {restSections.dayAtSynergy.summary && (
-              <motion.div
-                initial={{ opacity: 0, y: 15 }}
-                animate={isDailyVisionInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ delay: 0.5, duration: 0.5 }}
-                className="mt-10 rounded-2xl border border-blue-200/70 bg-gradient-to-r from-blue-50/60 via-slate-50 to-blue-50/60 p-6 sm:p-8 text-center max-w-3xl mx-auto shadow-xs"
-              >
+              <div className="mt-10 rounded-2xl border border-blue-200/70 bg-gradient-to-r from-blue-50/60 via-slate-50 to-blue-50/60 p-6 sm:p-8 text-center max-w-3xl mx-auto shadow-xs">
                 <Quote className="w-6 h-6 text-[#173b78] mx-auto mb-2 opacity-60" />
                 <p className="text-base sm:text-lg font-medium text-gray-800 italic leading-relaxed">
                   &quot;{restSections.dayAtSynergy.summary}&quot;
                 </p>
-              </motion.div>
+              </div>
             )}
           </div>
         </div>

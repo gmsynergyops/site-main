@@ -1,24 +1,15 @@
 "use client";
 
-import { motion, useInView } from "framer-motion";
-import { useRef } from "react";
 import { ImageWithFallback } from "@shared/components/ImageWithFallback";
 import { useSynergyStoryData } from "@features/the-synergy-story/data/cms-json/useSynergyStoryData";
 
 export const OurVision = () => {
-  const VisionRef = useRef(null);
-  const isInView = useInView(VisionRef, { once: true, margin: "-100px" });
   const { ourVision } = useSynergyStoryData();
 
   return (
-    <section ref={VisionRef} className="w-full md:px-8 py-8 md:py-12" id="Our-Vision">
+    <section className="w-full md:px-8 py-8 md:py-12" id="Our-Vision">
       <div className="max-w-6xl mx-auto py-6 md:py-8 flex flex-col lg:flex-row-reverse">
-        <motion.div
-          initial={{ x: 100, opacity: 0 }}
-          animate={isInView ? { x: 0, opacity: 1 } : {}}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="w-full lg:w-5/12 mb-6 lg:mb-0 lg:ml-8 space-y-8"
-        >
+        <div className="w-full lg:w-5/12 mb-6 lg:mb-0 lg:ml-8 space-y-8">
           {/* Responsive Image */}
           <div className="relative w-full aspect-video rounded-xl overflow-hidden">
             <ImageWithFallback
@@ -40,14 +31,9 @@ export const OurVision = () => {
               ))}
             </ul>
           </div>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={{ x: -100, opacity: 0 }}
-          animate={isInView ? { x: 0, opacity: 1 } : {}}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="w-full lg:w-7/12 space-y-6"
-        >
+        <div className="w-full lg:w-7/12 space-y-6">
           <h1 className="text-2xl md:text-3xl font-bold text-synergy-blue leading-tight">
             {ourVision.title}
           </h1>
@@ -66,7 +52,7 @@ export const OurVision = () => {
             <p>{ourVision.conclusion1}</p>
             <p>{ourVision.conclusion2}</p>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

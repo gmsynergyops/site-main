@@ -1,12 +1,9 @@
 "use client"
-import React, { useRef } from 'react'
-import { useInView, motion } from 'framer-motion'
+import React from 'react'
 import { FaEnvelope, FaPhone, FaUserTie, FaClock, FaMapMarkerAlt } from 'react-icons/fa'
 import { CONTACT_INFO } from '@features/contact/data/contactData'
 
 export const MediaContacts = () => {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
 
   const contacts = [
     {
@@ -55,16 +52,11 @@ export const MediaContacts = () => {
 
   return (
     <section
-      ref={ref}
       id="media-contacts"
       className="min-h-screen w-full px-2 sm:px-2  lg:px-16 xl:px-24 py-12 md:py-20"
     >
       <div className='lg:p-10 md:p-8 p-2 py-4 rounded-3xl bg-white border-3 space-y-12 border-neutral-200 shadow-expanded'>
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8 }}
-        >
+        <div>
 <div className="px-2">
 <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">
             Media Contacts
@@ -76,12 +68,9 @@ export const MediaContacts = () => {
 
           {/* Contact Cards */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 lg:gap-8 gap-4 mb-5 lg:mb-16">
-            {contacts.map((contact, index) => (
-              <motion.div
+            {contacts.map((contact) => (
+              <div
                 key={contact.name}
-                initial={{ opacity: 0, y: 50 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ delay: index * 0.15, duration: 0.6 }}
                 className="bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 border border-gray-100 overflow-hidden"
               >
                 <div className="h-48 bg-linear-to-r from-blue-500 to-blue-700 relative overflow-hidden">
@@ -112,27 +101,19 @@ export const MediaContacts = () => {
                     </div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
 
           {/* Press Resources */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={isInView ? { opacity: 1 } : {}}
-            transition={{ delay: 0.5 }}
-            className="mb-16"
-          >
+          <div className="mb-16">
             <h3 className="text-2xl sm:text-3xl font-semibold text-gray-800 mb-8 pb-2 border-b border-gray-200">
               Press Resources
             </h3>
             <div className="grid md:grid-cols-3 gap-6">
-              {pressResources.map((resource, index) => (
-                <motion.div
+              {pressResources.map((resource) => (
+                <div
                   key={resource.title}
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={isInView ? { opacity: 1, x: 0 } : {}}
-                  transition={{ delay: 0.6 + index * 0.1 }}
                   className="bg-blue-50/30 p-6 rounded-lg border-l-4 border-blue-500 hover:bg-blue-50/50 transition-colors duration-300"
                 >
                   <h4 className="text-lg font-semibold text-gray-800 mb-2">{resource.title}</h4>
@@ -143,18 +124,13 @@ export const MediaContacts = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                     </svg>
                   </a>
-                </motion.div>
+                </div>
               ))}
             </div>
-          </motion.div>
+          </div>
 
           {/* Hospital Information */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={isInView ? { opacity: 1 } : {}}
-            transition={{ delay: 0.8 }}
-            className="bg-gray-50 p-8 rounded-xl"
-          >
+          <div className="bg-gray-50 p-8 rounded-xl">
             <h3 className="text-2xl sm:text-3xl font-semibold text-gray-800 mb-6">Hospital Information</h3>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
@@ -184,8 +160,8 @@ export const MediaContacts = () => {
                 </button>
               </div>
             </div>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
       </div>
     </section>
   )

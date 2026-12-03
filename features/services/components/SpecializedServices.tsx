@@ -9,8 +9,7 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import { Space_Grotesk, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
-import { useState, useEffect, Suspense } from "react";
-import { useSearchParams } from "next/navigation";
+import { useState, useEffect } from "react";
 import { Link } from '@/i18n/navigation';
 import { GiSiren } from "react-icons/gi";
 import { CONTACT_INFO } from "@features/contact/data/contactData";
@@ -75,12 +74,12 @@ const PulseLine = ({ animKey, className = "" }: { animKey: string; className?: s
 
 const containerVariants: Variants = {
     hidden: {},
-    visible: { transition: { staggerChildren: 0.05 } },
+    visible: {},
 };
 
 const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 16 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: [0.22, 1, 0.36, 1] } },
+    hidden: { opacity: 1, y: 0 },
+    visible: { opacity: 1, y: 0 },
 };
 
 /* ------------------------------------------------------------------ */
@@ -131,31 +130,29 @@ function InfoBlock({ block }: { block: Block }) {
 /*  Main component                                                     */
 /* ------------------------------------------------------------------ */
 
-function SpecializedServicesContent() {
+export default function SpecializedServices() {
     const cms = useSpecializedServicesCMS();
     const services = cms.services;
-    const searchParams = useSearchParams();
+    const [selectedTab, setSelectedTab] = useState<ServiceKey>("ICU");
 
-    // Derive active tab directly from URL search params without triggering cascading effect renders
-    const paramTab = (() => {
-        const raw = (searchParams.get("tab") || searchParams.get("service") || "").toUpperCase();
-        if (raw === "ICU" || raw === "OT" || raw === "PHYSIOTHERAPY") {
-            return raw as ServiceKey;
-        }
-        return null;
-    })();
-
-    const [selectedTab, setSelectedTab] = useState<ServiceKey>(() => {
-        if (typeof window !== "undefined" && window.location.hash) {
+    // Sync initial tab from URL query params or hash on client mount (avoids SSR Suspense bailout to null)
+    useEffect(() => {
+        const frame = requestAnimationFrame(() => {
+            const params = new URLSearchParams(window.location.search);
+            const rawParam = (params.get("tab") || params.get("service") || "").toUpperCase();
+            if (rawParam === "ICU" || rawParam === "OT" || rawParam === "PHYSIOTHERAPY") {
+                setSelectedTab(rawParam as ServiceKey);
+                return;
+            }
             const hash = window.location.hash.replace("#", "").toUpperCase();
             if (hash === "ICU" || hash === "OT" || hash === "PHYSIOTHERAPY") {
-                return hash as ServiceKey;
+                setSelectedTab(hash as ServiceKey);
             }
-        }
-        return "ICU";
-    });
+        });
+        return () => cancelAnimationFrame(frame);
+    }, []);
 
-    const activeTab = paramTab || selectedTab;
+    const activeTab = selectedTab;
 
     const [prevTab, setPrevTab] = useState<ServiceKey>(activeTab);
     const [activeImage, setActiveImage] = useState(0);
@@ -208,13 +205,7 @@ function SpecializedServicesContent() {
             <div className="mx-auto max-w-350 px-4 sm:px-6 lg:px-8">
 
                 {/* HEADER */}
-                <motion.div
-                    initial={{ opacity: 0, y: 25 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.6 }}
-                    className="mx-auto mb-10 max-w-3xl text-center"
-                >
+                <div className="mx-auto mb-10 max-w-3xl text-center">
                     <span className={`${mono.className} mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-[#0E7C86]`}>
                         <span className="h-px w-7 bg-[#0E7C86]" />
                         {cms.header.eyebrow}
@@ -228,7 +219,7 @@ function SpecializedServicesContent() {
                     <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-500 sm:text-base">
                         {cms.header.subtitle}
                     </p>
-                </motion.div>
+                </div>
 
                 {/* TABS */}
                 <div className="mb-8 flex justify-center">
@@ -254,7 +245,7 @@ function SpecializedServicesContent() {
                 </div>
 
                 {/* MAIN CONTENT */}
-                <AnimatePresence mode="wait">
+                <AnimatePresence initial={false} mode="wait">
                     <motion.div
                         key={activeTab}
                         initial={{ opacity: 0, y: 18 }}
@@ -375,9 +366,8 @@ function SpecializedServicesContent() {
 
                                 <motion.div
                                     variants={containerVariants}
-                                    initial="hidden"
-                                    whileInView="visible"
-                                    viewport={{ once: true, amount: 0.1 }}
+                                    initial={false}
+                                    animate="visible"
                                     className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
                                 >
                                     {service.serviceItems.map((item) =>
@@ -453,13 +443,7 @@ function SpecializedServicesContent() {
                 </AnimatePresence>
 
                 {/* EMERGENCY BANNER */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.5 }}
-                    className="mt-10 rounded-r-lg border-l-4 border-red-500 bg-red-50 p-4"
-                >
+                <div className="mt-10 rounded-r-lg border-l-4 border-red-500 bg-red-50 p-4">
                     <div className="flex">
                         <div className="shrink-0">
                             <GiSiren
@@ -483,16 +467,8 @@ function SpecializedServicesContent() {
                             </div>
                         </div>
                     </div>
-                </motion.div>
+                </div>
             </div>
         </section>
-    );
-}
-
-export default function SpecializedServices() {
-    return (
-        <Suspense fallback={null}>
-            <SpecializedServicesContent />
-        </Suspense>
     );
 }

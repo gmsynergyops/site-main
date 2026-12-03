@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 import { useCentersData, CentersUI } from "@features/departments/data/cms-json/useCentersData";
 import { ImageWithFallback } from "@shared/components/ImageWithFallback";
 import { motion, Variants } from "framer-motion";
-import { useInView } from "react-intersection-observer";
 import { cn } from "@shared/lib/utils";
 import { Link } from '@/i18n/navigation';
 import {
@@ -32,28 +31,21 @@ const CheckIcon = () => (
 
 const containerVariants: Variants = {
   hidden: {
-    opacity: 0,
+    opacity: 1,
   },
   visible: {
     opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.2,
-    },
   },
 };
 
 const itemVariants: Variants = {
   hidden: {
-    y: 20,
-    opacity: 0,
+    y: 0,
+    opacity: 1,
   },
   visible: {
     y: 0,
     opacity: 1,
-    transition: {
-      duration: 0.5,
-    },
   },
 };
 
@@ -68,16 +60,6 @@ export default function CentersPage() {
   const pathname = usePathname();
   const { ui, getPage } = useCentersData();
   const t = (key: keyof CentersUI) => ui[key] || (key as string);
-
-  const [heroRef, heroInView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1,
-  });
-
-  const [contentRef, contentInView] = useInView({
-    triggerOnce: true,
-    threshold: 0.05,
-  });
 
   const slug = pathname?.split("/").filter(Boolean).pop() || "";
   const pageData = getPage(slug);
@@ -148,9 +130,8 @@ export default function CentersPage() {
         ======================================================== */
 
         <motion.section
-          ref={contentRef}
-          initial="hidden"
-          animate={contentInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -326,9 +307,8 @@ export default function CentersPage() {
         ======================================================== */
 
         <motion.section
-          ref={contentRef}
-          initial="hidden"
-          animate={contentInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -481,9 +461,8 @@ export default function CentersPage() {
         ======================================================== */
 
         <motion.section
-          ref={contentRef}
-          initial="hidden"
-          animate={contentInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -713,9 +692,8 @@ export default function CentersPage() {
         ======================================================== */
 
         <motion.section
-          ref={contentRef}
-          initial="hidden"
-          animate={contentInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -777,9 +755,8 @@ export default function CentersPage() {
       ========================================================== */}
 
       <motion.section
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
+        initial={false}
+        animate="visible"
         variants={containerVariants}
         className="mb-20 bg-blue-900 text-white py-16 md:py-20 rounded-3xl shadow-xl overflow-hidden relative mx-auto max-w-7xl w-full"
       >

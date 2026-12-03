@@ -5,7 +5,6 @@ import { useCancerCareData } from '@features/cancer-care/data/cms-json/useCancer
 import { cn } from '@shared/lib/utils';
 import { motion, Variants } from 'framer-motion';
 import { usePathname } from 'next/navigation';
-import { useInView } from 'react-intersection-observer';
 
 const CheckIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="w-5 h-5 text-synergy-blue mt-1 mr-2 shrink-0">
@@ -14,13 +13,13 @@ const CheckIcon = () => (
 );
 
 const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { staggerChildren: 0.1, delayChildren: 0.2 } },
+  hidden: { opacity: 1 },
+  visible: { opacity: 1 },
 };
 
 const itemVariants: Variants = {
-  hidden: { y: 20, opacity: 0 },
-  visible: { y: 0, opacity: 1, transition: { duration: 0.5 } },
+  hidden: { y: 0, opacity: 1 },
+  visible: { y: 0, opacity: 1 },
 };
 
 const newYorkTypography = {
@@ -31,8 +30,6 @@ const newYorkTypography = {
 
 export default function CancerCarePage() {
   const pathname = usePathname();
-  const [heroRef, heroInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [contentRef, contentInView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   const slug = pathname?.split('/').pop() || '';
   const cancerCareData = useCancerCareData();
@@ -51,7 +48,7 @@ export default function CancerCarePage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
       {/* Hero Section */}
-      <motion.section ref={heroRef} initial="hidden" animate={heroInView ? "visible" : "hidden"} variants={containerVariants} className="mb-16 md:mb-20">
+      <motion.section initial={false} animate="visible" variants={containerVariants} className="mb-16 md:mb-20">
         <motion.div variants={itemVariants} className="relative h-[440px] sm:h-[500px] md:h-[560px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/50">
           <ImageWithFallback
             fallbackSrc="/fallback-image.webp"
@@ -96,7 +93,7 @@ export default function CancerCarePage() {
       </motion.section>
 
       {/* Main Content Sections (Dynamically rendering from the new JSON structure) */}
-      <motion.section ref={contentRef} initial="hidden" animate={contentInView ? "visible" : "hidden"} variants={containerVariants} className={cn("mb-20 p-6 md:p-12 rounded-3xl shadow-sm border border-black/5", pageData.themeBgClass)}>
+      <motion.section initial={false} animate="visible" variants={containerVariants} className={cn("mb-20 p-6 md:p-12 rounded-3xl shadow-sm border border-black/5", pageData.themeBgClass)}>
         <div className="max-w-4xl mx-auto space-y-16">
           {pageData.sections?.map((section, index) => (
             <motion.div key={index} variants={itemVariants} className="space-y-6">

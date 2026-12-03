@@ -1,7 +1,6 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Play, Tv, Calendar } from "lucide-react";
 import { useRef, useEffect, useState, useCallback } from "react";
 import { useLocale } from "next-intl";
@@ -107,13 +106,7 @@ export default function NewsSlider({ heading, items }: NewsSliderProps) {
 
   return (
     <>
-      <motion.div
-        className="relative w-full px-2 sm:px-4"
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease: "easeOut" }}
-        viewport={{ once: true }}
-      >
+      <div className="relative w-full px-2 sm:px-4">
         <div className="flex items-center justify-between mb-4">
           {heading ? (
             <h2 className="text-xl sm:text-2xl font-bold text-gray-900 font-display">
@@ -158,14 +151,10 @@ export default function NewsSlider({ heading, items }: NewsSliderProps) {
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             {newsList.map((news, index) => (
-              <motion.div
+              <div
                 key={news.id || `${index}-${news.title}`}
                 onClick={() => handleCardClick(news)}
                 className="min-w-[85vw] sm:min-w-[46%] lg:min-w-[31%] rounded-2xl overflow-hidden relative snap-start cursor-pointer group/card bg-neutral-900 border border-neutral-200 shadow-md hover:shadow-xl transition-all duration-300 aspect-[4/5] flex flex-col justify-end"
-                initial={{ y: 30, opacity: 0 }}
-                whileInView={{ y: 0, opacity: 1 }}
-                transition={{ duration: 0.5, delay: index * 0.08 }}
-                viewport={{ once: true }}
               >
                 {/* Thumbnail Image */}
                 <div className="absolute inset-0 size-full">
@@ -213,7 +202,7 @@ export default function NewsSlider({ heading, items }: NewsSliderProps) {
                     <span>{formatDate(news.date)}</span>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
 
@@ -241,7 +230,7 @@ export default function NewsSlider({ heading, items }: NewsSliderProps) {
             </Button>
           </div>
         </div>
-      </motion.div>
+      </div>
 
       {/* Video Modal */}
       <VideoPlayerModal

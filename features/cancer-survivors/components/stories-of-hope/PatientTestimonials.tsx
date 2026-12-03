@@ -233,32 +233,17 @@ export const PatientTestimonials = () => {
             <div className="max-w-7xl mx-auto">
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 md:mb-12 gap-6">
                     <div className="text-center md:text-left">
-                        <motion.h2
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5 }}
-                            className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900"
-                        >
+                        <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
                             What Our Patients Say
-                        </motion.h2>
-                        <motion.p
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5, delay: 0.1 }}
-                            className="text-gray-600 mt-2 text-lg"
-                        >
+                        </h2>
+                        <p className="text-gray-600 mt-2 text-lg">
                             Real stories of healing and exceptional care
-                        </motion.p>
+                        </p>
                     </div>
 
                     <div className="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
                         {/* Department Filter */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5, delay: 0.15 }}
-                            className="relative flex-1 md:flex-none"
-                        >
+                        <div className="relative flex-1 md:flex-none">
                             <select
                                 value={selectedDepartment}
                                 onChange={(e) => handleDepartmentChange(e.target.value)}
@@ -274,15 +259,10 @@ export const PatientTestimonials = () => {
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                                 </svg>
                             </div>
-                        </motion.div>
+                        </div>
 
                         {/* Navigation Controls */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5, delay: 0.2 }}
-                            className="flex items-center gap-3"
-                        >
+                        <div className="flex items-center gap-3">
                             <Button
                                 size="icon"
                                 variant="outline"
@@ -313,7 +293,7 @@ export const PatientTestimonials = () => {
                             >
                                 <ArrowRight className="w-5 h-5 text-white" />
                             </Button>
-                        </motion.div>
+                        </div>
                     </div>
                 </div>
 
@@ -324,12 +304,7 @@ export const PatientTestimonials = () => {
                 ) : (
                     <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-center">
                         {/* Avatars column */}
-                        <motion.div
-                            initial={{ opacity: 0, x: -20 }}
-                            whileInView={{ opacity: 1, x: 0 }}
-                            transition={{ duration: 0.5 }}
-                            className="flex lg:flex-col items-center gap-4 order-2 lg:order-1"
-                        >
+                        <div className="flex lg:flex-col items-center gap-4 order-2 lg:order-1">
                             <span className="text-sm font-medium text-primary hidden lg:block">
                                 {(currentIndex % filteredTestimonials.length) + 1}/<span className="text-gray-600">{filteredTestimonials.length}</span>
                             </span>
@@ -358,16 +333,11 @@ export const PatientTestimonials = () => {
                                     );
                                 })}
                             </div>
-                        </motion.div>
+                        </div>
 
                         {/* Main testimonial */}
-                        <motion.div
-                            className="flex-1 w-full order-1 lg:order-2"
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5 }}
-                        >
-                            <AnimatePresence mode="wait">
+                        <div className="flex-1 w-full order-1 lg:order-2">
+                            <AnimatePresence initial={false} mode="wait">
                                 <motion.div
                                     key={current.id}
                                     initial={{ opacity: 0, x: 50 }}
@@ -419,7 +389,7 @@ export const PatientTestimonials = () => {
                                     </div>
                                 </motion.div>
                             </AnimatePresence>
-                        </motion.div>
+                        </div>
                     </div>
                 )}
 
@@ -442,19 +412,14 @@ export const PatientTestimonials = () => {
                 </div>
 
                 {/* Share your story CTA */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.5, delay: 0.3 }}
-                    className="mt-10 text-center"
-                >
+                <div className="mt-10 text-center">
                     <Button
                         className="group bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-full px-6 py-6 h-auto transition-all duration-300"
                     >
                         Share Your Story
                         <ArrowUpRight className="ml-2 w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                     </Button>
-                </motion.div>
+                </div>
             </div>
         </section>
     )

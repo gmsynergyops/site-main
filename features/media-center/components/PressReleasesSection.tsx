@@ -166,12 +166,7 @@ export const PressReleasesSection = () => {
         </div>
 
         {/* Featured Release Banner Card (Clean Aspect Ratio & Responsive Image) */}
-        <motion.div
-          className="group relative overflow-hidden rounded-2xl md:rounded-3xl border border-gray-200 shadow-md hover:shadow-xl transition-all duration-300 bg-neutral-900"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-        >
+        <div className="group relative overflow-hidden rounded-2xl md:rounded-3xl border border-gray-200 shadow-md hover:shadow-xl transition-all duration-300 bg-neutral-900">
           <div className="relative aspect-[16/10] sm:aspect-[16/7] lg:aspect-[21/8] w-full min-h-[320px]">
             <ImageWithFallback
               src={featuredRelease.image}
@@ -231,14 +226,14 @@ export const PressReleasesSection = () => {
               </div>
             </div>
           </div>
-        </motion.div>
+        </div>
 
         {/* Main Grid & Timeline Section */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Press Releases Cards */}
           <div className="lg:col-span-2 space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-              <AnimatePresence mode="popLayout">
+              <AnimatePresence initial={false} mode="popLayout">
                 {filteredReleases.map((release, index) => (
                   <motion.div
                     key={release.id}

@@ -1,12 +1,10 @@
 "use client"
-import React, { useRef } from 'react'
-import { useInView, motion } from 'framer-motion'
+import React from 'react'
+import { motion } from 'framer-motion'
 import { ImageWithFallback } from '@shared/components/ImageWithFallback'
 import { useTranslations } from 'next-intl'
 
 export const EventsAndConferences = () => {
-    const ref = useRef(null)
-    const isInView = useInView(ref, { once: true, margin: "-100px" })
     const t = useTranslations("mediaCenter.eventsAndConferences")
 
     // Sample event data
@@ -52,17 +50,11 @@ export const EventsAndConferences = () => {
 
     return (
         <section
-            ref={ref}
             className="min-h-screen w-full px-2 sm:px-4 lg:px-16 xl:px-24 py-12 md:py-20"
             id='events'
         >
             <div className='lg:p-10 md:p-8 p-2 rounded-3xl bg-white border-3 space-y-12 border-neutral-200 shadow-expanded'>
-                <motion.div
-                    initial={{ opacity: 0, y: 50 }}
-                    animate={isInView ? { opacity: 1, y: 0 } : {}}
-                    transition={{ duration: 0.8 }}
-                    className="container mx-auto "
-                >
+                <div className="container mx-auto ">
                     <div className="p-4">
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6">{t("title")}</h2>
                         <p className="text-lg md:text-lg text-gray-700 mb-12 max-w-4xl">{t("description")}</p>
@@ -73,12 +65,9 @@ export const EventsAndConferences = () => {
                             {t("featuredEvents")}
                         </h3>
                         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                            {events.map((event, index) => (
-                                <motion.div
+                            {events.map((event) => (
+                                <div
                                     key={event.id}
-                                    initial={{ opacity: 0, y: 50 }}
-                                    animate={isInView ? { opacity: 1, y: 0 } : {}}
-                                    transition={{ delay: index * 0.15, duration: 0.6 }}
                                     className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100"
                                 >
                                     <div className="h-48 relative overflow-hidden">
@@ -105,7 +94,7 @@ export const EventsAndConferences = () => {
                                             ))}
                                         </div>
                                     </div>
-                                </motion.div>
+                                </div>
                             ))}
                         </div>
                     </div>
@@ -116,12 +105,9 @@ export const EventsAndConferences = () => {
                             {t("featuredEvents")}
                         </h3>
                         <div className="space-y-6">
-                            {upcomingEvents.map((event, index) => (
-                                <motion.div
+                            {upcomingEvents.map((event) => (
+                                <div
                                     key={event.id}
-                                    initial={{ opacity: 0, x: -50 }}
-                                    animate={isInView ? { opacity: 1, x: 0 } : {}}
-                                    transition={{ delay: 0.3 + index * 0.1, duration: 0.5 }}
                                     className="bg-blue-50/30 p-6 rounded-lg border-l-4 border-blue-500 hover:bg-blue-50/50 transition-colors duration-300"
                                 >
                                     <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
@@ -137,7 +123,7 @@ export const EventsAndConferences = () => {
                                             </button>
                                         </div>
                                     </div>
-                                </motion.div>
+                                </div>
                             ))}
                         </div>
                     </div>
@@ -147,12 +133,7 @@ export const EventsAndConferences = () => {
                         <h3 className="text-2xl sm:text-3xl font-semibold text-gray-800 mb-8 pb-2 border-b border-gray-200">
                             {t("pastEventsGallery")}
                         </h3>
-                        <motion.div
-                            initial={{ opacity: 0 }}
-                            animate={isInView ? { opacity: 1 } : {}}
-                            transition={{ delay: 0.6, duration: 0.8 }}
-                            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"
-                        >
+                        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                             {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
                                 <motion.div
                                     key={item}
@@ -171,14 +152,14 @@ export const EventsAndConferences = () => {
                                     </div>
                                 </motion.div>
                             ))}
-                        </motion.div>
+                        </div>
                         <div className="mt-8 text-center">
                             <button className="px-6 py-3 border border-gray-300 text-gray-700 font-medium rounded-lg hover:bg-gray-50 transition-colors">
                                 View More Events
                             </button>
                         </div>
                     </div>
-                </motion.div>
+                </div>
             </div>
         </section>
     )

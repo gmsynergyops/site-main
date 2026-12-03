@@ -4,7 +4,6 @@ import { usePathname } from 'next/navigation';
 import { useSurvivorsData } from '@features/cancer-survivors/data/cms-json/useSurvivorsData';
 import { ImageWithFallback } from '@shared/components/ImageWithFallback';
 import { motion, Variants } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
 import { cn } from '@shared/lib/utils';
 import { Link } from '@/i18n/navigation';
 
@@ -21,13 +20,13 @@ const QuoteIcon = () => (
 );
 
 const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { staggerChildren: 0.1, delayChildren: 0.2 } },
+  hidden: { opacity: 1 },
+  visible: { opacity: 1 },
 };
 
 const itemVariants: Variants = {
-  hidden: { y: 20, opacity: 0 },
-  visible: { y: 0, opacity: 1, transition: { duration: 0.5 } },
+  hidden: { y: 0, opacity: 1 },
+  visible: { y: 0, opacity: 1 },
 };
 
 const newYorkTypography = {
@@ -39,8 +38,6 @@ const newYorkTypography = {
 
 export default function SurvivorPage() {
   const pathname = usePathname();
-  const [heroRef, heroInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [contentRef, contentInView] = useInView({ triggerOnce: true, threshold: 0.1 });
   
   const slug = pathname?.split('/').pop() || '';
   const survivorsData = useSurvivorsData();
@@ -59,7 +56,7 @@ export default function SurvivorPage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       
       {/* Hero Banner Section */}
-      <motion.section ref={heroRef} initial="hidden" animate={heroInView ? "visible" : "hidden"} variants={containerVariants} className="mb-12 md:mb-16">
+      <motion.section initial={false} animate="visible" variants={containerVariants} className="mb-12 md:mb-16">
         <motion.div variants={itemVariants} className="relative w-full aspect-[16/9] sm:aspect-[21/9] md:aspect-[3/1] min-h-[220px] rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl border border-slate-200/50">
           <ImageWithFallback
             fallbackSrc="/fallback-image.webp"
@@ -95,7 +92,7 @@ export default function SurvivorPage() {
       </motion.section>
 
       {/* Main Content */}
-      <motion.section ref={contentRef} initial="hidden" animate={contentInView ? "visible" : "hidden"} variants={containerVariants} className={cn("mb-16 md:mb-20 p-6 md:p-12 rounded-3xl shadow-sm border border-black/5", pageData.themeBgClass)}>
+      <motion.section initial={false} animate="visible" variants={containerVariants} className={cn("mb-16 md:mb-20 p-6 md:p-12 rounded-3xl shadow-sm border border-black/5", pageData.themeBgClass)}>
         <div className="max-w-4xl mx-auto space-y-16">
           {pageData.sections.map((section, index) => (
             <motion.div key={index} variants={itemVariants} className="space-y-6">
@@ -134,7 +131,7 @@ export default function SurvivorPage() {
         </div>
       </motion.section>
 
-      <motion.section initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants} className="mb-20">
+      <motion.section initial={false} animate="visible" variants={containerVariants} className="mb-20">
         <div className="bg-linear-to-r from-orange-50 to-rose-50 p-8 md:p-16 rounded-3xl border border-rose-100 text-center shadow-sm">
            <motion.h2 variants={itemVariants} className={`${newYorkTypography.h2} border-none mb-4 text-gray-900`}>
               SHARE YOUR STORY
@@ -150,7 +147,7 @@ export default function SurvivorPage() {
         </div>
       </motion.section>
 
-      <motion.section initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants} className="bg-blue-900 text-white py-16 md:py-20 rounded-3xl shadow-xl">
+      <motion.section initial={false} animate="visible" variants={containerVariants} className="bg-blue-900 text-white py-16 md:py-20 rounded-3xl shadow-xl">
         <div className="max-w-4xl mx-auto text-center px-4">
           <motion.h2 variants={itemVariants} className={`${newYorkTypography.h1} mb-6 border-none text-white`}>
             Need guidance or a consultation?

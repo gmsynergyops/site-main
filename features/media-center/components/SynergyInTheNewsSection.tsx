@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import NewsSlider from "@features/home/components/NewsSlider";
-import { motion } from "framer-motion";
 import { Mic, Trophy, ArrowRight, Video } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AllMediaCoverageModal } from "./AllMediaCoverageModal";
@@ -36,33 +35,15 @@ export const SynergyInTheNewsSection = () => {
                 <span>{t("badge")}</span>
               </div>
 
-              <motion.h2
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-                viewport={{ once: true }}
-                className="text-2xl sm:text-3xl lg:text-4xl font-bold text-synergy-blue tracking-tight leading-tight"
-              >
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-synergy-blue tracking-tight leading-tight">
                 {t("title")}
-              </motion.h2>
+              </h2>
 
-              <motion.p
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.1 }}
-                viewport={{ once: true }}
-                className="text-gray-600 text-sm sm:text-base leading-relaxed"
-              >
+              <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
                 {t("description")}
-              </motion.p>
+              </p>
 
-              <motion.div
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="flex flex-col space-y-3.5 pt-2"
-              >
+              <div className="flex flex-col space-y-3.5 pt-2">
                 <div className="flex items-center space-x-3 p-3 rounded-2xl bg-gray-50 border border-gray-100 hover:border-synergy-pink/30 transition-colors">
                   <div className="w-10 h-10 bg-synergy-pink/10 rounded-xl flex items-center justify-center shrink-0">
                     <Trophy className="text-synergy-pink w-5 h-5" />
@@ -90,17 +71,11 @@ export const SynergyInTheNewsSection = () => {
                     </p>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             </div>
 
             {/* View All Media Coverage Button */}
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.3 }}
-              viewport={{ once: true }}
-              className="pt-2"
-            >
+            <div className="pt-2">
               <Button
                 onClick={() => setIsAllCoverageOpen(true)}
                 variant="outline"
@@ -109,7 +84,7 @@ export const SynergyInTheNewsSection = () => {
                 <span>{t("viewAllMedia")}</span>
                 <ArrowRight className="size-4" />
               </Button>
-            </motion.div>
+            </div>
           </div>
 
           {/* News Slider Section */}

@@ -5,7 +5,6 @@ import { usePathname } from 'next/navigation';
 import { useDepartmentData } from '@features/departments/data/cms-json/useDepartmentsData';
 import { ImageWithFallback } from '@shared/components/ImageWithFallback';
 import { motion, Variants } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
 import { cn } from '@shared/lib/utils';
 import { useLocale } from 'next-intl';
 
@@ -16,38 +15,25 @@ const CheckIcon = () => (
   </svg>
 );
 
-// Animation variants
+// Animation variants (keep opacity: 1 so SSR and crawlers render content immediately)
 const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.3,
-    },
-  },
+  hidden: { opacity: 1 },
+  visible: { opacity: 1 },
 };
 
 const itemVariants: Variants = {
-  hidden: { y: 20, opacity: 0 },
-  visible: {
-    y: 0,
-    opacity: 1,
-    transition: {
-      duration: 0.5,
-      ease: [0.25, 0.1, 0.25, 1],
-    },
-  },
+  hidden: { y: 0, opacity: 1 },
+  visible: { y: 0, opacity: 1 },
 };
 
 const fadeIn = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { duration: 0.8 } },
+  hidden: { opacity: 1 },
+  visible: { opacity: 1 },
 };
 
 const scaleUp = {
-  hidden: { scale: 0.95, opacity: 0 },
-  visible: { scale: 1, opacity: 1, transition: { duration: 0.5 } },
+  hidden: { scale: 1, opacity: 1 },
+  visible: { scale: 1, opacity: 1 },
 };
 
 // TYPOGRAPHY FIXED FOR MOBILE
@@ -61,14 +47,6 @@ const newYorkTypography = {
 
 export default function DepartmentPage() {
   const pathname = usePathname();
-  const [heroRef, heroInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [contentRef, contentInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [statsRef, statsInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [teamRef, teamInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [facilitiesRef, facilitiesInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [researchRef, researchInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [testimonialsRef, testimonialsInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [ctaRef, ctaInView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   const locale = useLocale();
   // Extract slug from pathname
@@ -218,9 +196,8 @@ export default function DepartmentPage() {
 
       {/* Hero Section */}
       <motion.section
-        ref={heroRef}
-        initial="hidden"
-        animate={heroInView ? "visible" : "hidden"}
+        initial={false}
+        animate="visible"
         variants={containerVariants}
         className="mb-20"
       >
@@ -235,7 +212,7 @@ export default function DepartmentPage() {
             alt={`${department.name} Department`}
             width={1200}
             height={500}
-            className="hidden md:block object-cover w-full h-auto aspect-5:3"
+            className="hidden md:block object-cover w-full h-auto"
             priority
           />
 
@@ -246,7 +223,7 @@ export default function DepartmentPage() {
             alt={`${department.name} Department`}
             width={1200}
             height={500}
-            className="block md:hidden object-cover w-full h-auto aspect-5:3"
+            className="block md:hidden object-cover w-full h-auto"
             priority
           />
 
@@ -286,9 +263,8 @@ export default function DepartmentPage() {
 
       {/* Introduction Section */}
       <motion.section
-        ref={contentRef}
-        initial="hidden"
-        animate={contentInView ? "visible" : "hidden"}
+        initial={false}
+        animate="visible"
         variants={containerVariants}
         className={cn("mb-20 p-6 md:p-10 rounded-3xl shadow-sm border border-black/5", dynamicBgClass)}
       >
@@ -374,9 +350,8 @@ export default function DepartmentPage() {
       {/* Stats Section */}
       {department.stats?.items && department.stats.items.length > 0 && (
         <motion.section
-          ref={statsRef}
-          initial="hidden"
-          animate={statsInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="bg-blue-900 text-white py-16 mb-20 rounded-3xl shadow-lg"
         >
@@ -403,9 +378,8 @@ export default function DepartmentPage() {
       {/* Team Section */}
       {department.team?.members && department.team.members.length > 0 && (
         <motion.section
-          ref={teamRef}
-          initial="hidden"
-          animate={teamInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -420,11 +394,7 @@ export default function DepartmentPage() {
                 whileHover={{ y: -5 }}
                 className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100"
               >
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: 0.1 * index }}
-                >
+                <div>
                   <div className="relative w-full aspect-3/2">
                     <ImageWithFallback
                       fallbackSrc="/fallback-image.webp"
@@ -442,7 +412,7 @@ export default function DepartmentPage() {
                       {member.specialty}
                     </div>
                   </div>
-                </motion.div>
+                </div>
               </motion.div>
             ))}
           </motion.div>
@@ -452,9 +422,8 @@ export default function DepartmentPage() {
       {/* Facilities Section */}
       {department.facilities && (department.facilities.features?.length > 0 || department.facilities.description) && (
         <motion.section
-          ref={facilitiesRef}
-          initial="hidden"
-          animate={facilitiesInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -496,9 +465,8 @@ export default function DepartmentPage() {
       {/* Research Section */}
       {department.research?.items && department.research.items.length > 0 && (
         <motion.section
-          ref={researchRef}
-          initial="hidden"
-          animate={researchInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="bg-gray-50 py-16 mb-20 rounded-3xl border border-gray-100"
         >
@@ -526,9 +494,8 @@ export default function DepartmentPage() {
       {/* Testimonials Section */}
       {department.testimonials?.items && department.testimonials.items.length > 0 && (
         <motion.section
-          ref={testimonialsRef}
-          initial="hidden"
-          animate={testimonialsInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="mb-20"
         >
@@ -569,9 +536,8 @@ export default function DepartmentPage() {
       {/* CTA Section */}
       {department.cta && (
         <motion.section
-          ref={ctaRef}
-          initial="hidden"
-          animate={ctaInView ? "visible" : "hidden"}
+          initial={false}
+          animate="visible"
           variants={containerVariants}
           className="bg-blue-900 text-white py-16 md:py-20 rounded-3xl shadow-xl"
         >

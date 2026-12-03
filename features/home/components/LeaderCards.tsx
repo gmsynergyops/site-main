@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useRef, useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { LeaderCard } from "@features/leadership/components/LeaderCard";
-import { motion, useInView } from "framer-motion";
 import { useLocale } from "next-intl";
 import { useHomePageData } from "@features/home/data/cms-json/useHomePageData";
 import { useLeadersData } from "@features/leadership/data/cms-json/useLeadersData";
@@ -11,8 +10,6 @@ export const LeaderCards = () => {
   const cmsData = useHomePageData();
   const leadersData = useLeadersData();
   const staticLeaders = leadersData.items;
-  const leaderRef = useRef(null);
-  const isInView = useInView(leaderRef, { once: true, margin: "-100px" });
   const locale = useLocale();
 
   const [dynamicLeaders, setDynamicLeaders] = useState<any[] | null>(null);
@@ -51,27 +48,13 @@ export const LeaderCards = () => {
   const Leaders = dynamicLeaders || staticLeaders;
 
   return (
-    <div ref={leaderRef} className="max-w-6xl h-full w-full lg:py-16 p-4 space-y-10">
-      <motion.h1
-        initial={{ x: -100, opacity: 0 }}
-        animate={isInView ? { x: 0, opacity: 1 } : {}}
-        transition={{ duration: 0.8, ease: "easeOut" }}
-        className="text-heading text-center"
-      >
+    <div className="max-w-6xl h-full w-full lg:py-16 p-4 space-y-10">
+      <h1 className="text-heading text-center">
         {cmsData.leaders.title}
-      </motion.h1>
+      </h1>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
         {Leaders.map((leader, index) => (
-          <motion.div
-            key={index}
-            initial={{ y: -50, opacity: 0 }}
-            animate={isInView ? { y: 0, opacity: 1 } : {}}
-            transition={{
-              duration: 0.8,
-              ease: "easeOut",
-              delay: index * 0.2,
-            }}
-          >
+          <div key={index}>
             <LeaderCard
               image={leader.image || "/fallback-image.webp"}
               name={leader.name || "Leader Name"}
@@ -79,7 +62,7 @@ export const LeaderCards = () => {
               description={leader.description || "No description provided"}
               onReadMore={leader.onReadMore}
             />
-          </motion.div>
+          </div>
         ))}
       </div>
     </div>

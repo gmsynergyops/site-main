@@ -7,8 +7,7 @@ import {
     AccordionTrigger,
 } from "@/components/ui/accordion";
 import { cn } from "@shared/lib/utils";
-import { useState, useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { useState } from "react";
 import { useFaqItems } from "@features/website/data";
 
 interface FaqAccordionProps {
@@ -21,8 +20,6 @@ interface FaqAccordionProps {
 
 export default function FaqAccordion({ className, items: propItems }: FaqAccordionProps) {
     const [openItem, setOpenItem] = useState<string | null>(null);
-    const ref = useRef(null);
-    const isInView = useInView(ref, { once: true, amount: 0.3 }); // Runs only once when 30% visible
     const defaultItems = useFaqItems();
     const items = propItems || defaultItems;
 
@@ -31,22 +28,13 @@ export default function FaqAccordion({ className, items: propItems }: FaqAccordi
     };
 
     return (
-        <Accordion type="single" collapsible className={cn("w-full space-y-3", className)} ref={ref}>
+        <Accordion type="single" collapsible className={cn("w-full space-y-3", className)}>
             {items.map((item, index) => {
                 const value = `item-${index}`;
                 const isOpen = openItem === value;
 
                 return (
-                    <motion.div
-                        key={index}
-                        initial={{ y: -50, opacity: 0 }} // Start stacked at the top
-                        animate={isInView ? { y: 0, opacity: 1 } : {}} // Fall smoothly
-                        transition={{
-                            duration: 0.6,
-                            delay: index * 0.1, // Staggered effect
-                            ease: "easeOut",
-                        }}
-                    >
+                    <div key={index}>
                         <AccordionItem value={value} className="border-none">
                             <AccordionTrigger
                                 onClick={() => handleToggle(value)}
@@ -60,7 +48,7 @@ export default function FaqAccordion({ className, items: propItems }: FaqAccordi
                                 </AccordionContent>
                             }
                         </AccordionItem>
-                    </motion.div>
+                    </div>
                 );
             })}
         </Accordion>
